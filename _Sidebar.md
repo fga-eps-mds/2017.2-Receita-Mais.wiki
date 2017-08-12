@@ -3,7 +3,7 @@
 ## **_Release_ 1**
 
 #### **Gerenciamento do Projeto**
- * [Termo de Abertura do Projeto][Termo de Abertura]
+ * [Termo de Abertura do Projeto][Termo de Abertura do Projeto]
  * [Plano de Gerenciamento do Projeto][Plano de Gerenciamento do Projeto]
  * [Plano de Gerenciamento de Escopo][Plano de Gerenciamento de Escopo]
  * [Plano de Gerenciamento de Comunicação][Plano de Gerenciamento de Comunicação]
@@ -24,7 +24,7 @@
  * [Especificação Suplementar]()
  * [Protótipo de Alta Fidelidade]()
 
-[Termo de Abertura]:https://
+[Termo de Abertura do Projeto]:https://
 [Plano de Gerenciamento do Projeto]:https://
 [Plano de Gerenciamento de Escopo]:https://
 [Plano de Gerenciamento de Comunicação]:https://
