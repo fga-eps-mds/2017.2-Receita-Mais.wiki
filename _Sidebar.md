@@ -25,7 +25,7 @@
 * [Protótipo de Alta Fidelidade]()
 
 [Termo de Abertura]:https://
-[Gerenciamento de Projeto]:https://
+[Gerenciamento do Projeto]:https://
 [Gerenciamento de Escopo]:https://
 [Gerenciamento de Comunicação]:https://
 [Gerenciamento de Tempo]:https://
