@@ -2,6 +2,6 @@
 
 ## **_Release_ 1**
 
-### **Gerenciamento do Projeto**
+#### **Gerenciamento do Projeto**
 
-### **Desenvolvimento de _Software_**
+#### **Desenvolvimento de _Software_**
