@@ -10,9 +10,10 @@
 ## Equipe de Desenvolvimento
 |               Membro              |           Email           |       GitHub      |
 |:---------------------------------:|:-------------------------:|:-----------------:|
-| Eduardo Rodrigues Yoshida           | eduardoyosh@gmail.com | [@Eduardo-Yoshida](https://github.com/Eduardo-Yoshida)   |
 | Felipe Borges de Souza Chaves           | bumbleblo@gmail.com | [@Bumbleblo](https://github.com/Bumbleblo)   |
 | Guilherme Marques Moreira da Silva            | guilherme.marques.moreira@gmail.com | [@GuiMarques98](https://github.com/GuiMarques98)   |
 | Lucas Hiroshi Horinouchi            | lucas.hh@hotmail.com | [@Hiroshi18](https://github.com/Hiroshi18)   |
+| Lucas Kishima dos Santos           | lucaskishima2@gmail.com | []()   |
 | Mateus Nascimento Nóbrega            | mateusn@outlook.com | [@mateusnr](https://github.com/mateusnr)   |
 | Natália Maria Rodrigues Queiroz | nataliamrq@gmail.com | [@nahmrodrigues](https://github.com/nahmrodrigues)   |
+| Michel Martins de Camargo | michel.dcamargo@gmail.com | [@micheldcamargo](https://github.com/micheldcamargo)   |
