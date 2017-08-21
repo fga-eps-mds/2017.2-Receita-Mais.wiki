@@ -17,3 +17,8 @@
 | Mateus Nascimento Nóbrega            | mateusn@outlook.com | [@mateusnr](https://github.com/mateusnr)   |
 | Natália Maria Rodrigues Queiroz | nataliamrq@gmail.com | [@nahmrodrigues](https://github.com/nahmrodrigues)   |
 | Michel Martins de Camargo | michel.dcamargo@gmail.com | [@micheldcamargo](https://github.com/micheldcamargo)   |
+
+## Coach
+|               Membro              |           Email           |       GitHub      |
+|:---------------------------------:|:-------------------------:|:-----------------:|
+|      Daniel Moura da Silva      |  danmoura17@gmail.com |[@danmoura17](https://github.com/danmoura17)|
