@@ -1,3 +1,7 @@
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+| 21/08/2017 | 0.1 | Criando estrutura inicial do documento  | João Paulo Nunes Soares |
+
 ## 1. Introdução
 ## 2. Descrição do Projeto
 ## 3. Propósito e Justificativa do Projeto
