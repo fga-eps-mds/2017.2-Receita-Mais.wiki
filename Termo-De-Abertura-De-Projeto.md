@@ -19,9 +19,9 @@
 
 ## 3. Propósito e Justificativa do Projeto
 
-<p align = "justify"> O mercado da medicina ainda é muito precário quando se leva em consideração os _softwares_ existentes que auxiliam os médicos dentro dos consultórios. Hoje a tecnologia está presente em todos os locais, mas quando se tenta implementá-la na área da saúde há certas barreiras.</p>
+<p align = "justify"> O mercado da medicina ainda é muito precário quando se leva em consideração os <i>softwares</i> existentes que auxiliam os médicos dentro dos consultórios. Hoje a tecnologia está presente em todos os locais, mas quando se tenta implementá-la na área da saúde há certas barreiras.</p>
 
-<p align = "justify"> No mercado há poucos sistemas relacionados ao receituário e ao _feedback_ tanto para o médico quanto para o paciente e os que existem não são integrados. Para conseguir realizar uma consulta médica é necessário a utilização de vários sistemas simultâneos cada um realizando sua parte específica, por conta da utilização de diferentes sistemas o médico precisa cadastrar o paciente diversas vezes durante a consulta o que torna um processo lento e sem fluidez.</p>
+<p align = "justify"> No mercado há poucos sistemas relacionados ao receituário e ao <i>feedback</i> tanto para o médico quanto para o paciente e os que existem não são integrados. Para conseguir realizar uma consulta médica é necessário a utilização de vários sistemas simultâneos cada um realizando sua parte específica, por conta da utilização de diferentes sistemas o médico precisa cadastrar o paciente diversas vezes durante a consulta o que torna um processo lento e sem fluidez.</p>
 
 O < Receituário Médico > vem com uma abordagem diferenciada que tenta integrar as principais funcionalidades que o médico utiliza em uma consulta para fazer com que o seu trabalho seja o mais fácil e fluido possível e integre diferentes funções para que se tenha um sistema mais robusto que atendam melhor às necessidades dos médicos.</p>
 
@@ -57,7 +57,7 @@ Membros da equipe fazendo estágio, podendo causar uma falta de comprometimento 
 
 ## 7. Resumo do Cronograma de Marcos
 
-<p align = "justify"> O Projeto tem como base dois principais marcos, que representam entregas do produto, são eles: Release 1 e Release 2. O cronograma do projeto é baseado nas datas pré-determinadas nas matérias de Métodos de Desenvolvimento de <i>Software</i>  e de Gestão de Portfólios e Projetos de <i>Software</i> . As principais datas e as mais importantes atividades serão descritas abaixo: </p> 
+<p align = "justify"> O Projeto tem como base dois principais marcos, que representam entregas do produto, são eles: <i>Release</i> 1 e <i>Release</i> 2. O cronograma do projeto é baseado nas datas pré-determinadas nas matérias de Métodos de Desenvolvimento de <i>Software</i>  e de Gestão de Portfólios e Projetos de <i>Software</i> . As principais datas e as mais importantes atividades serão descritas abaixo: </p> 
 <p align = "justify"> <b> Início do projeto (08/08/2017) </b> - começo do projeto. </p> 
 <p align = "justify"> <b> <i>Release 1</i>  (16/09/2017) </b>- uma versão funcional do sistema com algumas funcionalidades implementadas, além disso, espera-se que exista uma documentação demonstrando a perspectiva tradicional do projeto.</p>
 <p align = "justify"> <b> <i>Release 2</i>  (13/12/2017)</b> - o restante do escopo previamente definido com a utilização da abordagem ágil.</p>
