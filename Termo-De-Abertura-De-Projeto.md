@@ -27,7 +27,7 @@
 
 **Riscos** | **Plano de Ação** 
 -----------|------------|
-Membros da equipe trancar ou abandonar a disciplina. | Distribuir as tarefas entre os membros remanescentes, de forma a não causar um overhead em nenhum dos membros.
+Membros da equipe trancar ou abandonar a disciplina. | Distribuir as tarefas entre os membros remanescentes, de forma a não causar um _overhead_ em nenhum dos membros.
 Equipe de desenvolvimento não conseguir se adaptar as tecnologias escolhidas para a elaboração do projeto. | Realização de treinamentos com o intuito de disseminar o conhecimento entre a equipe de desenvolvimento.
 As ferramentas propostas não conseguirem serem instaladas pelos membros da equipe de desenvolvimento. | Configurar o ambiente através de um ambiente virtual.
 O tamanho da equipe, que dificulta a comunicação, o encontro de horários comuns durante a semana para reuniões e o gerenciamento dos membros. | Manter uma boa integração entre a equipe, exigindo feedbacks constantes entre os membros da equipe de desenvolvimento para diminuir a dificuldade de comunicação, utilizar meios de comunicação que todos tenham o hábito de olhar a todo momento, marcar encontros nos finais de semana para que todos membros do grupo possam comparecer, marcar reuniões semanais e fazer o acompanhamento dos membros.
@@ -36,12 +36,12 @@ Membros da equipe fazendo estágio, podendo causar uma falta de comprometimento 
 ## 7. Resumo do Cronograma de Marcos
 ## 8. Resumo do Orçamento
 ## 9. Lista das Partes Interessadas
-* Doutor Getúlio B. Morato Filho.
-  * Cliente e idealizador da ideia do projeto.
-* Profissionais da área de saúde.
-  * Profissionais de saúde que podem prescrever receitas médicas (médicos, nutricionistas, entre outros).
-* Equipe de Gerência de Projetos e Portfólio de Software.
-  * A equipe de Gerência de Projetos e Portfólio de Software (GPP) é composta por alunos da disciplina de mesmo nome da Universidade de Brasília campus gama, responsáveis pela gerência do projeto.
+* Doutor Getúlio B. Morato Filho.</p>
+  * Cliente e idealizador da ideia do projeto.</p>
+* Profissionais da área de saúde.</p>
+  * Profissionais de saúde que podem prescrever receitas médicas (médicos, nutricionistas, entre outros).</p>
+* Equipe de Gerência de Projetos e Portfólio de Software.</p>
+  * A equipe de Gerência de Projetos e Portfólio de Software (GPP) é composta por alunos da disciplina de mesmo nome da Universidade de Brasília campus gama, responsáveis pela gerência do projeto.</p>
 
 |     Membro     |        E-mail       |
 |:--------------:|:-------------------:|
@@ -50,8 +50,8 @@ Membros da equipe fazendo estágio, podendo causar uma falta de comprometimento 
 |  Ronyell Henrique dos Santos | ronyellhenrique@gmail.com |
 |  Thiago Nogueira Freire | thiagonf10@gmail.com |
 
-* Equipe de Desenvolvimento de Software.
-  * A equipe de desenvolvimento de software é composta pelos alunos da disciplina Métodos de Desenvolvimento de Software da Universidade de Brasília campus Gama.
+* Equipe de Desenvolvimento de Software.</p>
+  * A equipe de desenvolvimento de software é composta pelos alunos da disciplina Métodos de Desenvolvimento de Software da Universidade de Brasília campus Gama.</p>
 
 |     Membro     |        E-mail       |
 |:--------------:|:-------------------:|
@@ -64,7 +64,7 @@ Membros da equipe fazendo estágio, podendo causar uma falta de comprometimento 
 | Michel Martins de Camargo | michel.dcamargo@gmail.com  |
 
 * Coach
-  * Suporte técnico para equipe de gestão de projeto e portfólio.
+  * <p align = "justify">Suporte técnico para equipe de gestão de projeto e portfólio.</p>
 
 |     Membro     |        E-mail       |
 |:--------------:|:-------------------:|
