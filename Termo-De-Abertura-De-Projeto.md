@@ -2,6 +2,8 @@
 |:----:|:------:|:---------:|:-----:|
 | 21/08/2017 | 0.1 | Criando estrutura inicial do documento  | João Paulo Nunes Soares |
 | 21/08/2017 | 0.1 | Adicionando Lista de Partes Interessadas  | João Paulo Nunes Soares |
+| 21/08/2017 | 0.1 | Adicionando Riscos Iniciais  | Marcelo Augusto |
+
 
 ## 1. Introdução
 ## 2. Descrição do Projeto
