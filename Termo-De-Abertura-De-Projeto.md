@@ -70,7 +70,7 @@ Membros da equipe fazendo estágio, podendo causar uma falta de comprometimento 
 <br>	<b>Valor Hora = Valor Anual / (Quantidade de créditos médio * Quantidade de horas por crédito)</b>
 <br><br>
 <p align = "justify"> Como o valor anual é de R$ 26.040,00, a quantidade de créditos médio é de 48 e a quantidade de horas por crédito é 15 horas, obtemos o valor hora que é de R$ 36,17.</p>
-<p align = "justify"> Estima-se que tanto a equipe de Gestão de Portfólio e Projetos de <i>Software</i> quanto a equipe de Métodos de Desenvolvimento de <i>Software</i> trabalhem em torno de 10 horas semanais durante o período que compreende tanto a <i>Release 1</i> quanto a <i>Release 2</i> (16 semanas). É estimado que os <i>coaches</i> trabalhem em torno de 2 horas semanais.</p>
+<p align = "justify"> Estima-se que tanto a equipe de Gestão de Portfólios e Projetos de <i>Software</i> quanto a equipe de Métodos de Desenvolvimento de <i>Software</i> trabalhem em torno de 10 horas semanais durante o período que compreende tanto a <i>Release 1</i> quanto a <i>Release 2</i> (16 semanas). É estimado que os <i>coaches</i> trabalhem em torno de 2 horas semanais.</p>
 <p align = "justify"> Os custos de equipamentos foram estimados de acordo com seus valores de mercado, assim sendo, um <i>Notebook</i> para cada membro da equipe com configurações capazes de executar as ferramentas necessárias para o desenvolvimento da solução, cerca de R$ 2.159,00, o custo da internet também entra na base de cálculo e é considerado uma banda larga com 15 Mb de velocidade. A tabela a seguir representa os custos totais estimados:</p>
 
 <table>
@@ -138,8 +138,8 @@ Membros da equipe fazendo estágio, podendo causar uma falta de comprometimento 
   * Cliente e idealizador da ideia do projeto.
 * Profissionais da área de saúde.
   * Profissionais de saúde que podem prescrever receitas médicas (médicos, nutricionistas, entre outros).
-* Equipe de Gerência de Projetos e Portfólio de Software.
-  * A equipe de Gerência de Projetos e Portfólio de Software (GPP) é composta por alunos da disciplina de mesmo nome da Universidade de Brasília campus gama, responsáveis pela gerência do projeto.
+* Equipe de Gerência de Projetos e Portfólios de Software.
+  * A equipe de Gerência de Projetos e Portfólios de Software (GPP) é composta por alunos da disciplina de mesmo nome da Universidade de Brasília campus gama, responsáveis pela gerência do projeto.
 
 |     Membro     |        E-mail       |
 |:--------------:|:-------------------:|
@@ -162,7 +162,7 @@ Membros da equipe fazendo estágio, podendo causar uma falta de comprometimento 
 | Michel Martins de Camargo | michel.dcamargo@gmail.com  |
 
 * Coach
-  * <p align = "justify">Suporte técnico para equipe de gestão de projeto e portfólio.</p>
+  * <p align = "justify">Suporte técnico para equipe de gestão de projeto e portfólios.</p>
 
 |     Membro     |        E-mail       |
 |:--------------:|:-------------------:|
