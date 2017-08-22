@@ -3,11 +3,23 @@
 | 21/08/2017 | 0.1 | Criando estrutura inicial do documento  | João Paulo Nunes Soares |
 | 21/08/2017 | 0.1 | Adicionando Lista de Partes Interessadas  | João Paulo Nunes Soares |
 | 21/08/2017 | 0.1 | Adicionando Riscos Iniciais  | Marcelo Augusto |
+| 21/08/2017 | 0.1 | Introdução e Propósito e Justificativa  | Thiago Nogueira |
 
 
 ## 1. Introdução
+
+Este documento tem como objetivo apresentar o projeto < Receituário Médico >, propiciando uma visão inicial do mesmo. Neste documento também são descritos as principais informações do projeto, como os pontos mais importantes elencados pela equipe de gerência e também os _stakeholders _do projeto.
+
 ## 2. Descrição do Projeto
 ## 3. Propósito e Justificativa do Projeto
+
+O mercado da medicina ainda é muito precário quando se leva em consideração os _softwares _existentes que auxiliam os médicos dentro dos consultórios. Hoje a tecnologia está presente em todos os locais, mas quando se tenta implementá-la na área da saúde há certas barreiras.
+
+No mercado há poucos sistemas relacionados ao receituário e ao _feedback _tanto para o médico quanto para o paciente e os que existem não são integrados. Para conseguir realizar uma consulta médica é necessário a utilização de vários sistemas simultâneos cada um realizando sua parte específica, por conta da utilização de diferentes sistemas o médico precisa cadastrar o paciente diversas vezes durante a consulta o que torna um processo lento e sem fluidez.
+
+O < Receituário Médico > vem com uma abordagem diferenciada que tenta integrar as principais funcionalidades que o médico utiliza em uma consulta para fazer com que o seu trabalho seja o mais fácil e fluido possível e integre diferentes funções para que se tenha um sistema mais robusto que atendam melhor às necessidades dos médicos.
+
+
 ## 4. Objetivos do Projeto
 ## 5. Requisitos de Alto Nível
 ## 6. Riscos
