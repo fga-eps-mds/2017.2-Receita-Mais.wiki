@@ -17,10 +17,14 @@
 
 <p align = "justify"> No mercado há poucos sistemas relacionados ao receituário e ao _feedback_ tanto para o médico quanto para o paciente e os que existem não são integrados. Para conseguir realizar uma consulta médica é necessário a utilização de vários sistemas simultâneos cada um realizando sua parte específica, por conta da utilização de diferentes sistemas o médico precisa cadastrar o paciente diversas vezes durante a consulta o que torna um processo lento e sem fluidez.</p>
 
-<p align = "justify"> O < Receituário Médico > vem com uma abordagem diferenciada que tenta integrar as principais funcionalidades que o médico utiliza em uma consulta para fazer com que o seu trabalho seja o mais fácil e fluido possível e integre diferentes funções para que se tenha um sistema mais robusto que atendam melhor às necessidades dos médicos.</p>
+O < Receituário Médico > vem com uma abordagem diferenciada que tenta integrar as principais funcionalidades que o médico utiliza em uma consulta para fazer com que o seu trabalho seja o mais fácil e fluido possível e integre diferentes funções para que se tenha um sistema mais robusto que atendam melhor às necessidades dos médicos.</p>
 
 
 ## 4. Objetivos do Projeto
+
+<p align = "justify"> O principal objetivo do projeto é poder facilitar a prescrição de receitas por médicos aos seus pacientes fazendo assim com que o médico use melhor o tempo da consulta. O médico passa grande parte de uma consulta prescrevendo os medicamentos em folha ou até mesmo digitando no sistema.A solução proposta agirá justamente nesse ponto para minimizar o tempo com que uma receita é prescrita. 
+Outro objetivo do projeto é fazer com que após a emissão da receita o paciente possa ter uma plataforma de fácil acesso por onde conseguirá acessar suas receitas e até mesmo entrar em contato com o médico para maiores informações ou para o esclarecimento de qualquer possível dúvida.</p>
+
 ## 5. Requisitos de Alto Nível
 ## 6. Riscos
 <p align = "justify"> Os principais riscos do desenvolvimento do < Receituário Médico > e suas expectativas medidas preventivas são: </p>
@@ -36,12 +40,12 @@ Membros da equipe fazendo estágio, podendo causar uma falta de comprometimento 
 ## 7. Resumo do Cronograma de Marcos
 ## 8. Resumo do Orçamento
 ## 9. Lista das Partes Interessadas
-* Doutor Getúlio B. Morato Filho.</p>
-  * Cliente e idealizador da ideia do projeto.</p>
-* Profissionais da área de saúde.</p>
-  * Profissionais de saúde que podem prescrever receitas médicas (médicos, nutricionistas, entre outros).</p>
-* Equipe de Gerência de Projetos e Portfólio de Software.</p>
-  * A equipe de Gerência de Projetos e Portfólio de Software (GPP) é composta por alunos da disciplina de mesmo nome da Universidade de Brasília campus gama, responsáveis pela gerência do projeto.</p>
+* Doutor Getúlio B. Morato Filho.
+  * Cliente e idealizador da ideia do projeto.
+* Profissionais da área de saúde.
+  * Profissionais de saúde que podem prescrever receitas médicas (médicos, nutricionistas, entre outros).
+* Equipe de Gerência de Projetos e Portfólio de Software.
+  * A equipe de Gerência de Projetos e Portfólio de Software (GPP) é composta por alunos da disciplina de mesmo nome da Universidade de Brasília campus gama, responsáveis pela gerência do projeto.
 
 |     Membro     |        E-mail       |
 |:--------------:|:-------------------:|
@@ -50,8 +54,8 @@ Membros da equipe fazendo estágio, podendo causar uma falta de comprometimento 
 |  Ronyell Henrique dos Santos | ronyellhenrique@gmail.com |
 |  Thiago Nogueira Freire | thiagonf10@gmail.com |
 
-* Equipe de Desenvolvimento de Software.</p>
-  * A equipe de desenvolvimento de software é composta pelos alunos da disciplina Métodos de Desenvolvimento de Software da Universidade de Brasília campus Gama.</p>
+* Equipe de Desenvolvimento de Software.
+  * A equipe de desenvolvimento de software é composta pelos alunos da disciplina Métodos de Desenvolvimento de Software da Universidade de Brasília campus Gama.
 
 |     Membro     |        E-mail       |
 |:--------------:|:-------------------:|
