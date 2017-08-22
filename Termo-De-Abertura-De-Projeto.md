@@ -180,4 +180,4 @@ O projeto deverá ser aprovado pelo cliente do projeto ao final do mesmo.
 ><p align = "justify"> PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.</p>
 
 
-><p align = "justify"> Relatório de Gestão 2016, Universidade de Brasília. Disponível em http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675 . Acesso em 21 de agosto de 2017 às 22:13.</p>
+><p align = "justify"> Relatório de Gestão 2016, Universidade de Brasília. Disponível em < a href ="http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675"> http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675. Acesso em 21 de agosto de 2017 às 22:13.</p>
