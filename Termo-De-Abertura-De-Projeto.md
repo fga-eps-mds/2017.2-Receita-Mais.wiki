@@ -22,10 +22,18 @@ O < Receituário Médico > vem com uma abordagem diferenciada que tenta integrar
 
 ## 4. Objetivos do Projeto
 
-<p align = "justify"> O principal objetivo do projeto é poder facilitar a prescrição de receitas por médicos aos seus pacientes fazendo assim com que o médico use melhor o tempo da consulta. O médico passa grande parte de uma consulta prescrevendo os medicamentos em folha ou até mesmo digitando no sistema.A solução proposta agirá justamente nesse ponto para minimizar o tempo com que uma receita é prescrita. 
-Outro objetivo do projeto é fazer com que após a emissão da receita o paciente possa ter uma plataforma de fácil acesso por onde conseguirá acessar suas receitas e até mesmo entrar em contato com o médico para maiores informações ou para o esclarecimento de qualquer possível dúvida.</p>
+<p align = "justify"> O principal objetivo do projeto é poder facilitar a prescrição de receitas por médicos aos seus pacientes fazendo assim com que o médico use melhor o tempo da consulta. O médico passa grande parte de uma consulta prescrevendo os medicamentos em folha ou até mesmo digitando no sistema.A solução proposta agirá justamente nesse ponto para minimizar o tempo com que uma receita é prescrita.</p> 
+<p align = "justify"> Outro objetivo do projeto é fazer com que após a emissão da receita o paciente possa ter uma plataforma de fácil acesso por onde conseguirá acessar suas receitas e até mesmo entrar em contato com o médico para maiores informações ou para o esclarecimento de qualquer possível dúvida.</p>
 
 ## 5. Requisitos de Alto Nível
+
+<p align = "justify"> O < Receituário Médico > será uma plataforma web para melhorar a manipulação de receitas médicas entre os pacientes e os médicos, sem a necessidade de pagamento para a utilização do mesmo. Entre os requisitos de alto nível elencados temos:</p>
+* O sistema deve ser de fácil manuseio;
+* As principais funcionalidades, como a geração de receita, devem ter seu processo realizado de forma a economizar o máximo de tempo possível;
+* O design deve ser simples e minimalista;
+* Deve haver uma confidencialidade dos dados presentes no sistema, tendo as informações dos pacientes resguardadas.
+
+
 ## 6. Riscos
 <p align = "justify"> Os principais riscos do desenvolvimento do < Receituário Médico > e suas expectativas medidas preventivas são: </p>
 
