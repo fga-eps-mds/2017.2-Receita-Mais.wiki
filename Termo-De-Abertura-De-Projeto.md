@@ -11,6 +11,9 @@
 <p align = "justify"> Este documento tem como objetivo apresentar o projeto < Receituário Médico >, propiciando uma visão inicial do mesmo. Neste documento também são descritos as principais informações do projeto, como os pontos mais importantes elencados pela equipe de gerência e também os _stakeholders_ do projeto.</p>
 
 ## 2. Descrição do Projeto
+
+<p align = "justify"> O < Receituário Médico > é um sistema direcionado para os profissionais de saúde que é idealizado pelo médico Getúlio de Morato Filho com o objetivo de tornar a prescrição médica mais rápida e fácil. E o outro viés que o sistema atende é o aproximar o contato do paciente com o médico através de um portal onde será possível visualizar suas receitas e tirar eventuais dúvidas sobre elas.</p>
+
 ## 3. Propósito e Justificativa do Projeto
 
 <p align = "justify"> O mercado da medicina ainda é muito precário quando se leva em consideração os _softwares_ existentes que auxiliam os médicos dentro dos consultórios. Hoje a tecnologia está presente em todos os locais, mas quando se tenta implementá-la na área da saúde há certas barreiras.</p>
