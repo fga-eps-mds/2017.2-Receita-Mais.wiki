@@ -71,7 +71,66 @@ Membros da equipe fazendo estágio, podendo causar uma falta de comprometimento 
 <br><br>
 <p align = "justify"> Como o valor anual é de R$ 26.040,00, a quantidade de créditos médio é de 48 e a quantidade de horas por crédito é 15 horas, obtemos o valor hora que é de R$ 36,17.</p>
 <p align = "justify"> Estima-se que tanto a equipe de Gestão de Portfólio e Projetos de <i>Software</i> quanto a equipe de Métodos de Desenvolvimento de <i>Software</i> trabalhem em torno de 10 horas semanais durante o período que compreende tanto a <i>Release 1</i> quanto a <i>Release 2</i> (16 semanas). É estimado que os <i>coaches</i> trabalhem em torno de 2 horas semanais.</p>
-<p align = "justify"> Os custos de equipamentos foram estimados de acordo com seus valores de mercado, assim sendo, um <i>Notebook</i> para cada membro da equipe com configurações capazes de executar as ferramentas necessárias para o desenvolvimento da solução, cerca de R$ 2.000,00, o custo da internet também entra na base de cálculo e é considerado uma banda larga com 15 Mb de velocidade. A tabela a seguir representa os custos totais estimados:</p>
+<p align = "justify"> Os custos de equipamentos foram estimados de acordo com seus valores de mercado, assim sendo, um <i>Notebook</i> para cada membro da equipe com configurações capazes de executar as ferramentas necessárias para o desenvolvimento da solução, cerca de R$ 2.159,00, o custo da internet também entra na base de cálculo e é considerado uma banda larga com 15 Mb de velocidade. A tabela a seguir representa os custos totais estimados:</p>
+
+<table>
+  <tr>
+    <th> </th>
+    <th> Quantidade </th>
+    <th> Valor Unitário </th>
+    <th> Total </th>
+  </tr>
+  <tr>
+    <th> Desenvolvedor Método Tradicional </th>
+    <td>  7 </td>
+    <td>  R$2.170,20 </td>
+    <td>  R$15.191,40 </td>
+  </tr>
+  <tr>
+    <th> Desenvolvedor Método Ágil </th>
+    <td>  7 </td>
+    <td>  R$3.617,00 </td>
+    <td>  R$25.319,00 </td>
+  </tr>
+   <tr>
+    <th> Gerente de Projeto Método Tradicional </th>
+    <td>  4 </td>
+    <td>  R$2.170,20 </td>
+    <td>  R$8.680,80 </td>
+  </tr>
+  <tr>
+    <th> Gerente de Projeto Método Ágil </th>
+    <td>  4 </td>
+    <td>  R$3.617,00 </td>
+    <td>  R$14.468,00 </td>
+  </tr>
+  <tr>
+    <th> <i>Coach</i> </th>
+    <td>  1 </td>
+    <td>  R$1.157,44 </td>
+    <td>  R$1.157,44 </td>
+  </tr>
+  <th> <i>Link</i> de internet</th>
+    <td>  11 </td>
+    <td>  R$383,60 </td>
+    <td>  R$R$4.219,60 </td>
+  </tr>
+<tr>
+ <th> Estações de Trabalho</th>
+    <td>  11 </td>
+    <td>  R$ 2.159,00 </td>
+    <td>  R$ 23.749,0 </td>
+  </tr>
+</tr>
+ <tr>
+    <th> TOTAL</th>
+    <td colspan="3" align="center">  R$92.785,24 </td>
+  </tr>
+  <tr>
+    <th> TOTAL + Taxa de Risco (15%)</th>
+    <td colspan="3" align="center">  R$106.703,03 </td>
+  </tr>
+</table>
 
 
 ## 9. Lista das Partes Interessadas
