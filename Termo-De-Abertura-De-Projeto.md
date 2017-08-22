@@ -169,6 +169,12 @@ Membros da equipe fazendo estágio, podendo causar uma falta de comprometimento 
 | Daniel Moura da Silva |  danmoura17@gmail.com |
 
 ## 10. Requisitos para a aprovação do projeto
-## 11. Gerência do projeto
-## 12. Referências do Projeto
+O projeto deverá ser aprovado pelo cliente do projeto ao final do mesmo.
 
+## 11. Gerência do projeto
+A equipe de gerência do projeto é formada por alunos de graduação de Engenharia de _Software_ da Universidade de Brasília campus Gama que cursam a disciplina Gerência de Projetos e Portfólios de _Software_. Estes alunos são responsáveis por planejar, executar e monitorar todos os sub-processos envolvidos no projeto.
+
+## 12. Referências do Projeto
+PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
+
+Relatório de Gestão 2016, Universidade de Brasília. Disponível em http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675 . Acesso em 21 de agosto de 2017 às 22:13.
