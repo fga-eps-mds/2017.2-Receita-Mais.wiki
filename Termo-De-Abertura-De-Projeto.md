@@ -1,9 +1,11 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 21/08/2017 | 0.1 | Criando estrutura inicial do documento  | João Paulo Nunes Soares |
-| 21/08/2017 | 0.1 | Adicionando Lista de Partes Interessadas  | João Paulo Nunes Soares |
-| 21/08/2017 | 0.1 | Adicionando Riscos Iniciais  | Marcelo Augusto |
-| 21/08/2017 | 0.1 | Introdução e Propósito e Justificativa  | Thiago Nogueira |
+| 21/08/2017 | 1.0 | Criando estrutura inicial do documento  | João Paulo Nunes Soares |
+| 21/08/2017 | 2.0 | Adicionando Lista de Partes Interessadas  | João Paulo Nunes Soares |
+| 21/08/2017 | 3.0 | Adicionando Riscos Iniciais  | Marcelo Augusto |
+| 21/08/2017 | 4.0 | Introdução e Propósito e Justificativa  | Thiago Nogueira |
+| 21/08/2017 | 5.0 | Resumo do Cronograma de Marcos  | Ronyell Henrique |
+
 
 
 ## 1. Introdução
@@ -53,6 +55,12 @@ O tamanho da equipe, que dificulta a comunicação, o encontro de horários comu
 Membros da equipe fazendo estágio, podendo causar uma falta de comprometimento por causa do pouco tempo livre do membro. | Comunicar o membro que não estiver comprometido com o trabalho acerca do que se é esperado do mesmo, e exigir um maior comprometimento do mesmo. Caso a situação perdure o caso será levado para a professora Carla.
 
 ## 7. Resumo do Cronograma de Marcos
+
+<p align = "justify"> O Projeto tem como base dois principais marcos, que representam entregas do produto, são eles: Release 1 e Release 2. O cronograma do projeto é baseado nas datas pré-determinadas nas matérias de Métodos de Desenvolvimento de Software e de Gestão de Portfólios e Projetos de Software. As principais datas e as mais importantes atividades serão descritas abaixo: </p> 
+<p align = "justify"> <b> Início do projeto (08/08/2017) </b> - começo do projeto. </p> 
+<p align = "justify"> <b> Release 1  (16/09/2017) </b>- uma versão funcional do sistema com algumas funcionalidades implementadas, além disso, espera-se que exista uma documentação demonstrando a perspectiva tradicional do projeto.</p>
+<p align = "justify"> <b> Release 2  (13/12/2017)</b> - o restante do escopo previamente definido com a utilização da abordagem ágil.</p>
+
 ## 8. Resumo do Orçamento
 ## 9. Lista das Partes Interessadas
 * Doutor Getúlio B. Morato Filho.
