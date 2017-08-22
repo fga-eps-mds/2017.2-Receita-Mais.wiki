@@ -6,7 +6,7 @@
 | 21/08/2017 | 4.0 | Introdução e Propósito e Justificativa  | Thiago Nogueira |
 | 21/08/2017 | 5.0 | Resumo do Cronograma de Marcos  | Ronyell Henrique |
 | 21/08/2017 | 6.0 | Resumo do Orçamento  | Ronyell Henrique |
-
+| 21/08/2017 | 7.0 | Gerência e Requisitos para Aprovação do Projeto  | João Paulo |
 
 
 ## 1. Introdução
@@ -172,9 +172,12 @@ Membros da equipe fazendo estágio, podendo causar uma falta de comprometimento 
 O projeto deverá ser aprovado pelo cliente do projeto ao final do mesmo.
 
 ## 11. Gerência do projeto
-A equipe de gerência do projeto é formada por alunos de graduação de Engenharia de _Software_ da Universidade de Brasília campus Gama que cursam a disciplina Gerência de Projetos e Portfólios de _Software_. Estes alunos são responsáveis por planejar, executar e monitorar todos os sub-processos envolvidos no projeto.
+
+<p align = "justify">A equipe de gerência do projeto é formada por alunos de graduação de Engenharia de <i>Software</i> da Universidade de Brasília campus Gama que cursam a disciplina Gerência de Projetos e Portfólios de <i>Software</i>. Estes alunos são responsáveis por planejar, executar e monitorar todos os sub-processos envolvidos no projeto.</p>
 
 ## 12. Referências do Projeto
-PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
 
-Relatório de Gestão 2016, Universidade de Brasília. Disponível em http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675 . Acesso em 21 de agosto de 2017 às 22:13.
+<p align = "justify"> PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.</p>
+
+
+<p align = "justify"> Relatório de Gestão 2016, Universidade de Brasília. Disponível em http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675 . Acesso em 21 de agosto de 2017 às 22:13.</p>
