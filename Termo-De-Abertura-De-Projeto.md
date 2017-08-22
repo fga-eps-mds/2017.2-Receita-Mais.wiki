@@ -1,6 +1,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 21/08/2017 | 0.1 | Criando estrutura inicial do documento  | João Paulo Nunes Soares |
+| 21/08/2017 | 0.1 | Adicionando Lista de Partes Interessadas  | João Paulo Nunes Soares |
 
 ## 1. Introdução
 ## 2. Descrição do Projeto
@@ -25,6 +26,40 @@ Os principais riscos do desenvolvimento do < Receituário Médico > e suas expec
 ## 7. Resumo do Cronograma de Marcos
 ## 8. Resumo do Orçamento
 ## 9. Lista das Partes Interessadas
+* Doutor Getúlio B. Morato Filho.
+  * Cliente e idealizador da ideia do projeto.
+* Profissionais da área de saúde.
+  * Profissionais de saúde que podem prescrever receitas médicas (médicos, nutricionistas, entre outros).
+* Equipe de Gerência de Projetos e Portfólio de Software.
+  * A equipe de Gerência de Projetos e Portfólio de Software (GPP) é composta por alunos da disciplina de mesmo nome da Universidade de Brasília campus gama, responsáveis pela gerência do projeto.
+
+|     Membro     |        E-mail       |
+|:--------------:|:-------------------:|
+| João Paulo Nunes Soares |  paulonsoares18@gmail.com |
+|  Marcelo Augusto Araújo dos Reis | mekmay@gmail.com |
+|  Ronyell Henrique dos Santos | ronyellhenrique@gmail.com |
+|  Thiago Nogueira Freire | thiagonf10@gmail.com |
+
+* Equipe de Desenvolvimento de Software.
+  * A equipe de desenvolvimento de software é composta pelos alunos da disciplina Métodos de Desenvolvimento de Software da Universidade de Brasília campus Gama.
+
+|     Membro     |        E-mail       |
+|:--------------:|:-------------------:|
+| Felipe Borges de Souza Chaves | bumbleblo@gmail.com  |
+| Guilherme Marques Moreira da Silva | guilherme.marques.moreira@gmail.com  |
+| Lucas Hiroshi Horinouchi | lucas.hh@hotmail.com  |
+| Lucas Kishima dos Santos | lucaskishima2@gmail.com |
+| Mateus Nascimento Nóbrega | mateusn@outlook.com  |
+| Natália Maria Rodrigues Queiroz | nataliamrq@gmail.com |
+| Michel Martins de Camargo | michel.dcamargo@gmail.com  |
+
+* Coach
+  * Suporte técnico para equipe de gestão de projeto e portfólio.
+
+|     Membro     |        E-mail       |
+|:--------------:|:-------------------:|
+| Daniel Moura da Silva |  danmoura17@gmail.com |
+
 ## 10. Requisitos para a aprovação do projeto
 ## 11. Gerência do projeto
 ## 12. Referências do Projeto
