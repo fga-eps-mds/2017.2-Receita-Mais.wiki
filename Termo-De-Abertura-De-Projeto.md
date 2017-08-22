@@ -11,7 +11,7 @@
 
 ## 1. Introdução
 
-<p align = "justify"> Este documento tem como objetivo apresentar o projeto < Receituário Médico >, propiciando uma visão inicial do mesmo. Neste documento também são descritos as principais informações do projeto, como os pontos mais importantes elencados pela equipe de gerência e também os _stakeholders_ do projeto.</p>
+<p align = "justify"> Este documento tem como objetivo apresentar o projeto < Receituário Médico >, propiciando uma visão inicial do mesmo. Neste documento também são descritos as principais informações do projeto, como os pontos mais importantes elencados pela equipe de gerência e também os <i>stakeholders</i> do projeto.</p>
 
 ## 2. Descrição do Projeto
 
