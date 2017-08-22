@@ -24,7 +24,7 @@
  * [Especificação Suplementar][Especificação Suplementar]
  * [Protótipo de Alta Fidelidade][Protótipo de Alta Fidelidade]
 
-[Termo de Abertura do Projeto]:https://
+[Termo de Abertura do Projeto]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Termo-De-Abertura-De-Projeto
 [Plano de Gerenciamento do Projeto]:https://
 [Plano de Gerenciamento de Escopo]:https://
 [Plano de Gerenciamento de Comunicação]:https://
