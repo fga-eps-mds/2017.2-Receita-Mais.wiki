@@ -5,6 +5,7 @@
 | 21/08/2017 | 3.0 | Adicionando Riscos Iniciais  | Marcelo Augusto |
 | 21/08/2017 | 4.0 | Introdução e Propósito e Justificativa  | Thiago Nogueira |
 | 21/08/2017 | 5.0 | Resumo do Cronograma de Marcos  | Ronyell Henrique |
+| 21/08/2017 | 6.0 | Resumo do Orçamento  | Ronyell Henrique |
 
 
 
@@ -56,12 +57,23 @@ Membros da equipe fazendo estágio, podendo causar uma falta de comprometimento 
 
 ## 7. Resumo do Cronograma de Marcos
 
-<p align = "justify"> O Projeto tem como base dois principais marcos, que representam entregas do produto, são eles: Release 1 e Release 2. O cronograma do projeto é baseado nas datas pré-determinadas nas matérias de Métodos de Desenvolvimento de Software e de Gestão de Portfólios e Projetos de Software. As principais datas e as mais importantes atividades serão descritas abaixo: </p> 
+<p align = "justify"> O Projeto tem como base dois principais marcos, que representam entregas do produto, são eles: Release 1 e Release 2. O cronograma do projeto é baseado nas datas pré-determinadas nas matérias de Métodos de Desenvolvimento de <i>Software</i>  e de Gestão de Portfólios e Projetos de <i>Software</i> . As principais datas e as mais importantes atividades serão descritas abaixo: </p> 
 <p align = "justify"> <b> Início do projeto (08/08/2017) </b> - começo do projeto. </p> 
-<p align = "justify"> <b> Release 1  (16/09/2017) </b>- uma versão funcional do sistema com algumas funcionalidades implementadas, além disso, espera-se que exista uma documentação demonstrando a perspectiva tradicional do projeto.</p>
-<p align = "justify"> <b> Release 2  (13/12/2017)</b> - o restante do escopo previamente definido com a utilização da abordagem ágil.</p>
+<p align = "justify"> <b> <i>Release 1</i>  (16/09/2017) </b>- uma versão funcional do sistema com algumas funcionalidades implementadas, além disso, espera-se que exista uma documentação demonstrando a perspectiva tradicional do projeto.</p>
+<p align = "justify"> <b> <i>Release 2</i>  (13/12/2017)</b> - o restante do escopo previamente definido com a utilização da abordagem ágil.</p>
 
 ## 8. Resumo do Orçamento
+
+<p align = "justify">Foram postos na base do cálculo todos os insumos dos processos necessários para a realização do projeto, portanto, gastos com pessoal, aquisições e ferramentas foram contabilizados.</p>
+<p align = "justify"> A partir do cronograma inicial, foi constatado que o projeto terá 16 semanas, sendo que destas 6 são destinados a metodologia tradicional e os outras 10 semanas a metodologia ágil. </p>
+<p align = "justify"> Segundo o relatório de gestão de custos da UnB mais recente (2016) um aluno de Engenharia de <i>Software</i> custa R$26.040,00 anualmente, considerando que um crédito seja equivalente a 15 horas e um aluno regular cursa em torno de 48 créditos anualmente, temos que:</p>
+<br>	<b>Valor Hora = Valor Anual / (Quantidade de créditos médio * Quantidade de horas por crédito)</b>
+<br><br>
+<p align = "justify"> Como o valor anual é de R$ 26.040,00, a quantidade de créditos médio é de 48 e a quantidade de horas por crédito é 15 horas, obtemos o valor hora que é de R$ 36,17.</p>
+<p align = "justify"> Estima-se que tanto a equipe de Gestão de Portfólio e Projetos de <i>Software</i> quanto a equipe de Métodos de Desenvolvimento de <i>Software</i> trabalhem em torno de 10 horas semanais durante o período que compreende tanto a <i>Release 1</i> quanto a <i>Release 2</i> (16 semanas). É estimado que os <i>coaches</i> trabalhem em torno de 2 horas semanais.</p>
+<p align = "justify"> Os custos de equipamentos foram estimados de acordo com seus valores de mercado, assim sendo, um <i>Notebook</i> para cada membro da equipe com configurações capazes de executar as ferramentas necessárias para o desenvolvimento da solução, cerca de R$ 2.000,00, o custo da internet também entra na base de cálculo e é considerado uma banda larga com 15 Mb de velocidade. A tabela a seguir representa os custos totais estimados:</p>
+
+
 ## 9. Lista das Partes Interessadas
 * Doutor Getúlio B. Morato Filho.
   * Cliente e idealizador da ideia do projeto.
