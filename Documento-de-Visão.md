@@ -20,6 +20,7 @@
 26/08|0.16|Revisão do Posicionamento|Mateus Nóbrega
 26/08|0.17|Revisão do Documento de Visão e passagem para Wiki|Guilherme, Felipe Borges,Natália ,Mateus, Hiroshi
 27/08|0.18|Revisão das restrições e passagem pra Wiki|Lucas Kishima
+28/08|1.00|Versão 1.00 do Documento de Visão|Guilherme
 
 # Sumário
 
@@ -203,14 +204,14 @@ O EUPRESCREVO é um sistema *website* gratuito que tem como objetivo a prescriç
 
 ###### 3.7.2 *Memed*
 
-![Memed](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_visao/Memed.png "Figura 2 - Plataforma *Memed*")
+![Memed](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_visao/Memed.png "Figura 2 - Plataforma Memed")
 
 O projeto  *Memed*  é um sistema *web*, android e ios gratuito para prescrição de receitas que tem como objetivo garantir que sejam receitados remédios com a maior perfeição para o paciente. A plataforma preza pela gratuidade do serviço e pela infraestrutura de entre médico, paciente e farmácia.
 
 
 ###### 3.7.3 *DocsNote*
 
-![DocsNote](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_visao/DocsNote.png "Figura 3 - Plataforma *DocsNote*")
+![DocsNote](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_visao/DocsNote.png "Figura 3 - Plataforma DocsNote")
 
 O *DocsNote* é um *webapp* para facilitar a comunicação entre pacientes e médicos que simplifica consultas médicas e diagnosticos de doenças.
 
