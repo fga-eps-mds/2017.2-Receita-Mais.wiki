@@ -1,12 +1,12 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 21/08/2017 | 1.0 | Criando estrutura inicial do documento  | João Paulo Nunes Soares |
-| 21/08/2017 | 2.0 | Adicionando Lista de Partes Interessadas  | João Paulo Nunes Soares |
-| 21/08/2017 | 3.0 | Adicionando Riscos Iniciais  | Marcelo Augusto |
-| 21/08/2017 | 4.0 | Introdução e Propósito e Justificativa  | Thiago Nogueira |
-| 21/08/2017 | 5.0 | Resumo do Cronograma de Marcos  | Ronyell Henrique |
-| 21/08/2017 | 6.0 | Resumo do Orçamento  | Ronyell Henrique |
-| 21/08/2017 | 7.0 | Gerência e Requisitos para Aprovação do Projeto  | João Paulo |
+| 21/08/2017 | 0.1 | Criando estrutura inicial do documento  | João Paulo Nunes Soares |
+| 21/08/2017 | 0.2 | Adicionando Lista de Partes Interessadas  | João Paulo Nunes Soares |
+| 21/08/2017 | 0.3 | Adicionando Riscos Iniciais  | Marcelo Augusto |
+| 21/08/2017 | 0.4 | Introdução e Propósito e Justificativa  | Thiago Nogueira |
+| 21/08/2017 | 0.5 | Resumo do Cronograma de Marcos  | Ronyell Henrique |
+| 21/08/2017 | 0.6 | Resumo do Orçamento  | Ronyell Henrique |
+| 21/08/2017 | 1.0 | Gerência e Requisitos para Aprovação do Projeto  | João Paulo |
 
 
 ## 1. Introdução
