@@ -24,26 +24,43 @@
 
 # Sumário
 
-1. [Introdução](#introducao)
-2. [Posicionamento](#posicionamento)
+1. [Introdução](#1)
+  - 1.1 [Propósito](#1_1)
+  - 1.2 [Escopo](#1_2)
+  - 1.3 [Definições, acrônimos e abreviações](#1_3)
+  - 1.4 [Referências](#1_4)
+  - 1.5 [Visão Geral](#1_5)
+2. [Posicionamento](#2)
+  - 2.1 [Oportunidade de Negócio](#2_1)
+  - 2.2 [Descrição do Problema](#2_2)
+  - 2.3 [Instrução de Posião do Produto](#2_3)
 3. [Descrições da parte interessada e dos Usuários](#descricao)
+  - 3.1 [Resumo dos Usuários](#3_1)
+  - 3.2 [Ambiente do Usuário](#3_2)
+  - 3.3 [Perfis dos Envolvidos](#3_3)
+  - 3.4 [Perfis dos Usuários](#3_4)
+  - 3.5 [Principais Necessidades dos Usuários ou dos Envolvidos](#3_5)
+  - 3.6 [Alternativas e Concorrência](#3_6)
 4. [Visão Geral do Produto](#visao_geral)
 5. [Recursos do Produto](#recursos)
 6. [Restrições](#restricoes)
+  - 6.1 [Restrições de Design](#6_1)
+  - 6.2 [Restrições de Implementação](#6_2)
+  - 6.3 [Restrições de Segurança](#6_2)
 
-### 1. <a name="introducao">Introdução</a>
+### 1. <a name="1">Introdução</a>
 
-##### 1.1	Propósito
+##### 1.1	<a name ="1_1">Propósito</a>
 
 Os objetivos deste documento são auxiliar na obtenção de informações dos usuários acerca do software proposto, ajudar a os stakeholders a ter uma visão alinhada sobre o escopo e validar com o cliente a visão da equipe.
 
-##### 1.2	Escopo
+##### 1.2	<a name="1_2">Escopo</a>
 
 Este projeto tem como finalidade suprir a necessidade de controle, gerenciamento de receitas médicas e de contato pós-consulta de forma rápida e eficiente.
 
 O objetivo é manter a integração entre os profissionais de saúde e os pacientes.
 
-##### 1.3	Definições, acrônimos e abreviações
+##### 1.3	<a name=1_3>Definições, acrônimos e abreviações</a>
 
 FGA - Faculdade do Gama (UnB)
 UnB - Universidade de Brasília
@@ -51,7 +68,7 @@ MDS - Métodos de Desenvolvimento de Software
 GPP - Gestão de Portfólios e Projetos de Software
 Profissionais de saúde - A quem compete prescrever medicamentos e exames
 
-##### 1.4	Referências:
+##### 1.4 <a name="1_4">	Referências:</a>
 
 
 IBM Knowledge Center - Documento de Visão: A estrutura de tópicos do documento de visão. Disponível em: https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm. Acesso em: 22 ago. 2017;
@@ -63,7 +80,10 @@ Disponível em: https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki. Acesso em 
 
 BATISTA, Matheus; ARAÚJO, Igor; WILLER, Guilherme; OLIVEIRA, Vinícius; BARCELOS, Filipe; SOUSA, André. Projeto Escola X: Documento de Visão. Disponível em: https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki. Acesso em 22 ago. 2017;
 
-##### 1.5	Visão geral
+##### 1.5 <a name="1_5">Visão geral</a>
+
+
+<a name="link">sakdjflkj </a>
  Este documento é dividido em 7 tópicos descrevendo os detalhes das características do software proposto.
 Sendo dividido em:
 * **Introdução:** no qual é introduzido os detalhes gerais sobre a visão do projeto;
@@ -74,14 +94,14 @@ Sendo dividido em:
 * **Restrições:** as restrições de design, restrições externas, como requisitos operacionais ou regulamentares;
 * **Precedência e Prioridade:** define as prioridades do sistema;
 ___
-### 2. <a name="posicionamento">Posicionamento</a>
+### 2. <a name="2">Posicionamento</a>
 
-##### 2.1 Oportunidade de Negócio
+##### 2.1 <a name="2_1">Oportunidade de Negócio</a>
 Atualmente, um profissional de saúde usa uma quantia considerável de tempo em uma consulta escrevendo uma prescrição. O paciente também pode acumular muitas receitas e gerenciá-las pode se tornar trabalhoso.
 
 Nosso projeto oferecerá uma automatização da geração de prescrições e possibilitará que o paciente entre em contato com o profissional de saúde numa eventual necessidade de acompanhamento ou esclarecimento de dúvidas
 
-##### 2.2 Descrição do problema
+##### 2.2 <a name="2_2">Descrição do problema</a>
 
 |**O problema de**|redigir receitas manualmente|
 |:---|:---|
@@ -89,7 +109,7 @@ Nosso projeto oferecerá uma automatização da geração de prescrições e pos
 |**cujo impacto é**| o prolongamento do tempo de consulta |
 |**uma boa solução seria**| um sistema que auxilia na criação e controle das prescrições.|
 
-##### 2.3 Instrução de Posição do Produto
+##### 2.3 <a name="2_3">Instrução de Posição do Produto</a>
 
 |**Para** |profissionais de saúde e pacientes |
 |:---|:---|
@@ -99,7 +119,7 @@ Nosso projeto oferecerá uma automatização da geração de prescrições e pos
 |**Diferente de**| prescrições manuais e aplicações como Euprescrevo e *Docsnote*|
 |**Nosso produto**|é uma solução que une as funções de prescrever e manter o contato com o paciente. |
 ___
-### 3. <a name="descricao">Descrições da parte interessada e dos Usuários</a>
+### 3. <a name="3">Descrições da parte interessada e dos Usuários</a>
 
 
 Nome|Descrição|Responsabilidade
@@ -111,20 +131,20 @@ Coachs|Estudantes da UnB, monitores da matéria de GPP e MDS.|Auxiliar as equipe
 Professora|Professora na Universidade de Brasília, no campus FGA, atual professora das disciplinas MDS e GPP.|Avaliar e Auxiliar os estudantes das matérias de GPP e MDS.
 
 
-##### 3.2 Resumo dos Usuários
+##### 3.1 <a name="3_1">Resumo dos Usuários</a>
 
 Nome|Descrição
 -|-
 Paciente|Pacientes dos médicos.
 Médicos|Todos os médicos que utilizam a plataforma.
 
-##### 3.3 Ambiente do Usuário
+##### 3.2 <a name="3_2">Ambiente do Usuário</a>
 
 O sistema será utilizado em todos os *browsers*.
 
-##### 3.4 Perfis dos Envolvidos
+##### 3.3 <a name="3_3">Perfis dos Envolvidos</a>
 
-###### 3.4.1 Equipe de Desenvolvimento
+###### 3.3.1 Equipe de Desenvolvimento
 
 Representante|Guilherme Marques Moreira da Silva, Felipe Borges de Souza Chaves, Lucas Hiroshi Horinouchi, Mateus Nascimento Nóbrega, Natália Maria Rodrigues Queiroz, Michel Martins de Camargo, Lucas Kishima dos Santos.
 -|-
@@ -136,7 +156,7 @@ Representante|Guilherme Marques Moreira da Silva, Felipe Borges de Souza Chaves,
 **Problemas/Comentários**|Desenvolver o produto em tempo estabelecido, equipe. Inexperiente na linguagem de programação utilizada, no padrão arquitetural e nas metodologias de desenvolvimento.
 
 
-###### 3.4.2 Equipe de Gestão de Projeto
+###### 3.3.2 Equipe de Gestão de Projeto
 
 Representante|Ronyell Henrique dos Santos, Thiago Nogueira Freire, Marcelo Augusto Araújo dos Reis, João Paulo Nunes Soares.
 -|-
@@ -148,7 +168,7 @@ Representante|Ronyell Henrique dos Santos, Thiago Nogueira Freire, Marcelo Augus
 **Problemas/Comentários**|-
 
 
-###### 3.4.3 Cliente
+###### 3.3.3 Cliente
 
 Representante|Getúlio Bernardo Morato Filho
 -|-
@@ -160,9 +180,9 @@ Representante|Getúlio Bernardo Morato Filho
 **Problemas/Comentários**|-
 
 
-##### 3.5 Perfis dos Usuários
+##### 3.4 <a name="3_4">Perfis dos Usuários</a>
 
-###### 3.5.1 Paciente
+###### 3.4.1 Paciente
 
 Representante|Pacientes.
 -|-
@@ -174,7 +194,7 @@ Representante|Pacientes.
 **Problemas/Comentários**|-
 
 
-###### 3.5.2 Médico
+###### 3.4.2 Médico
 
 Representante|Médico
 -|-
@@ -186,7 +206,7 @@ Representante|Médico
 **Problemas/Comentários**|-
 
 
-##### 3.6 Principais Necessidades dos Usuários ou dos Envolvidos
+##### 3.5 <a name="3_5">Principais Necessidades dos Usuários ou dos Envolvidos</a>
 
 Necessidade|Interesse|Solução Atual|Solução Proposta
 -|-|-|-
@@ -194,33 +214,33 @@ Gerenciar de receituários.|Mesclar funcionalidades de sistemas já existentes c
 Comunicar com o médico.|Sistema de mensagens para facilitar a comunicação com o médico.|*DocsNote*, ferramenta que permite a comunicação entre cliente e médico.|Integrar funcionalidades de gerenciamento de receituários e de comunicação.
 
 
-##### 3.7 Alternativas e Concorrência
-###### 3.7.1 Euprescrevo
+##### 3.6 <a name="3_6">Alternativas e Concorrência
+###### 3.5.1 Euprescrevo</a>
 
 ![Euprescrevo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_visao/Euprescrevo.png "Figura 1 - Plataforma Euprescrevo")
 
 O EUPRESCREVO é um sistema *website* gratuito que tem como objetivo a prescrição segura, legível e integrada com todos os sistemas de gestão de saúde e de farmácias.
 
 
-###### 3.7.2 *Memed*
+###### 3.5.2 *Memed*
 
 ![Memed](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_visao/Memed.png "Figura 2 - Plataforma Memed")
 
 O projeto  *Memed*  é um sistema *web*, android e ios gratuito para prescrição de receitas que tem como objetivo garantir que sejam receitados remédios com a maior perfeição para o paciente. A plataforma preza pela gratuidade do serviço e pela infraestrutura de entre médico, paciente e farmácia.
 
 
-###### 3.7.3 *DocsNote*
+###### 3.5.3 *DocsNote*
 
 ![DocsNote](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_visao/DocsNote.png "Figura 3 - Plataforma DocsNote")
 
 O *DocsNote* é um *webapp* para facilitar a comunicação entre pacientes e médicos que simplifica consultas médicas e diagnosticos de doenças.
 
 ___
-### 4. <a name="visao_geral">Visão Geral do Produto</a>
+### 4. <a name="4">Visão Geral do Produto</a>
 
 O sistema irá oferecer uma plataforma de interação entre profissional de saúde e pacientes através de uma sistema web. O usuário profissional da saúde contará com ferramentas que irá auxiliá-lo a criar receitas, analisar como é usualmente tratado doenças por outros profissionais de saúde e se comunicar com seus pacientes, enquanto o usuário paciente terá acesso a suas receitas e contato com seu médico de forma rápida.
 ___
-### 5. <a name="recursos">Recursos do Produto</a>
+### 5. <a name="5">Recursos do Produto</a>
 
 O sistema oferece as seguintes funcionalidades aos usuários:
 
@@ -246,15 +266,15 @@ O sistema oferece as seguintes funcionalidades aos usuários:
 
 * Permitir que o paciente envie exames ao profissionais de saúde, de acordo com o que se fizer necessário.
 ___
-### 6. <a name="restricoes">Restrições</a>
+### 6. <a name="6">Restrições</a>
 
-##### 6.1 Restrições de Design
+##### 6.1 <a name="6_1">Restrições de Design</a>
 O design será simples, a fim de evitar a demora no carregamento do sistema em casos de internet lenta, para o acesso rápido e fácil dos usuários.
 
-##### 6.2 Restrições de Implementação
+##### 6.2 <a name="6_2">Restrições de Implementação</a>
 O sistema será desenvolvido utilizando a linguagem Python e o framework Django. Além disso, o sistema será desenvolvido com base no modelo de arquitetura conhecido como MTV(Model-template-view) que é considerada uma variação do MVC(Model-view-controller).
 
-##### 6.2 Restrições de Segurança
+##### 6.3 <a name="6_3">Restrições de Segurança</a>
 
 O sigilo entre médico-paciente é um dos mais tradicionais preceitos morais da assistência em saúde, baseado nisso o sistema deve assegurar ao paciente a não exposição de circunstâncias de sua vida pessoal. O sigilo, nesse contexto, funciona como mecanismo de proteção ao paciente, logo, as informações do paciente como exames, diagnósticos e receitas só estarão disponíveis para seu médico.
 ___
