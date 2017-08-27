@@ -1,26 +1,26 @@
 # Histórico de Revisões
 
-|Data|Versão|Descrição|Autor
+Data|Versão|Descrição|Autor
 -|-|-|-
-22/08|0.01|Adição dos artefatos do documento de visão|Felipe Borges, Hiroshi
-22/08|0.02|Construção escopo da Descrição da Parte Interessada|Guilherme
-22/08|0.03|Construção escopo da Introdução|Hiroshi
-22/08|0.04|Adição Visão geral do Produto|Felipe Borges
-22/08|0.05|Adição dos Recursos do Produto|Natália Rodrigues
-22/08|0.06|Adição do Posicionamento do Produto|Mateus Nóbrega
-24/08|0.07|Atualização dos Recursos do Produto|Natália Rodrigues
-24/08|0.08|Correção Introdução|Hiroshi
-24/08|0.09|Definição de precedência e prioridade|Michel M. Camargo
-24/08|0.10|Atualizando Descrição da Parte Interessada|Guilherme
-24/08|0.11|Adição das restrições do produto |Lucas Kishima
-25/08|0.12|Reescrevendo tópico 4 em 4.1 e 4.2|Felipe Borges
-25/08|0.13|Adição de alguns pontos no tópico 5|Natália Rodrigues
-26/08|0.14|Revisão do Documento de Visão|Guilherme, Felipe Borges, Hiroshi
-26/08|0.15|Adição das Restrições de Segurança|Lucas Kishima
-26/08|0.16|Revisão do Posicionamento|Mateus Nóbrega
-26/08|0.17|Revisão do Documento de Visão e passagem para Wiki|Guilherme, Felipe Borges,Natália ,Mateus, Hiroshi
-27/08|0.18|Revisão das restrições e passagem pra Wiki|Lucas Kishima
-28/08|1.00|Versão 1.00 do Documento de Visão|Guilherme
+22/08|1.0|Adição dos artefatos do documento de visão|Felipe Borges, Hiroshi
+22/08|2.0|Construção escopo da Descrição da Parte Interessada|Guilherme
+22/08|3.0|Construção escopo da Introdução|Hiroshi
+22/08|4.0|Adição Visão geral do Produto|Felipe Borges
+22/08|5.0|Adição dos Recursos do Produto|Natália Rodrigues
+22/08|6.0|Adição do Posicionamento do Produto|Mateus Nóbrega
+24/08|7.0|Atualização dos Recursos do Produto|Natália Rodrigues
+24/08|8.0|Correção Introdução|Hiroshi
+24/08|9.0|Definição de precedência e prioridade|Michel M. Camargo
+24/08|10.0|Atualizando Descrição da Parte Interessada|Guilherme
+24/08|11.0|Adição das restrições do produto |Lucas Kishima
+25/08|12.0|Reescrevendo tópico 4 em 4.1 e 4.2|Felipe Borges
+25/08|13.0|Adição de alguns pontos no tópico 5|Natália Rodrigues
+26/08|14.0|Revisão do Documento de Visão|Guilherme, Felipe Borges, Hiroshi
+26/08|15.0|Adição das Restrições de Segurança|Lucas Kishima
+26/08|16.0|Revisão do Posicionamento|Mateus Nóbrega
+26/08|**17.0**|Revisão do Documento de Visão e passagem para Wiki|Guilherme, Felipe Borges,Natália ,Mateus, Hiroshi, Lucas Kishima
+27/08|18.0|Revisão das restrições|Lucas Kishima
+27/08|19.0|Alteração do Tópico 3.1 do Tópico 3.2|Guilherme
 
 # Sumário
 
@@ -135,12 +135,12 @@ Professora|Professora na Universidade de Brasília, no campus FGA, atual profess
 
 Nome|Descrição
 -|-
-Paciente|Pacientes dos médicos.
-Médicos|Todos os médicos que utilizam a plataforma.
+Paciente|Pessoas que buscam atendimento médico.
+Médicos|Todos os profissionais de saúde que utilizam a plataforma.
 
 ##### 3.2 <a name="3_2">Ambiente do Usuário</a>
 
-O sistema será utilizado em todos os *browsers*.
+O sistema será utilizado na maiorias dos *browsers*.
 
 ##### 3.3 <a name="3_3">Perfis dos Envolvidos</a>
 
