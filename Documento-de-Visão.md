@@ -11,14 +11,14 @@
 24/08|0.07|Atualização dos Recursos do Produto|Natália Rodrigues
 24/08|0.08|Correção Introdução|Hiroshi
 24/08|0.09|Definição de precedência e prioridade|Michel M. Camargo
-24/08|0.10|Atualizando Descrição da Parte Interessada|Guilherme 
+24/08|0.10|Atualizando Descrição da Parte Interessada|Guilherme
 24/08|0.11|Adição das restrições do produto |Lucas Kishima
 25/08|0.12|Reescrevendo tópico 4 em 4.1 e 4.2|Felipe Borges
 25/08|0.13|Adição de alguns pontos no tópico 5|Natália Rodrigues
 26/08|0.14|Revisão do Documento de Visão|Guilherme, Felipe Borges, Hiroshi
 26/08|0.15|Adição das Restrições de Segurança|Lucas Kishima
 26/08|0.16|Revisão do Posicionamento|Mateus Nóbrega
-26/08|0.17|Revisão do Documento de Visão e passagem para Wiki|Guilherme, Felipe Borges,Natália ,Mateus, Hiroshi 
+26/08|0.17|Revisão do Documento de Visão e passagem para Wiki|Guilherme, Felipe Borges,Natália ,Mateus, Hiroshi
 27/08|0.18|Revisão das restrições e passagem pra Wiki|Lucas Kishima
 
 # Sumário
@@ -40,7 +40,7 @@ Os objetivos deste documento são auxiliar na obtenção de informações dos us
 
 Este projeto tem como finalidade suprir a necessidade de controle, gerenciamento de receitas médicas e de contato pós-consulta de forma rápida e eficiente.
 
-O objetivo é manter a integração entre os profissionais de saúde e os pacientes. 
+O objetivo é manter a integração entre os profissionais de saúde e os pacientes.
 
 ##### 1.3	Definições, acrônimos e abreviações
 
@@ -48,7 +48,7 @@ FGA - Faculdade do Gama (UnB)
 UnB - Universidade de Brasília
 MDS - Métodos de Desenvolvimento de Software
 GPP - Gestão de Portfólios e Projetos de Software
-Profissionais de saúde - A quem compete prescrever medicamentos e exames 
+Profissionais de saúde - A quem compete prescrever medicamentos e exames
 
 ##### 1.4	Referências:
 
@@ -57,7 +57,7 @@ IBM Knowledge Center - Documento de Visão: A estrutura de tópicos do documento
 
 FREIRE, Thiago; OLIVEIRA, Rodrigo; MORENO, Augusto; NASCIMENTO, Josué; AUGUSTO, Marcelo. Projeto WikiLegis: Documento de Visão. Disponível em: https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki. Acesso em 22 ago. 2017;
 
-SILVA, Ana; DINIZ, Arthur; OLIVEIRA, Bruna; SILVA, Guilherme; LACERDA, GuilhermE. Projeto Trezentos: Documento de Visão. 
+SILVA, Ana; DINIZ, Arthur; OLIVEIRA, Bruna; SILVA, Guilherme; LACERDA, GuilhermE. Projeto Trezentos: Documento de Visão.
 Disponível em: https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki. Acesso em 22 ago. 2017;
 
 BATISTA, Matheus; ARAÚJO, Igor; WILLER, Guilherme; OLIVEIRA, Vinícius; BARCELOS, Filipe; SOUSA, André. Projeto Escola X: Documento de Visão. Disponível em: https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki. Acesso em 22 ago. 2017;
@@ -196,21 +196,21 @@ Comunicar com o médico.|Sistema de mensagens para facilitar a comunicação com
 ##### 3.7 Alternativas e Concorrência
 ###### 3.7.1 Euprescrevo
 
-![Euprescrevo](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/blob/master/images_doc_visao/Euprescrevo.png "Figura 1 - Plataforma Euprescrevo")
+![Euprescrevo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_visao/Euprescrevo.png "Figura 1 - Plataforma Euprescrevo")
 
 O EUPRESCREVO é um sistema *website* gratuito que tem como objetivo a prescrição segura, legível e integrada com todos os sistemas de gestão de saúde e de farmácias.
 
 
 ###### 3.7.2 *Memed*
 
-![Memed](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/blob/master/images_doc_visao/Memed.png "Figura 2 - Plataforma *Memed*")
+![Memed](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_visao/Memed.png "Figura 2 - Plataforma *Memed*")
 
 O projeto  *Memed*  é um sistema *web*, android e ios gratuito para prescrição de receitas que tem como objetivo garantir que sejam receitados remédios com a maior perfeição para o paciente. A plataforma preza pela gratuidade do serviço e pela infraestrutura de entre médico, paciente e farmácia.
 
 
 ###### 3.7.3 *DocsNote*
 
-![DocsNote](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/blob/master/images_doc_visao/DocsNote.png "Figura 3 - Plataforma *DocsNote*")
+![DocsNote](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_visao/DocsNote.png "Figura 3 - Plataforma *DocsNote*")
 
 O *DocsNote* é um *webapp* para facilitar a comunicação entre pacientes e médicos que simplifica consultas médicas e diagnosticos de doenças.
 
