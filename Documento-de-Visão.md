@@ -30,6 +30,47 @@
 6. [Restrições](#restricoes)
 
 ### 1. <a name="introducao">Introdução</a>
+
+##### 1.1	Propósito
+
+Os objetivos deste documento são auxiliar na obtenção de informações dos usuários acerca do software proposto, ajudar a os stakeholders a ter uma visão alinhada sobre o escopo e validar com o cliente a visão da equipe.
+
+##### 1.2	Escopo
+
+Este projeto tem como finalidade suprir a necessidade de controle, gerenciamento de receitas médicas e de contato pós-consulta de forma rápida e eficiente.
+
+O objetivo é manter a integração entre os profissionais de saúde e os pacientes. 
+
+##### 1.3	Definições, acrônimos e abreviações
+
+FGA - Faculdade do Gama (UnB)
+UnB - Universidade de Brasília
+MDS - Métodos de Desenvolvimento de Software
+GPP - Gestão de Portfólios e Projetos de Software
+Profissionais de saúde - A quem compete prescrever medicamentos e exames 
+
+##### 1.4	Referências:
+
+
+IBM Knowledge Center - Documento de Visão: A estrutura de tópicos do documento de visão. Disponível em: https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm. Acesso em: 22 ago. 2017;
+
+FREIRE, Thiago; OLIVEIRA, Rodrigo; MORENO, Augusto; NASCIMENTO, Josué; AUGUSTO, Marcelo. Projeto WikiLegis: Documento de Visão. Disponível em: https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki. Acesso em 22 ago. 2017;
+
+SILVA, Ana; DINIZ, Arthur; OLIVEIRA, Bruna; SILVA, Guilherme; LACERDA, GuilhermE. Projeto Trezentos: Documento de Visão. 
+Disponível em: https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki. Acesso em 22 ago. 2017;
+
+BATISTA, Matheus; ARAÚJO, Igor; WILLER, Guilherme; OLIVEIRA, Vinícius; BARCELOS, Filipe; SOUSA, André. Projeto Escola X: Documento de Visão. Disponível em: https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki. Acesso em 22 ago. 2017;
+
+##### 1.5	Visão geral
+ Este documento é dividido em 7 tópicos descrevendo os detalhes das características do software proposto.
+Sendo dividido em:
+* **Introdução:** no qual é introduzido os detalhes gerais sobre a visão do projeto;
+* **Posicionamento:** descrevendo o problema e a oportunidade de negócio;
+* **Descrições dos Envolvidos e dos Usuários:** esta seção descreve o perfil das partes interessadas no projeto;
+* **Visão Geral do Produto:** Esta seção fornece uma visualização de alto nível das capacidades do produto, interfaces para outros aplicativos e configurações dos sistemas;
+* **Recursos do Produto:** breve descrição dos recursos do produto;
+* **Restrições:** as restrições de design, restrições externas, como requisitos operacionais ou regulamentares;
+* **Precedência e Prioridade:** define as prioridades do sistema;
 ___
 ### 2. <a name="posicionamento">Posicionamento</a>
 ___
