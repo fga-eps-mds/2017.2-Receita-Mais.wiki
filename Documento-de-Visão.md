@@ -18,7 +18,8 @@
 26/08|0.14|Revisão do Documento de Visão|Guilherme, Felipe Borges, Hiroshi
 26/08|0.15|Adição das Restrições de Segurança|Lucas Kishima
 26/08|0.16|Revisão do Posicionamento|Mateus Nóbrega
-26/08|0.17|Revisão do Documento de Visão e passagem para Wiki|Guilherme, Felipe Borges,Natália ,Mateus e Hiroshi 
+26/08|0.17|Revisão do Documento de Visão e passagem para Wiki|Guilherme, Felipe Borges,Natália ,Mateus, Hiroshi 
+27/08|0.18|Revisão das restrições e passagem pra Wiki|Lucas Kishima
 
 # Sumário
 
@@ -245,4 +246,14 @@ O sistema oferece as seguintes funcionalidades aos usuários:
 * Permitir que o paciente envie exames ao profissionais de saúde, de acordo com o que se fizer necessário.
 ___
 ### 6. <a name="restricoes">Restrições</a>
+
+##### 6.1 Restrições de Design
+O design será simples, a fim de evitar a demora no carregamento do sistema em casos de internet lenta, para o acesso rápido e fácil dos usuários.
+
+##### 6.2 Restrições de Implementação
+O sistema será desenvolvido utilizando a linguagem Python e o framework Django. Além disso, o sistema será desenvolvido com base no modelo de arquitetura conhecido como MTV(Model-template-view) que é considerada uma variação do MVC(Model-view-controller).
+
+##### 6.2 Restrições de Segurança
+
+O sigilo entre médico-paciente é um dos mais tradicionais preceitos morais da assistência em saúde, baseado nisso o sistema deve assegurar ao paciente a não exposição de circunstâncias de sua vida pessoal. O sigilo, nesse contexto, funciona como mecanismo de proteção ao paciente, logo, as informações do paciente como exames, diagnósticos e receitas só estarão disponíveis para seu médico.
 ___
