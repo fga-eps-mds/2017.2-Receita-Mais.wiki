@@ -73,6 +73,29 @@ Sendo dividido em:
 * **Precedência e Prioridade:** define as prioridades do sistema;
 ___
 ### 2. <a name="posicionamento">Posicionamento</a>
+
+##### 2.1 Oportunidade de Negócio
+Atualmente, um profissional de saúde usa uma quantia considerável de tempo em uma consulta escrevendo uma prescrição. O paciente também pode acumular muitas receitas e gerenciá-las pode se tornar trabalhoso.
+
+Nosso projeto oferecerá uma automatização da geração de prescrições e possibilitará que o paciente entre em contato com o profissional de saúde numa eventual necessidade de acompanhamento ou esclarecimento de dúvidas
+
+##### 2.2 Descrição do problema
+
+|**O problema de**|redigir receitas manualmente|
+|:---|:---|
+|**afeta**| o tempo da consulta e o controle do histórico do paciente|
+|**cujo impacto é**| o prolongamento do tempo de consulta |
+|**uma boa solução seria**| um sistema que auxilia na criação e controle das prescrições.|
+
+##### 2.3 Instrução de Posição do Produto
+
+|**Para** |profissionais de saúde e pacientes |
+|:---|:---|
+|**Que** |necessitam de uma ferramenta que auxilie no gerenciamento de prescrições de profissionais de saúde |
+|**O Receituário Médico**|é um sistema |
+|**Que**|faz o gerenciamento de prescrições e fornece uma interface de contato entre o profissional de saúde e o paciente |
+|**Diferente de**| prescrições manuais e aplicações como Euprescrevo e *Docsnote*|
+|**Nosso produto**|é uma solução que une as funções de prescrever e manter o contato com o paciente. |
 ___
 ### 3. <a name="descricao">Descrições da parte interessada e dos Usuários</a>
 ___
