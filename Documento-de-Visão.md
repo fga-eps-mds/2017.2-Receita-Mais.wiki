@@ -98,6 +98,121 @@ Nosso projeto oferecerá uma automatização da geração de prescrições e pos
 |**Nosso produto**|é uma solução que une as funções de prescrever e manter o contato com o paciente. |
 ___
 ### 3. <a name="descricao">Descrições da parte interessada e dos Usuários</a>
+
+
+Nome|Descrição|Responsabilidade
+--|--|--
+Equipe de Desenvolvimento|Estudantes da disciplina Métodos de Desenvolvimento de *Software* da Universidade do Gama (FGA- UnB).|Desenvolvimento, Testes, Documentação e Implementação do Software.
+Equipe de Gestão de Processo|Estudantes da disciplina Gestão de Portfólios e Projetos de *Software* da Universidade do Gama (FGA - UnB).|Gerir o desenvolvimento do produto identificando problemas e apontando caminhos e soluções.
+Cliente|Médico pediatra formado pela UnB, Especialista em Medicina do Adolescente pela UnB, Especialista em Medicina Esportiva pela Universidade Federal de São Paulo.|Esclarecer os requisitos e validar o software.
+Coachs|Estudantes da UnB, monitores da matéria de GPP e MDS.|Auxiliar as equipes de GPP e MDS durante o desenvolvimento do projeto.
+Professora|Professora na Universidade de Brasília, no campus FGA, atual professora das disciplinas MDS e GPP.|Avaliar e Auxiliar os estudantes das matérias de GPP e MDS.
+
+
+##### 3.2 Resumo dos Usuários
+
+Nome|Descrição
+-|-
+Paciente|Pacientes dos médicos.
+Médicos|Todos os médicos que utilizam a plataforma.
+
+##### 3.3 Ambiente do Usuário
+
+O sistema será utilizado em todos os *browsers*.
+
+##### 3.4 Perfis dos Envolvidos
+
+###### 3.4.1 Equipe de Desenvolvimento
+
+Representante|Guilherme Marques Moreira da Silva, Felipe Borges de Souza Chaves, Lucas Hiroshi Horinouchi, Mateus Nascimento Nóbrega, Natália Maria Rodrigues Queiroz, Michel Martins de Camargo, Lucas Kishima dos Santos.
+-|-
+**Descrição**|Desenvolvedores.
+**Tipo**|Estudantes da FGA da disciplina MDS.
+**Responsabilidade**|Desenvolvimento, Testes, Documentação e Implementação do *software*.
+**Critérios de Sucesso**|Finalizar o desenvolvimento e realizar entrega do *software* em tempo estipulado.
+**Envolvimento**|Alto.
+**Problemas/Comentários**|Desenvolver o produto em tempo estabelecido, equipe. Inexperiente na linguagem de programação utilizada, no padrão arquitetural e nas metodologias de desenvolvimento.
+
+
+###### 3.4.2 Equipe de Gestão de Projeto
+
+Representante|Ronyell Henrique dos Santos, Thiago Nogueira Freire, Marcelo Augusto Araújo dos Reis, João Paulo Nunes Soares.
+-|-
+**Descrição**|Gerenciamento de projeto.
+**Tipo**|Estudantes da matéria GPP da FGA.
+**Responsabilidade**|Gerir o desenvolvimento do produto identificando problemas e apontando caminhos e soluções.
+**Critérios de Sucesso**|Manter a equipe focada no projeto, gerência dos riscos associados ao projeto e finalizar o desenvolvimento do projeto.
+**Envolvimento**|Alto
+**Problemas/Comentários**|-
+
+
+###### 3.4.3 Cliente
+
+Representante|Getúlio Bernardo Morato Filho
+-|-
+**Descrição**|Médico formado pela UnB, Especialista em Medicina do Adolescente pela UnB, Especialista em Medicina Esportiva pela Universidade Federal de São Paulo.
+**Tipo**|Cliente idealizador da ideia e com grande interesse no projeto.
+**Responsabilidade**|Estabelecer os requisitos e validar o software.
+**Critérios de Sucesso**|Conseguir passar de maneira clara os requisitos.
+**Envolvimento**|Alto
+**Problemas/Comentários**|-
+
+
+##### 3.5 Perfis dos Usuários
+
+###### 3.5.1 Paciente
+
+Representante|Pacientes.
+-|-
+**Descrição**|Pessoa que busca atendimento médico.
+**Tipo**|Usuário que tem interesse em obter melhor atendimento.
+**Responsabilidade**|-
+**Critérios de Sucesso**|Acesso aos receituários médicos e comunicação constante com o médico.
+**Envolvimento**|Alto
+**Problemas/Comentários**|-
+
+
+###### 3.5.2 Médico
+
+Representante|Médico
+-|-
+**Descrição**|Formados em Medicina, usuários do software.
+**Tipo**|Formados em medicina.
+**Responsabilidade**|-
+**Critérios de Sucesso**|Gerenciar receituários, exames dos pacientes de maneira eficiente e fazer *feedback* mais eficiente.
+**Envolvimento**|Alto
+**Problemas/Comentários**|-
+
+
+##### 3.6 Principais Necessidades dos Usuários ou dos Envolvidos
+
+Necessidade|Interesse|Solução Atual|Solução Proposta
+-|-|-|-
+Gerenciar de receituários.|Mesclar funcionalidades de sistemas já existentes como *DocsNote* e *Memed* para otimizar o gerenciamento.|Ferramentas que possibilitam gerenciar o receituário, passar receitas.|Integrar funcionalidades de gerenciamento de receituários e de comunicação com paciente.
+Comunicar com o médico.|Sistema de mensagens para facilitar a comunicação com o médico.|*DocsNote*, ferramenta que permite a comunicação entre cliente e médico.|Integrar funcionalidades de gerenciamento de receituários e de comunicação.
+
+
+##### 3.7 Alternativas e Concorrência
+###### 3.7.1 Euprescrevo
+
+![Euprescrevo](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/blob/master/images_doc_visao/Euprescrevo.png "Figura 1 - Plataforma Euprescrevo")
+
+O EUPRESCREVO é um sistema *website* gratuito que tem como objetivo a prescrição segura, legível e integrada com todos os sistemas de gestão de saúde e de farmácias.
+
+
+###### 3.7.2 *Memed*
+
+![Memed](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/blob/master/images_doc_visao/Memed.png "Figura 2 - Plataforma *Memed*")
+
+O projeto  *Memed*  é um sistema *web*, android e ios gratuito para prescrição de receitas que tem como objetivo garantir que sejam receitados remédios com a maior perfeição para o paciente. A plataforma preza pela gratuidade do serviço e pela infraestrutura de entre médico, paciente e farmácia.
+
+
+###### 3.7.3 *DocsNote*
+
+![DocsNote](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/blob/master/images_doc_visao/DocsNote.png "Figura 3 - Plataforma *DocsNote*")
+
+O *DocsNote* é um *webapp* para facilitar a comunicação entre pacientes e médicos que simplifica consultas médicas e diagnosticos de doenças.
+
 ___
 ### 4. <a name="visao_geral">Visão Geral do Produto</a>
 ___
