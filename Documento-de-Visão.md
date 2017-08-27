@@ -215,10 +215,34 @@ O *DocsNote* é um *webapp* para facilitar a comunicação entre pacientes e mé
 
 ___
 ### 4. <a name="visao_geral">Visão Geral do Produto</a>
-___
-O sistema irá oferecer uma plataforma de interação entre profissional de saúde e pacientes através de uma sistema web. O usuário profissional da saúde contará com ferramentas que irá auxiliá-lo a criar receitas, analisar como é usualmente tratado doenças por outros profissionais de saúde e se comunicar com seus pacientes, enquanto o usuário paciente terá acesso a suas receitas e contato com seu médico de forma rápida.
 
+O sistema irá oferecer uma plataforma de interação entre profissional de saúde e pacientes através de uma sistema web. O usuário profissional da saúde contará com ferramentas que irá auxiliá-lo a criar receitas, analisar como é usualmente tratado doenças por outros profissionais de saúde e se comunicar com seus pacientes, enquanto o usuário paciente terá acesso a suas receitas e contato com seu médico de forma rápida.
+___
 ### 5. <a name="recursos">Recursos do Produto</a>
+
+O sistema oferece as seguintes funcionalidades aos usuários:
+
+* Gerenciar e manter usuários: tanto os profissionais da saúde quanto pacientes poderão ser cadastrados no sistema, de forma que consigam adicionar, remover e alterar informações dos seus perfis;
+
+* Facilitar, para o profissional de saúde, a prescrição de medicamentos e exames, e a realização de orientações quanto ao que foi prescrito a seus pacientes, utilizando de sugestões de texto inteligentes;
+
+* Otimizar o tempo gasto pelo usuário profissional da saúde ao fazer todas as recomendações necessárias em cada receita;
+
+* Disponibilizar ao profissional da saúde as informações referentes a cada paciente cadastrado;
+
+* Possibilitar ao profissional da saúde a criação de um padrão personalizado de receita, fazendo com que as prescrições e orientações mais utilizadas possam ser sugeridas ao profissional no momento da geração de novos receituários;
+
+* Permitir a realização de pesquisas sobre medicamentos, exames e receitas prescritas por outros profissionais, viabilizando que os receituários tenham alcance em regiões distintas do país e facilitando, assim, a integração dos responsáveis por gerar os receituários;
+
+* Dar ao profissional de saúde a possibilidade de marcar como favoritas receitas já prescritas;
+
+* Permitir que o profissional de saúde convide pacientes para ter acesso à plataforma e participe do círculo de comunicação;
+
+* Oferecer suporte aos pacientes, com possibilidade de gerar feedbacks sobre atendimentos,  medicações e comunicação direta entre os profissionais de saúde e paciente;
+
+* Garantir o acompanhamento de todas as receitas por parte dos pacientes;
+
+* Permitir que o paciente envie exames ao profissionais de saúde, de acordo com o que se fizer necessário.
 ___
 ### 6. <a name="restricoes">Restrições</a>
 ___
