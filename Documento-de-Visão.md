@@ -37,6 +37,8 @@ ___
 ___
 ### 4. <a name="visao_geral">Visão Geral do Produto</a>
 ___
+O sistema irá oferecer uma plataforma de interação entre profissional de saúde e pacientes através de uma sistema web. O usuário profissional da saúde contará com ferramentas que irá auxiliá-lo a criar receitas, analisar como é usualmente tratado doenças por outros profissionais de saúde e se comunicar com seus pacientes, enquanto o usuário paciente terá acesso a suas receitas e contato com seu médico de forma rápida.
+
 ### 5. <a name="recursos">Recursos do Produto</a>
 ___
 ### 6. <a name="restricoes">Restrições</a>
