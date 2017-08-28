@@ -83,6 +83,7 @@ BATISTA, Matheus; ARAÚJO, Igor; WILLER, Guilherme; OLIVEIRA, Vinícius; BARCELO
 ##### 1.5 <a name="1_5">Visão geral</a>
  Este documento é dividido em 7 tópicos descrevendo os detalhes das características do software proposto.
 Sendo dividido em:
+
 * **Introdução:** no qual é introduzido os detalhes gerais sobre a visão do projeto;
 * **Posicionamento:** descrevendo o problema e a oportunidade de negócio;
 * **Descrições dos Envolvidos e dos Usuários:** esta seção descreve o perfil das partes interessadas no projeto;
