@@ -81,9 +81,6 @@ Disponível em: https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki. Acesso em 
 BATISTA, Matheus; ARAÚJO, Igor; WILLER, Guilherme; OLIVEIRA, Vinícius; BARCELOS, Filipe; SOUSA, André. Projeto Escola X: Documento de Visão. Disponível em: https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki. Acesso em 22 ago. 2017;
 
 ##### 1.5 <a name="1_5">Visão geral</a>
-
-
-<a name="link">sakdjflkj </a>
  Este documento é dividido em 7 tópicos descrevendo os detalhes das características do software proposto.
 Sendo dividido em:
 * **Introdução:** no qual é introduzido os detalhes gerais sobre a visão do projeto;
