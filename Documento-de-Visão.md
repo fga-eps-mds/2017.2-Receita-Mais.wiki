@@ -18,10 +18,11 @@ Data|Versão|Descrição|Autor
 26/08|14.0|Revisão do Documento de Visão|Guilherme, Felipe Borges, Hiroshi
 26/08|15.0|Adição das Restrições de Segurança|Lucas Kishima
 26/08|16.0|Revisão do Posicionamento|Mateus Nóbrega
-26/08|**17.0**|Revisão do Documento de Visão e passagem para Wiki|Guilherme, Felipe Borges,Natália ,Mateus, Hiroshi, Lucas Kishima
+26/08|**17.0**|Revisão do Documento de Visão e passagem para Wiki|Guilherme, Felipe Borges, Natália, Mateus, Hiroshi, Lucas Kishima
 27/08|18.0|Revisão das restrições|Lucas Kishima
 27/08|19.0|Alteração do Tópico 3.1 do Tópico 3.2|Guilherme
 28/08|20.0|Alteração nos Tópicos 1.3 e 1.5|Guilherme
+28/08|21.0|Ajuste no Tópico 5|Natália Rodrigues
 
 # Sumário
 
@@ -247,7 +248,7 @@ O sistema oferece as seguintes funcionalidades aos usuários:
 
 * Facilitar, para o profissional de saúde, a prescrição de medicamentos e exames, e a realização de orientações quanto ao que foi prescrito a seus pacientes, utilizando de sugestões de texto inteligentes;
 
-* Otimizar o tempo gasto pelo usuário profissional da saúde ao fazer todas as recomendações necessárias em cada receita;
+* Otimizar o tempo gasto pelo usuário profissional da saúde ao fazer todas as orientações aos pacientes, em cada receita;
 
 * Disponibilizar ao profissional da saúde as informações referentes a cada paciente cadastrado;
 
