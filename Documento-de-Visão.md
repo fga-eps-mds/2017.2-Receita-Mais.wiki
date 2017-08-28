@@ -21,6 +21,7 @@ Data|Versão|Descrição|Autor
 26/08|**17.0**|Revisão do Documento de Visão e passagem para Wiki|Guilherme, Felipe Borges,Natália ,Mateus, Hiroshi, Lucas Kishima
 27/08|18.0|Revisão das restrições|Lucas Kishima
 27/08|19.0|Alteração do Tópico 3.1 do Tópico 3.2|Guilherme
+28/08|20.0|Alteração nos Tópicos 1.3 e 1.5|Guilherme
 
 # Sumário
 
@@ -62,11 +63,11 @@ O objetivo é manter a integração entre os profissionais de saúde e os pacien
 
 ##### 1.3	<a name=1_3>Definições, acrônimos e abreviações</a>
 
-FGA - Faculdade do Gama (UnB)
-UnB - Universidade de Brasília
-MDS - Métodos de Desenvolvimento de Software
-GPP - Gestão de Portfólios e Projetos de Software
-Profissionais de saúde - A quem compete prescrever medicamentos e exames
+* FGA - Faculdade do Gama (UnB)
+* UnB - Universidade de Brasília
+* MDS - Métodos de Desenvolvimento de Software
+* GPP - Gestão de Portfólios e Projetos de Software
+* Profissionais de saúde - A quem compete prescrever medicamentos e exames
 
 ##### 1.4 <a name="1_4">	Referências:</a>
 
@@ -90,7 +91,7 @@ Sendo dividido em:
 * **Visão Geral do Produto:** Esta seção fornece uma visualização de alto nível das capacidades do produto, interfaces para outros aplicativos e configurações dos sistemas;
 * **Recursos do Produto:** breve descrição dos recursos do produto;
 * **Restrições:** as restrições de design, restrições externas, como requisitos operacionais ou regulamentares;
-* **Precedência e Prioridade:** define as prioridades do sistema;
+
 ___
 ### 2. <a name="2">Posicionamento</a>
 
