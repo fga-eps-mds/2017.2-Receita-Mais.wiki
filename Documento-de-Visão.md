@@ -210,7 +210,7 @@ Representante|Médico
 
 Necessidade|Interesse|Solução Atual|Solução Proposta
 -|-|-|-
-Gerenciar de receituários.|Mesclar funcionalidades de sistemas já existentes como *DocsNote* e *Memed* para otimizar o gerenciamento.|Ferramentas que possibilitam gerenciar o receituário, passar receitas.|Integrar funcionalidades de gerenciamento de receituários e de comunicação com paciente.
+Gerenciar receituários.|Mesclar funcionalidades de sistemas já existentes como *DocsNote* e *Memed* para otimizar o gerenciamento.|Ferramentas que possibilitam gerenciar o receituário, passar receitas.|Integrar funcionalidades de gerenciamento de receituários e de comunicação com paciente.
 Comunicar com o médico.|Sistema de mensagens para facilitar a comunicação com o médico.|*DocsNote*, ferramenta que permite a comunicação entre cliente e médico.|Integrar funcionalidades de gerenciamento de receituários e de comunicação.
 
 
