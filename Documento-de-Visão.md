@@ -24,6 +24,7 @@ Data|Versão|Descrição|Autor
 28/08|20.0|Alteração nos Tópicos 1.3 e 1.5|Guilherme
 28/08|21.0|Ajuste no Tópico 5|Natália Rodrigues
 28/08|22.0|Ajuste do Tópico 1, Tópico 3.2|Guilherme, Felipe Borges, Mateus
+28/08|23.0|Ajustes no Tópico 6 e adição dos tópicos 6.4 e 6.5|Lucas Kishima
 
 # Sumário
 
@@ -46,11 +47,13 @@ Data|Versão|Descrição|Autor
   - 3.6 [Alternativas e Concorrência](#3_6)
 4. [Visão Geral do Produto](#visao_geral)
 5. [Recursos do Produto](#recursos)
-6. [Restrições](#restricoes)
+6. [Restrições](#6)
   - 6.1 [Restrições de Design](#6_1)
   - 6.2 [Restrições de Implementação](#6_2)
-  - 6.3 [Restrições de Segurança](#6_2)
-
+  - 6.3 [Restrições de Segurança](#6_3)
+  - 6.3 [Restrições de Uso](#6_4)
+  - 6.3 [Restrições de Internet](#6_5)
+  
 ### 1. <a name="1">Introdução</a>
 
 ##### 1.1	<a name ="1_1">Propósito</a>
@@ -272,12 +275,23 @@ ___
 ### 6. <a name="6">Restrições</a>
 
 ##### 6.1 <a name="6_1">Restrições de Design</a>
-O design será simples, a fim de evitar a demora no carregamento do sistema em casos de internet lenta, para o acesso rápido e fácil dos usuários.
+
+O design será elegante e simples, pensado ao pormenor, onde apenas o essencial tem lugar à vista. 
 
 ##### 6.2 <a name="6_2">Restrições de Implementação</a>
+
 O sistema será desenvolvido utilizando a linguagem Python e o framework Django. Além disso, o sistema será desenvolvido com base no modelo de arquitetura conhecido como MTV(Model-template-view) que é considerada uma variação do MVC(Model-view-controller).
 
 ##### 6.3 <a name="6_3">Restrições de Segurança</a>
 
 O sigilo entre médico-paciente é um dos mais tradicionais preceitos morais da assistência em saúde, baseado nisso o sistema deve assegurar ao paciente a não exposição de circunstâncias de sua vida pessoal. O sigilo, nesse contexto, funciona como mecanismo de proteção ao paciente, logo, as informações do paciente como exames, diagnósticos e receitas só estarão disponíveis para seu médico.
+
+##### 6.4 <a name="6_4">Restrições de Uso</a>
+
+Para o uso do sistema é necessário que o usuário tenha acesso a um dispositivo conectado à internet e que possua um navegador web compatível com o sistema.
+
+##### 6.5 <a name="6_5">Restrições de Internet</a>
+
+Caso o usuário do sistema não possua acesso à internet, o sistema deve mostrar uma página de erro. 
+ 
 ___
