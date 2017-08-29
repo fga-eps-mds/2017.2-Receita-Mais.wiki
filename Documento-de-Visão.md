@@ -1,30 +1,30 @@
-# Histórico de Revisões
+# Histórico de Versões
 
 Data|Versão|Descrição|Autor
 -|-|-|-
-22/08|1.0|Adição dos artefatos do documento de visão|Felipe Borges, Hiroshi
-22/08|2.0|Construção escopo da Descrição da Parte Interessada|Guilherme
-22/08|3.0|Construção escopo da Introdução|Hiroshi
-22/08|4.0|Adição Visão geral do Produto|Felipe Borges
-22/08|5.0|Adição dos Recursos do Produto|Natália Rodrigues
-22/08|6.0|Adição do Posicionamento do Produto|Mateus Nóbrega
-24/08|7.0|Atualização dos Recursos do Produto|Natália Rodrigues
-24/08|8.0|Correção Introdução|Hiroshi
-24/08|9.0|Definição de precedência e prioridade|Michel M. Camargo
-24/08|10.0|Atualizando Descrição da Parte Interessada|Guilherme
-24/08|11.0|Adição das restrições do produto |Lucas Kishima
-25/08|12.0|Reescrevendo tópico 4 em 4.1 e 4.2|Felipe Borges
-25/08|13.0|Adição de alguns pontos no tópico 5|Natália Rodrigues
-26/08|14.0|Revisão do Documento de Visão|Guilherme, Felipe Borges, Hiroshi
-26/08|15.0|Adição das Restrições de Segurança|Lucas Kishima
-26/08|16.0|Revisão do Posicionamento|Mateus Nóbrega
-26/08|**17.0**|Revisão do Documento de Visão e passagem para Wiki|Guilherme, Felipe Borges, Natália, Mateus, Hiroshi, Lucas Kishima
-27/08|18.0|Revisão das restrições|Lucas Kishima
-27/08|19.0|Alteração do Tópico 3.1 do Tópico 3.2|Guilherme
-28/08|20.0|Alteração nos Tópicos 1.3 e 1.5|Guilherme
-28/08|21.0|Ajuste no Tópico 5|Natália Rodrigues
-28/08|22.0|Ajuste do Tópico 1, Tópico 3.2|Guilherme, Felipe Borges, Mateus
-28/08|23.0|Ajustes no Tópico 6 e adição do tópico 6.4|Lucas Kishima
+22/08|1.0.0|Adição dos artefatos do documento de visão|Felipe Borges, Hiroshi
+22/08|1.1.0|Construção escopo da Descrição da Parte Interessada|Guilherme
+22/08|1.2.0|Construção escopo da Introdução|Hiroshi
+22/08|1.3.0|Adição Visão geral do Produto|Felipe Borges
+22/08|1.4.0|Adição dos Recursos do Produto|Natália Rodrigues
+22/08|1.5.0|Adição do Posicionamento do Produto|Mateus Nóbrega
+24/08|1.5.1|Atualização dos Recursos do Produto|Natália Rodrigues
+24/08|1.5.2|Correção Introdução|Hiroshi
+24/08|1.5.3|Definição de precedência e prioridade|Michel M. Camargo
+24/08|1.5.4|Atualizando Descrição da Parte Interessada|Guilherme
+24/08|1.6.0|Adição das restrições do produto |Lucas Kishima
+25/08|1.6.1|Reescrevendo tópico 4 em 4.1 e 4.2|Felipe Borges
+25/08|1.7.0|Adição de alguns pontos no tópico 5|Natália Rodrigues
+26/08|1.7.1|Revisão do Documento de Visão|Guilherme, Felipe Borges, Hiroshi
+26/08|1.7.2|Adição das Restrições de Segurança|Lucas Kishima
+26/08|1.7.3|Revisão do Posicionamento|Mateus Nóbrega
+26/08|**2.0.0**|Revisão do Documento de Visão e passagem para Wiki|Guilherme, Felipe Borges, Natália, Mateus, Hiroshi, Lucas Kishima
+27/08|2.0.1|Revisão das restrições|Lucas Kishima
+27/08|2.0.2|Alteração do Tópico 3.1 do Tópico 3.2|Guilherme
+28/08|2.0.3|Alteração nos Tópicos 1.3 e 1.5|Guilherme
+28/08|2.0.4|Ajuste no Tópico 5|Natália Rodrigues
+28/08|2.0.5|Ajuste do Tópico 1, Tópico 3.2|Guilherme, Felipe Borges, Mateus
+28/08|2.0.6|Ajustes no Tópico 6 e adição do tópico 6.4|Lucas Kishima
 
 # Sumário
 
