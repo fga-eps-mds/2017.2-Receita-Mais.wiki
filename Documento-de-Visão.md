@@ -24,7 +24,7 @@ Data|Versão|Descrição|Autor
 28/08|20.0|Alteração nos Tópicos 1.3 e 1.5|Guilherme
 28/08|21.0|Ajuste no Tópico 5|Natália Rodrigues
 28/08|22.0|Ajuste do Tópico 1, Tópico 3.2|Guilherme, Felipe Borges, Mateus
-28/08|23.0|Ajustes no Tópico 6 e adição dos tópicos 6.4 e 6.5|Lucas Kishima
+28/08|23.0|Ajustes no Tópico 6 e adição do tópico 6.4|Lucas Kishima
 
 # Sumário
 
@@ -51,8 +51,8 @@ Data|Versão|Descrição|Autor
   - 6.1 [Restrições de Design](#6_1)
   - 6.2 [Restrições de Implementação](#6_2)
   - 6.3 [Restrições de Segurança](#6_3)
-  - 6.3 [Restrições de Uso](#6_4)
-  - 6.3 [Restrições de Internet](#6_5)
+  - 6.4 [Restrições de Uso](#6_4)
+
   
 ### 1. <a name="1">Introdução</a>
 
@@ -288,10 +288,6 @@ O sigilo entre médico-paciente é um dos mais tradicionais preceitos morais da 
 
 ##### 6.4 <a name="6_4">Restrições de Uso</a>
 
-Para o uso do sistema é necessário que o usuário tenha acesso a um dispositivo conectado à internet e que possua um navegador web compatível com o sistema.
-
-##### 6.5 <a name="6_5">Restrições de Internet</a>
-
-Caso o usuário do sistema não possua acesso à internet, o sistema deve mostrar uma página de erro. 
+Para o uso do sistema é necessário que o usuário tenha acesso a um dispositivo conectado à internet e que possua um navegador web compatível com o sistema. Caso o usuário do sistema não possua acesso à internet, o sistema deve mostrar uma página de erro. 
  
 ___
