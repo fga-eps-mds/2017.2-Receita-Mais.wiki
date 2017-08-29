@@ -23,6 +23,7 @@ Data|Versão|Descrição|Autor
 27/08|19.0|Alteração do Tópico 3.1 do Tópico 3.2|Guilherme
 28/08|20.0|Alteração nos Tópicos 1.3 e 1.5|Guilherme
 28/08|21.0|Ajuste no Tópico 5|Natália Rodrigues
+28/08|22.0|Ajuste do Tópico 1, Tópico 3.2|Guilherme, Felipe Borges, Mateus
 
 # Sumário
 
@@ -54,7 +55,7 @@ Data|Versão|Descrição|Autor
 
 ##### 1.1	<a name ="1_1">Propósito</a>
 
-Os objetivos deste documento são auxiliar na obtenção de informações dos usuários acerca do software proposto, ajudar a os stakeholders a ter uma visão alinhada sobre o escopo e validar com o cliente a visão da equipe.
+O documento presente tem a finalidade de apresentar e estabelecer uma visão ampla sobre o *webapp* Receituário Médico de modo a deixar claro sua proposta, características e utilidade.
 
 ##### 1.2	<a name="1_2">Escopo</a>
 
@@ -69,6 +70,7 @@ O objetivo é manter a integração entre os profissionais de saúde e os pacien
 * MDS - Métodos de Desenvolvimento de Software
 * GPP - Gestão de Portfólios e Projetos de Software
 * Profissionais de saúde - A quem compete prescrever medicamentos e exames
+* Prescrição - lista de medicamentos indicados para um paciente
 
 ##### 1.4 <a name="1_4">	Referências:</a>
 
@@ -140,7 +142,8 @@ Médicos|Todos os profissionais de saúde que utilizam a plataforma.
 
 ##### 3.2 <a name="3_2">Ambiente do Usuário</a>
 
-O sistema será utilizado na maiorias dos *browsers*.
+O sistema será utilizado nos *browsers* Google Chrome, Safari, Internet Explorer, Firefox, Opera e Edge.
+
 
 ##### 3.3 <a name="3_3">Perfis dos Envolvidos</a>
 
