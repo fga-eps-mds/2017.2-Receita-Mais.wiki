@@ -4,7 +4,7 @@
 
 #### **Gerenciamento do Projeto**
  * [Termo de Abertura do Projeto][Termo de Abertura do Projeto]
- ** [Estrutura Analítica do Projeto][Estrutura Analítica do Projeto]
+   * [Estrutura Analítica do Projeto][Estrutura Analítica do Projeto]
  * [Plano de Gerenciamento do Projeto][Plano de Gerenciamento do Projeto]
  * [Plano de Gerenciamento de Escopo][Plano de Gerenciamento de Escopo]
  * [Plano de Gerenciamento de Comunicação][Plano de Gerenciamento de Comunicação]
