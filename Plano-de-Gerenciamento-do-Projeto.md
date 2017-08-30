@@ -29,7 +29,7 @@
 
 <p align = "justify">O presente documento tem o objetivo de mostrar como será feito o processo de gerenciamento do projeto, assim como o seu ciclo de vida, suas baselines e o monitoramento e controle do projeto para manter a equipe de desenvolvimento alinhada quanto ao gerenciamento do projeto.</p>
 
-   * O gerenciamento de projetos é a aplicação de conhecimentos, habilidades, ferramentas e técnicas às atividades do projeto a fim de cumprir os seus requisitos. A aplicação do conhecimento requer o gerenciamento eficaz dos processos de gerenciamento do projeto. (PMBOK 5º Edição, Pg. 47)
+   * <p align = "justify">O gerenciamento de projetos é a aplicação de conhecimentos, habilidades, ferramentas e técnicas às atividades do projeto a fim de cumprir os seus requisitos. A aplicação do conhecimento requer o gerenciamento eficaz dos processos de gerenciamento do projeto. (PMBOK 5º Edição, Pg. 47)</p>
 
 <p align = "justify">Os planos de gerenciamento do trabalho são todos baseados no PMBOK, que traz um processo de gerenciamento de projetos de uma forma ampla e consolidada. Este gerenciamento é considerado como uma “Boa prática”, significando que existe um acordo geral de que os planos de gerenciamento de projeto aumentam a chance de sucesso do software de forma significativa (PMBOK 5º Edição, 2013).</p>
 
@@ -41,6 +41,25 @@
 
  ### 2.1. Características dos ciclos de vida
 
+<p align = "justify">Todos os ciclos de vida podem ser mapeados para a estrutura genérica abaixo (PMBOK 5º Edição, 2013): </p>
+
+ * Início do projeto
+ * Organização e preparação
+ * Execução do trabalho do projeto
+ * Encerramento do projeto 
+
+<p align = "justify">No presente projeto, nós trabalharemos com dois ciclos de vida: Iterativo e incremental e adaptativo. Onde pode ser visto na tabela 1 como cada ciclo de vida se aplicará na estrutura genérica citada.</p>
+
+| **Parte genérica do ciclo de vida** | **Metodologia** | **Ciclo de vida utilizado** |
+| --- | --- | --- |
+| Início do projeto | RUP | Iterativo e Incremental |
+| Organização e preparação | RUP e SCRUM | Iterativo e Incremental, Adaptativo |
+| Execução do trabalho do projeto | RUP e SCRUM | Adaptativo |
+| Encerramento do projeto | SCRUM | Adaptativo |
+
+ ### 2.1. Descrições dos ciclos de vida utilizados
+
+<p align = "justify"></p>
 <p align = "justify"></p>
 <p align = "justify"></p>
 <p align = "justify"></p>
@@ -55,6 +74,8 @@
 ## 6. Planos de Gerenciamento
 
 ## 7. Referências Bibliográficas
+<p align = "justify"></p>
+<p align = "justify"></p>
 <p align = "justify"></p>
 <p align = "justify"></p>
 <p align = "justify"></p>
