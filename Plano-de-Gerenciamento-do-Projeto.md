@@ -1,27 +1,37 @@
+---
+
+# Histórico de Revisões
+
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|  | 0.1 |   |  |
-|  | 0.2 |   |  |
-|  | 0.3 |   |  |
-|  | 0.4 |   |  |
-|  | 0.5 |   |  |
-|  | 0.6 |   |  |
-|  | 1.0 |   |  |
+| 25/08 | 0.1 | Inserindo introdução  | João Paulo |
+| 25/08 | 0.2 | Inserindo ciclo de vida | João Paulo |
+| 27/08 | 0.3 | Refinando a introdução  | Marcelo Augusto |
+| 27/08 | 0.4 | Refinando o ciclo de vida  | Marcelo Augusto |
+| 28/08 | 0.5 | Inserindo sobre o ciclo de vida e o projeto  | João Paulo |
+| 28/08 | 0.6 | Inserindo Adequação do Projeto do PMBOK  | Thiago |
+| 28/08 | 0.7 | Inserindo Baselines do Projeto  | João Paulo |
+| 28/08 | 0.8 | Inserindo Monitoramento e Controle e Planos de Gerenciamento  | João Paulo |
+| 29/08 | 0.9 | Revisão do documento pelo Coach  | Daniel |
+| 30/08 | 1.0 | Documento estável na Wiki  | João Paulo |
 
+---
 
-[1. Introdução](#1-justificativa-do-projeto)
+# Sumário
 
-[2. Ciclo De Vida do Projeto](#2-objetivos-do-projeto)
+[1. Introdução](#1-introdução)
 
-[3. Adequação ao PMBOK](#3-requisitos-de-alto-nível)  
+[2. Ciclo De Vida do Projeto](#2-ciclo-de-vida-do-projeto)
 
-[4. Baselines](#4-premissas)  
+[3. Adequação ao PMBOK](#3-adequação-ao-pmbok)  
 
-[5. Monitoramento e Controle](#5-restrições)
+[4. Baselines](#4-baselines)  
 
-[6. Planos de Gerenciamento](#6-descrição-do-projeto-em-alto-nível)
+[5. Monitoramento e Controle](#5-monitoramento-e-controle)
 
-[7. Referências Bibliográficas](#7-limites-do-projeto)  
+[6. Planos de Gerenciamento](#6-planos-de-gerenciamento)
+
+[7. Referências Bibliográficas](#7-referências-bibliográficas)  
 
 ---
 
@@ -161,4 +171,4 @@
 
 ## 7. Referências Bibliográficas
 
-<p align = "justify"> > PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - _EUA: Project Management Institute_, 2013.</p>
+ * <p align = "justify"> PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - _EUA: Project Management Institute_, 2013.</p>
