@@ -28,7 +28,7 @@
 [Termo de Abertura do Projeto]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Termo-De-Abertura-De-Projeto
 [Estrutura Analítica do Projeto]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Estrutura-Anal%C3%ADtica-do-Projeto
 [Plano de Gerenciamento do Projeto]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-do-Projeto
-[Plano de Gerenciamento de Escopo]:https://
+[[Plano de Gerenciamento de Escopo]:https://]
 [Plano de Gerenciamento de Comunicação]:https://
 [Plano de Gerenciamento de Tempo]:https://
 [Plano de Gerenciamento de Risco]:https://
