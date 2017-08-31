@@ -25,6 +25,7 @@ Data|Versão|Descrição|Autor
 28/08|2.0.4|Ajuste no Tópico 5|Natália Rodrigues
 28/08|2.0.5|Ajuste do Tópico 1, Tópico 3.2|Guilherme, Felipe Borges, Mateus
 28/08|2.0.6|Ajustes no Tópico 6 e adição do tópico 6.4|Lucas Kishima
+31/08|2.0.7|Ajuste no Tópico 1.2, 1.3, 3, 3.3.1, 3.3.2|Guilherme
 
 # Sumário
 
@@ -53,7 +54,7 @@ Data|Versão|Descrição|Autor
   - 6.3 [Restrições de Segurança](#6_3)
   - 6.4 [Restrições de Uso](#6_4)
 
-  
+
 ### 1. <a name="1">Introdução</a>
 
 ##### 1.1	<a name ="1_1">Propósito</a>
@@ -64,16 +65,14 @@ O documento presente tem a finalidade de apresentar e estabelecer uma visão amp
 
 Este projeto tem como finalidade suprir a necessidade de controle, gerenciamento de receitas médicas e de contato pós-consulta de forma rápida e eficiente.
 
-O objetivo é manter a integração entre os profissionais de saúde e os pacientes.
-
 ##### 1.3	<a name=1_3>Definições, acrônimos e abreviações</a>
 
 * FGA - Faculdade do Gama (UnB)
 * UnB - Universidade de Brasília
 * MDS - Métodos de Desenvolvimento de Software
 * GPP - Gestão de Portfólios e Projetos de Software
-* Profissionais de saúde - A quem compete prescrever medicamentos e exames
-* Prescrição - lista de medicamentos indicados para um paciente
+* Profissionais de saúde - A quem compete prescrever medicamentos, exames e recomendações de saúde
+* Prescrição - Lista de medicamentos indicados e recomendações de saúde para um paciente
 
 ##### 1.4 <a name="1_4">	Referências:</a>
 
@@ -129,8 +128,8 @@ ___
 
 Nome|Descrição|Responsabilidade
 --|--|--
-Equipe de Desenvolvimento|Estudantes da disciplina Métodos de Desenvolvimento de *Software* da Universidade do Gama (FGA- UnB).|Desenvolvimento, Testes, Documentação e Implementação do Software.
-Equipe de Gestão de Processo|Estudantes da disciplina Gestão de Portfólios e Projetos de *Software* da Universidade do Gama (FGA - UnB).|Gerir o desenvolvimento do produto identificando problemas e apontando caminhos e soluções.
+Equipe de Desenvolvimento|Estudantes da disciplina Métodos de Desenvolvimento de *Software* da FGA.|Desenvolvimento, Testes, Documentação e Implementação do Software.
+Equipe de Gestão de Processo|Estudantes da disciplina Gestão de Portfólios e Projetos de *Software* da FGA.|Gerir o desenvolvimento do produto identificando problemas e apontando caminhos e soluções.
 Cliente|Médico pediatra formado pela UnB, Especialista em Medicina do Adolescente pela UnB, Especialista em Medicina Esportiva pela Universidade Federal de São Paulo.|Esclarecer os requisitos e validar o software.
 Coachs|Estudantes da UnB, monitores da matéria de GPP e MDS.|Auxiliar as equipes de GPP e MDS durante o desenvolvimento do projeto.
 Professora|Professora na Universidade de Brasília, no campus FGA, atual professora das disciplinas MDS e GPP.|Avaliar e Auxiliar os estudantes das matérias de GPP e MDS.
@@ -152,7 +151,7 @@ O sistema será utilizado nos *browsers* Google Chrome, Safari, Internet Explore
 
 ###### 3.3.1 Equipe de Desenvolvimento
 
-Representante|Guilherme Marques Moreira da Silva, Felipe Borges de Souza Chaves, Lucas Hiroshi Horinouchi, Mateus Nascimento Nóbrega, Natália Maria Rodrigues Queiroz, Michel Martins de Camargo, Lucas Kishima dos Santos.
+Representante|Felipe Borges de Souza Chaves, Guilherme Marques Moreira da Silva, Lucas Hiroshi Horinouchi, Lucas Kishima dos Santos, Mateus Nascimento Nóbrega, Michel Martins de Camargo, Natália Maria Rodrigues Queiroz.
 -|-
 **Descrição**|Desenvolvedores.
 **Tipo**|Estudantes da FGA da disciplina MDS.
@@ -164,14 +163,14 @@ Representante|Guilherme Marques Moreira da Silva, Felipe Borges de Souza Chaves,
 
 ###### 3.3.2 Equipe de Gestão de Projeto
 
-Representante|Ronyell Henrique dos Santos, Thiago Nogueira Freire, Marcelo Augusto Araújo dos Reis, João Paulo Nunes Soares.
+Representante|João Paulo Nunes Soares, Marcelo Augusto Araújo dos Reis, Ronyell Henrique dos Santos, Thiago Nogueira Freire.
 -|-
 **Descrição**|Gerenciamento de projeto.
 **Tipo**|Estudantes da matéria GPP da FGA.
 **Responsabilidade**|Gerir o desenvolvimento do produto identificando problemas e apontando caminhos e soluções.
 **Critérios de Sucesso**|Manter a equipe focada no projeto, gerência dos riscos associados ao projeto e finalizar o desenvolvimento do projeto.
-**Envolvimento**|Alto
-**Problemas/Comentários**|-
+**Envolvimento**|Alto.
+**Problemas/Comentários**|Não estar familiarizado com a tecnologia.
 
 
 ###### 3.3.3 Cliente
@@ -182,7 +181,7 @@ Representante|Getúlio Bernardo Morato Filho
 **Tipo**|Cliente idealizador da ideia e com grande interesse no projeto.
 **Responsabilidade**|Estabelecer os requisitos e validar o software.
 **Critérios de Sucesso**|Conseguir passar de maneira clara os requisitos.
-**Envolvimento**|Alto
+**Envolvimento**|Alto.
 **Problemas/Comentários**|-
 
 
@@ -196,8 +195,8 @@ Representante|Pacientes.
 **Tipo**|Usuário que tem interesse em obter melhor atendimento.
 **Responsabilidade**|-
 **Critérios de Sucesso**|Acesso aos receituários médicos e comunicação constante com o médico.
-**Envolvimento**|Alto
-**Problemas/Comentários**|-
+**Envolvimento**|Alto.
+**Problemas/Comentários**|Não estar familiarizado com tecnologia, computadores tablets, etc.
 
 
 ###### 3.4.2 Médico
@@ -208,8 +207,8 @@ Representante|Médico
 **Tipo**|Formados em medicina.
 **Responsabilidade**|-
 **Critérios de Sucesso**|Gerenciar receituários, exames dos pacientes de maneira eficiente e fazer *feedback* mais eficiente.
-**Envolvimento**|Alto
-**Problemas/Comentários**|-
+**Envolvimento**|Alto.
+**Problemas/Comentários**|Não estar familiarizado com tecnologia, computadores tablets, etc.
 
 
 ##### 3.5 <a name="3_5">Principais Necessidades dos Usuários ou dos Envolvidos</a>
@@ -276,7 +275,7 @@ ___
 
 ##### 6.1 <a name="6_1">Restrições de Design</a>
 
-O design será elegante e simples, pensado ao pormenor, onde apenas o essencial tem lugar à vista. 
+O design será elegante e simples, pensado ao pormenor, onde apenas o essencial tem lugar à vista.
 
 ##### 6.2 <a name="6_2">Restrições de Implementação</a>
 
@@ -288,6 +287,6 @@ O sigilo entre médico-paciente é um dos mais tradicionais preceitos morais da 
 
 ##### 6.4 <a name="6_4">Restrições de Uso</a>
 
-Para o uso do sistema é necessário que o usuário tenha acesso a um dispositivo conectado à internet e que possua um navegador web compatível com o sistema. Caso o usuário do sistema não possua acesso à internet, o sistema deve mostrar uma página de erro. 
- 
+Para o uso do sistema é necessário que o usuário tenha acesso a um dispositivo conectado à internet e que possua um navegador web compatível com o sistema. Caso o usuário do sistema não possua acesso à internet, o sistema deve mostrar uma página de erro.
+
 ___
