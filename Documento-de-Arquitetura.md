@@ -112,7 +112,7 @@ Profissionais da Saúde|Os profissionais da saúde estarão aptos a se cadastrar
 **Pacientes**|**Os pacientes poderão se cadastrar no sistema, em conformidade com o convite recebido do profissional competente. Terão a possibilidade de comunicação com os profissionais da saúde, poderão enviar exames aos mesmos e consultar o histórico de receitas, assim como fazer a visualização das mesmas e dos seus respectivos exames.**
 
 #### 4.2 <a name="4_2">Diagrama de Casos de Usos</a>
-![Diagrama de Casos de Uso](imagens/images_doc_arq/diagramaCasosDeUso.PNG)
+![Diagrama de Casos de Uso](imagens/images_doc_arq/diagramaCasosDeUso.PNG "Diagrama de Casos de Uso")
 #### 4.3 <a name="4_3">Descrições de Casos de usos</a>
 Caso de Uso|Descrição
 -|-
