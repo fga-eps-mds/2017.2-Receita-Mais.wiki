@@ -100,7 +100,9 @@ A arquitetura do Django, de acordo com o DjangoBook, é uma framework que segue 
 ___
 ### 3. <a name="3">Restrições e Metas de Arquitetura</a>
 #### 3.1 <a name="3_1">Metas</a>
+O sistema deve garantir a privacidade dos dados inseridos em seu banco de dados, ele deve ser eficiente e conseguir responder às requisições de forma rápida. Ela também deverá atender aos recursos não funcionais, como o estruturamento de código, para que a manutenção do sistema ocorra de modo versátil.
 #### 3.2 <a name="3_2">Restrições</a>
+O sistema vai ser suportado nos navegadores Google Chrome, Safari, Internet Explorer, Mozilla Firefox, Opera e Microsoft Edge. O desenvolvimento do mesmo será feito na linguagem de programação Python, versão 3.6, com a framework de desenvolvimento web Django, versão 1.11.4, com modelo *MTV*. A conexão com a internet deverá ser obrigatória.
 ___
 ### 4. <a name="4">Visão de Caso de Uso</a>
 #### 4.1 <a name="4_1">Atores</a>
