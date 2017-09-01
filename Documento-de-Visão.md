@@ -38,7 +38,7 @@ Data|Versão|Descrição|Autor
 2. [Posicionamento](#2)
   - 2.1 [Oportunidade de Negócio](#2_1)
   - 2.2 [Descrição do Problema](#2_2)
-  - 2.3 [Instrução de Posião do Produto](#2_3)
+  - 2.3 [Instrução de Posição do Produto](#2_3)
 3. [Descrições da parte interessada e dos Usuários](#descricao)
   - 3.1 [Resumo dos Usuários](#3_1)
   - 3.2 [Ambiente do Usuário](#3_2)
@@ -53,7 +53,7 @@ Data|Versão|Descrição|Autor
   - 6.2 [Restrições de Implementação](#6_2)
   - 6.3 [Restrições de Segurança](#6_3)
   - 6.4 [Restrições de Uso](#6_4)
-
+___
 
 ### 1. <a name="1">Introdução</a>
 
