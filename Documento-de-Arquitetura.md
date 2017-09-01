@@ -16,6 +16,7 @@ Data|Versão|Descrição|Autor
 31/08|3.0|Ajustes no Tópico Restrições e Metas de Arquitetura|Mateus Nóbrega
 31/08|3.1|Ajustes no Tópico Introdução Escopo, Restrições e Metas e Referências|Hiroshi
 31/08|**3.2**|Revisão|Hiroshi, Felipe Borges, Guilherme
+31/08|3.3|Revisão dos Tópicos Tamanho e desempenho e Qualidade |Lucas Kishima
 ___
 ## Sumário
 1. [Introdução](#1)
@@ -154,6 +155,11 @@ A _view_ é uma ponte entre a model e o template. Nesta camada é implementado a
 
 ___
 ### 7. <a name="7">Tamanho e Desempenho</a>
+
+Devido à quantidade de receitas que serão mantidas no banco de dados, o tamanho do sistema tende a ser grande, haja vista que é previsto o processamento de um grande volume de dados. O desempenho do sistema será afetado por fatores como a velocidade da conexão do usuário com a internet, a quantidade de requisições sendo realizadas e a quantidade de filtros utilizados durante as buscas.
+
 ___
 ### 8. <a name="8">Qualidade</a>
+
+O padrão de arquitetura MTV organiza as camadas da aplicação de forma que elas se tornem mais independentes, ou seja, cada camada possui sua responsabilidade, tornando o código mais organizado e compreensível, possibilitando uma melhor visualização de onde se encontra cada aspecto do produto e seus casos de uso.
 ___
