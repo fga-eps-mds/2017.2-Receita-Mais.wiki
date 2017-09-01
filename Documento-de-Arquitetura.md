@@ -1,4 +1,4 @@
-## Controle de Versão 
+## Controle de Versão
 
 Data|Versão|Descrição|Autor
 -|-|-|-
@@ -35,22 +35,68 @@ ___
 5. [Visão Lógica](#5)
 - 5.1 [Visão Geral](#5_1)
 - 5.2 [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#5_2)
-6 [Visão de Implementação](#6)
+6. [Visão de Implementação](#6)
     - 6.1 [Visão Geral](#6_1)
     - 6.2 [Camadas](#6_2)
 7. [Tamanho e Desempenho](#7)
 8. [Qualidade](#8)
-___ 
+___
 
 
 ### 1. <a name="1"> Introdução</a>
 #### 1.1 <a name="1_1">Finalidade</a>
+
+Este documento tem como objetivo apresentar uma visão da arquitetura escolhida para o *software*. Para isso são utilizadas abordagens diversas em diferentes aspectos do sistema, de modo a explicitar as decisões arquiteturais que foram tomadas pela equipe durante a definição do escopo. Cada tópico irá explicar e formalizar as decisões com base nos requisitos do sistema.
+
 #### 1.2 <a name="1_2">Escopo</a>
+
+Serão descritos neste documento, os componentes de *software*, padrões, plataformas de desenvolvimento e *frameworks* utilizados para o desenvolvimento do sistema que tem como foco auxiliar os profissionais da saúde durante a prescrição de medicamentos. O documento explora a arquitetura para o sistema explicitando suas características como metas e restrições arquiteturais desenvolvido por alunos da disciplina de Métodos de Desenvolvimento de *Software* da Faculdade Gama.
+
 #### 1.3 <a name="1_3">Visão Geral</a>
+
+Este documento é dividido nas seguintes secções:
+* Introdução: apresentação da finalidade e organização do documento.
+* Representação de Arquitetura: demonstra a arquitetura que usaremos no sistema.
+* Restrições e Metas de Arquitetura: mostra os requisitos de usabilidade do *software* o os objetivos que impactam significativamente a aplicação.
+* Visão de Casos de Uso: Mostra todos casos de uso da aplicação.
+* Visão de Implementação: Apresenta como será implementado a arquitetura no sistema.
+* Visão Lógica: Apresenta partes importantes do projeto do ponto de vista da arquitetura e da modelagem do *design*.
+* Tamanho e Desempenho: Descreve as características da aplicação que impactam no desempenho.
+* Qualidade: Descreve como a escolha da arquitetura do *software* contribui para os recursos da aplicação.
+
 #### 1.4 <a name="1_4">Definições, Acrônimos e Abreviações</a>
+
+* MTV - Model-Template-View.
+* MVC - Model-View-Controller.
+* Profissionais de saúde - A quem compete prescrever medicamentos e exames.
+
 #### 1.5 <a name="1_5">Referências</a>
+
+Fundação Universidade Federal do Paraná - Documento de Arquitetura: A estrutura de tópicos do documento de Arquitetura. Disponível em: http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/a_and_d/rup_sad.htm. Acesso em: 22 ago. 2017;
+FREIRE, Thiago; OLIVEIRA, Rodrigo; MORENO, Augusto; NASCIMENTO, Josué; AUGUSTO, Marcelo. Projeto WikiLegis: Documento de Visão. Disponível em: https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki. Acesso em 22 ago. 2017;
+BATISTA, Matheus; ARAÚJO, Igor; WILLER, Guilherme; OLIVEIRA, Vinícius; BARCELOS, Filipe; SOUSA, André. Projeto Escola X: Documento de Visão. Disponível em: https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Documento-de-Arquitetura. Acesso em 22 ago. 2017;
 ___
 ### 2. <a name="2">Representação de Arquitetura</a>
+O *MVC* é um padrão de arquitetura que separa a implementação das funcionalidades em camadas chamadas *Model, View, Controller*.
+
+* *Model* : Responsável pela gerência dos dados, lógica de aplicação e regras de negócio.
+
+* *View* : Responsável pela interação com o usuário, define elementos de interface como botões, imagens, tabelas entre outros.
+
+* *Controller* : Responsável pela intermediação entre o usuário e o sistema, realiza operações ou manipulações dos dados ou informações convertendo em comandos para *Model* renderizando para a a *View*.
+
+![MTV](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_arq/MTV.jpg "MTV")
+
+Figura 1- Diagrama do um *MTV*.
+
+A arquitetura do Django, de acordo com o DjangoBook, é uma framework que segue o *MVC* da sua própria maneira como *MTV*. Na arquitetura *MTV* as os pacotes funcionam da seguinte maneira:
+
+
+* *Model*: A *Model* não se altera de acordo com a representação descrita no *MVC*.
+
+* *Template*: A *Template* é implementação da *View*.
+
+* *View*: A *View* é implementação da *Controller*.
 ___
 ### 3. <a name="3">Restrições e Metas de Arquitetura</a>
 #### 3.1 <a name="3_1">Metas</a>
