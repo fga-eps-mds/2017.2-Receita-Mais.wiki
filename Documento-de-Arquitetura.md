@@ -17,6 +17,7 @@ Data|Versão|Descrição|Autor
 31/08|3.1|Ajustes no Tópico Introdução Escopo, Restrições e Metas e Referências|Hiroshi
 31/08|**3.2**|Revisão|Hiroshi, Felipe Borges, Guilherme
 31/08|3.3|Revisão dos Tópicos Tamanho e desempenho e Qualidade |Lucas Kishima
+31/08|3.4|Revisão do Tópico Visão Lógica |Michel Camargo
 ___
 ## Sumário
 1. [Introdução](#1)
@@ -34,8 +35,11 @@ ___
     - 4.2 [Diagrama de Casos de Usos](#4_2)
     - 4.3 [Descrições de Casos de usos](#4_3)
 5. [Visão Lógica](#5)
-- 5.1 [Visão Geral](#5_1)
-- 5.2 [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#5_2)
+    - 5.1 [Visão Geral](#5_1)
+    - 5.2 [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#5_2)
+        - 5.2.1 [Model](#5_2_1)
+        - 5.2.2 [Template](#5_2_2)
+        - 5.2.3 [View](#5_2_3 )
 6. [Visão de Implementação](#6)
     - 6.1 [Visão Geral](#6_1)
     - 6.2 [Camadas](#6_2)
@@ -131,8 +135,46 @@ UC11 - Visualizar Exames|Este caso de uso possibilita aos pacientes a visualiza�
 UC12 - Visualizar Receitas|Este caso de uso possibilita aos pacientes visualização das suas receitas.
 ___
 ### 5. <a name="5">Visão Lógica</a>
-#### 5.1 <a name="5_2">Visão Geral</a>
+
+O Sistema de Receituário Médico será desenvolvido no padrão do framework Django. O sistema web deve ser desenvolvido utilizando um design responsivo para que o sistema se adapte ao browser do usuário.
+
+#### 5.1 <a name="5_1">Visão Geral</a>
+
+As principais classes do ponto de vista da arquitetura do software e as implementações funcionalidades são divididas pacotes que representam as camadas do modelo MTV. 
+
+
+
 #### 5.2 <a name="5_2">Pacotes de Design Significativos do Ponto de Vista da Arquitetura</a>
+
+Descrição das principais camadas do sistema e suas classes: 
+
+#### 5.2.1 <a name="5_2_1">Model</a>: As classes deste pacote são responsáveis pela manipulação dos dados e relação com a persistência(base de dados), representam os dados abstraídos do mundo real, bem como a validação dos dados.
+
+* *Pescription*:  Classe que representa os dados gerais da receita médica.
+    * *Medication*:  Classe que representa os dados de medicamentos na aplicação. 
+
+    * *Exam*:  Classe que representa os dados de exames na aplicação. 
+
+    * *Orientation*:  Classe que representa os dados de recomendações médicas na aplicação. 
+
+* *User*: Classe abstrata que representa os dados gerais de usuários da aplicação comuns a médico e paciente.
+    * *Doctor*: Classe filha de User que representa os dados de médico na aplicação. 
+
+    * *Pacient*: Classe filha de User que representa os dados de paciente na aplicação. 
+
+#### 5.2.2 <a name="5_2_2">Template</a> Neste pacote estão presentes os templates, arquivos html e afins. 
+
+* *Authentication Form*
+
+* *Receituário Form*
+
+* *Chat Form*
+￼
+#### 5.2.3 <a name="5_2_3">View</a> :
+* *Receituário*: Principal classe do sistema responsável pela lógica inerente ao receituário, como cadastrar receita, incluir medicamentos, incluir orientações médicas, incluir solicitação de exames, enviar receita e toda a funcionalidade de sugestões de preenchimento de receita. 
+
+* *Chat*: Classe responsável pela implementação da lógica de chat entre usuários do sistema.
+
 ___
 ### 6 <a name="6">Visão de Implementação</a>
 #### 6.1 <a name="6_1">Visão Geral</a>
