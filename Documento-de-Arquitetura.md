@@ -135,7 +135,23 @@ ___
 ___
 ### 6 <a name="6">Visão de Implementação</a>
 #### 6.1 <a name="6_1">Visão Geral</a>
+
+Como foi dito na secção [2](#2) optamos por uma arquitetura em camadas (MTV), herdada do próprio Django. A lógica de separação de camadas segue a mesma premissa do MVC, porém, no MTV a _controller_ é o próprio _framework_ [Django](https://docs.djangoproject.com/en/1.11/faq/general/). Essa forma de modularização facilita o desenvolvimento do sistema, já que seu próprio _framework_ fica responsável pelo 
+funcionamento do sistema.
 #### 6.2 <a name="6_2">Camadas</a>
+
+* **Model** 
+
+ É na model onde se define o banco de dados, seu comportamento, suas classes, métodos e leitura e escrita bem como suas validações. Nesta camada também é definida as regras de negócio para cada modelo do banco, ou seja, a model é a camada que concentra tudo referente ao banco de dados e seu comportamento na aplicação.
+
+* **Template**
+
+Esta camada é a interface do usuário, nela contém apenas como será apresentado as informações enviadas pela _view_ além de comunicar para a mesma as interações do usuário com a aplicação.
+
+* **View**  
+
+A _view_ é uma ponte entre a model e o template. Nesta camada é implementado a lógica de comunicação da aplicação com a model além de direcionar as informações que serão apresentadas para o template correto.
+
 ___
 ### 7. <a name="7">Tamanho e Desempenho</a>
 ___
