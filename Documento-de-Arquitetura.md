@@ -108,10 +108,11 @@ ___
 #### 4.1 <a name="4_1">Atores</a>
 
 Profissionais da Saúde|Os profissionais da saúde estarão aptos a se cadastrarem no sistema e convidarem pacientes para a utilização do mesmo. Eles farão a geração de receitas, terão a possibilidade de criar padrões personalizados para facilitar essa geração e, ainda, terão  a viabilidade de consulta a outros receituários, assim como a marcação desses como favoritos. Os profissionais terão acesso a uma plataforma de comunicação com os pacientes.
-|:---|:---|
+:---|:---
 **Pacientes**|**Os pacientes poderão se cadastrar no sistema, em conformidade com o convite recebido do profissional competente. Terão a possibilidade de comunicação com os profissionais da saúde, poderão enviar exames aos mesmos e consultar o histórico de receitas, assim como fazer a visualização das mesmas e dos seus respectivos exames.**
 
 #### 4.2 <a name="4_2">Diagrama de Casos de Usos</a>
+![Diagrama de Casos de Uso](imagens/images_doc_arq/diagramaCasosDeUso.PNG)
 #### 4.3 <a name="4_3">Descrições de Casos de usos</a>
 Caso de Uso|Descrição
 -|-
