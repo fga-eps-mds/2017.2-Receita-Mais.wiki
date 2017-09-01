@@ -15,7 +15,7 @@ Data|Versão|Descrição|Autor
 31/08|2.9|Adição do Tópico Visão Lógica|Michel Camargo
 31/08|3.0|Ajustes no Tópico Restrições e Metas de Arquitetura|Mateus Nóbrega
 31/08|3.1|Ajustes no Tópico Introdução Escopo, Restrições e Metas e Referências|Hiroshi
-31/08|3.2|Revisão|Hiroshi, Felipe Borges, Guilherme
+31/08|**3.2**|Revisão|Hiroshi, Felipe Borges, Guilherme
 ___
 ## Sumário
 1. [Introdução](#1)
