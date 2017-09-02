@@ -38,7 +38,7 @@
 [Plano de Gerenciamento de Recursos Humanos]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos
 [Plano de Gerenciamento de Aquisições]:https://
 [Plano de Gerenciamento de Configuração de Software]:https://
-[Plano de Gamificação]:https://
+[Plano de Gamificação]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gamifica%C3%A7%C3%A3o
 
 [Documento de Visão]:https://github.com/fga-gpp-mds/2017.2-Grupo2/wiki/Documento-de-Vis%C3%A3o
 [Documento de Arquitetura]:https://github.com/fga-gpp-mds/2017.2-Grupo2/wiki/Documento-de-Arquitetura
