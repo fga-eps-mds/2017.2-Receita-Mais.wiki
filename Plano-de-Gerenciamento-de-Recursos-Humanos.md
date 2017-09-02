@@ -138,10 +138,10 @@ Aplicar técnicas de gerenciamento para coibir riscos e aumentar a produtividade
 
 <p align = "justify">As equipes trabalharão de forma conjunta para a conclusão do projeto, como existe uma disparidade de conhecimentos técnicos entre os membros do projeto será necessário o nivelamento entre os membros.</p>
 
-<p align = "justify">Os treinamentos serão dados para os integrantes de desenvolvimento de software pelos membros da equipe de gerência de projetos. Os temas abordados serão os seguintes: documentação, metodologias, gerenciamento e configuração de software e programação.</p>
+<p align = "justify">Os treinamentos serão dados para os integrantes de desenvolvimento de software pelos membros da equipe de gerência de projetos. Os temas abordados serão os seguintes: documentação, metodologias, gerenciamento e configuração de software e programação.O detalhamento dos treinamentos está disponível no Documento de Treinamentos.</p>
 
 ### 4.2. Reconhecimento e Recompensas
 
 <p align = "justify">Um sistema de recompensa ajuda a estimular comportamentos desejados (PMI,2008), desta forma foi elaborado um plano para incentivar o empenho de cada integrante e a interação entre os membros, de forma a maximizar a produtividade da equipe.</p>
 
-<p align = "justify"> O <Documento de Gamificação> especifica as técnicas usadas para que isso ocorra.</p>
+<p align = "justify"> O Documento de Gamificação especifica as técnicas usadas para que isso ocorra.</p>
