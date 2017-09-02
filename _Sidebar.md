@@ -34,7 +34,7 @@
 [Plano de Gerenciamento de Risco]:https://
 [Plano de Gerenciamento de Custo]:https://
 [Plano de Gerenciamento de Qualidade]:https://
-[Plano de Gerenciamento de Recursos Humanos]:https://
+[Plano de Gerenciamento de Recursos Humanos]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos
 [Plano de Gerenciamento de Aquisições]:https://
 [Plano de Gerenciamento de Configuração de Software]:https://
 
