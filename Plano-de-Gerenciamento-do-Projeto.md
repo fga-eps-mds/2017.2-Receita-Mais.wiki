@@ -119,7 +119,7 @@
 
  ### 4.1. Linha de Base do Escopo
 
-<p align = "justify">O escopo do projeto e os processos que o envolvem encontram-se descritos no Plano de Gerenciamento de Escopo e a listagem das tarefas do projeto organizadas de forma hierárquica encontra-se na [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Estrutura-Anal%C3%ADtica-do-Projeto).</p>
+<p align = "justify">O escopo do projeto e os processos que o envolvem encontram-se descritos no Plano de Gerenciamento de Escopo e a listagem das tarefas do projeto organizadas de forma hierárquica encontra-se na <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Estrutura-Anal%C3%ADtica-do-Projeto">Estrutura Analítica do Projeto</a>.</p>
 
  ### 4.1. Linha de Base do Cronograma
 
