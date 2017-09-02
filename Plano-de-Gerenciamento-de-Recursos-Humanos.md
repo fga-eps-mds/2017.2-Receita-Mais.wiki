@@ -144,4 +144,4 @@ Aplicar técnicas de gerenciamento para coibir riscos e aumentar a produtividade
 
 <p align = "justify">Um sistema de recompensa ajuda a estimular comportamentos desejados (PMI,2008), desta forma foi elaborado um plano para incentivar o empenho de cada integrante e a interação entre os membros, de forma a maximizar a produtividade da equipe.</p>
 
-<p align = "justify"> O Documento de Gamificação especifica as técnicas usadas para que isso ocorra.</p>
+<p align = "justify"> O <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gamifica%C3%A7%C3%A3o">Documento de Gamificação</a> especifica as técnicas usadas para que isso ocorra.</p>
