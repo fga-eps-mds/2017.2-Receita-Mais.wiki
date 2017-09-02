@@ -67,34 +67,70 @@
 
 ### 3.1. Equipe de Desenvolvimento de Software
 
-<p align = "justify">Membros: </p>
+<table>
+<tr>
+<th>Membros</th><th>Competências</th>
+</tr>
 
-* Felipe Borges de Souza Chaves
-* Guilherme Marques Moreira da Silva
-* Lucas Hiroshi Horinouchi	
-* Lucas Kishima dos Santos	
-* Mateus Nascimento Nóbrega
-* Michel Martins de Camargo
-* Natália Maria Rodrigues Queiroz
+<tr>
+<td>Felipe Borges de Souza Chaves</td>
+<td rowspan="7">Definir e documentar visão e arquitetura da solução<br><br>Implementar e testar solução de software</br></td>
+</tr>
 
-<p align = "justify">Competências: </p>
+<tr>
+<td>Guilherme Marques Moreira da Silva</td>
+</tr>
 
-* Definir e documentar visão e arquitetura da solução
-* Implementar e testar solução de software
+<tr>
+<td>Lucas Hiroshi Horinouchi</td>
+</tr>
+
+<tr>
+<td>Lucas Kishima dos Santos</td>
+</tr>
+
+<tr>
+<td>Mateus Nascimento Nóbrega</td>
+</tr>
+
+<tr>
+<td>Michel Martins de Camargo</td>
+</tr>
+
+<tr>
+<td>Natália Maria Rodrigues Queiroz</td>
+</tr>	
+</table>
 
 ### 3.2. Equipe de Gerenciamento de Projetos
 
-<p align = "justify">Membros: </p>
+<table>
+<tr>
+<th>Membros</th><th>Competências</th>
+</tr>
 
-* João Paulo Nunes Soares
-* Marcelo Augusto Araújo dos Reis	
-* Ronyell Henrique dos Santos	
-* Thiago Nogueira Freire
+<tr>
+<td>João Paulo Nunes Soares</td>
+<td rowspan="4"> 
+Aplicar técnicas de gerenciamento para coibir riscos e aumentar a produtividade, de forma a garantir que a solução implementada seja de qualidade e atenda o escopo.<br>
+<br>Acompanhar e agir sobre métricas especificadas relacionadas a custo, tempo e afins, tendo em vista o cumprimento destes.
+</br>
+</td>
+</tr>
 
-<p align = "justify">Competências: </p>
+<tr>
+<td>Marcelo Augusto Araújo dos Reis</td>
+</tr>
 
-* Aplicar técnicas de gerenciamento para coibir riscos e aumentar a produtividade, de forma a garantir que a solução implementada seja de qualidade e atenda o escopo.
-* Acompanhar e agir sobre métricas especificadas relacionadas a custo, tempo e afins, tendo em vista o cumprimento destes.
+<tr>
+<td>Ronyell Henrique dos Santos</td>
+</tr>
+
+<tr>
+<td>Thiago Nogueira Freire</td>
+</tr>
+	
+</table>
 
 ## 4. Plano de Gerenciamento de Pessoal
 
