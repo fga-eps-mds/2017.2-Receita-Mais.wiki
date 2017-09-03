@@ -13,7 +13,7 @@ Data|Versão|Descrição|Autor
   - 1.2 [Escopo](#1_2)
   - 1.3 [Referências](#1_3)
 2. [Especificações de Casos de Uso](#2)
-  - 2.1 [UC01 - Manter Profissional da Saude](#2_1)
+  - 2.1 [UC01 - Manter Profissional da Saúde](#2_1)
   - 2.2 [UC02 - Manter Paciente](#2_2)
   - 2.3 [UC03 - Realizar Login](#2_3)
 
@@ -45,7 +45,7 @@ ___
 
 ## 2. Especificações de Casos de Uso
 
-### 2.1 [UC01 - Manter Profissional da Saude](UC01----Manter-Profissional-da-Saúde.md)
+### 2.1 [UC01 - Manter Profissional da Saúde](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/UC01----Manter-Profissional-da-Sa%C3%BAde)
 ### 2.2 [UC02 - Manter Paciente](#2_2)
 ### 2.3 [UC03 - Realizar Login](#2_3)
 
