@@ -115,7 +115,7 @@
 
 ## 4. Matriz de Análise de Status
 
-![Matriz de Análise de Status](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gerenciamento_custo/matriz_analise_status.png "Matriz de Análise de Status")
+![Matriz de Análise de Status](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gerenciamento_custo/matriz_analise_status.png)
 
 <p align = "justify">Para uma análise mais precisa e clara da situação do projeto, será utilizada a matriz de análise de status disponível na imagem acima. Esta matriz é utilizada a partir da relação entre o Índice de Desempenho de Custos e o Índice de Desempenho de Prazos.</p>
 
