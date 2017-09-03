@@ -3,8 +3,7 @@
 Data|Versão|Descrição|Autor
 -|-|-|-
 02/09/2017|1.0|Estruturação básica do documento e adição do tópico Introdução.|Natália Rodrigues
-02/09/2017|1.1|Adição do Caso de Uso Manter Paciente|Lucas Kishima
-03/09/2017|1.2|Adição do Caso de Uso Manter Profissional da Saúde.|Natália Rodrigues
+03/09/2017|1.1|Adição do Caso de Uso Manter Profissional da Saúde.|Natália Rodrigues
 
 ## Sumário
 
