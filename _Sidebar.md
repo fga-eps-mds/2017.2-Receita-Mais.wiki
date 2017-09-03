@@ -89,7 +89,7 @@
       <li> 
          <details><summary>Gerência de Configuração de Software</summary> 
             <ul>
-               <li><a href="">Plano de Gerenciamento de Configuração de Software</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-e-Configura%C3%A7%C3%A3o-de-Software">Plano de Gerenciamento de Configuração de Software</a></li>
                <li><a href="">X</a></li>
             </ul>
          </details>
