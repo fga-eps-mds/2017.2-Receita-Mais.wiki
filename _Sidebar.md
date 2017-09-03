@@ -56,7 +56,7 @@
      <li> 
          <details><summary>Gerenciamento de Custo</summary> 
             <ul>
-               <li><a href="">Plano de Gerenciamento de Custo</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Custo">Plano de Gerenciamento de Custo</a></li>
                <li><a href="">Relatório de Custos</a></li>
             </ul>
          </details>
