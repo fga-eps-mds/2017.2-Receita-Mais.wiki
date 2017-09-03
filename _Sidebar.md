@@ -87,7 +87,7 @@
          </details>
       </li>
       <li> 
-         <details><summary>Gerenciamento de GCS</summary> 
+         <details><summary>Gerência de Configuração de Software</summary> 
             <ul>
                <li><a href="">Plano de Gerenciamento de Configuração de Software</a></li>
                <li><a href="">X</a></li>
