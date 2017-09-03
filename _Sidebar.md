@@ -1,9 +1,8 @@
 <h1 align="center">Grupo 2</h1>
 
-<details>
+  <h3>Release 1</h3>
 
   <h4>Gerência do Projeto</h4>
-  <summary>Release 1</summary>
     <ul>
       <li> 
          <details><summary>Início do Projeto</summary> 
@@ -117,5 +116,3 @@
         <li><a href="">Protótipo de Alta Fidelidade</a></li>
     </ul>
 
-
-</details>
