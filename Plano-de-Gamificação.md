@@ -65,9 +65,13 @@
 ## 6. Como coletar os ronycoins durante o Processo ágil?
 
 <p align = "justify">A coleta de ronycoins durante o processo ágil será feita através de: </p>
+
 * Votação anônima
+
 * Assiduidade nas reuniões
+
 * Pontualidade nas reuniões
+
 * Ronycoins de história feitos por Sprint
 
 <p align = "justify"> O jogador pode ganhar ou perder ronycoins de acordo com o cumprimento ou não de prazos, assiduidade ou através da votação. </p>
