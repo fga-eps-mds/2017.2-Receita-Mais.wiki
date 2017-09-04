@@ -75,3 +75,7 @@ IMAGEM
 <p align = "justify">Caso a responsabilidade seja da equipe, deve se seguir o processo de aquisições , porém deve-se verificar antes se a mudança solicitada é viável ou realmente necessária.Caso for viável deve-se analisar o impacto das mudanças no orçamento do projeto e replanejar os custos do mesmo.</p>
 
 <p align = "justify">Já se for analisado que a responsabilidade é do cliente, deve-se passar a mudança aos responsáveis e acatar a decisão tomada.</p>
+
+## 5.Referências Bibliográficas
+
+ > <p align = "justify"> PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - _EUA: Project Management Institute_, 2013.</p>
