@@ -161,25 +161,73 @@ Visão geral da aplicação do ponto de vista de pacotes e aplicativos dentro da
 
 ##### Model
 
-Pacote|Nome|Descrição
--|-|-
-_recipe_ |Prescription |Classe que representa os dados gerais da receita médica.
-||Medication|Classe que representa os dados de medicamentos na aplicação.
-||Exam|Classe que representa os dados de exames na aplicação.
-||Recommendation|Classe que representa os dados de recomendações médicas na aplicação.
-_user_ |User |Classe abstrata que representa os dados gerais de usuários da aplicação comuns a médico e paciente.
-||Doctor|Classe filha de User que representa os dados de médico na aplicação.
-||Patient|Classe filha de User que representa os dados de paciente na aplicação.
-_messenger_ | Message |Classe responsável pela comunicação entre profissionais da saúde e pacientes.
-||File| Contém as informações do arquivo no banco de dados da aplicação.
+<table>
+  <tr>
+    <td><b>Pacote</b></td>
+    <td><b>Nome</b></td>
+    <td><b>Descrição</b></td>
+  </tr>
+  <tr>
+    <td rowspan=4> <i>recipe</i> </td>
+    <td>Presciption</td>
+    <td>Classe que representa os dados gerais da receita médica.</td>
+  </tr>
+    <td>Medication</td>
+    <td>Classe que representa os dados de medicamentos na aplicação.</td>
+  <tr>
+    <td>Exam</td>
+    <td>Classe que representa os dados de exames na aplicação.</td>
+  </tr>
+  <tr>
+    <td>Recommendation</td>
+    <td>Classe que representa os dados de recomendações médicas na aplicação.</td>
+  </tr>
+  <tr>
+    <td rowspan=3><i>user</i></td>
+    <td>User</td>
+    <td>Classe abstrata que representa os dados gerais de usuários da aplicação comuns a médico e paciente.</td>
+  </tr>
+    <td>Doctor</td>
+    <td>Classe filha de User que representa os dados de médico na aplicação.</td>
+  <tr>
+    <td>Patient</td>
+    <td>Classe filha de User que representa os dados de paciente na aplicação.</td>
+  </tr>
+  <tr>
+    <td rowspan=2><i>messenger</i></td>
+    <td>Message</td>
+    <td>Classe responsável pela comunicação entre profissionais da saúde e pacientes</td>
+  </tr>
+  <tr>
+    <td>File</td>
+    <td>Contém as informações do arquivo no banco de dados da aplicação.</td>
+  </tr>
+</table>
+
 
 ##### View
-Pacote|Nome|Descrição
--|-|-
-_recipe_ | PrescriptionView| Classe responsável por realizar as ações da prescrição, contém os métodos e interage com o banco de dados.
-_user_ | UserView | Classe abstrata que contém as funcionalidades básicas de um usuário e seus atributos.
-||DoctorView|Contém as funcionalidades do Profissional da saúde.
-||PatientView|Contém as funcionalidades do paciente.
+
+<table>
+  <tr>
+    <td><b>Pacote</b></td>
+    <td><b>Nome</b></td>
+    <td><b>Descrição</b></td>
+  </tr>
+  <tr>
+    <td><i>recipe<i></td>
+    <td> PrescriptionView</td>
+    <td>Classe responsável por realizar as ações da prescrição, contém os métodos e interage com o banco de dados</td>
+  </tr>
+  <tr>
+    <td rowspan=2><i>user</i></td>
+    <td>UserView</td>
+    <td>Classe abstrata que contém as funcionalidades básicas de um usuário e seus atributos.</td>
+  </tr>
+  <tr>
+    <td>PatientView</td>
+    <td>contém as funcionalidades do paciente.</td>
+  </tr>
+</table>
 
 #### 5.3 <a name="5_3">Design Significativo do Ponto de Vista da Arquitetura</a>
 Descrição das principais camadas do sistema e suas classes:
