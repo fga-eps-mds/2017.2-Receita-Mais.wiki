@@ -112,39 +112,39 @@ A estrutura analítica dos riscos é uma forma de agrupar possíveis causas dos 
 
 ### 4.1 Técnico
 
-**Tecnologia**: Refere-se a riscos associados ao uso de ferramentas e tecnologias, como dificuldades com a linguagem de programação.
+* **Tecnologia**: Refere-se a riscos associados ao uso de ferramentas e tecnologias, como dificuldades com a linguagem de programação.
 
-**Requisitos**: É relativo aos riscos relacionados com requisitos da aplicação, como  a indefinição de escopo.
+* **Requisitos**: É relativo aos riscos relacionados com requisitos da aplicação, como  a indefinição de escopo.
 
-**Qualidade**: Caracteriza-se pelos riscos relacionados a qualidade do sistema proposto, como falhas na usabilidade.
+* **Qualidade**: Caracteriza-se pelos riscos relacionados a qualidade do sistema proposto, como falhas na usabilidade.
 
 ### 4.2 Externo 
 
-**Cliente**: É constituído pelos riscos relativos ao cliente, como a dificuldade de contato.
+* **Cliente**: É constituído pelos riscos relativos ao cliente, como a dificuldade de contato.
 
-**Mercado**: É formado por riscos referentes ao público-alvo que o sistema será inserido, como a receptividade do produto.
+* **Mercado**: É formado por riscos referentes ao público-alvo que o sistema será inserido, como a receptividade do produto.
 
-**Ambiente**: Corresponde aos riscos associados ao ambiente em que o projeto será feito, mais precisamente o ambiente acadêmico.
+* **Ambiente**: Corresponde aos riscos associados ao ambiente em que o projeto será feito, mais precisamente o ambiente acadêmico.
 
 ### 4.3 Organizacional 
 
-**Priorização**: São riscos relacionados aos erros de priorização, gerando atrasos nas entregas, por existir dependências entre as tarefas.
+* **Priorização**: São riscos relacionados aos erros de priorização, gerando atrasos nas entregas, por existir dependências entre as tarefas.
 
-**Recursos**: Refere-se a riscos relacionados aos recursos necessários para o projeto, principalmente recursos humanos.
+* **Recursos**: Refere-se a riscos relacionados aos recursos necessários para o projeto, principalmente recursos humanos.
 
-**Dependências**: Caracteriza-se pelos riscos relacionados a dependências do projeto, como a ordem de confecção de determinadas tarefas.
+* **Dependências**: Caracteriza-se pelos riscos relacionados a dependências do projeto, como a ordem de confecção de determinadas tarefas.
 
 ### 4.4 Gerenciamento de Projeto
 
-**Estimativa**: Diz respeito a riscos referentes a estimativa, como erros de atribuição de tempo, custo, esforço, etc.
+* **Estimativa**: Diz respeito a riscos referentes a estimativa, como erros de atribuição de tempo, custo, esforço, etc.
 
-**Planejamento**: É constituído por riscos associados com o planejamento do projeto 
+* **Planejamento**: É constituído por riscos associados com o planejamento do projeto 
 
-**Controle**: São riscos relacionados ao controle e monitoramento do projeto, como a dificuldade de tomar decisões em um determinado contexto.
+* **Controle**: São riscos relacionados ao controle e monitoramento do projeto, como a dificuldade de tomar decisões em um determinado contexto.
 
-**Comunicação**: São riscos relativos a comunicação entre as partes interessadas, como dificuldade de comunicação entre os membros das equipes de gerência de projeto e de desenvolvimento.
+* **Comunicação**: São riscos relativos a comunicação entre as partes interessadas, como dificuldade de comunicação entre os membros das equipes de gerência de projeto e de desenvolvimento.
 
-**Tempo**: Refere-se a riscos relacionadas com o tempo geral do projeto, como a não entrega do sistema pelo curto período alocado ao projeto.
+* **Tempo**: Refere-se a riscos relacionadas com o tempo geral do projeto, como a não entrega do sistema pelo curto período alocado ao projeto.
 
 ## 5. Documentação dos Riscos
 
@@ -152,21 +152,21 @@ Os riscos podem ser caracterizados em dois tipos: positivos, quando os riscos re
 
 Os riscos serão registrados com um identificador único, descrição, causa, consequência, probabilidade, impacto, prioridade e categoria segundo a EAR . 
 
-**Identificador**: é um identificador único que está relacionado com o risco para que haja maior facilidade ao referenciar o risco. O identificador é caracterizado pelo prefixo “R” seguido de um número.
+* **Identificador**: é um identificador único que está relacionado com o risco para que haja maior facilidade ao referenciar o risco. O identificador é caracterizado pelo prefixo “R” seguido de um número.
 
-**Descrição**: especificação do risco.
+* **Descrição**: especificação do risco.
 
-**Causa**: demonstra qual o motivo da provável ocorrência do risco.
+* **Causa**: demonstra qual o motivo da provável ocorrência do risco.
 
-**Consequência**: projeta os prováveis impactos no desenvolvimento do projeto.
+* **Consequência**: projeta os prováveis impactos no desenvolvimento do projeto.
 
-**Probabilidade**: define, em porcentagem, a provável ocorrência do risco.
+* **Probabilidade**: define, em porcentagem, a provável ocorrência do risco.
 
-**Impacto**: define qual o grau de impacto da ocorrência do risco no projeto.
+* **Impacto**: define qual o grau de impacto da ocorrência do risco no projeto.
 
-**Prioridade**: é definida através da matriz de prioridades.
+* **Prioridade**: é definida através da matriz de prioridades.
 
-**Categoria**: é determinada pela categoria segundo a estrutura analítica dos riscos (EAR).
+* **Categoria**: é determinada pela categoria segundo a estrutura analítica dos riscos (EAR).
 
 Para melhor visualização dos dados essa características serão separadas em duas tabelas, uma de registro dos riscos e a outra de priorização dos riscos.
 
@@ -193,39 +193,23 @@ Determina qual prática será realizada para um determinado risco. Como existem 
 
 #### 6.1.1 Ações para riscos positivos 
 
-**Explorar**
+* **Explorar**: A estratégia explorar pode ser selecionada para riscos com impactos positivos quando a organização deseja garantir que a oportunidade seja concretizada. Essa estratégia procura eliminar a incerteza associada com um determinado risco positivo, garantindo que a oportunidade realmente aconteça.
 
-A estratégia explorar pode ser selecionada para riscos com impactos positivos quando a organização deseja garantir que a oportunidade seja concretizada. Essa estratégia procura eliminar a incerteza associada com um determinado risco positivo, garantindo que a oportunidade realmente aconteça.
+* **Melhorar**: A estratégia melhorar é usada para aumentar a probabilidade e/ou os impactos positivos de uma oportunidade. Identificar e maximizar os principais impulsionadores desses riscos de impacto positivo pode aumentar a probabilidade de ocorrência.
 
-**Melhorar**
- 
-A estratégia melhorar é usada para aumentar a probabilidade e/ou os impactos positivos de uma oportunidade. Identificar e maximizar os principais impulsionadores desses riscos de impacto positivo pode aumentar a probabilidade de ocorrência.
+* **Compartilhar**: Compartilhar um risco positivo envolve a alocação integral ou parcial da responsabilidade da oportunidade a um terceiro que tenha mais capacidade de explorar a oportunidade para benefício do projeto.
 
-**Compartilhar**
-
-Compartilhar um risco positivo envolve a alocação integral ou parcial da responsabilidade da oportunidade a um terceiro que tenha mais capacidade de explorar a oportunidade para benefício do projeto.
-
-**Aceitar**
-
-Aceitar uma oportunidade é estar disposto a aproveitá-la caso ela ocorra, mas não persegui-la ativamente.
+* **Aceitar**: Aceitar uma oportunidade é estar disposto a aproveitá-la caso ela ocorra, mas não persegui-la ativamente.
 
 #### 6.1.2 Ações para riscos negativos 
 
-**Mitigar**
+* **Mitigar**: Mitigar riscos consiste na estratégia de resposta ao risco, onde a equipe age com o objetivo de reduzir a probabilidade de ocorrência ou impacto de um determinado risco.  Essa ação visa que diminuir a possibilidade de um risco acontecer ou diminuir o impacto do risco para limites definidos. 
 
-Mitigar riscos consiste na estratégia de resposta ao risco, onde a equipe age com o objetivo de reduzir a probabilidade de ocorrência ou impacto de um determinado risco.  Essa ação visa que diminuir a possibilidade de um risco acontecer ou diminuir o impacto do risco para limites definidos. 
+* **Prevenir**: A prevenção dos riscos é uma estratégia que consiste na intervenção da equipe para eliminar a ameaça ou proteger o projeto contra o seu impacto. Ela envolve a alteração do plano de gerenciamento do projeto para eliminar totalmente a ameaça. 
 
-**Prevenir**
+* **Transferir**: A transferência dos riscos é uma estratégia em que a equipe transfere a ameaça do impacto para terceiros. A transferência de risco apenas passa a responsabilidade de gerenciamento do risco para uma terceira parte, portanto, o risco não é eliminado. 
 
-A prevenção dos riscos é uma estratégia que consiste na intervenção da equipe para eliminar a ameaça ou proteger o projeto contra o seu impacto. Ela envolve a alteração do plano de gerenciamento do projeto para eliminar totalmente a ameaça. 
-
-**Transferir**
-
-A transferência dos riscos é uma estratégia em que a equipe transfere a ameaça do impacto para terceiros. A transferência de risco apenas passa a responsabilidade de gerenciamento do risco para uma terceira parte, portanto, o risco não é eliminado. 
-
-**Aceitar**
-
-A aceitação dos riscos consiste na estratégia em que a equipe reconhece a existência do risco mas decide não agir sobre ele. Essa prática é feita pelo fato de que a equipe não conseguiu elaborar uma forma adequada de tratar o risco ou pelo julgamento da equipe em não mudar o planejamento projeto para tratar o risco.
+* **Aceitar**: A aceitação dos riscos consiste na estratégia em que a equipe reconhece a existência do risco mas decide não agir sobre ele. Essa prática é feita pelo fato de que a equipe não conseguiu elaborar uma forma adequada de tratar o risco ou pelo julgamento da equipe em não mudar o planejamento projeto para tratar o risco.
 
 ### 6.2 Intervenção recomendada
 
