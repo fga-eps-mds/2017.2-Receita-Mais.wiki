@@ -23,7 +23,7 @@
       <li> 
          <details><summary>Gerenciamento do Escopo</summary> 
             <ul>
-               <li><a href="">Plano de Gerenciamento do Escopo</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-do-Escopo">Plano de Gerenciamento do Escopo</a></li>
                <li><a href="">X</a></li>
             </ul>
          </details>
