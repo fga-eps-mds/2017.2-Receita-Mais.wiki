@@ -20,3 +20,32 @@ O mais importante é que todos os riscos sejam identificados, e para aqueles que
 > PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
 
 > MACEDO, M; SALGADO E. Gerenciamento de risco aplicado ao desenvolvimento de software. 2015. Disponível em: <[http://www.revistasg.uff.br/index.php/sg/article/download/V10N1A13/SGV10N1A13](http://www.revistasg.uff.br/index.php/sg/article/download/V10N1A13/SGV10N1A13)>.
+
+## 2. Processo de Gerência de Riscos
+
++_Imagem_+
+
+### 2.1 Planejar Gerenciamento de Riscos
+
+O planejamento do gerenciamento de riscos será feito para descrever as como atividades de gerenciamento de riscos serão estruturadas e executadas a durante o projeto. Nesta atividade será descrita a estrutura analítica dos riscos (EAR), definições de escala de impacto, através da matriz de prioridades, formato de documentação dos riscos e como será feito monitoramento e controle que será seguido.
+
+### 2.2 Identificar Riscos
+
+A identificação dos riscos será feita com base nas características observadas na equipe, no escopo do projeto, na tecnologia utilizada e afins. Os riscos serão caracterizados, permitindo que estas sejam analisadas nas atividades seguintes. Alguns métodos utilizados para o reconhecimento dos riscos que serão usados: comparação análoga, determinação de fatores de riscos e o uso da análise SWOT. 
+
+### 2.3 Realizar Análise Qualitativa dos Riscos
+
+A análise qualitativa, que consiste em priorização de risco através da avaliação e combinação de sua probabilidade de ocorrência e impacto, será feita com o auxílio da matriz de probabilidade e impacto. Além disso, a análise será feita com a assistência da estrutura analítica de riscos (EAR).
+
+### 2.4 Realizar Análise Quantitativa dos Riscos 
+
+Após a análise qualitativa dos riscos será feita a análise quantitativa dos riscos, que consiste em avaliar os efeitos da ocorrência do risco no projeto. Essa atividade é importante para que exista uma  relevância maior para as decisões tomadas sobre o projeto.
+
+### 2.5 Planejar Resposta aos Riscos
+
+As respostas ao riscos serão planejadas antes que estes aconteçam, dessa forma essa atividade ocorrerá após a análise dos riscos. Além de planejar a resposta ao risco será necessário planejar quem atuar sobre esse risco, portanto, serão delegados papéis e responsabilidades relacionadas aos riscos. 
+
+### 2.6 Controlar Riscos
+
+Essa atividade será feita para que haja um acompanhamento dos riscos identificados, e caso ocorram, aplicar o que foi planejado na atividade anterior. Essa atividade também é responsável pela identificação de novos riscos, replanejar e avaliar a eficácia do processo de gerenciamento de riscos do projeto.
+
