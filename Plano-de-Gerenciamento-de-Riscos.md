@@ -109,25 +109,35 @@ A estrutura analítica dos riscos é uma forma de agrupar possíveis causas dos 
 ### 4.1 Técnico
 
 **Tecnologia**: Refere-se a riscos associados ao uso de ferramentas e tecnologias, como dificuldades com a linguagem de programação.
+
 **Requisitos**: É relativo aos riscos relacionados com requisitos da aplicação, como  a indefinição de escopo.
+
 **Qualidade**: Caracteriza-se pelos riscos relacionados a qualidade do sistema proposto, como falhas na usabilidade.
 
 ### 4.2 Externo 
 
 **Cliente**: É constituído pelos riscos relativos ao cliente, como a dificuldade de contato.
+
 **Mercado**: É formado por riscos referentes ao público-alvo que o sistema será inserido, como a receptividade do produto.
+
 **Ambiente**: Corresponde aos riscos associados ao ambiente em que o projeto será feito, mais precisamente o ambiente acadêmico.
 
 ### 4.3 Organizacional 
 
 **Priorização**: São riscos relacionados aos erros de priorização, gerando atrasos nas entregas, por existir dependências entre as tarefas.
+
 **Recursos**: Refere-se a riscos relacionados aos recursos necessários para o projeto, principalmente recursos humanos.
+
 **Dependências**: Caracteriza-se pelos riscos relacionados a dependências do projeto, como a ordem de confecção de determinadas tarefas.
 
-###4.4 Gerenciamento de Projeto
+### 4.4 Gerenciamento de Projeto
 
 **Estimativa**: Diz respeito a riscos referentes a estimativa, como erros de atribuição de tempo, custo, esforço, etc.
+
 **Planejamento**: É constituído por riscos associados com o planejamento do projeto 
+
 **Controle**: São riscos relacionados ao controle e monitoramento do projeto, como a dificuldade de tomar decisões em um determinado contexto.
+
 **Comunicação**: São riscos relativos a comunicação entre as partes interessadas, como dificuldade de comunicação entre os membros das equipes de gerência de projeto e de desenvolvimento.
+
 **Tempo**: Refere-se a riscos relacionadas com o tempo geral do projeto, como a não entrega do sistema pelo curto período alocado ao projeto.
