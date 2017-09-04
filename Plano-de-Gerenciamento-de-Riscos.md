@@ -23,7 +23,7 @@ O mais importante é que todos os riscos sejam identificados, e para aqueles que
 
 ## 2. Processo de Gerência de Riscos
 
-+_Imagem_+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/Riscos.jpg)
 
 ### 2.1 Planejar Gerenciamento de Riscos
 
@@ -104,7 +104,7 @@ A prioridade é calculada com base no produto entre probabilidade (P)  e o impac
 
 A estrutura analítica dos riscos é uma forma de agrupar possíveis causas dos riscos. Dessa forma, a EAR será utilizada para definir quais as tomadas de decisão devem ser feitas, visto que, os grupos de riscos tendem a ter intervenções semelhantes.
 
-+_Imagem_+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/EAR.png)
 
 ### 4.1 Técnico
 
