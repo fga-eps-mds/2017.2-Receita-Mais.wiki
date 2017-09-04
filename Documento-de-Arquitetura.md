@@ -163,27 +163,27 @@ Visão geral da aplicação do ponto de vista de pacotes e aplicativos dentro da
 
 **Figura 3** - Diagrama de pacotes do sistema Receituário Médico
 
-# Model
+##### Model
 
 Pacote|Nome|Descrição
--|-
+-|-|-
 _recipe_ |Prescription |Classe que representa os dados gerais da receita médica.
-|Medication|Classe que representa os dados de medicamentos na aplicação.
-|Exam|Classe que representa os dados de exames na aplicação.
-|Recommendation|Classe que representa os dados de recomendações médicas na aplicação.
+||Medication|Classe que representa os dados de medicamentos na aplicação.
+||Exam|Classe que representa os dados de exames na aplicação.
+||Recommendation|Classe que representa os dados de recomendações médicas na aplicação.
 _user_ |User |Classe abstrata que representa os dados gerais de usuários da aplicação comuns a médico e paciente.
-|Doctor|Classe filha de User que representa os dados de médico na aplicação.
-|Patient|Classe filha de User que representa os dados de paciente na aplicação.
+||Doctor|Classe filha de User que representa os dados de médico na aplicação.
+||Patient|Classe filha de User que representa os dados de paciente na aplicação.
 _messenger_ | Message |Classe responsável pela comunicação entre profissionais da saúde e pacientes
-|File| Contém as informações do arquivo no banco de dados da aplicação
+||File| Contém as informações do arquivo no banco de dados da aplicação
 
-## View
+##### View
 Pacote|Nome|Descrição
--|
+-|-|-
 _recipe_ | PrescriptionView| Classe responsável por realizar as ações da prescrição, contém os métodos e interage com o banco de dados
 _user_ | UserView | Classe abstrata que contém as funcionalidades básicas de um usuário e seus atributos.
-|DoctorView| contém as funcionalidades do Profissional da sáude.
-|PatientView|contém as funcionalidades do paciente.
+||DoctorView| contém as funcionalidades do Profissional da sáude.
+||PatientView|contém as funcionalidades do paciente.
 
 #### 5.3 <a name="5_3">Design Significativo do Ponto de Vista da Arquitetura</a>
 Descrição das principais camadas do sistema e suas classes:
