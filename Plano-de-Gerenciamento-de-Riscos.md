@@ -178,3 +178,28 @@ Para melhor visualização dos dados essa características serão separadas em d
 | ID | Probabilidade | Impacto | Prioridade |
 |:----:|:-----------:|:-------:|:--------------:|
 | _R #Número_ | _Probabilidade estipulada_ | _Impacto estimado_ | _Prioridade resultante_ |
+
+## 6. Respostas aos riscos, Papéis e Responsabilidades
+
+Após o registro dos riscos estes deverão ser delegados papéis para combater o risco ou preveni-lo. Portanto, o registro será feito com o identificador do risco, a ação, intervenção recomendada, responsável e prazo.	
+
+### 6.1 Ação 
+
+Determina qual prática será realizada para um determinado risco. Como existem dois tipos de riscos, positivos e negativos, as ações devem ser diferentes. 
+
+### 6.1.1 Ações para riscos positivos 
+**Explorar**
+
+A estratégia explorar pode ser selecionada para riscos com impactos positivos quando a organização deseja garantir que a oportunidade seja concretizada. Essa estratégia procura eliminar a incerteza associada com um determinado risco positivo, garantindo que a oportunidade realmente aconteça.
+
+**Melhorar**
+ 
+A estratégia melhorar é usada para aumentar a probabilidade e/ou os impactos positivos de uma oportunidade. Identificar e maximizar os principais impulsionadores desses riscos de impacto positivo pode aumentar a probabilidade de ocorrência.
+
+**Compartilhar**
+
+Compartilhar um risco positivo envolve a alocação integral ou parcial da responsabilidade da oportunidade a um terceiro que tenha mais capacidade de explorar a oportunidade para benefício do projeto.
+
+**Aceitar**
+
+Aceitar uma oportunidade é estar disposto a aproveitá-la caso ela ocorra, mas não persegui-la ativamente.
