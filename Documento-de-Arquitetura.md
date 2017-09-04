@@ -40,8 +40,8 @@ ___
     - 5.1 [Visão Geral](#5_1)
     - 5.2 [Visão de Implantação](#5_2)
     - 5.3 [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#5_3)
-6. [Tamanho e Desempenho](#7)
-7. [Qualidade](#8)
+6. [Tamanho e Desempenho](#6)
+7. [Qualidade](#7)
 ___
 
 
@@ -243,7 +243,7 @@ Descrição das principais camadas do sistema e suas classes:
 Devido à quantidade de receitas que serão mantidas no banco de dados, o tamanho do sistema tende a ser grande, haja vista que é previsto o processamento de um grande volume de dados. O desempenho do sistema será afetado por fatores como a velocidade da conexão do usuário com a internet, a quantidade de requisições sendo realizadas e a quantidade de filtros utilizados durante as buscas.
 
 ___
-### 7. <a name="8">Qualidade</a>
+### 7. <a name="7">Qualidade</a>
 
 O padrão de arquitetura MTV organiza as camadas da aplicação de forma que elas se tornem mais independentes, ou seja, cada camada possui sua responsabilidade, tornando o código mais organizado e compreensível, possibilitando uma melhor visualização de onde se encontra cada aspecto do produto e seus casos de uso.
 ___
