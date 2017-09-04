@@ -141,3 +141,31 @@ A estrutura analítica dos riscos é uma forma de agrupar possíveis causas dos 
 **Comunicação**: São riscos relativos a comunicação entre as partes interessadas, como dificuldade de comunicação entre os membros das equipes de gerência de projeto e de desenvolvimento.
 
 **Tempo**: Refere-se a riscos relacionadas com o tempo geral do projeto, como a não entrega do sistema pelo curto período alocado ao projeto.
+
+## 5. Documentação dos Riscos
+
+Os riscos podem ser caracterizados em dois tipos: positivos, quando os riscos representam oportunidades que devem ser aproveitadas quando identificadas, e negativas, quando podem ser prejudiciais para o desenvolvimento do projeto.
+
+Os riscos serão registrados com um identificador único, descrição, causa, consequência, probabilidade, impacto, prioridade e categoria segundo a EAR . 
+
+**Identificador**: é um identificador único que está relacionado com o risco para que haja maior facilidade ao referenciar o risco. O identificador é caracterizado pelo prefixo “R” seguido de um número.
+
+**Descrição**: especificação do risco.
+
+**Causa**: demonstra qual o motivo da provável ocorrência do risco.
+
+**Consequência**: projeta os prováveis impactos no desenvolvimento do projeto.
+
+**Probabilidade**: define, em porcentagem, a provável ocorrência do risco.
+
+**Impacto**: define qual o grau de impacto da ocorrência do risco no projeto.
+
+**Prioridade**: é definida através da matriz de prioridades.
+
+**Categoria**: é determinada pela categoria segundo a estrutura analítica dos riscos (EAR).
+
+Para melhor visualização dos dados essa características serão separadas em duas tabelas, uma de registro dos riscos e a outra de priorização dos riscos.
+
+### 5.1 Registro
+
+### 5.2 Priorização
