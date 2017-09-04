@@ -1,3 +1,5 @@
+## Histórico de Revisão
+
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 21/08/2017 | 0.1 | Criando estrutura inicial do documento  | João Paulo Nunes Soares |
