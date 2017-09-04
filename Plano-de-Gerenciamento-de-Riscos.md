@@ -241,4 +241,9 @@ Recomenda qual a periodicidade que se deve fazer o monitoramento e controle do r
 |:----:|:-----------:|:-------:|:--------------:|:----:|
 | _R #Número_ | _Ação recomendada_ | _Descrição da intervenção a ser feita_ | _Pessoa(s) responsável(eis) pelo monitoramento_ | _Periodicidade do monitoramento_ |
 
+## 7. Controle dos Riscos	
+
+O monitoramento e controle de riscos será feito através de reuniões, tendo  reuniões periódicas entre os membros da equipe de desenvolvimento e gerência. Segundo o PMBOK gerenciamento dos riscos fica mais fácil quando é praticado com mais frequência.
+
+O registro dessa atividade se encontra no documento < Relatório de Riscos >. Apontando os riscos que foram concretizados, as intervenções que foram feitas, pessoas envolvidas, causas do risco e uma análise sobre esses fatores.
 
