@@ -187,7 +187,8 @@ Após o registro dos riscos estes deverão ser delegados papéis para combater o
 
 Determina qual prática será realizada para um determinado risco. Como existem dois tipos de riscos, positivos e negativos, as ações devem ser diferentes. 
 
-### 6.1.1 Ações para riscos positivos 
+#### 6.1.1 Ações para riscos positivos 
+
 **Explorar**
 
 A estratégia explorar pode ser selecionada para riscos com impactos positivos quando a organização deseja garantir que a oportunidade seja concretizada. Essa estratégia procura eliminar a incerteza associada com um determinado risco positivo, garantindo que a oportunidade realmente aconteça.
@@ -203,3 +204,41 @@ Compartilhar um risco positivo envolve a alocação integral ou parcial da respo
 **Aceitar**
 
 Aceitar uma oportunidade é estar disposto a aproveitá-la caso ela ocorra, mas não persegui-la ativamente.
+
+#### 6.1.2 Ações para riscos negativos 
+
+**Mitigar**
+
+Mitigar riscos consiste na estratégia de resposta ao risco, onde a equipe age com o objetivo de reduzir a probabilidade de ocorrência ou impacto de um determinado risco.  Essa ação visa que diminuir a possibilidade de um risco acontecer ou diminuir o impacto do risco para limites definidos. 
+
+**Prevenir**
+
+A prevenção dos riscos é uma estratégia que consiste na intervenção da equipe para eliminar a ameaça ou proteger o projeto contra o seu impacto. Ela envolve a alteração do plano de gerenciamento do projeto para eliminar totalmente a ameaça. 
+
+**Transferir**
+
+A transferência dos riscos é uma estratégia em que a equipe transfere a ameaça do impacto para terceiros. A transferência de risco apenas passa a responsabilidade de gerenciamento do risco para uma terceira parte, portanto, o risco não é eliminado. 
+
+**Aceitar**
+
+A aceitação dos riscos consiste na estratégia em que a equipe reconhece a existência do risco mas decide não agir sobre ele. Essa prática é feita pelo fato de que a equipe não conseguiu elaborar uma forma adequada de tratar o risco ou pelo julgamento da equipe em não mudar o planejamento projeto para tratar o risco.
+
+### 6.2 Intervenção recomendada
+
+São descrições do que deve ser feito para controle do risco, de acordo com a ação planejada, seja o risco positivo ou negativo. Essas orientações serão feitas pelos membros da equipe de gerência de projeto.
+
+### 6.3 Responsável
+
+Indica quem será o responsável pelo monitoramento e controle do risco. Os responsáveis, geralmente, são os integrantes do time de gerência de projeto.
+
+### 6.4 Prazo
+
+Recomenda qual a periodicidade que se deve fazer o monitoramento e controle do risco. Por exemplo, riscos que podem afetar o cronograma devem ser feitos constantemente, se possível diariamente.
+
+### 6.5 Registro
+
+| ID | Ação | Intervenção Recomendada | Responsável | Prazo |
+|:----:|:-----------:|:-------:|:--------------:|:----:|
+| _R #Número_ | _Ação recomendada_ | _Descrição da intervenção a ser feita_ | _Pessoa(s) responsável(eis) pelo monitoramento_ | _Periodicidade do monitoramento_ |
+
+
