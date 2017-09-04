@@ -167,5 +167,11 @@ Os riscos serão registrados com um identificador único, descrição, causa, co
 Para melhor visualização dos dados essa características serão separadas em duas tabelas, uma de registro dos riscos e a outra de priorização dos riscos.
 
 ### 5.1 Registro
+	
+| ID | Descrição | Causa | Consequência | Categoria |
+|:----:|:-----------:|:-------:|:--------------:|:-----------:|
+| R<Número> | <Descrição do risco> | <Provável causa do risco> | <Prováveis consequências> | < Categoria do risco segundo a EAR > |
+
+
 
 ### 5.2 Priorização
