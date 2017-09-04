@@ -170,11 +170,11 @@ Para melhor visualização dos dados essa características serão separadas em d
 	
 | ID | Descrição | Causa | Consequência | Categoria |
 |:----:|:-----------:|:-------:|:--------------:|:-----------:|
-| R< Número > | < Descrição do risco > | < Provável causa do risco > | < Prováveis consequências > | < Categoria do risco segundo a EAR > |
+| _R #Número_ | _Descrição do risco_ | _Provável causa do risco_ | _Prováveis consequências_ | _Categoria do risco segundo a EAR_ |
 
 ### 5.2 Priorização
 
 
 | ID | Probabilidade | Impacto | Prioridade |
 |:----:|:-----------:|:-------:|:--------------:|
-| R< Número > | < Probabilidade estipulada > | < Impacto estimado > | < Prioridade resultante > |
+| _R #Número_ | _Probabilidade estipulada_ | _Impacto estimado_ | _Prioridade resultante_ |
