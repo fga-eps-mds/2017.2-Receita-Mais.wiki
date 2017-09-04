@@ -36,7 +36,7 @@
 
 6. **Controlar o escopo:** O processo de monitoramento do andamento do escopo do projeto e do produto e gerenciamento das mudanças feitas na linha de base do escopo.
 
-<p align = "justify">Na figura 1 está explicitado o processo adaptado para o contexto da matéria:</p>
+<p align = "justify">Na figura abaixo está explicitado o processo adaptado para o contexto da matéria:</p>
 
 ![Processo Gerenciamento do Escopo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_escopo/processo_escopo.png)
 
