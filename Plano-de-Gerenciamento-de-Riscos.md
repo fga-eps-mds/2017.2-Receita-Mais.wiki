@@ -25,6 +25,8 @@ O mais importante é que todos os riscos sejam identificados, e para aqueles que
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/Riscos.jpg)
 
+[Imagem ampliada][https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/Riscos.jpg]
+
 ### 2.1 Planejar Gerenciamento de Riscos
 
 O planejamento do gerenciamento de riscos será feito para descrever as como atividades de gerenciamento de riscos serão estruturadas e executadas a durante o projeto. Nesta atividade será descrita a estrutura analítica dos riscos (EAR), definições de escala de impacto, através da matriz de prioridades, formato de documentação dos riscos e como será feito monitoramento e controle que será seguido.
@@ -105,6 +107,8 @@ A prioridade é calculada com base no produto entre probabilidade (P)  e o impac
 A estrutura analítica dos riscos é uma forma de agrupar possíveis causas dos riscos. Dessa forma, a EAR será utilizada para definir quais as tomadas de decisão devem ser feitas, visto que, os grupos de riscos tendem a ter intervenções semelhantes.
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/EAR.png)
+
+[Imagem ampliada][https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/EAR.png]
 
 ### 4.1 Técnico
 
