@@ -74,8 +74,8 @@ Este documento é dividido nas seguintes secções:
 * Qualidade: Descreve como a escolha da arquitetura do *software* contribui para os recursos da aplicação.
 #### 1.4 <a name="1_4">Definições, Acrônimos e Abreviações</a>
 
-* MTV - Model-Template-View.
-* MVC - Model-View-Controller.
+* MTV - *Model-Template-View*.
+* MVC - *Model-View-Controller*.
 * Profissionais de saúde - A quem compete prescrever medicamentos, exames ou recomendações.
 
 #### 1.5 <a name="1_5">Referências</a>
@@ -94,16 +94,16 @@ O MVC é um padrão de arquitetura que separa a implementação das funcionalida
 
 * *View* : Responsável pela interação com o usuário, define elementos de interface como botões, imagens, tabelas entre outros.
 
-* *Controller* : Responsável por receber requisições do usuário e comandar ações dentro do sistema. A controller é responsável por integrar a view e a model. Nesta camada existem os comando de manipulações de informações (enviando e recebendo requisições da model e renderizando para a *view*) além das regras de negócios referentes a manipulações do sistema.
+* *Controller* : Responsável por receber requisições do usuário e comandar ações dentro do sistema. A *controller* é responsável por integrar a *view* e a *model*. Nesta camada existem os comando de manipulações de informações (enviando e recebendo requisições da *model* e renderizando para a *view*) além das regras de negócios referentes a manipulações do sistema.
 
 
 A arquitetura do Django, de acordo com o DjangoBook, segue o padrão MVC da sua própria maneira como MTV. Na arquitetura MTV as os pacotes funcionam da seguinte maneira:
 
- * *Model*: É na model onde se define o banco de dados, seu comportamento, suas classes, métodos e leitura e escrita bem como suas validações. Nesta camada também é definida algumas regras de negócio referentes a manipulações do banco de dados, ou seja, a model é a camada que concentra tudo referente ao banco de dados e seu comportamento na aplicação.
+ * *Model*: É na *model* onde se define o banco de dados, seu comportamento, suas classes, métodos e leitura e escrita bem como suas validações. Nesta camada também é definida algumas regras de negócio referentes a manipulações do banco de dados, ou seja, a model é a camada que concentra tudo referente ao banco de dados e seu comportamento na aplicação.
 
- * *Template*: Esta camada é a interface do usuário, nela contém apenas como será apresentado as informações enviadas pela view além de comunicar para a mesma as interações do usuário com a aplicação.
+ * *Template*: Esta camada é a interface do usuário, nela contém apenas como será apresentado as informações enviadas pela *view* além de comunicar para a mesma as interações do usuário com a aplicação.
 
-* *View*: A *view* é uma ponte entre a model e o template. Nesta camada é implementado a lógica de comunicação da aplicação com a model além de direcionar as informações que serão apresentadas para o template correto.
+* *View*: A *view* é uma ponte entre a *model* e o *template*. Nesta camada é implementado a lógica de comunicação da aplicação com a *model* além de direcionar as informações que serão apresentadas para o template correto.
 
 ![MTV](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_arq/MTV.jpg "MTV")
 
@@ -113,7 +113,7 @@ ___
 #### 3.1 <a name="3_1">Metas</a>
 O sistema deve garantir a privacidade dos dados inseridos em seu banco de dados, ele deve ser eficiente e conseguir responder às requisições em poucos segundos. Ela também deverá atender aos recursos não funcionais, como o estruturamento de código, para que a manutenção do sistema ocorra de modo versátil.
 #### 3.2 <a name="3_2">Restrições</a>
-O sistema vai ser suportado nos navegadores Google Chrome 60, Safari, Mozilla Firefox 55, Opera 47 e Microsoft Edge. O desenvolvimento do mesmo será feito na linguagem de programação Python, versão 3.6, com a *framework* de desenvolvimento web Django, versão 1.11.4, com modelo MTV. A conexão com a internet deverá ser obrigatória e a aplicação também deverá ser responsiva..
+O sistema vai ser suportado nos navegadores Google Chrome 60, Safari, Mozilla Firefox 55, Opera 47 e Microsoft Edge. O desenvolvimento do mesmo será feito na linguagem de programação Python, versão 3.6, com a *framework* de desenvolvimento web Django, versão 1.11.4, com modelo MTV. A conexão com a internet deverá ser obrigatória e a aplicação também deverá ser responsiva.
 ___
 ### 4. <a name="4">Visão de Caso de Uso</a>
 #### 4.1 <a name="4_1">Atores</a>
@@ -128,21 +128,23 @@ Profissionais da Saúde|Os profissionais da saúde estarão aptos a se cadastrar
 **Figura 2** - Diagrama de caso de uso do sistema Receituário Médico
 
 
-#### 4.3 <a name="4_3">Descrições de Casos de usos</a>
+#### 4.3 <a name="4_3">Descrições de Casos de Uso</a>
 Caso de Uso|Descrição
 -|-
-UC01 - Realizar Login|Este caso de uso permite a profissionais da saúde e pacientes a realização de login e logout, ou seja, permite a entrada e saída do sistema.
+UC01 - Realizar Login|Este caso de uso permite a profissionais da saúde e pacientes a realização de *login* e *logout*, ou seja, permite a entrada e saída do sistema.
 UC02 - Manter Profissionais de saúde|Este caso de uso permite ao profissional da saúde a criação, edição ou exclusão do seu cadastro.
-UC03 - Manter Receituário|Este caso de uso permite ao profissional da saúde a criação, edição ou exclusão de um receituário.
-UC04 - Pesquisar Receituário|Este caso de uso permite que o usuário profissional da da saúde faça pesquisas pelos receituários existentes na base de dados do sistema.
-UC05 - Favoritar Receituário|Este caso de uso permite que o profissional da saúde marque como favoritos receituários pesquisados.
-UC06 - Convidar|Este caso de uso permite que profissionais da saúde convidem pacientes a se cadastrarem no sistema.
-UC07 - Conversar|Este caso de uso oferece uma plataforma de comunicação entre profissionais da saúde e pacientes.
-UC08 - Manter Pacientes|Este caso de uso permite aos pacientes a criação, edição ou exclusão do seu cadastro.
-UC09 - Enviar Exames|Este caso de permite que pacientes enviem seus exames aos profissionais da saúde.
-UC10 - Consultar Histórico|Este caso de uso permite aos pacientes a realização de consultas ao seu histórico de receituário.
-UC11 - Visualizar Exames|Este caso de uso possibilita aos pacientes a visualização dos seus exames.
-UC12 - Visualizar Receitas|Este caso de uso possibilita aos pacientes visualização das suas receitas.
+UC03 - Pesquisar Receituário|Este caso de uso permite que o usuário profissional da da saúde faça pesquisas pelos receituários existentes na base de dados do sistema.
+UC04 - Favoritar Receituário|Este caso de uso permite que o profissional da saúde marque como favoritos receituários pesquisados.
+UC05 - Convidar|Este caso de uso permite que profissionais da saúde convidem pacientes a se cadastrarem no sistema.
+UC06 - Conversar|Este caso de uso oferece uma plataforma de comunicação entre profissionais da saúde e pacientes.
+UC07 - Manter Pacientes|Este caso de uso permite aos pacientes a criação, edição ou exclusão do seu cadastro.
+UC08 - Enviar Exames|Este caso de permite que os pacientes enviem seus exames aos profissionais da saúde por meio do receituário.
+UC09 - Consultar Histórico|Este caso de uso permite aos pacientes a realização de consultas ao seu histórico de receituários.
+UC10 - Visualizar Exames|Este caso de uso possibilita aos pacientes a visualização dos seus exames.
+UC11 - Visualizar Receitas|Este caso de uso possibilita aos pacientes a visualização das suas receitas.
+UC12 - Manter Recomendação|Este caso de uso permite ao profissional da saúde a criação, edição ou exclusão de uma recomendação.
+UC13 - Manter Medicamento|Este caso de uso permite ao profissional da saúde a criação, edição ou exclusão de um medicamento.
+UC14 - Manter Exame|Este caso de uso permite ao profissional da saúde a criação, edição ou exclusão de uma exame.
 ___
 ### 5. <a name="5">Visão Lógica</a>
 #### 5.1 <a name="5_1">Visão Geral</a>
@@ -168,16 +170,16 @@ _recipe_ |Prescription |Classe que representa os dados gerais da receita médica
 _user_ |User |Classe abstrata que representa os dados gerais de usuários da aplicação comuns a médico e paciente.
 ||Doctor|Classe filha de User que representa os dados de médico na aplicação.
 ||Patient|Classe filha de User que representa os dados de paciente na aplicação.
-_messenger_ | Message |Classe responsável pela comunicação entre profissionais da saúde e pacientes
-||File| Contém as informações do arquivo no banco de dados da aplicação
+_messenger_ | Message |Classe responsável pela comunicação entre profissionais da saúde e pacientes.
+||File| Contém as informações do arquivo no banco de dados da aplicação.
 
 ##### View
 Pacote|Nome|Descrição
 -|-|-
-_recipe_ | PrescriptionView| Classe responsável por realizar as ações da prescrição, contém os métodos e interage com o banco de dados
+_recipe_ | PrescriptionView| Classe responsável por realizar as ações da prescrição, contém os métodos e interage com o banco de dados.
 _user_ | UserView | Classe abstrata que contém as funcionalidades básicas de um usuário e seus atributos.
-||DoctorView| contém as funcionalidades do Profissional da sáude.
-||PatientView|contém as funcionalidades do paciente.
+||DoctorView|Contém as funcionalidades do Profissional da saúde.
+||PatientView|Contém as funcionalidades do paciente.
 
 #### 5.3 <a name="5_3">Design Significativo do Ponto de Vista da Arquitetura</a>
 Descrição das principais camadas do sistema e suas classes:
