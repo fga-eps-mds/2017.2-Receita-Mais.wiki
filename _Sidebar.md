@@ -80,8 +80,7 @@
       <li> 
          <details><summary>Gerenciamento de Aquisições</summary> 
             <ul>
-               <li><a href="">Plano de Gerenciamento de Aquisições</a></li>
-               <li><a href="">X</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es">Plano de Gerenciamento de Aquisições</a></li>
             </ul>
          </details>
       </li>
@@ -107,7 +106,7 @@
   <summary></summary>
     <ul>
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Grupo2/wiki/Documento-de-Vis%C3%A3o">Documento de Visão</a></li>
-        <li><a href="https://github.com/fga-gpp-mds/2017.2-Grupo2/wiki/Documento-de-Vis%C3%A3o">Documento de Arquitetura</a></li>
+        <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Documento-de-Arquitetura">Documento de Arquitetura</a></li>
         <li><a href="">Especificações de Casos de Uso</a></li>
         <li><a href="">Especificação Suplementar</a></li>
         <li><a href="">Especificações de Casos de Teste</a></li>
