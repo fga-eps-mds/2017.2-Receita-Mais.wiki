@@ -10,6 +10,28 @@
 
 ---
 
+# Sumário
+
+[1. Introdução](#1-introdu%C3%A7%C3%A3o)
+
+[2. Processo de Gerenciamento do escopo](#2-processo-de-gerenciamento-de-escopo)
+
+* [2.1 Planejar o gerenciamento do escopo](#21-planejar-o-gerenciamento-do-escopo)
+  
+* [2.2 Coletar os requisitos](#22-coletar-os-requisitos)
+  
+* [2.3 Definir o escopo](#23-definir-o-escopo)
+
+* [2.4 Criar EAP](#24-criar-eap)
+
+* [2.5 Validar o escopo](#25-validar-o-escopo)
+
+* [2.6 Controlar o escopo](#26-controlar-o-escopo)
+
+[3. Referências](#3-refer%C3%AAncias)
+
+---
+
 ## 1. Introdução
 
 <p align = "justify">Planejar o gerenciamento do escopo é o processo de criar um plano de gerenciamento do escopo do projeto que é o elemento do planejamento do projeto que documenta como tal escopo será definido, desenvolvido, monitorado, controlado e verificado. O principal benefício deste processo é o fornecimento de orientação e instruções sobre como o escopo será gerenciado ao longo de todo o projeto. (PMBOK 5º Edição, 2013)</p>
