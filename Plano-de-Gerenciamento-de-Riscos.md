@@ -25,7 +25,7 @@ O mais importante é que todos os riscos sejam identificados, e para aqueles que
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/Riscos.jpg)
 
-[Imagem ampliada][https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/Riscos.jpg]
+[Imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/Riscos.jpg)
 
 ### 2.1 Planejar Gerenciamento de Riscos
 
@@ -108,7 +108,7 @@ A estrutura analítica dos riscos é uma forma de agrupar possíveis causas dos 
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/EAR.png)
 
-[Imagem ampliada][https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/EAR.png]
+[Imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/EAR.png)
 
 ### 4.1 Técnico
 
