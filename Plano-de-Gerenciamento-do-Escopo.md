@@ -38,9 +38,15 @@
 
 <p align = "justify">Na figura 1 está explicitado o processo adaptado para o contexto da matéria:</p>
 
+![Processo Gerenciamento do Escopo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_escopo/processo_escopo.png)
+
+<a href="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_escopo/processo_escopo.png">Plano de gerenciamento do escopo - Ampliar Imagem</a>
+
 <p align = "justify">Nas seções posteriores será explicado cada fase do processo que será aplicado pelo time de gerência, para que todos os envolvidos no projeto possam ter um entendimento do processo como um todo.</p>
 
 ### 2.1 Planejar o Gerenciamento do escopo
+
+![Planejar o gerenciamento do escopo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_escopo/planejar_gerenciamento_escopo.png)
 
 <p align = "justify">Planejar o gerenciamento do escopo é o primeiro passo para se fazer o gerenciamento do escopo de um projeto.</p>
 
@@ -50,6 +56,8 @@
 
 ### 2.2 Coletar os requisitos
 
+![Planejar o gerenciamento do escopo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_escopo/coletar_requisitos.png)
+
 <p align = "justify">Coletar os requisitos é o segundo passo do processo de gerenciamento do escopo do projeto.</p>
 
 <p align = "justify">Nele será determinado e documentado os requisitos obtido através dos steakholders  para se conseguir atingir os objetidos do projeto. Ele é de suma importância, pois a coleta de requisitos fornece informações cruciais para o entendimento do escopo do projeto.</p>
@@ -58,11 +66,15 @@
 
 ### 2.3 Definir o escopo
 
+![Planejar o gerenciamento do escopo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_escopo/definir_escopo.png)
+
 <p align = "justify">Definir o escopo é o passo do processo onde ocorre o detalhamento do projeto, assim como os seus limites, serviços ou resultados ao se definir quais dos requisitos coletados serão incluídos ou excluídos do escopo do projeto.</p>
 
 <p align = "justify">Em detrimento do tamanho do projeto, ocorrerá uma priorização dos requisitos, de modo a abranger todos os requisitos coletados com os steakholders. Essa priorização acontecerá da opinião especializada dos gerentes do projeto e dos steakholders.</p>
 
 ### 2.4 Criar EAP
+
+![Planejar o gerenciamento do escopo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_escopo/criar_eap.png)
 
 <p align = "justify">Criar/Refinar a EAP(Estrutura analítica do projeto) é a parte no processo onde os entregáveis são quebrados em componentes maiores de forma a facilitar o gerenciamento das entregas dos mesmo. No nosso processo essa fase foi adaptada para Refinar a EAP pois a disciplina exigiu que a atividade fosse feita no começo do semestre, resultando em um entregável não tão adequado ao projeto.</p>
 
@@ -70,9 +82,13 @@
  
 ### 2.5 Validar o escopo
 
+![Planejar o gerenciamento do escopo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_escopo/validar_escopo.png)
+
 <p align = "justify">A validação do escopo será feita através de técnicas de tomada de decisão de grupo, onde todos os envolvidos devem aceitar o escopo definido. Caso não seja aceito, voltamos ao passo de definição dos requisitos.</p>
 
 ### 2.6 Controlar o escopo
+
+![Planejar o gerenciamento do escopo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_escopo/controlar_escopo.png)
 
 <p align = "justify">Caso o escopo seja validado, temos que fazer o controle do escopo que é o passo onde fazemos o monitoramento e gerenciamento do escopo de modo a manter as linhas bases do escopo do projeto durante a sua duração.</p>
 
