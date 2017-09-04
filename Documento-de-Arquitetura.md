@@ -15,9 +15,11 @@ Data|Versão|Descrição|Autor
 31/08|2.9|Adição do Tópico Visão Lógica|Michel Camargo
 31/08|3.0|Ajustes no Tópico Restrições e Metas de Arquitetura|Mateus Nóbrega
 31/08|3.1|Ajustes no Tópico Introdução Escopo, Restrições e Metas e Referências|Hiroshi
-31/08|**3.2**|Revisão|Hiroshi, Felipe Borges, Guilherme
+31/08|**3.2** |Revisão|Hiroshi, Felipe Borges, Guilherme
 31/08|3.3|Revisão dos Tópicos Tamanho e desempenho e Qualidade |Lucas Kishima
 31/08|3.4|Revisão do Tópico Visão Lógica |Michel Camargo
+02/09|**3.5** |Revisão do Diagrama de pacotes e do Diagrama de classes|Felipe e Mateus
+
 ___
 ## Sumário
 1. [Introdução](#1)
@@ -36,78 +38,88 @@ ___
     - 4.3 [Descrições de Casos de usos](#4_3)
 5. [Visão Lógica](#5)
     - 5.1 [Visão Geral](#5_1)
-    - 5.2 [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#5_2)
-        - 5.2.1 [Model](#5_2_1)
-        - 5.2.2 [Template](#5_2_2)
-        - 5.2.3 [View](#5_2_3 )
-6. [Visão de Implementação](#6)
-    - 6.1 [Visão Geral](#6_1)
-    - 6.2 [Camadas](#6_2)
-7. [Tamanho e Desempenho](#7)
-8. [Qualidade](#8)
+    - 5.2 [Visão de Implantação](#5_2)
+    - 5.3 [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#5_3)
+6. [Tamanho e Desempenho](#7)
+7. [Qualidade](#8)
 ___
 
 
 ### 1. <a name="1"> Introdução</a>
 #### 1.1 <a name="1_1">Finalidade</a>
 
-Este documento tem como objetivo apresentar uma visão da arquitetura escolhida para o *software*. Para isso são utilizadas abordagens diversas em diferentes aspectos do sistema, de modo a explicitar as decisões arquiteturais que foram tomadas pela equipe durante a definição do escopo. Cada tópico irá explicar e formalizar as decisões com base nos requisitos do sistema.
+Este documento tem como objetivo apresentar uma visão da arquitetura escolhida para o _software_. Para isso são utilizadas abordagens diversas em diferentes aspectos do sistema, de modo a explicitar as decisões arquiteturais que foram tomadas pela equipe durante a definição do escopo. Cada tópico irá explicar e formalizar as decisões com base nos requisitos do sistema.
 
 #### 1.2 <a name="1_2">Escopo</a>
-
-Serão descritos neste documento, os componentes de *software*, padrões, plataformas de desenvolvimento e *frameworks* utilizados para o desenvolvimento do sistema que tem como foco auxiliar os profissionais da saúde durante a prescrição de medicamentos. O documento explora a arquitetura para o sistema explicitando suas características como metas e restrições arquiteturais desenvolvido por alunos da disciplina de Métodos de Desenvolvimento de *Software* da Faculdade Gama.
+Serão descritos neste documento, os componentes de *software*, padrões, plataformas de desenvolvimento e *frameworks* utilizados para o desenvolvimento do sistema que tem como foco auxiliar os profissionais da saúde durante a prescrição de medicamentos, exames e orientações. O documento explora a arquitetura para o sistema explicitando suas características como metas e restrições arquiteturais desenvolvido por alunos da disciplina de Métodos de Desenvolvimento de *Software* da Faculdade Gama.
 
 #### 1.3 <a name="1_3">Visão Geral</a>
 
 Este documento é dividido nas seguintes secções:
-* Introdução: apresentação da finalidade e organização do documento.
-* Representação de Arquitetura: demonstra a arquitetura que usaremos no sistema.
-* Restrições e Metas de Arquitetura: mostra os requisitos de usabilidade do *software* o os objetivos que impactam significativamente a aplicação.
-* Visão de Casos de Uso: Mostra todos casos de uso da aplicação.
-* Visão de Implementação: Apresenta como será implementado a arquitetura no sistema.
-* Visão Lógica: Apresenta partes importantes do projeto do ponto de vista da arquitetura e da modelagem do *design*.
-* Tamanho e Desempenho: Descreve as características da aplicação que impactam no desempenho.
-* Qualidade: Descreve como a escolha da arquitetura do *software* contribui para os recursos da aplicação.
 
+* Introdução: Apresentação da finalidade e organização do documento.
+
+* Representação de Arquitetura: Demonstra a arquitetura que usaremos no sistema.
+
+* Restrições e Metas de Arquitetura: Mostra os requisitos de usabilidade do *software* o os objetivos que impactam significativamente a aplicação.
+
+* Visão de Casos de Uso: Mostra todos casos de uso da aplicação.
+
+* Visão de Implementação: Apresenta como será implementado a arquitetura no sistema.
+
+* Visão Lógica: Apresenta partes importantes do projeto do ponto de vista da arquitetura e da modelagem do *design*.
+
+* Tamanho e Desempenho: Descreve as características da aplicação que impactam no desempenho.
+
+* Qualidade: Descreve como a escolha da arquitetura do *software* contribui para os recursos da aplicação.
 #### 1.4 <a name="1_4">Definições, Acrônimos e Abreviações</a>
 
 * MTV - Model-Template-View.
 * MVC - Model-View-Controller.
-* Profissionais de saúde - A quem compete prescrever medicamentos e exames.
+* Profissionais de saúde - A quem compete prescrever medicamentos, exames ou recomendações.
 
 #### 1.5 <a name="1_5">Referências</a>
 
 Fundação Universidade Federal do Paraná - Documento de Arquitetura: A estrutura de tópicos do documento de Arquitetura. Disponível em: http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/a_and_d/rup_sad.htm. Acesso em: 22 ago. 2017;
+
 FREIRE, Thiago; OLIVEIRA, Rodrigo; MORENO, Augusto; NASCIMENTO, Josué; AUGUSTO, Marcelo. Projeto WikiLegis: Documento de Visão. Disponível em: https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki. Acesso em 22 ago. 2017;
+
 BATISTA, Matheus; ARAÚJO, Igor; WILLER, Guilherme; OLIVEIRA, Vinícius; BARCELOS, Filipe; SOUSA, André. Projeto Escola X: Documento de Visão. Disponível em: https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Documento-de-Arquitetura. Acesso em 22 ago. 2017;
 ___
 ### 2. <a name="2">Representação de Arquitetura</a>
-O *MVC* é um padrão de arquitetura que separa a implementação das funcionalidades em camadas chamadas *Model, View, Controller*.
 
-* *Model* : Responsável pela gerência dos dados, lógica de aplicação e regras de negócio.
+O MVC é um padrão de arquitetura que separa a implementação das funcionalidades em camadas chamadas *Model, View, Controller*.
 
-* *View* : Responsável pela interação com o usuário, define elementos de interface como botões, imagens, tabelas entre outros.
+*Model* : Responsável pela gerência dos dados, lógica de aplicação e regras de negócio referente ao banco de dados do sistema.
 
-* *Controller* : Responsável pela intermediação entre o usuário e o sistema, realiza operações ou manipulações dos dados ou informações convertendo em comandos para *Model* renderizando para a a *View*.
+*View* : Responsável pela interação com o usuário, define elementos de interface como botões, imagens, tabelas entre outros.
+
+*Controller* : Responsável por receber requisições do usuário e comandar ações dentro do sistema. A controller é responsável por integrar a view e a model. Nesta camada existem os comando de manipulações de informações (enviando e recebendo requisições da model e renderizando para a *view*) além das regras de negócios referentes a manipulações do sistema.
+
+
+A arquitetura do Django, de acordo com o DjangoBook, segue o padrão MVC da sua própria maneira como MTV. Na arquitetura MTV as os pacotes funcionam da seguinte maneira:
+
+ * *Model*
+
+ É na model onde se define o banco de dados, seu comportamento, suas classes, métodos e leitura e escrita bem como suas validações. Nesta camada também é definida algumas regras de negócio referentes a manipulações do banco de dados, ou seja, a model é a camada que concentra tudo referente ao banco de dados e seu comportamento na aplicação.
+
+ * *Template*
+
+ Esta camada é a interface do usuário, nela contém apenas como será apresentado as informações enviadas pela view além de comunicar para a mesma as interações do usuário com a aplicação.
+
+* *View*
+
+  A *view* é uma ponte entre a model e o template. Nesta camada é implementado a lógica de comunicação da aplicação com a model além de direcionar as informações que serão apresentadas para o template correto.
 
 ![MTV](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_arq/MTV.jpg "MTV")
 
-Figura 1- Diagrama do um *MTV*.
-
-A arquitetura do Django, de acordo com o DjangoBook, é uma framework que segue o *MVC* da sua própria maneira como *MTV*. Na arquitetura *MTV* as os pacotes funcionam da seguinte maneira:
-
-
-* *Model*: A *Model* não se altera de acordo com a representação descrita no *MVC*.
-
-* *Template*: A *Template* é implementação da *View*.
-
-* *View*: A *View* é implementação da *Controller*.
+**Figura 1**- Diagrama do um *MTV*, retirado no <a src="http://www.devmedia.com.br/guia/python/37024"> site </a>.
 ___
 ### 3. <a name="3">Restrições e Metas de Arquitetura</a>
 #### 3.1 <a name="3_1">Metas</a>
-O sistema deve garantir a privacidade dos dados inseridos em seu banco de dados, ele deve ser eficiente e conseguir responder às requisições de forma rápida. Ela também deverá atender aos recursos não funcionais, como o estruturamento de código, para que a manutenção do sistema ocorra de modo versátil.
+O sistema deve garantir a privacidade dos dados inseridos em seu banco de dados, ele deve ser eficiente e conseguir responder às requisições eme poucos segundos. Ela também deverá atender aos recursos não funcionais, como o estruturamento de código, para que a manutenção do sistema ocorra de modo versátil.
 #### 3.2 <a name="3_2">Restrições</a>
-O sistema vai ser suportado nos navegadores Google Chrome, Safari, Internet Explorer, Mozilla Firefox, Opera e Microsoft Edge. O desenvolvimento do mesmo será feito na linguagem de programação Python, versão 3.6, com a framework de desenvolvimento web Django, versão 1.11.4, com modelo *MTV*. A conexão com a internet deverá ser obrigatória.
+O sistema vai ser suportado nos navegadores Google Chrome 60, Safari, Mozilla Firefox 55, Opera 47 e Microsoft Edge. O desenvolvimento do mesmo será feito na linguagem de programação Python, versão 3.6, com a *framework* de desenvolvimento web Django, versão 1.11.4, com modelo MTV. A conexão com a internet deverá ser obrigatória e a aplicação também deverá ser responsiva..
 ___
 ### 4. <a name="4">Visão de Caso de Uso</a>
 #### 4.1 <a name="4_1">Atores</a>
@@ -117,7 +129,11 @@ Profissionais da Saúde|Os profissionais da saúde estarão aptos a se cadastrar
 **Pacientes**|**Os pacientes poderão se cadastrar no sistema, em conformidade com o convite recebido do profissional competente. Terão a possibilidade de comunicação com os profissionais da saúde, poderão enviar exames aos mesmos e consultar o histórico de receitas, assim como fazer a visualização das mesmas e dos seus respectivos exames.**
 
 #### 4.2 <a name="4_2">Diagrama de Casos de Usos</a>
-![Diagrama de Casos de Uso](imagens/images_doc_arq/diagramaCasosDeUso.PNG "Diagrama de Casos de Uso")
+![Diagrama de Casos de Uso](imagens/images_doc_arq/diagrama_caso_de_uso.png "Diagrama de Casos de Uso")
+
+**Figura 2** - Diagrama de caso de uso do sistema Receituário Médico
+
+
 #### 4.3 <a name="4_3">Descrições de Casos de usos</a>
 Caso de Uso|Descrição
 -|-
@@ -135,73 +151,55 @@ UC11 - Visualizar Exames|Este caso de uso possibilita aos pacientes a visualiza�
 UC12 - Visualizar Receitas|Este caso de uso possibilita aos pacientes visualização das suas receitas.
 ___
 ### 5. <a name="5">Visão Lógica</a>
-
-O Sistema de Receituário Médico será desenvolvido no padrão do framework Django. O sistema web deve ser desenvolvido utilizando um design responsivo para que o sistema se adapte ao browser do usuário.
-
 #### 5.1 <a name="5_1">Visão Geral</a>
 
-As principais classes do ponto de vista da arquitetura do software e as implementações funcionalidades são divididas pacotes que representam as camadas do modelo MTV. 
+As principais classes do ponto de vista da arquitetura do *software* e as implementações funcionalidades são divididas pacotes que representam as camadas do modelo MTV. A divisão em pacotes está representada no diagrama abaixo.
+
+#### 5.2 <a name="5_2">Visão de Implantação</a>
+
+Visão geral da aplicação do ponto de vista de pacotes e aplicativos dentro da arquitetura do sistema.
+
+![Pacotes](imagens/images_doc_arq/diagrama_de_pacotes.png)
+
+**Figura 3** - Diagrama de pacotes do sistema Receituário Médico
+
+# Model
+
+Pacote|Nome|Descrição
+-|-
+_recipe_ |Prescription |Classe que representa os dados gerais da receita médica.
+|Medication|Classe que representa os dados de medicamentos na aplicação.
+|Exam|Classe que representa os dados de exames na aplicação.
+|Recommendation|Classe que representa os dados de recomendações médicas na aplicação.
+_user_ |User |Classe abstrata que representa os dados gerais de usuários da aplicação comuns a médico e paciente.
+|Doctor|Classe filha de User que representa os dados de médico na aplicação.
+|Patient|Classe filha de User que representa os dados de paciente na aplicação.
+_messenger_ | Message |Classe responsável pela comunicação entre profissionais da saúde e pacientes
+|File| Contém as informações do arquivo no banco de dados da aplicação
+
+## View
+Pacote|Nome|Descrição
+-|
+_recipe_ | PrescriptionView| Classe responsável por realizar as ações da prescrição, contém os métodos e interage com o banco de dados
+_user_ | UserView | Classe abstrata que contém as funcionalidades básicas de um usuário e seus atributos.
+|DoctorView| contém as funcionalidades do Profissional da sáude.
+|PatientView|contém as funcionalidades do paciente.
+
+#### 5.3 <a name="5_3">Design Significativo do Ponto de Vista da Arquitetura</a>
+Descrição das principais camadas do sistema e suas classes:
+
+![Diagrama de Classes](imagens/images_doc_arq/mtv.png)
+
+**Figura 4** - Diagrama de classes do sistema Receituário médico
 
 
 
-#### 5.2 <a name="5_2">Pacotes de Design Significativos do Ponto de Vista da Arquitetura</a>
-
-Descrição das principais camadas do sistema e suas classes: 
-
-#### 5.2.1 <a name="5_2_1">Model</a>: As classes deste pacote são responsáveis pela manipulação dos dados e relação com a persistência(base de dados), representam os dados abstraídos do mundo real, bem como a validação dos dados.
-
-* *Pescription*:  Classe que representa os dados gerais da receita médica.
-    * *Medication*:  Classe que representa os dados de medicamentos na aplicação. 
-
-    * *Exam*:  Classe que representa os dados de exames na aplicação. 
-
-    * *Orientation*:  Classe que representa os dados de recomendações médicas na aplicação. 
-
-* *User*: Classe abstrata que representa os dados gerais de usuários da aplicação comuns a médico e paciente.
-    * *Doctor*: Classe filha de User que representa os dados de médico na aplicação. 
-
-    * *Pacient*: Classe filha de User que representa os dados de paciente na aplicação. 
-
-#### 5.2.2 <a name="5_2_2">Template</a> Neste pacote estão presentes os templates, arquivos html e afins. 
-
-* *Authentication Form*
-
-* *Receituário Form*
-
-* *Chat Form*
-￼
-#### 5.2.3 <a name="5_2_3">View</a> :
-* *Receituário*: Principal classe do sistema responsável pela lógica inerente ao receituário, como cadastrar receita, incluir medicamentos, incluir orientações médicas, incluir solicitação de exames, enviar receita e toda a funcionalidade de sugestões de preenchimento de receita. 
-
-* *Chat*: Classe responsável pela implementação da lógica de chat entre usuários do sistema.
-
-___
-### 6 <a name="6">Visão de Implementação</a>
-#### 6.1 <a name="6_1">Visão Geral</a>
-
-Como foi dito na secção [2](#2) optamos por uma arquitetura em camadas (MTV), herdada do próprio Django. A lógica de separação de camadas segue a mesma premissa do MVC, porém, no MTV a _controller_ é o próprio _framework_ [Django](https://docs.djangoproject.com/en/1.11/faq/general/). Essa forma de modularização facilita o desenvolvimento do sistema, já que seu próprio _framework_ fica responsável pelo 
-funcionamento do sistema.
-#### 6.2 <a name="6_2">Camadas</a>
-
-* **Model** 
-
- É na model onde se define o banco de dados, seu comportamento, suas classes, métodos e leitura e escrita bem como suas validações. Nesta camada também é definida as regras de negócio para cada modelo do banco, ou seja, a model é a camada que concentra tudo referente ao banco de dados e seu comportamento na aplicação.
-
-* **Template**
-
-Esta camada é a interface do usuário, nela contém apenas como será apresentado as informações enviadas pela _view_ além de comunicar para a mesma as interações do usuário com a aplicação.
-
-* **View**  
-
-A _view_ é uma ponte entre a model e o template. Nesta camada é implementado a lógica de comunicação da aplicação com a model além de direcionar as informações que serão apresentadas para o template correto.
-
-___
-### 7. <a name="7">Tamanho e Desempenho</a>
+### 6. <a name="6">Tamanho e Desempenho</a>
 
 Devido à quantidade de receitas que serão mantidas no banco de dados, o tamanho do sistema tende a ser grande, haja vista que é previsto o processamento de um grande volume de dados. O desempenho do sistema será afetado por fatores como a velocidade da conexão do usuário com a internet, a quantidade de requisições sendo realizadas e a quantidade de filtros utilizados durante as buscas.
 
 ___
-### 8. <a name="8">Qualidade</a>
+### 7. <a name="8">Qualidade</a>
 
 O padrão de arquitetura MTV organiza as camadas da aplicação de forma que elas se tornem mais independentes, ou seja, cada camada possui sua responsabilidade, tornando o código mais organizado e compreensível, possibilitando uma melhor visualização de onde se encontra cada aspecto do produto e seus casos de uso.
 ___
