@@ -113,7 +113,7 @@ A arquitetura do Django, de acordo com o DjangoBook, segue o padrão MVC da sua 
 
 ![MTV](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_arq/MTV.jpg "MTV")
 
-**Figura 1**- Diagrama do um *MTV*, retirado no <a src="http://www.devmedia.com.br/guia/python/37024"> site </a>.
+**Figura 1**- Diagrama do um *MTV*, retirado no [site](http://www.devmedia.com.br/guia/python/37024).
 ___
 ### 3. <a name="3">Restrições e Metas de Arquitetura</a>
 #### 3.1 <a name="3_1">Metas</a>
