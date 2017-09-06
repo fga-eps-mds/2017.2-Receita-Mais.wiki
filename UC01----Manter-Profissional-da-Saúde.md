@@ -1,137 +1,171 @@
 ## Sumário
 
 1. [UC01 - Manter Profissional da Saúde](#1)
-  - 1.1 [Breve Descrição](#1_1)
+  - 1.1 [Breve Descrição](#1.1)
+  - 1.2 [Principais Atores](#1_2)
 2. [Fluxo de Eventos](#2)
-  - 2.1 [Fluxo Básico](#2_1)
+  - 2.1 [FB01 - Fluxo Básico](#2_1)
   - 2.2 [Fluxos Alternativos](#2_2)
-    - 2.2.1 [FA01](#2_2_1)
-    - 2.2.2 [FA02](#2_2_2)
-    - 2.2.3 [FA03](#2_2_3)
-  - 2.3 [Fluxos de Exceção](#2_3)
-    - 2.3.1 [FE01 - Validação do número do CRM](#2_3_1)
-    - 2.3.2 [FE02 - Validação da UF do CRM](#2_3_2)
-    - 2.3.3 [FE03 - Validação do Nome](#2_3_3)
-    - 2.3.4 [FE04 - Validação do Email](#2_3_4)
-    - 2.3.5 [FE05 - Validação da Data de Nascimento](#2_3_5)
-    - 2.3.6 [FE06 - Validação do CPF](#2_3_6)
-    - 2.3.7 [FE07 - Validação da Senha](#2_3_7)
+    - 2.2.1 [FA01 - Visualizar Dados do Perfil](#2_2_1)
+    - 2.2.2 [FA02 - Alterar Dados do Perfil](#2_2_2)
+    - 2.2.3 [FA03 - Excluir Dados do Perfil](#2_2_3)
+    - 2.2.4 [FA04 - Validação do número do CRM](#2_2_4)
+    - 2.2.5 [FA05 - Validação da UF do CRM](#2_2_5)
+    - 2.2.6 [FA06 - Validação do Nome](#2_2_6)
+    - 2.2.7 [FA07 - Validação do Email](#2_2_7)
+    - 2.2.8 [FA08 - Validação da Data de Nascimento](#2_2_8)
+    - 2.2.9 [FA09 - Validação do Número de Celular](#2_2_9)
+    - 2.2.10 [FA10 - Validação da Senha](#2_2_10)
+    - 2.2.11 [FA11 - Validação da Confirmação de Senha](#2_2_10)
+  - 2.3 [FE01 - Fluxo de Exceção](#2_3)
 3. [Condições Prévias](#3)
-
 4. [Condições Posteriores](#4)
-
 5. [Regras de Negócio](#5)
-
-
 ___
-
 ## 1. UC01 - Manter Profissional da Saúde
 
 ### 1.1 Breve Descrição
 
-Este caso de uso possibilita ao usuário cadastrar, consultar, alterar e excluir o seu perfil do sistema. O principal ator é o usuário  profissional da saúde.
+Este caso de uso possibilita ao usuário cadastrar, visualizar, alterar e excluir o seu perfil do sistema.
 
+### 1.2 Principais Atores
+
+O principal ator é o usuário profissional da saúde.
 ___
+## 2. Fluxos de Eventos
 
-## 2. Fluxo de Eventos
-
-### 2.1 Fluxo Básico
+### 2.1 FB01 - Fluxo Básico
 
 O fluxo se inicia quando o profissional da saúde objetiva a criação de um perfil.
 
 1. O profissional da saúde seleciona a opção “Cadastrar Profissional da Saúde”;
-2. O sistema apresenta os campos a serem preenchidos pelo profissional para a criação do cadastro: número do CRM, UF do CRM, nome, email, data de nascimento, CPF e número de celular;
+2. O sistema apresenta os campos a serem preenchidos pelo profissional para a criação do cadastro (RN01, RN02, RN03, RN04, RN05, RN06, RN07, RN08);
 3. O profissional da saúde preenche os campos necessários para a criação do cadastro;
-4. O sistema valida as entradas de cada campo;
+4. O sistema valida as entradas de cada campo; [FA04] [FA05] [FA06] [FA07] [FA08] [FA09] [FA10] [FA11] [FE01]
 5. O cadastro é concluído com sucesso e o perfil do profissional da saúde é criado.
-
 
 ### 2.2 Fluxos Alternativos
 
-#### 2.2.1 FA01
+#### 2.2.1 FA01 - Visualizar Dados do Perfil
 
-O fluxo é iniciado quando o profissional da saúde pretende fazer uma consulta aos dados do seu perfil.
+O fluxo é iniciado quando o profissional da saúde pretende fazer a visualização dos dados do seu perfil.
 
 1. O profissional da saúde seleciona a opção “Visualizar Perfil”;
 2. O sistema apresenta todos os dados referentes ao perfil do profissional da saúde;
-3. A consulta é concluída;
+3. A consulta é concluída.
 
-
-#### 2.2.2 FA02
+#### 2.2.2 FA02 - Alterar Dados do Perfil
 
 O fluxo é iniciado quando o profissional da saúde pretende fazer a alteração dos dados do seu perfil.
 
 1. O profissional da saúde seleciona a opção “Editar Perfil”;
-2. O sistema apresenta os campos preenchidos que podem ser alterados;
+2. O sistema apresenta os campos preenchidos que podem ser alterados: (RN03, RN04, RN05, RN06, RN07, RN08);
 3. O usuário profissional da saúde altera os dados que deseja;
-4. O sistema valida os campos preenchidos pelo usuário;
-5. O perfil é alterado com sucesso;
+4. O sistema valida os campos preenchidos pelo usuário; [FA06] [FA07] [FA08] [FA09] [FA10] [FA11]
+5. O perfil é alterado com sucesso.
 
-
-#### 2.2.3 FA03
+#### 2.2.3 FA03 - Excluir Dados do Perfil
 
 O fluxo é iniciado quando o profissional da saúde pretende excluir o seu perfil.
 
 1. O profissional da saúde seleciona a opção “Excluir Perfil”;
 2. O sistema apresenta uma mensagem de confirmação ao usuário;
 3. O usuário confirma a pretensão de excluir o perfil;
-4. O perfil é excluído com sucesso;
+4. O sistema apresenta o campo de senha a ser preenchido (RN07);
+5. O usuário preenche o campo com a senha do seu perfil;
+6. O sistema valida a entrada; [FA10]
+7. O perfil é excluído com sucesso.
 
+#### 2.2.4 FA04 - Validação do número do CRM
 
-### 2.3 Fluxos de Exceção
+O fluxo se inicia quando o sistema detecta uma entrada inválida do número de CRM.
 
-#### 2.3.1 FE01 - Validação do número do CRM
+1. O usuário profissional da saúde preenche de forma inválida, ou não preenche, o campo “Número do CRM” (RN01);
+2. O sistema exibe uma mensagem de erro;
+3. O sistema retorna ao passo de preenchimento do campo.
 
-No passo 3 do fluxo básico, caso o usuário digite um número inválido, ou não preencha o campo, o sistema deve exibir uma mensagem de erro e retornar ao passo 3.
+#### 2.2.5 FA05 - Validação da UF do CRM
 
-#### 2.3.2 FE02 - Validação da UF do CRM
+O fluxo se inicia quando o sistema detecta uma entrada inválida na UF do CRM.
 
-No passo 3 do fluxo básico, caso o usuário digite uma UF inválida, ou não preencha o campo, o sistema deve exibir uma mensagem de erro e retornar ao passo 3.
+1.  usuário profissional da saúde preenche de forma inválida, ou não preenche, o campo “UF do CRM” (RN02);
+2. O sistema exibe uma mensagem de erro;
+3. O sistema retorna ao passo de preenchimento do campo.
 
-#### 2.3.3 FE03 - Validação do Nome
+#### 2.2.6 FA06 - Validação do Nome
 
-No passo 3 do fluxo básico, ou do fluxo alternativo (FA02), caso o usuário digite um nome inválido, ou não preencha o campo, o sistema deve exibir uma mensagem de erro e retornar ao passo 3.
+O fluxo se inicia quando o sistema detecta uma entrada inválida no campo nome.
 
-#### 2.3.4 FE04 - Validação do Email
+1. O usuário profissional da saúde preenche de forma inválida, ou não preenche, o campo “Nome” (RN03);
+2. O sistema exibe uma mensagem de erro;
+3. O sistema retorna ao passo de preenchimento do campo.
 
-No passo 3 do fluxo básico, ou do fluxo alternativo (FA02), caso o usuário digite um email inválido, ou não preencha o campo, o sistema deve exibir uma mensagem de erro e retornar ao passo 3.
+#### 2.2.7 FA07 - Validação do Email
 
-#### 2.3.5 FE05 - Validação da Data de Nascimento
+O fluxo se inicia quando o sistema detecta uma entrada inválida no campo de email.
 
-No passo 3 do fluxo básico, ou do fluxo alternativo (FA02), caso o usuário digite uma data de nascimento inválida, ou não preencha o campo, o sistema deve exibir uma mensagem de erro e retornar ao passo 3.
+1. O usuário profissional da saúde preenche de forma inválida, ou não preenche, o campo “Email” (RN04);
+2. O sistema exibe uma mensagem de erro;
+3. O sistema retorna ao passo de preenchimento do campo.
 
-#### 2.3.6 FE06 - Validação do CPF
+#### 2.2.8 FA08 - Validação da Data de Nascimento
 
-No passo 3 do fluxo básico, caso o usuário digite um CPF inválido, ou não preencha o campo, o sistema deve exibir uma mensagem de erro e retornar ao passo 3.
+O fluxo se inicia quando o sistema detecta uma entrada inválida no campo de data de nascimento.
 
+1. O usuário profissional da saúde preenche de forma inválida, ou não preenche, o campo “Data de Nascimento” (RN05);
+2. O sistema exibe uma mensagem de erro;
+3. O sistema retorna ao passo de preenchimento do campo.
 
-#### 2.3.7 FE07 - Validação da Senha
+#### 2.2.9 FA09 - Validação do Número de Celular
 
-No passo 3 do fluxo básico, ou do fluxo alternativo (FA02), caso o usuário digite uma senha inválida, ou não preencha o campo, o sistema deve exibir uma mensagem de erro e retornar ao passo 3.
+O fluxo se inicia quando o sistema detecta uma entrada inválida no campo de número de celular.
 
+1. O usuário profissional da saúde preenche de forma inválida o campo “Número de Celular” (RN06);
+2. O sistema exibe uma mensagem de erro;
+3. O sistema retorna ao passo de preenchimento do campo.
+
+#### 2.2.10 FA10 - Validação da Senha
+
+O fluxo se inicia quando o sistema detecta uma entrada inválida no campo de senha.
+
+1. O usuário profissional da saúde preenche de forma inválida, ou não preenche, o campo “Senha” (RN07);
+2. O sistema exibe uma mensagem de erro;
+3. O sistema retorna ao passo de preenchimento do campo.
+
+#### 2.2.11 FA11 - Validação da Confirmação de Senha
+
+O fluxo se inicia quando o sistema detecta uma entrada inválida no campo de confirmação de senha.
+
+1. O usuário profissional da saúde preenche o campo “Confirmação de Senha” (RN08) de forma a não bater com o que foi preenchido no campo “Senha” (RN07);
+2. O sistema exibe uma mensagem de erro;
+3. O sistema retorna ao passo de preenchimento do campo;
+
+### 2.3 FE01 - Fluxo de Exceção
+
+O fluxo se inicia quando o usuário tenta cadastrar um usuário existente.
+
+1. O usuário profissional da saúde, em FB01, preenche o campo “Número do CRM” (RN01) com um número já existente na base de dados do sistema;
+2. O sistema exibe uma mensagem de erro;
+3. O sistema aborta a operação.
 ___
-
 ## 3. Condições Prévias
 
 O usuário precisa ter acesso ao sistema. Para fazer a visualização, a alteração ou a exclusão do seu perfil, ele deve estar logado no sistema como profissional da saúde.
-
 ___
-
 ## 4. Condições Posteriores
 
 Ao final do caso de uso, o perfil do usuário profissional da saúde estará criado, alterado ou excluído, se o mesmo já tiver sido criado anteriormente, assim como poderá ter sido visualizado, de acordo com o fluxo seguido pelo usuário.
-
 ___
-
 ## 5. Regras de Negócio
 
-Campo|Formato|Obrigatoriedade|Valor
--|-|-|-
-Número do CRM|Inteiro (5 caracteres)|Sim|00000
-UF do CRM|String (2 caracteres)|Sim|DF
-Nome|String (5 a 50 caracteres)|Sim|--
-Email|String (5 a 30 caracteres)|Sim|exemplo@exemplo.com
-Data de Nascimento|Data (10 caracteres)|Sim|dd/mm/yyyy
-CPF|String (14 caracteres)|Sim|999.000.999-00
-Número de Celular|String (até 11 caracteres)|Não|6199999999
-Senha|String (4 a 20 caracteres)|Sim|--
+RN|Campo|Formato|Obrigatoriedade|Valor
+-|-|-|-|-
+**RN01** |Número do CRM|Inteiro (5 caracteres)|Sim|00000
+**RN02** |UF do CRM|String (2 caracteres)|Sim|DF
+**RN03** |Nome|String (5 a 50 caracteres)|Sim|--
+**RN04** |Email|String (5 a 30 caracteres)|Sim|exemplo@exemplo.com
+**RN05** |Data de Nascimento|Data (10 caracteres)|Sim|dd/mm/yyyy
+**RN06** |Número de Celular|String (até 11 caracteres)|Não|6199999999
+**RN07** |Senha|String (6 a 12 caracteres)|Sim|--
+**RN08** |Confirmação de Senha|String (6 a 12 caracteres)|Sim|--
+___
