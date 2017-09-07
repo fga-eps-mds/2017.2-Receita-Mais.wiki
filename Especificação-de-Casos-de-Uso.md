@@ -10,7 +10,7 @@ Data|Versão|Descrição|Autor
 05/09/2017|1.5|Alterações no UC03|Michel Camargo
 05/09/2017|1.5|Refatoração do UC01|Natália Rodrigues
 06/09/2017|1.6|Alterações no UC01|Natália Rodrigues
-
+07/09/2017|1.7|Revisão do UC02|Lucas Kishima
 
 ## Sumário
 
