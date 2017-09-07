@@ -1,4 +1,4 @@
-<h1 align="center">Grupo 2</h1>
+﻿<h1 align="center">Grupo 2</h1>
 
   <h3>Release 1</h3>
 
@@ -111,7 +111,7 @@
         <li><a href="">Especificação Suplementar</a></li>
         <li><a href="">Especificações de Casos de Teste</a></li>
         <li><a href="">Relatório de Execução de Casos de Teste</a></li>
-        <li><a href="">Protótipo de Baixa Fidelidade</a></li>
+        <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Prototipo-de-Baixa-Fidelidade">Protótipo de Baixa Fidelidade</a></li>
         <li><a href="">Protótipo de Alta Fidelidade</a></li>
     </ul>
 
