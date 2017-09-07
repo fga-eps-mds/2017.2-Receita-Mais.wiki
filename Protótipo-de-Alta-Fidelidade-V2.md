@@ -2,7 +2,7 @@
 
 Data|Versão|Descrição|Autor
 -|-|-|-
-31/08|1.0|Inserção de imagens|Guilherme, Hiroshi
+07/09|0.0|Criação da pagina|Guilherme, Hiroshi
 
 
 
