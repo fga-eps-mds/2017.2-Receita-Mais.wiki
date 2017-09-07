@@ -16,8 +16,8 @@
     - 2.2.8 [FA08 - Validação da Data de Nascimento](#2_2_8)
     - 2.2.9 [FA09 - Validação do Número de Celular](#2_2_9)
     - 2.2.10 [FA10 - Validação da Senha](#2_2_10)
-    - 2.2.11 [FA11 - Validação da Confirmação de Senha](#2_2_10)
-  - 2.3 [FE01 - Fluxo de Exceção](#2_3)
+    - 2.2.11 [FA11 - Validação da Confirmação de Senha](#2_2_11)
+    - 2.2.12 [FA12 - Validação da Existência de Conta (CRM)](#2_2_12)
 3. [Condições Prévias](#3)
 4. [Condições Posteriores](#4)
 5. [Regras de Negócio](#5)
@@ -41,7 +41,7 @@ O fluxo se inicia quando o profissional da saúde objetiva a criação de um per
 1. O profissional da saúde seleciona a opção “Cadastrar Profissional da Saúde”;
 2. O sistema apresenta os campos a serem preenchidos pelo profissional para a criação do cadastro (RN01, RN02, RN03, RN04, RN05, RN06, RN07, RN08);
 3. O profissional da saúde preenche os campos necessários para a criação do cadastro;
-4. O sistema valida as entradas de cada campo; [FA04] [FA05] [FA06] [FA07] [FA08] [FA09] [FA10] [FA11] [FE01]
+4. O sistema valida as entradas de cada campo; [FA04] [FA05] [FA06] [FA07] [FA08] [FA09] [FA10] [FA11] [FA12]
 5. O cadastro é concluído com sucesso e o perfil do profissional da saúde é criado.
 
 ### 2.2 Fluxos Alternativos
@@ -140,13 +140,13 @@ O fluxo se inicia quando o sistema detecta uma entrada inválida no campo de con
 2. O sistema exibe uma mensagem de erro;
 3. O sistema retorna ao passo de preenchimento do campo;
 
-### 2.3 FE01 - Fluxo de Exceção
+#### 2.2.12 FA12 - Validação da Existência de Conta (CRM)
 
 O fluxo se inicia quando o usuário tenta cadastrar um usuário existente.
 
 1. O usuário profissional da saúde, em FB01, preenche o campo “Número do CRM” (RN01) com um número já existente na base de dados do sistema;
 2. O sistema exibe uma mensagem de erro;
-3. O sistema aborta a operação.
+3. O sistema retorna ao passo de preenchimento dos campos.
 ___
 ## 3. Condições Prévias
 
