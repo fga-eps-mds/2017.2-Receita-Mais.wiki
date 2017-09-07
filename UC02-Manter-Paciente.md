@@ -28,7 +28,7 @@ O objetivo deste caso de uso é cadastrar, visualizar ou alterar o perfil do pac
 ### 1.2. <a name="1.2"> Atores</a>
 
 Paciente.
-___
+
 ## 2. <a name="2"> Fluxos de Eventos</a>
 
 ### 2.1 <a name="2.1">FP01 - Fluxo Principal</a>
