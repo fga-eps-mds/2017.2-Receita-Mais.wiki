@@ -2,7 +2,7 @@
 ### Histórico de Revisões
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
-| 01/09/2017 |   1.0    | Inserção da Folha de estilo |  João Paulo   |
+| 07/09/2017 |   1.0    | Inserção da Folha de estilo |  João Paulo   |
 
 -----   
 [1. Nomeação](#1-nomeação)   
