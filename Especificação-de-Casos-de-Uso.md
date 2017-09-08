@@ -57,6 +57,6 @@ ___
 
 ### 2.2 <a name="2.2">[UC02 - Manter Paciente](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/UC02-Manter-Paciente)</a>
 
-### 2.3 [UC03 - Realizar Login](#2_3)
+### 2.3 <a name="2.3">[UC03 - Realizar Login](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/UC03-Efetuar-login)</a>
 
 ___
