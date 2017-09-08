@@ -108,7 +108,7 @@
     <ul>
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Grupo2/wiki/Documento-de-Vis%C3%A3o">Documento de Visão</a></li>
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Documento-de-Arquitetura">Documento de Arquitetura</a></li>
-        <li><a href="">Especificações de Casos de Uso</a></li>
+        <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso">Especificações de Casos de Uso</a></li>
         <li><a href="">Especificação Suplementar</a></li>
         <li><a href="">Especificações de Casos de Teste</a></li>
         <li><a href="">Relatório de Execução de Casos de Teste</a></li>
