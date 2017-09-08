@@ -11,6 +11,7 @@ Data|Versão|Descrição|Autor
 05/09/2017|1.5|Refatoração do UC01|Natália Rodrigues
 06/09/2017|1.6|Alterações no UC01|Natália Rodrigues
 07/09/2017|1.7|Revisão do UC02|Lucas Kishima
+07/09/2017|1.8|Refatoração do UC03|Michel Camargo
 
 ## Sumário
 
@@ -57,6 +58,6 @@ ___
 
 ### 2.2 <a name="2.2">[UC02 - Manter Paciente](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/UC02-Manter-Paciente)</a>
 
-### 2.3 <a name="2.3">[UC03 - Realizar Login](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/UC03-Efetuar-login)</a>
+### 2.3 <a name="2.3">[UC03 - Realizar Login](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/UC03-Realizar-login)</a>
 
 ___
