@@ -1,0 +1,101 @@
+## Sumário
+
+1. [UC03 - Efetuar login](#1)
+  - 1.1 [Breve Descrição](#1.1)
+  - 1.2 [Principais Atores](#1_2)
+2. [Fluxo de Eventos](#2)
+  - 2.1 [Fluxo Básico](#2_1)
+  - 2.2 [Fluxos Alternativos](#2_2)
+    - 2.2.1 [FA01 - Usuário logado é paciente](#2_2_1)
+    - 2.2.2 [FA02 - Realizar logout](#2_2_2)
+    - 2.2.3 [FA03 - Dados de login incorretos](#2_2_3)
+    - 2.2.4 [FA04 - Recuperar senha de acesso](#2_2_4)
+3. [Condições Prévias](#3)
+4. [Condições Posteriores](#4)
+5. [Regras de Negócio](#5)
+___
+## 1. UC03 - Efetuar login
+
+### 1.1 Breve Descrição
+
+O objetivo deste caso de uso é permitir que o usuário, independente do perfil, efetue login no sistema.
+
+### 1.2 Principais Atores
+
+Os atores deste caso de uso são o profissional de saúde e paciente. 
+___
+## 2. Fluxos de Eventos
+
+### 2.1 Fluxo Básico
+
+O fluxo se inicia quando o usuário profissional de saúde acessa a página inicial do sistema.
+
+1. O usuário acessa a página inicial do sistema sem estar logado;
+2. O usuário clica em “Entrar” na barra superior da página;
+3. O usuário é direcionado para uma página com os campos a serem preenchidos.
+4. O usuário preenche os dados de login (ver item 6. Regras de negócio) solicitados e clica em “login”;
+5. Os dados do usuário são validados; Estando corretos os dados o fluxo segue normalmente, caso contrário o fluxo segue para o fluxo alternativo 03(FA03).
+6. O usuário é logado no sistema e redirecionado para a página do receituário. 
+
+### 2.2 Fluxos Alternativos
+
+#### 2.2.1 FA01 - Usuário logado é paciente
+
+O fluxo se inicia quando o usuário paciente acessa a página inicial do sistema.
+
+1. O usuário acessa a página inicial do sistema sem estar logado;
+2. O usuário clica em “Entrar” na barra superior da página;
+3. O usuário é direcionado para uma página com os campos a serem preenchidos.
+4. O usuário preenche os dados de login (ver item 6. Regras de negócio) solicitados e clica em “login”;
+5. Os dados do usuário são validados; Estando corretos os dados o fluxo segue normalmente, caso contrário o fluxo segue para o fluxo alternativo 03(FA03).
+6. O usuário é encaminhado para a página inicial de paciente. 
+
+
+#### 2.2.2 FA02 - Realizar logout
+
+O fluxo é iniciado quando o usuário está logado e deseja realizar logout do sistema.
+
+1. O usuário logado clica em “Log Out” em qualquer página da aplicação na barra superior.
+2. O sistema realiza o procedimento de logout e retorna para a página inicial.
+
+#### 2.2.3 FA03 - Dados de login incorretos
+
+O fluxo é iniciado quando o sistema detecta dados de login incorretos apresentados no fluxo básico.
+
+1. Uma mensagem é exibida para o usuário informando que os dados informados são inválidos.
+2. O fluxo retorna para o item 2.1.4 do fluxo básico. 
+
+
+#### 2.2.4 FA04 - Recuperar senha de acesso
+
+O fluxo é iniciado quando o usuário deseja recuperar a senha de login.
+
+1. O usuário executa o item 2.1.2 do fluxo básico;
+2. O usuário clica em “Recuperar senha” 
+3. A página de recuperação de senha é carregada. 
+4. O usuário preenche os dados de recuperação solicitados e clica em “Recuperar”.
+5. O sistema envia e-mail com link para alteração de senha para o endereço eletrônico cadastrado. 
+6. O usuário acessa o e-mail cadastrado e clica no link recebido.
+7. A página de alteração de senha é carregada.
+8. O usuário preenche os dados solicitados e clica em “Alterar”.
+9. O sistema executa as ações para alteração de senha.
+10. A página de login é carregada. 
+
+___
+## 3. Condições Prévias
+
+O usuário, independentemente do perfil, deve estar previamente cadastrado no sistema. 
+
+___
+## 4. Condições Posteriores
+
+No final deste fluxo o usuário estará logado no sistema. O usuário será encaminhado para a página inicial correspondente ao seu perfil de acordo com os fluxos básico ou FA01.
+
+___
+## 5. Regras de Negócio
+
+RN|Campo|Formato|Obrigatoriedade|Valor
+-|-|-|-|-
+**RN01** |Email|String (5 a 30 caracteres)|Sim|exemplo@exemplo.com
+**RN02** |Senha|String (6 a 12 caracteres)|Sim|--
+___
