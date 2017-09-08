@@ -1,6 +1,6 @@
 ## Sumário
 
-1. [UC03 - Efetuar login](#1)
+1. [UC03 - Realizar login](#1)
   - 1.1 [Breve Descrição](#1.1)
   - 1.2 [Principais Atores](#1_2)
 2. [Fluxo de Eventos](#2)
@@ -14,7 +14,7 @@
 4. [Condições Posteriores](#4)
 5. [Regras de Negócio](#5)
 ___
-## 1. UC03 - Efetuar login
+## 1. UC03 - Realizar login
 
 ### 1.1 Breve Descrição
 
