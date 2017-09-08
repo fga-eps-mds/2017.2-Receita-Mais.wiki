@@ -1,3 +1,10 @@
+----------------------------------------------------------------------
+### Histórico de Revisões
+|    Data    |  Versão  |          Descrição          |     Autor     |
+|:----------:|:--------:|:---------------------------:|:-------------:|
+| 08/08/2017 |   1.0    | Inserção do plano de gamificação |  Marcelo Augusto   |
+| 12/08/2017 |   1.0    | Edição de alguns pontos no plano de gamificação |  Marcelo Augusto   |
+
 ---
 
 ## 1. O que é gamificação?
