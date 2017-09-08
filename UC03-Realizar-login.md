@@ -37,9 +37,9 @@ O fluxo se inicia quando o usuário profissional de saúde acessa a página inic
 5. Os dados do usuário são validados; Estando corretos os dados o fluxo segue normalmente, caso contrário o fluxo segue para o fluxo alternativo 03(FA03).
 6. O usuário é logado no sistema e redirecionado para a página do receituário. 
 
-### 2.2 Fluxos Alternativos
+### 2.2 <a name="2_2">Fluxos Alternativos</a>
 
-#### 2.2.1 FA01 - Usuário logado é paciente
+#### 2.2.1 <a name="2_2_1">FA01 - Usuário logado é paciente</a>
 
 O fluxo se inicia quando o usuário paciente acessa a página inicial do sistema.
 
@@ -51,14 +51,14 @@ O fluxo se inicia quando o usuário paciente acessa a página inicial do sistema
 6. O usuário é encaminhado para a página inicial de paciente. 
 
 
-#### 2.2.2 FA02 - Realizar logout
+#### 2.2.2 <a name="2_2_2">FA02 - Realizar logout</a>
 
 O fluxo é iniciado quando o usuário está logado e deseja realizar logout do sistema.
 
 1. O usuário logado clica em “Log Out” em qualquer página da aplicação na barra superior.
 2. O sistema realiza o procedimento de logout e retorna para a página inicial.
 
-#### 2.2.3 FA03 - Dados de login incorretos
+#### 2.2.3 <a name="2_2_3">FA03 - Dados de login incorretos</a>
 
 O fluxo é iniciado quando o sistema detecta dados de login incorretos apresentados no fluxo básico.
 
@@ -66,7 +66,7 @@ O fluxo é iniciado quando o sistema detecta dados de login incorretos apresenta
 2. O fluxo retorna para o item 2.1.4 do fluxo básico. 
 
 
-#### 2.2.4 FA04 - Recuperar senha de acesso
+#### 2.2.4 <a name="2_2_4">FA04 - Recuperar senha de acesso</a>
 
 O fluxo é iniciado quando o usuário deseja recuperar a senha de login.
 
@@ -82,17 +82,17 @@ O fluxo é iniciado quando o usuário deseja recuperar a senha de login.
 10. A página de login é carregada. 
 
 ___
-## 3. Condições Prévias
+## 3. <a name="3">Condições Prévias</a>
 
 O usuário, independentemente do perfil, deve estar previamente cadastrado no sistema. 
 
 ___
-## 4. Condições Posteriores
+## 4. <a name="4">Condições Posteriores</a>
 
 No final deste fluxo o usuário estará logado no sistema. O usuário será encaminhado para a página inicial correspondente ao seu perfil de acordo com os fluxos básico ou FA01.
 
 ___
-## 5. Regras de Negócio
+## 5. <a name="5">Regras de Negócio</a>
 
 RN|Campo|Formato|Obrigatoriedade|Valor
 -|-|-|-|-
