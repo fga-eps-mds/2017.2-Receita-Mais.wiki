@@ -37,7 +37,7 @@ ___
 ![Prototipo8](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_prototipo_alta_fidelidade_v1/Conversa%20com%20o%20Paciente%20-%201%20–%201.png)
 **Figura 8** - Conversa Exemplo
 ___
-![Prototipo9](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_prototipo_alta_fidelidade_v1/Convsersa%20com%20Paciente – 2.png)
+![Prototipo9](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_prototipo_alta_fidelidade_v1/Convsersa%20com%20Paciente%20–%202.png)
 **Figura 9** - Nova Conversa
 ___
 ![Prototipo10](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_prototipo_alta_fidelidade_v1/Listar%20Pacientes.png)
