@@ -215,15 +215,11 @@ São descrições do que deve ser feito para controle do risco, de acordo com a 
 
 Indica quem será o responsável pelo monitoramento e controle do risco. Os responsáveis, geralmente, são os integrantes do time de gerência de projeto.
 
-### 6.4 Prazo
+### 6.4 Monitoramento
+Descreve como será feito o monitoramento de riscos bem como sua periodicidade se necessário. Por exemplo, riscos que podem afetar o cronograma devem ser feitos constantemente.
 
-Recomenda qual a periodicidade que se deve fazer o monitoramento e controle do risco. Por exemplo, riscos que podem afetar o cronograma devem ser feitos constantemente, se possível diariamente.
 
 ### 6.5 Registro
-
-| ID | Ação | Intervenção Recomendada | Responsável | Prazo |
-|:----:|:-----------:|:-------:|:--------------:|:----:|
-| _RN ou RP #Número_ | _Ação recomendada_ | _Descrição da intervenção a ser feita_ | _Pessoa(s) responsável(eis) pelo monitoramento_ ||
 
 <table>
  <tr class="row0">
