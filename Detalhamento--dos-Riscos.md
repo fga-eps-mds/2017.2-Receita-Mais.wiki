@@ -1,20 +1,20 @@
-## 1. Introdução
+# 1. Introdução
 
-### 1.1 Objetivos  
+## 1.1 Objetivos  
 
-### 1.2 Referências
+## 1.2 Referências
 
-## 2. Identificação dos Riscos
+# 2. Identificação dos Riscos
 
-### 2.1 Comparação Análoga e Check-Lists
+## 2.1 Comparação Análoga e Check-Lists
 
-### 2.2 SWOT
+## 2.2 SWOT
 
-## 3. Documentação dos Riscos
+# 3. Documentação dos Riscos
 
-### 3.1 Registro
+## 3.1 Registro
 
-#### 3.1.1 Riscos Negativos
+### 3.1.1 Riscos Negativos
 <table border="0" cellpadding="0" cellspacing="0" id="sheet0" class="sheet0 gridlines">
 		<col class="col0">
 		<col class="col1">
@@ -179,7 +179,7 @@
 		</tbody>
 	</table>
 
-#### 3.1.2 Riscos Positivos
+### 3.1.2 Riscos Positivos
 
 <table border="0" cellpadding="0" cellspacing="0" id="sheet0" class="sheet0 gridlines">
 		<col class="col0">
@@ -225,9 +225,9 @@
 		  </tr>
 </table>
 
-### 3.2 Priorização
+## 3.2 Priorização
 
-#### 3.2.1 Riscos Negativos
+### 3.2.1 Riscos Negativos
 
 <table border="0" cellpadding="0" cellspacing="0" id="sheet0" class="sheet0 gridlines">
 		<col class="col0">
@@ -370,10 +370,48 @@
 		</tbody>
 	</table>
 
-#### 3.2.2 Riscos Positivos
+### 3.2.2 Riscos Positivos
 
-## 4.  Respostas aos riscos, Papéis e Responsabilidades
+<table border="0" cellpadding="0" cellspacing="0" id="sheet0" class="sheet0 gridlines">
+        <col class="col0">
+        <col class="col1">
+        <col class="col2">
+        <col class="col3">
+        <tbody>
+          <tr class="row0">
+            <td class="column0 style1 s">ID</td>
+            <td class="column1 style1 s">Probabilidade</td>
+            <td class="column2 style1 s">Impacto</td>
+            <td class="column3 style1 s">Prioridade</td>
+          </tr>
+          <tr class="row1">
+            <td class="column0 style2 s">RP01</td>
+            <td class="column1 style2 s">Média (3)</td>
+            <td class="column2 style2 s">Alto (4)</td>
+            <td class="column3 style2 s">Média (12)</td>
+          </tr>
+          <tr class="row2">
+            <td class="column0 style2 s">RP02</td>
+            <td class="column1 style2 s">Alta (4)</td>
+            <td class="column2 style2 s">Alto (4)</td>
+            <td class="column3 style2 s">Alta (16)</td>
+          </tr>
+          <tr class="row3">
+            <td class="column0 style2 s">RP03</td>
+            <td class="column1 style2 s">Alta (4)</td>
+            <td class="column2 style2 s">Alto (4)</td>
+            <td class="column3 style2 s">Alta (16)</td>
+          </tr>
+          <tr class="row4">
+            <td class="column0 style2 s">RP04</td>
+            <td class="column1 style2 s">Alta (4)</td>
+            <td class="column2 style2 s">Alto (4)</td>
+            <td class="column3 style2 s">Alta (16)</td>
+          </tr>
+</table>
 
-### 4.1 Riscos Negativos
+# 4.  Respostas aos riscos, Papéis e Responsabilidades
 
-### 4.2 Riscos Positivos
+## 4.1 Riscos Negativos
+
+## 4.2 Riscos Positivos
