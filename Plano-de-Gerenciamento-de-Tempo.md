@@ -77,3 +77,23 @@ Existem três situações de entrega de uma atividade, são elas: entrega no per
 Caso a entrega da atividade aconteça com antecipação, os integrantes responsáveis por esta atividade devem prosseguir no desenvolvimento de outras atividades alocadas a eles, desde que não exista dependência ou precedência de tarefas na qual este foi alocado.
 
 Na situação de se entregar a atividade atrasada, a atividade deve ser replanejada, tentando identificar quais as causas do atraso, com a meta de cumprir o prazo final de entrega do projeto. Deve-se tentar alcançar o menor caminho crítico possível com esse replanejamento.
+
+# 4. Medição do desempenho
+
+Segundo o PMBOK gerenciamento do valor agregado (GVA) é uma  metodologia que combina escopo, cronograma, e medições de recursos para avaliar o desempenho e progresso do projeto. Esse método será utilizado para este propósito. O gerenciamento do valor agregado tem como linha de base a variação de prazos (VPR) e índice de desempenho de prazo (IDP).
+
+A variação de prazos (VPR) é uma medida de desempenho do cronograma que é expresso pela diferença entre o valor agregado (VA) e o valor planejado (VP), portanto, a variação de prazos será igualado a zero quando o projeto terminar.
+
+**VPR = VA - VP**
+
+O índice de desempenho de prazo (IDP) é uma medida de eficiência do cronograma, que pode ser expresso pela razão entre o valor agregado (VA) e o valor planejado (VP).
+
+**IDP = VA / VP**
+
+IDP > 1, indica que mais trabalho foi executado que o planejado
+IDP = 1, indica que o trabalho executado foi igual ao planejado
+IDP < 1, indica que foi executado menos trabalho que o planejado  
+
+5. Cronograma
+
+< Link do cronograma >
