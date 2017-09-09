@@ -7,6 +7,8 @@
 # 2. Identificação dos Riscos
 
 ## 2.1 Comparação Análoga e Check-Lists
+A comparação análogo tem como base a ideia de que nenhum projeto é único e inovador, portanto, é feita a identificação de projetos similares para que os dados providos por estes possam ser utilizados para uma elaboração mais coerente com o projeto. 
+Dado que o contexto dos projetos realizados nas disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software são similares, o uso da comparação análoga para o levantamento de check-list foi usado com a utilização dos dados dos seguintes projetos: Missão Nascente, Wikilegis, Trezentos, Plataforma de Jogos e Escola X.
 
 ## 2.2 SWOT
 
