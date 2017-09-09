@@ -6,6 +6,19 @@ O objetivo deste documento é discriminar os riscos referentes ao projeto seguin
 
 ## 1.2 Referências
 
+> PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
+
+> https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Plano-de-Gerenciamento-de-Riscos
+
+> https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos
+
+> https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Plano-de-Gerenciamento-de-Riscos
+
+> https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos
+
+> https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Registro-de-Riscos
+
+
 # 2. Identificação dos Riscos
 
 ## 2.1 Comparação Análoga e Check-Lists
