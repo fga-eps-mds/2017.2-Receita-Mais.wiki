@@ -132,8 +132,6 @@ A estrutura analítica dos riscos é uma forma de agrupar possíveis causas dos 
 
 * **Recursos**: Refere-se a riscos relacionados aos recursos necessários para o projeto, principalmente recursos humanos.
 
-* **Dependências**: Caracteriza-se pelos riscos relacionados a dependências do projeto, como a ordem de confecção de determinadas tarefas.
-
 ### 4.4 Gerenciamento de Projeto
 
 * **Estimativa**: Diz respeito a riscos referentes a estimativa, como erros de atribuição de tempo, custo, esforço, etc.
