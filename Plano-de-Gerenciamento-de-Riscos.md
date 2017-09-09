@@ -142,15 +142,13 @@ A estrutura analítica dos riscos é uma forma de agrupar possíveis causas dos 
 
 * **Comunicação**: São riscos relativos a comunicação entre as partes interessadas, como dificuldade de comunicação entre os membros das equipes de gerência de projeto e de desenvolvimento.
 
-* **Tempo**: Refere-se a riscos relacionadas com o tempo geral do projeto, como a não entrega do sistema pelo curto período alocado ao projeto.
-
 ## 5. Documentação dos Riscos
 
 Os riscos podem ser caracterizados em dois tipos: positivos, quando os riscos representam oportunidades que devem ser aproveitadas quando identificadas, e negativas, quando podem ser prejudiciais para o desenvolvimento do projeto.
 
 Os riscos serão registrados com um identificador único, descrição, causa, consequência, probabilidade, impacto, prioridade e categoria segundo a EAR . 
 
-* **Identificador**: é um identificador único que está relacionado com o risco para que haja maior facilidade ao referenciar o risco. O identificador é caracterizado pelo prefixo “R” seguido de um número.
+* **Identificador**: é um identificador único que está relacionado com o risco para que haja maior facilidade ao referenciar o risco. O identificador é caracterizado pelo prefixo “RN” para riscos negativos ou  “RP” para riscos positivos seguido de um número.
 
 * **Descrição**: especificação do risco.
 
@@ -172,14 +170,14 @@ Para melhor visualização dos dados essa características serão separadas em d
 	
 | ID | Descrição | Causa | Consequência | Categoria |
 |:----:|:-----------:|:-------:|:--------------:|:-----------:|
-| _R #Número_ | _Descrição do risco_ | _Provável causa do risco_ | _Prováveis consequências_ | _Categoria do risco segundo a EAR_ |
+| _RN ou RP #Número_ | _Descrição do risco_ | _Provável causa do risco_ | _Prováveis consequências_ | _Categoria do risco segundo a EAR_ |
 
 ### 5.2 Priorização
 
 
 | ID | Probabilidade | Impacto | Prioridade |
 |:----:|:-----------:|:-------:|:--------------:|
-| _R #Número_ | _Probabilidade estipulada_ | _Impacto estimado_ | _Prioridade resultante_ |
+| _RN ou RP #Número_ | _Probabilidade estipulada_ | _Impacto estimado_ | _Prioridade resultante_ |
 
 ## 6. Respostas aos riscos, Papéis e Responsabilidades
 
@@ -225,7 +223,7 @@ Recomenda qual a periodicidade que se deve fazer o monitoramento e controle do r
 
 | ID | Ação | Intervenção Recomendada | Responsável | Prazo |
 |:----:|:-----------:|:-------:|:--------------:|:----:|
-| _R #Número_ | _Ação recomendada_ | _Descrição da intervenção a ser feita_ | _Pessoa(s) responsável(eis) pelo monitoramento_ | _Periodicidade do monitoramento_ |
+| _RN ou RP #Número_ | _Ação recomendada_ | _Descrição da intervenção a ser feita_ | _Pessoa(s) responsável(eis) pelo monitoramento_ | _Periodicidade do monitoramento_ |
 
 ## 7. Controle dos Riscos	
 
