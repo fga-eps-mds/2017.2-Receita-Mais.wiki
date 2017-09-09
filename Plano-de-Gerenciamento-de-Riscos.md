@@ -223,7 +223,28 @@ Recomenda qual a periodicidade que se deve fazer o monitoramento e controle do r
 
 | ID | Ação | Intervenção Recomendada | Responsável | Prazo |
 |:----:|:-----------:|:-------:|:--------------:|:----:|
-| _RN ou RP #Número_ | _Ação recomendada_ | _Descrição da intervenção a ser feita_ | _Pessoa(s) responsável(eis) pelo monitoramento_ | _Periodicidade do monitoramento_ |
+| _RN ou RP #Número_ | _Ação recomendada_ | _Descrição da intervenção a ser feita_ | _Pessoa(s) responsável(eis) pelo monitoramento_ ||
+
+<table>
+ <tr class="row0">
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
+		  </tr>
+		  <tr class="row1">
+			<td class="column0 style2 s"><i>RN ou RP #Número</i></td>
+			<td class="column1 style2 s"><i>Ação Recomendada</i></td>
+			<td class="column2 style2 s"><i>Pessoa(s) responsável(eis) pelo monitoramento</i></td>
+		  </tr>
+		  <tr class="row2">
+			<td class="column0 style3 s"><b>Monitoramento</b></td>
+			<td class="column1 style4 s style5" colspan="2"><i>Descrição de como será feito o monitoramento</i></td>
+		  </tr>
+		  <tr class="row3">
+			<td class="column0 style3 s"><b>Intervenção Recomendada</b></td>
+			<td class="column1 style4 s style5" colspan="2"><i>Descrição da intervenção a ser feita</i></td>
+		  </tr>
+</table>
 
 ## 7. Controle dos Riscos	
 

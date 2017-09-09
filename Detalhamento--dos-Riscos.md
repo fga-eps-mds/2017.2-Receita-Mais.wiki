@@ -27,9 +27,11 @@ Dado que o contexto dos projetos realizados nas disciplinas de Gestão de Portf�
 
 ## 2.2 SWOT
 
-A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (Forças, Oportunidades, Fraquezas e Ameaças) foi usada para verificar estes pontos de vista aplicados ao contexto da equipe, esta foi usada para levantamento dos prováveis riscos do projeto. A análise do ambiente interno é feita através de duas bases: Forças e Fraquezas. As forças são as vantagens internas, enquanto as fraquezas são as desvantagens. Portanto, tende-se a trabalhar para ressaltar as forças e diminuir as fraquezas. A análise externa, por outro lado, é obtido através dos dois outros quadrantes: Oportunidades e Ameaças.  
+A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (Forças, Oportunidades, Fraquezas e Ameaças) foi usada para verificar estes pontos de vista aplicados ao contexto da equipe, esta foi usada para levantamento dos prováveis riscos do projeto. A análise do ambiente interno é feita através de duas bases: Forças e Fraquezas. As forças são as vantagens internas, enquanto as fraquezas são as desvantagens. Portanto, tende-se a trabalhar para ressaltar as forças e diminuir as fraquezas. A análise externa, por outro lado, é obtido através dos dois outros quadrantes: Oportunidades e Ameaças.
 
-# IMAGEM
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/FOFA.png)
+
+[Imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/FOFA.png)
 
 # 3. Documentação dos Riscos
 
@@ -44,11 +46,11 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 		<col class="col4">
 		<tbody>
 		  <tr class="row0">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Descrição</td>
-			<td class="column2 style1 s">Causa</td>
-			<td class="column3 style1 s">Consequência</td>
-			<td class="column4 style1 s">Categoria</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Descrição</b></td>
+			<td class="column2 style1 s"><b>Causa</b></td>
+			<td class="column3 style1 s"><b>Consequência</b></td>
+			<td class="column4 style1 s"><b>Categoria</b></td>
 		  </tr>
 		  <tr class="row1">
 			<td class="column0 style2 s">RN01</td>
@@ -210,11 +212,11 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 		<col class="col4">
 		<tbody>
 		  <tr class="row0">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Descrição</td>
-			<td class="column2 style1 s">Causa</td>
-			<td class="column3 style1 s">Consequência</td>
-			<td class="column4 style1 s">Categoria</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Descrição</b></td>
+			<td class="column2 style1 s"><b>Causa</b></td>
+			<td class="column3 style1 s"><b>Consequência</b></td>
+			<td class="column4 style1 s"><b>Categoria</b></td>
 		  </tr>
 		  <tr class="row1">
 			<td class="column0 style2 s">RP01</td>
@@ -257,10 +259,10 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 		<col class="col3">
 		<tbody>
 		  <tr class="row0">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Probabilidade</td>
-			<td class="column2 style1 s">Impacto</td>
-			<td class="column3 style1 s">Prioridade</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Probabilidade</b></td>
+			<td class="column2 style1 s"><b>Impacto</b></td>
+			<td class="column3 style1 s"><b>Prioridade</b></td>
 		  </tr>
 		  <tr class="row1">
 			<td class="column0 style2 s">RN01</td>
@@ -400,10 +402,10 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
         <col class="col3">
         <tbody>
           <tr class="row0">
-            <td class="column0 style1 s">ID</td>
-            <td class="column1 style1 s">Probabilidade</td>
-            <td class="column2 style1 s">Impacto</td>
-            <td class="column3 style1 s">Prioridade</td>
+            <td class="column0 style1 s"><b>ID</b></td>
+            <td class="column1 style1 s"><b>Probabilidade</b></td>
+            <td class="column2 style1 s"><b>Impacto</b></td>
+            <td class="column3 style1 s"><b>Prioridade</b></td>
           </tr>
           <tr class="row1">
             <td class="column0 style2 s">RP01</td>
@@ -441,9 +443,9 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 		<col class="col2">
 		<tbody>
 		  <tr class="row0">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row1">
 			<td class="column0 style2 s">RN01</td>
@@ -451,17 +453,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row2">
-			<td class="column0 style3 s">Monitoramento</td>
+			<td class="column0 style3 s"><b>Monitoramento</b></td>
 			<td class="column1 style4 s style5" colspan="2">Verificar se existe alguma dificuldade com as tecnologias utilizadas</td>
 		  </tr>
 		  <tr class="row3">
-			<td class="column0 style3 s">Intervenção Recomendada</td>
+			<td class="column0 style3 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style4 s style5" colspan="2">Realizar treinamentos sobre as tecnologias usadas e utilização da técnica de pareamento para difusão do conhecimento</td>
 		  </tr>
 		  <tr class="row4">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row5">
 			<td class="column0 style2 s">RN02</td>
@@ -469,17 +471,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row6">
-			<td class="column0 style3 s">Monitoramento</td>
+			<td class="column0 style3 s"><b>Monitoramento</b></td>
 			<td class="column1 style4 s style5" colspan="2">Verificar se o sistema atende as heurísticas de usabilidade</td>
 		  </tr>
 		  <tr class="row7">
-			<td class="column0 style3 s">Intervenção Recomendada</td>
+			<td class="column0 style3 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style4 s style5" colspan="2">Validar com o cliente e usuários os fluxos do sistema e planejar a criação de protótipos</td>
 		  </tr>
 		  <tr class="row8">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row9">
 			<td class="column0 style2 s">RN03</td>
@@ -487,17 +489,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row10">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar se os requisitos são condizentes com as nessecidades do cliente.</td>
 		  </tr>
 		  <tr class="row11">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style14 s style15" colspan="2">Realizar a validação dos artefatos de interesse do cliente, como funcionalidades implementadas com base nos requisito.</td>
 		  </tr>
 		  <tr class="row12">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row13">
 			<td class="column0 style16 s">RN04</td>
@@ -505,17 +507,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style16 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row14">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar se o escopo está bem definido</td>
 		  </tr>
 		  <tr class="row15">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style14 s style15" colspan="2">Planejar gerenciamento dio escopo do projeto</td>
 		  </tr>
 		  <tr class="row16">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row17">
 			<td class="column0 style16 s">RN05</td>
@@ -523,17 +525,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style16 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row18">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar junto aos <span style="font-style:italic; color:#000000; font-family:'Calibri'; font-size:11pt">stakeholders</span> a mudança dos requisitos</td>
 		  </tr>
 		  <tr class="row19">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style14 s style15" colspan="2">Tentar encaixar novas funcionalidades ao projeto</td>
 		  </tr>
 		  <tr class="row20">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row21">
 			<td class="column0 style2 s">RN06</td>
@@ -541,17 +543,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row22">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar possibilidade do desenvolvimento do escopo inteiro.</td>
 		  </tr>
 		  <tr class="row23">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style14 s style15" colspan="2">Delimitar escopo a ser realizado durante a disciplina.</td>
 		  </tr>
 		  <tr class="row24">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row25">
 			<td class="column0 style2 s">RN07</td>
@@ -559,17 +561,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de PRojeto</td>
 		  </tr>
 		  <tr class="row26">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar satisfação do cliente com o projeto desenvolvido.</td>
 		  </tr>
 		  <tr class="row27">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style14 s style15" colspan="2">Planejar entregas de funcionalidades ao cliente de forma constante.</td>
 		  </tr>
 		  <tr class="row28">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row29">
 			<td class="column0 style2 s">RN08</td>
@@ -577,17 +579,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row30">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar se o cliente se sente confortável com a utilização da aplicação e se realmente ajuda os usuários.</td>
 		  </tr>
 		  <tr class="row31">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style14 s style15" colspan="2">Replanejar </td>
 		  </tr>
 		  <tr class="row32">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row33">
 			<td class="column0 style2 s">RN09</td>
@@ -595,17 +597,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row34">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar a existência de greve na UnB</td>
 		  </tr>
 		  <tr class="row35">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style14 s style15" colspan="2">Prosseguir com o projeto mesmo caso ocorra greve</td>
 		  </tr>
 		  <tr class="row36">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row37">
 			<td class="column0 style2 s">RN10</td>
@@ -613,17 +615,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row38">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar interdependência entre as tarefas</td>
 		  </tr>
 		  <tr class="row39">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style14 s style15" colspan="2">Tentar alocar atividades sem dependência em uma mesma iteração</td>
 		  </tr>
 		  <tr class="row40">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row41">
 			<td class="column0 style2 s">RN11</td>
@@ -631,17 +633,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row42">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar se o que foi planejado foi entregue nas datas estabelecidas</td>
 		  </tr>
 		  <tr class="row43">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style14 s style15" colspan="2">Utilização da gamificação e replanejamento do cronograma</td>
 		  </tr>
 		  <tr class="row44">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row45">
 			<td class="column0 style2 s">RN12</td>
@@ -649,17 +651,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Marcelo Augusto</td>
 		  </tr>
 		  <tr class="row46">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar motivação dos integrantes em relação ao projeto</td>
 		  </tr>
 		  <tr class="row47">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style14 s style15" colspan="2">Utilização da gamificação</td>
 		  </tr>
 		  <tr class="row48">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row49">
 			<td class="column0 style17 s">RN13</td>
@@ -667,17 +669,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style19 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row50">
-			<td class="column0 style20 s">Monitoramento</td>
+			<td class="column0 style20 s"><b>Monitoramento</b></td>
 			<td class="column1 style21 s style12" colspan="2">Verificar empenho dos integrantes da equipe.</td>
 		  </tr>
 		  <tr class="row51">
-			<td class="column0 style20 s">Intervenção Recomendada</td>
+			<td class="column0 style20 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style21 s style12" colspan="2">Redistribuir atividades entre os membros motivados.</td>
 		  </tr>
 		  <tr class="row52">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row53">
 			<td class="column0 style2 s">RN14</td>
@@ -685,17 +687,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row54">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar se os equipamentos dos integrantes estão funcionando</td>
 		  </tr>
 		  <tr class="row55">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style14 s style15" colspan="2">Utilizar a técnica de pareamento</td>
 		  </tr>
 		  <tr class="row56">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row57">
 			<td class="column0 style2 s">RN15</td>
@@ -703,17 +705,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row58">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar esforço e tempo necessário para o cumprimento da atividade</td>
 		  </tr>
 		  <tr class="row59">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style14 s style15" colspan="2">Acompanhar e redistribuir, se necessário, atividades</td>
 		  </tr>
 		  <tr class="row60">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row61">
 			<td class="column0 style2 s">RN16</td>
@@ -721,17 +723,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style22 s">João Paulo</td>
 		  </tr>
 		  <tr class="row62">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar se o planejamento é coerente</td>
 		  </tr>
 		  <tr class="row63">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style14 s style15" colspan="2">Procurar opiniões de especialistas (Carla Rocha ou coaches)</td>
 		  </tr>
 		  <tr class="row64">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row65">
 			<td class="column0 style2 s">RN17</td>
@@ -739,17 +741,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Ronyell Henrique</td>
 		  </tr>
 		  <tr class="row66">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar conformidade das datas estabelecidas</td>
 		  </tr>
 		  <tr class="row67">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style14 s style15" colspan="2">Replanejar cronograma</td>
 		  </tr>
 		  <tr class="row68">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row69">
 			<td class="column0 style2 s">RN18</td>
@@ -757,17 +759,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row70">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar se os custos planejados estão condizentes com o que foi planejado</td>
 		  </tr>
 		  <tr class="row71">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style14 s style15" colspan="2">Reavaliar tempo necessário semanal e/ou replanejar cronograma</td>
 		  </tr>
 		  <tr class="row72">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row73">
 			<td class="column0 style2 s">RN19</td>
@@ -775,17 +777,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row74">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar se as atividades estão sendo feitas</td>
 		  </tr>
 		  <tr class="row75">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style11 s style12" colspan="2">Acompanhar desenvolvimento das atividades e cobrar entrega nos prazos definidos</td>
 		  </tr>
 		  <tr class="row76">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row77">
 			<td class="column0 style2 s">RN20</td>
@@ -793,17 +795,17 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de gerência de projeto</td>
 		  </tr>
 		  <tr class="row78">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar opinião do especialista</td>
 		  </tr>
 		  <tr class="row79">
-			<td class="column0 style13 s">Intervenção Recomendada</td>
+			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style14 s style15" colspan="2">Comunicar decisões tomadas a Carla Rocha</td>
 		  </tr>
 		  <tr class="row80">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row81">
 			<td class="column0 style2 s">RN21</td>
@@ -811,11 +813,11 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Thiago Nogueira</td>
 		  </tr>
 		  <tr class="row82">
-			<td class="column0 style10 s">Monitoramento</td>
+			<td class="column0 style10 s"><b>Monitoramento</b></td>
 			<td class="column1 style11 s style12" colspan="2">Verificar a comunicação entre os membros da equipe</td>
 		  </tr>
 		  <tr class="row83">
-			<td class="column0 style3 s">Intervenção Recomendada</td>
+			<td class="column0 style3 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style4 s style5" colspan="2">Planejar a comunicação entre a equipe, utilizando, por exemplo utilização de canais de comunicação como telegram, hangouts e slack </td>
 		  </tr>
 		</tbody>
@@ -829,9 +831,9 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 		<col class="col2">
 		<tbody>
 		  <tr class="row0">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row1">
 			<td class="column0 style2 s">RP01</td>
@@ -839,18 +841,18 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row2">
-			<td class="column0 style3 s">Monitoramento</td>
+			<td class="column0 style3 s"><b>Monitoramento</b></td>
 			<td class="column1 style4 s style5" colspan="2">Verificar se o que foi planejado foi entregue nas datas estabelecidas</td>
 		  </tr>
 		  <tr class="row3">
-			<td class="column0 style3 s">Intervenção Recomendada</td>
+			<td class="column0 style3 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style4 s style5" colspan="2">Exigir mais qualidade sobre as funcionalidades entregues.</td>
 		  </tr>
 
  <tr class="row0">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row1">
 			<td class="column0 style2 s">RP02</td>
@@ -858,18 +860,18 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row2">
-			<td class="column0 style3 s">Monitoramento</td>
+			<td class="column0 style3 s"><b>Monitoramento</b></td>
 			<td class="column1 style4 s style5" colspan="2">Verificar se as necessidades do cliente são supridas pelas funcionalidades implementadas.</td>
 		  </tr>
 		  <tr class="row3">
-			<td class="column0 style3 s">Intervenção Recomendada</td>
+			<td class="column0 style3 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style4 s style5" colspan="2">Dar sequência ao projeto até sua completude.</td>
 		  </tr>
 
  <tr class="row0">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row1">
 			<td class="column0 style2 s">RP03</td>
@@ -877,18 +879,18 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row2">
-			<td class="column0 style3 s">Monitoramento</td>
+			<td class="column0 style3 s"><b>Monitoramento</b></td>
 			<td class="column1 style4 s style5" colspan="2">Verificar facilidade de comunicação com o cliente.</td>
 		  </tr>
 		  <tr class="row3">
-			<td class="column0 style3 s">Intervenção Recomendada</td>
+			<td class="column0 style3 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style4 s style5" colspan="2">Procurar sempre validar os artefatos com o cliente.</td>
 		  </tr>
 
  <tr class="row0">
-			<td class="column0 style1 s">ID</td>
-			<td class="column1 style1 s">Ação</td>
-			<td class="column2 style1 s">Responsável</td>
+			<td class="column0 style1 s"><b>ID</b></td>
+			<td class="column1 style1 s"><b>Ação</b></td>
+			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row1">
 			<td class="column0 style2 s">RP04</td>
@@ -896,11 +898,11 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row2">
-			<td class="column0 style3 s">Monitoramento</td>
+			<td class="column0 style3 s"><b>Monitoramento</b></td>
 			<td class="column1 style4 s style5" colspan="2">Verificar interesse externo no projeto e alternativas no mercado.</td>
 		  </tr>
 		  <tr class="row3">
-			<td class="column0 style3 s">Intervenção Recomendada</td>
+			<td class="column0 style3 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style4 s style5" colspan="2">Explorar oportunidades de negócio relacionados a aplicação.</td>
 		  </tr>
 </table>
