@@ -12,6 +12,10 @@ Dado que o contexto dos projetos realizados nas disciplinas de Gestão de Portf�
 
 ## 2.2 SWOT
 
+A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (Forças, Oportunidades, Fraquezas e Ameaças) foi usada para verificar estes pontos de vista aplicados ao contexto da equipe, esta foi usada para levantamento dos prováveis riscos do projeto. A análise do ambiente interno é feita através de duas bases: Forças e Fraquezas. As forças são as vantagens internas, enquanto as fraquezas são as desvantagens. Portanto, tende-se a trabalhar para ressaltar as forças e diminuir as fraquezas. A análise externa, por outro lado, é obtido através dos dois outros quadrantes: Oportunidades e Ameaças.  
+
+# IMAGEM
+
 # 3. Documentação dos Riscos
 
 ## 3.1 Registro
