@@ -63,7 +63,8 @@ O tempo estimado será a média das estimativas feitas pelos membros da equipe d
 O desenvolvimento do cronograma será feito com após a conclusão dos processos anteriores, consequentemente a elaboração do cronograma será feita fundamentado nestes, bem como a fragmentação dos pacotes, sequenciação, estimativas de tempo e recursos. Portanto, o cronograma tentará dispor do sincronismo para que as atividades sejam feitas de forma paralela. 
 
 ## 3.6 Controlar o cronograma
-	O desenvolvimento do projeto será monitorado para garantir que as atividades sejam concluídas de acordo com o que foi planejado. O controle será feito com base nos valores definidos pela equipe conforme a tabela abaixo:
+
+O desenvolvimento do projeto será monitorado para garantir que as atividades sejam concluídas de acordo com o que foi planejado. O controle será feito com base nos valores definidos pela equipe conforme a tabela abaixo:
 
 |Porcentagem (%)|Descrição|
 |:---:|:---:|
