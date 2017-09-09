@@ -27,3 +27,37 @@ As atividades executadas serão registradas e comparadas com o que se foi planej
 
 ## 2.2 Ferramenta
 A ferramenta utilizada para o desenvolvimento do cronograma foi a ferramenta Gantter. A escolha foi feita em virtude da possibilidade de utilização síncrona, atribuição de precedência entre as atividades e delimitação de recursos necessários para o desenvolvimento da tarefa, além disso, a experiência da equipe com a ferramenta foi um dos fatores para a escolha desta ferramenta. 
+
+# 3. Processos de gerenciamento de tempo
+
+# IMAGEM DO PROCESSO
+
+## 3.1 Definir as atividades
+
+As atividades são definidas tendo como base a Estrutura Análitica do Projeto, onde cada atividade micro se encaixa em alguma das atividades macro. As entregas são subdivididas com o objetivo de serem mais facilmente gerenciáveis, portanto, a EAP tem como objetivo tornar o processo de gerência menos complexo.
+A organização do cronograma será baseado nas subdivisões geradas através da EAP, logo, as atividades serão alocadas em pacotes de trabalho, estes pacotes de trabalho são representações de valor para o cliente que pode acompanhar o desenvolvimento do projeto.
+
+## 3.2 Sequenciar as atividades
+
+As atividades são colocadas em sequência de execução, considerando a ordem precedência e dependência entre as atividades, caso exista alguma. Desta forma, as atividades serão interrelacionadas para determinar restrições nas datas de execução de cada atividade.
+Nesse contexto será usada a técnica de cálculo do caminho crítico que objetiva determinar qual a sequenciação de atividades que devem ser feitas para a que o projeto seja concluído obedecendo o prazo estipulado. 
+
+## 3.3 Estimar os recursos das atividades
+
+A estimativa de recursos para as atividades é feita para identificar quais recursos serão necessários para a realização da atividade, sejam eles materiais, humanos, equipamentos ou suprimentos.
+
+No contexto do projeto, entende-se que a utilização de recursos como equipamentos, materiais e suprimentos já estejam implícitos, desta forma, esses recursos não serão explicitados. Apesar disso, serão alocados os recursos humanos para algumas das atividades, mais precisamente quando estes forem recursos fundamentais para a conclusão da atividade. 
+
+## 3.4 Estimar as durações das atividades
+
+Segundo o PMBOK a precisão das estimativas de duração de uma atividade pontual pode ser aperfeiçoada considerando-se o seu grau de incerteza e risco. Como a equipe ainda é inexperiente em avaliar durações será utilizada a técnica de revisão e avaliação de programa que usa três estimativas para definir uma faixa aproximada  para duração de atividades. 
+
+A estimativa de duração de cada atividade será feita a partir da estimativa beta, onde é dada a estimativa mais provável, a estimativa do otimista e a estimativa do pessimista para o cálculo do tempo estimado, que é calculado da seguinte forma:
+
+**Tempo estimado = (Estimativa do Otimista + 4*Estimativa mais Provável + Estimativa do Pessimista)/6**
+
+O tempo estimado será a média das estimativas feitas pelos membros da equipe de Gerência de Projeto.
+
+## 3.5 Desenvolver o cronograma
+
+O desenvolvimento do cronograma será feito com após a conclusão dos processos anteriores, consequentemente a elaboração do cronograma será feita fundamentado nestes, bem como a fragmentação dos pacotes, sequenciação, estimativas de tempo e recursos. Portanto, o cronograma tentará dispor do sincronismo para que as atividades sejam feitas de forma paralela. 
