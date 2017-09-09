@@ -90,9 +90,11 @@ O índice de desempenho de prazo (IDP) é uma medida de eficiência do cronogram
 
 **IDP = VA / VP**
 
-IDP > 1, indica que mais trabalho foi executado que o planejado
-IDP = 1, indica que o trabalho executado foi igual ao planejado
-IDP < 1, indica que foi executado menos trabalho que o planejado  
+* IDP > 1, indica que mais trabalho foi executado que o planejado
+
+* IDP = 1, indica que o trabalho executado foi igual ao planejado
+
+* IDP < 1, indica que foi executado menos trabalho que o planejado  
 
 5. Cronograma
 
