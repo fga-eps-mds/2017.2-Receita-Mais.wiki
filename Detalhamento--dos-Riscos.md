@@ -1,3 +1,14 @@
+## Histórico de Revisões
+
+
+|Data|Versão|Descrição|Autor(es)|
+|:---:|:---:|:---:|:---:|
+|03/09/2017|0.1|Criação da estrutura do documento|Ronyell Henrique|
+|03/09/2017|0.2|Identificação dos riscos|Ronyell Henrique|
+|05/09/2017|0.3|Documentação dos Riscos|Ronyell Henrique|
+|05/09/2017|1.0|Respostas aos Riscos e Responsabilidades|Ronyell Henrique|
+
+
 # 1. Introdução
 
 ## 1.1 Objetivos  
