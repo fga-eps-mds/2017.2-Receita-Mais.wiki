@@ -413,6 +413,7 @@
 # 4.  Respostas aos riscos, Papéis e Responsabilidades
 
 ## 4.1 Riscos Negativos
+
 <table border="0" cellpadding="0" cellspacing="0" id="sheet0" class="sheet0 gridlines">
 		<col class="col0">
 		<col class="col1">
@@ -800,3 +801,85 @@
 	</table>
 
 ## 4.2 Riscos Positivos
+
+<table border="0" cellpadding="0" cellspacing="0" id="sheet0" class="sheet0 gridlines">
+		<col class="col0">
+		<col class="col1">
+		<col class="col2">
+		<tbody>
+		  <tr class="row0">
+			<td class="column0 style1 s">ID</td>
+			<td class="column1 style1 s">Ação</td>
+			<td class="column2 style1 s">Responsável</td>
+		  </tr>
+		  <tr class="row1">
+			<td class="column0 style2 s">RP01</td>
+			<td class="column1 style2 s">Melhorar</td>
+			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
+		  </tr>
+		  <tr class="row2">
+			<td class="column0 style3 s">Monitoramento</td>
+			<td class="column1 style4 s style5" colspan="2">Verificar se o que foi planejado foi entregue nas datas estabelecidas</td>
+		  </tr>
+		  <tr class="row3">
+			<td class="column0 style3 s">Intervenção Recomendada</td>
+			<td class="column1 style4 s style5" colspan="2">Exigir mais qualidade sobre as funcionalidades entregues.</td>
+		  </tr>
+
+ <tr class="row0">
+			<td class="column0 style1 s">ID</td>
+			<td class="column1 style1 s">Ação</td>
+			<td class="column2 style1 s">Responsável</td>
+		  </tr>
+		  <tr class="row1">
+			<td class="column0 style2 s">RP02</td>
+			<td class="column1 style2 s">Aceitar</td>
+			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
+		  </tr>
+		  <tr class="row2">
+			<td class="column0 style3 s">Monitoramento</td>
+			<td class="column1 style4 s style5" colspan="2">Verificar se as necessidades do cliente são supridas pelas funcionalidades implementadas.</td>
+		  </tr>
+		  <tr class="row3">
+			<td class="column0 style3 s">Intervenção Recomendada</td>
+			<td class="column1 style4 s style5" colspan="2">Dar sequência ao projeto até sua completude.</td>
+		  </tr>
+
+ <tr class="row0">
+			<td class="column0 style1 s">ID</td>
+			<td class="column1 style1 s">Ação</td>
+			<td class="column2 style1 s">Responsável</td>
+		  </tr>
+		  <tr class="row1">
+			<td class="column0 style2 s">RP03</td>
+			<td class="column1 style2 s">Explorar</td>
+			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
+		  </tr>
+		  <tr class="row2">
+			<td class="column0 style3 s">Monitoramento</td>
+			<td class="column1 style4 s style5" colspan="2">Verificar facilidade de comunicação com o cliente.</td>
+		  </tr>
+		  <tr class="row3">
+			<td class="column0 style3 s">Intervenção Recomendada</td>
+			<td class="column1 style4 s style5" colspan="2">Procurar sempre validar os artefatos com o cliente.</td>
+		  </tr>
+
+ <tr class="row0">
+			<td class="column0 style1 s">ID</td>
+			<td class="column1 style1 s">Ação</td>
+			<td class="column2 style1 s">Responsável</td>
+		  </tr>
+		  <tr class="row1">
+			<td class="column0 style2 s">RP04</td>
+			<td class="column1 style2 s">Explorar</td>
+			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
+		  </tr>
+		  <tr class="row2">
+			<td class="column0 style3 s">Monitoramento</td>
+			<td class="column1 style4 s style5" colspan="2">Verificar interesse externo no projeto e alternativas no mercado.</td>
+		  </tr>
+		  <tr class="row3">
+			<td class="column0 style3 s">Intervenção Recomendada</td>
+			<td class="column1 style4 s style5" colspan="2">Explorar oportunidades de negócio relacionados a aplicação.</td>
+		  </tr>
+</table>
