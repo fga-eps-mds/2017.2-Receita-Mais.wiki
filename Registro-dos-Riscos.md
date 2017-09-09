@@ -181,6 +181,50 @@
 
 #### 3.1.2 Riscos Positivos
 
+<table border="0" cellpadding="0" cellspacing="0" id="sheet0" class="sheet0 gridlines">
+		<col class="col0">
+		<col class="col1">
+		<col class="col2">
+		<col class="col3">
+		<col class="col4">
+		<tbody>
+		  <tr class="row0">
+			<td class="column0 style1 s">ID</td>
+			<td class="column1 style1 s">Descrição</td>
+			<td class="column2 style1 s">Causa</td>
+			<td class="column3 style1 s">Consequência</td>
+			<td class="column4 style1 s">Categoria</td>
+		  </tr>
+		  <tr class="row1">
+			<td class="column0 style2 s">RP01</td>
+			<td class="column1 style2 s">Alta produtividade dos integrantes</td>
+			<td class="column2 style2 s">Rápida adaptação à tecnologia</td>
+			<td class="column3 style2 s">Entregas antecipadas</td>
+			<td class="column4 style2 s">Recursos</td>
+		  </tr>
+		  <tr class="row2">
+			<td class="column0 style2 s">RP02</td>
+			<td class="column1 style2 s"><span style="font-style:italic; color:#000000; font-family:'Calibri'; font-size:11pt">Software</span> atender as necessidades do cliente</td>
+			<td class="column2 style2 s">Requisitos do projeto bem definidos</td>
+			<td class="column3 style2 s">Continuação do projeto após o término da disciplina</td>
+			<td class="column4 style2 s">Cliente</td>
+		  </tr>
+		  <tr class="row3">
+			<td class="column0 style2 s">RP03</td>
+			<td class="column1 style2 s">Facilidade de contato com o cliente</td>
+			<td class="column2 style2 s">Cliente interessado no projeto</td>
+			<td class="column3 style2 s">Cliente satisfeito com o sistema</td>
+			<td class="column4 style2 s">Cliente</td>
+		  </tr>
+		  <tr class="row4">
+			<td class="column0 style2 s">RP04</td>
+			<td class="column1 style2 s">Aceitação do produto no mercado</td>
+			<td class="column2 style2 s">Utilidade real para a aplicação</td>
+			<td class="column3 style2 s">Investimento no desenvolvimento da aplicação</td>
+			<td class="column4 style2 s">Mercado</td>
+		  </tr>
+</table>
+
 ### 3.2 Priorização
 
 #### 3.2.1 Riscos Negativos
