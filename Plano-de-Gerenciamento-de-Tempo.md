@@ -61,3 +61,18 @@ O tempo estimado será a média das estimativas feitas pelos membros da equipe d
 ## 3.5 Desenvolver o cronograma
 
 O desenvolvimento do cronograma será feito com após a conclusão dos processos anteriores, consequentemente a elaboração do cronograma será feita fundamentado nestes, bem como a fragmentação dos pacotes, sequenciação, estimativas de tempo e recursos. Portanto, o cronograma tentará dispor do sincronismo para que as atividades sejam feitas de forma paralela. 
+
+## 3.6 Controlar o cronograma
+	O desenvolvimento do projeto será monitorado para garantir que as atividades sejam concluídas de acordo com o que foi planejado. O controle será feito com base nos valores definidos pela equipe conforme a tabela abaixo:
+
+|Porcentagem (%)|Descrição|
+|:---:|:---:|
+|0%|Atividade não iniciada|
+|50%|Atividade iniciada|
+|100%|Atividade concluída |
+
+Existem três situações de entrega de uma atividade, são elas: entrega no período planejado, entrega antecipada e entrega atrasada. Caso a entrega ocorra no período planejado não há nenhuma medida a se tomar. 
+
+Caso a entrega da atividade aconteça com antecipação, os integrantes responsáveis por esta atividade devem prosseguir no desenvolvimento de outras atividades alocadas a eles, desde que não exista dependência ou precedência de tarefas na qual este foi alocado.
+
+Na situação de se entregar a atividade atrasada, a atividade deve ser replanejada, tentando identificar quais as causas do atraso, com a meta de cumprir o prazo final de entrega do projeto. Deve-se tentar alcançar o menor caminho crítico possível com esse replanejamento.
