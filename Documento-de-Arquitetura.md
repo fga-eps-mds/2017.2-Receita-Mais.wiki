@@ -129,15 +129,16 @@ Profissionais da Saúde|Os profissionais da saúde estarão aptos a se cadastrar
 
 
 #### 4.3 <a name="4_3">Descrições de Casos de Uso</a>
+
 Caso de Uso|Descrição
 -|-
-UC01 - Realizar Login|Este caso de uso permite a profissionais da saúde e pacientes a realização de *login* e *logout*, ou seja, permite a entrada e saída do sistema.
-UC02 - Manter Profissionais de saúde|Este caso de uso permite ao profissional da saúde a criação, edição ou exclusão do seu cadastro.
-UC03 - Pesquisar Receituário|Este caso de uso permite que o usuário profissional da da saúde faça pesquisas pelos receituários existentes na base de dados do sistema.
-UC04 - Favoritar Receituário|Este caso de uso permite que o profissional da saúde marque como favoritos receituários pesquisados.
-UC05 - Convidar|Este caso de uso permite que profissionais da saúde convidem pacientes a se cadastrarem no sistema.
-UC06 - Conversar|Este caso de uso oferece uma plataforma de comunicação entre profissionais da saúde e pacientes.
-UC07 - Manter Pacientes|Este caso de uso permite aos pacientes a criação, edição ou exclusão do seu cadastro.
+UC01 - Manter Profissionais de saúde|Este caso de uso permite ao profissional da saúde a criação, edição ou exclusão do seu cadastro.
+UC02 - Manter Pacientes|Este caso de uso permite aos pacientes a criação, edição ou exclusão do seu cadastro.
+UC03 - Realizar Login|Este caso de uso permite a profissionais da saúde e pacientes a realização de *login* e *logout*, ou seja, permite a entrada e saída do sistema.
+UC04 - Pesquisar Receituário|Este caso de uso permite que o usuário profissional da da saúde faça pesquisas pelos receituários existentes na base de dados do sistema.
+UC05 - Favoritar Receituário|Este caso de uso permite que o profissional da saúde marque como favoritos receituários pesquisados.
+UC06 - Convidar|Este caso de uso permite que profissionais da saúde convidem pacientes a se cadastrarem no sistema.
+UC07 - Conversar|Este caso de uso oferece uma plataforma de comunicação entre profissionais da saúde e pacientes.
 UC08 - Enviar Exames|Este caso de permite que os pacientes enviem seus exames aos profissionais da saúde por meio do receituário.
 UC09 - Consultar Histórico|Este caso de uso permite aos pacientes a realização de consultas ao seu histórico de receituários.
 UC10 - Visualizar Exames|Este caso de uso possibilita aos pacientes a visualização dos seus exames.
