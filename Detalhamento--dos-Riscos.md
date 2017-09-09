@@ -2,6 +2,8 @@
 
 ## 1.1 Objetivos  
 
+O objetivo deste documento é discriminar os riscos referentes ao projeto seguindo o processo definido no plano de gerenciamento de riscos. Portanto, as atividades de identificação, análise quantitativa e qualitativa dos riscos estão presentes nesse artefato.
+
 ## 1.2 Referências
 
 # 2. Identificação dos Riscos
