@@ -431,7 +431,7 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
           </tr>
 </table>
 
-# 4.  Respostas aos riscos, Papéis e Responsabilidades
+# 4.  Resposta aos Riscos e Responsabilidades
 
 ## 4.1 Riscos Negativos
 
