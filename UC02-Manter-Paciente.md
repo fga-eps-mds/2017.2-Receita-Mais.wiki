@@ -10,7 +10,7 @@
     - 2.2.2 [FA02 - Alterar Perfil](#2.2.2)
     - 2.2.3 [FA03 - Validação do Nome](#2.2.3)
     - 2.2.4 [FA04 - Validação da Data de Nascimento](#2.2.4)
-    - 2.2.5 [FA05 - Validação do CPF](#2.2.5)
+    - 2.2.5 [FA05 - Validação do Documento de Identificação](#2.2.5)
     - 2.2.8 [FA06 - Validação da Número de Telefone](#2.2.6)
     - 2.2.6 [FA07 - Validação da Senha](#2.2.7)
     - 2.2.7 [FA08 - Validação da Confirmação de Senha](#2.2.8)
@@ -76,9 +76,9 @@ O fluxo se inicia quando o paciente deseja alterar os dados do seu perfil.
 2. O sistema mostra uma mensagem de erro.
 3. O paciente retorna ao preenchimento do campo.
 
-#### 2.2.5 <a name="2.2.5">FA05 - Validação do CPF</a>
+#### 2.2.5 <a name="2.2.5">FA05 - Validação do Documento de Identificação</a>
 
-1. O paciente preenche o campo RN03 com um CPF inválido ou deixa o campo em branco
+1. O paciente preenche o campo RN03 com um documento de identificação inválido ou deixa o campo em branco.
 2. O sistema deve mostrar uma mensagem de erro.
 3. O paciente retorna ao preenchimento do campo.
 
@@ -122,7 +122,7 @@ RN|Campo|Formato|Obrigatoriedade|Valor
 -|-|-|-|-
 **RN01** |Nome|String (5 a 50 caracteres)|Sim|--
 **RN02** |Data de Nascimento|Data (10 caracteres)|Sim|dd/mm/yyyy
-**RN03** |CPF|String (14 caracteres)|Sim|999.000.999-00
+**RN03** |Documento de identificação|String até 20 caracteres|Sim|999.000.999-00
 **RN04** |Número de Telefone|String (até 11 caracteres)|Não|6199999999
 **RN05** |Senha|String (6 a 12 caracteres)|Sim|--
 **RN06** |Confirmação de Senha|String (6 a 12 caracteres)|Sim|--
