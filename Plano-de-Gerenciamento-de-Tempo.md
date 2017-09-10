@@ -1,4 +1,4 @@
-## Histórico de Revisão 
+## Histórico de Revisões 
 
 |Data|Versão|Descrição|Autor(es)|
 |:---:|:---:|:---:|:---:|
