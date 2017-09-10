@@ -354,49 +354,49 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column3 style2 s">Alta (15)</td>
 		  </tr>
 		  <tr class="row14">
-			<td class="column0 style2 s">R13</td>
+			<td class="column0 style2 s">RN14</td>
 			<td class="column1 style2 s">Média(3)</td>
 			<td class="column2 style2 s">Alto(5)</td>
 			<td class="column3 style2 s">Alta (15)</td>
 		  </tr>
 		  <tr class="row15">
-			<td class="column0 style2 s">R14</td>
+			<td class="column0 style2 s">RN15</td>
 			<td class="column1 style2 s">Média(3)</td>
 			<td class="column2 style2 s">Alto(5)</td>
 			<td class="column3 style2 s">Alta (15)</td>
 		  </tr>
 		  <tr class="row16">
-			<td class="column0 style2 s">R15</td>
+			<td class="column0 style2 s">RN16</td>
 			<td class="column1 style2 s">Alta(4)</td>
 			<td class="column2 style2 s">Alto(5)</td>
 			<td class="column3 style2 s">Alta (20)</td>
 		  </tr>
 		  <tr class="row17">
-			<td class="column0 style2 s">R16</td>
+			<td class="column0 style2 s">RN17</td>
 			<td class="column1 style2 s">Alta(4)</td>
 			<td class="column2 style2 s">Alto(5)</td>
 			<td class="column3 style2 s">Alta (20)</td>
 		  </tr>
 		  <tr class="row18">
-			<td class="column0 style2 s">R17</td>
+			<td class="column0 style2 s">RN18</td>
 			<td class="column1 style2 s">Alta(4)</td>
 			<td class="column2 style2 s">Alto(5)</td>
 			<td class="column3 style2 s">Alta (20)</td>
 		  </tr>
 		  <tr class="row19">
-			<td class="column0 style2 s">R18</td>
+			<td class="column0 style2 s">RN19</td>
 			<td class="column1 style2 s">Média(3)</td>
 			<td class="column2 style2 s">Muito Alto(5)</td>
 			<td class="column3 style2 s">Alta (15)</td>
 		  </tr>
 		  <tr class="row20">
-			<td class="column0 style2 s">R19</td>
+			<td class="column0 style2 s">RN20</td>
 			<td class="column1 style2 s">Média(3)</td>
 			<td class="column2 style2 s">Muito Alto(5)</td>
 			<td class="column3 style2 s">Alta (15)</td>
 		  </tr>
 		  <tr class="row21">
-			<td class="column0 style2 s">R20</td>
+			<td class="column0 style2 s">RN21</td>
 			<td class="column1 style2 s">Média(3)</td>
 			<td class="column2 style2 s">Muito Alto(5)</td>
 			<td class="column3 style2 s">Alta (15)</td>
