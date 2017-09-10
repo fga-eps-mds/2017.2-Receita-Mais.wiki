@@ -19,7 +19,9 @@ O plano de gerenciamento de integração possibilita embasamento para a equipe  
 
 <p align="justify"> Seguindo o mapeamento do processo proposto pelo PMBOK elaboramos um processo do gerenciamento de integração que se adeque ao tempo e escopo do projeto proposto pela disciplina de GPP/MDS. A utilização do processo deixa de forma mais explícita visualmente o que deve ser feito no projeto e como deve ser feito. Segue a figura abaixo do processo que foi modelado:</p>
 
-![Processo do Plano de Gerenciamento de Integração](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico.wiki/imagens/images_doc_integracao/Integracao.png)
+![Processo do Plano de Gerenciamento de Integração](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_integracao/Integracao.png)
+<a href="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_integracao/Integracao.png" target="_blank">Ampliar imagem</a>
+
 
 # 3. Desenvolver o Termo de Abertura do Projeto
 
