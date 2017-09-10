@@ -19,11 +19,11 @@ O plano de gerenciamento de integração possibilita embasamento para a equipe  
 
 <p align="justify"> Seguindo o mapeamento do processo proposto pelo PMBOK elaboramos um processo do gerenciamento de integração que se adeque ao tempo e escopo do projeto proposto pela disciplina de GPP/MDS. A utilização do processo deixa de forma mais explícita visualmente o que deve ser feito no projeto e como deve ser feito. Segue a figura abaixo do processo que foi modelado:</p>
 
+![Processo do Plano de Gerenciamento de Integração](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico.wiki/imagens/images_doc_integracao/Integracao.png)
 
 # 3. Desenvolver o Termo de Abertura do Projeto
 
 <p align="justify"> O primeiro processo do gerenciamento de integração é desenvolver o termo de abertura do projeto. Esse processo gera o artefato que autoriza formalmente o início do projeto,  apenas após a confecção do termo de abertura que os gerentes podem usar os recurso organizacionais que foram planejados. Nesse documento deve estar contido os limites bem definidos do projeto, pois é com um limite bem definido que se torna possível definir tempo, custo e risco.</p>
-
 
 <p align="justify">Termo de Abertura do Projeto: <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Termo-De-Abertura-De-Projeto">Termo de Abertura do Projeto</a>. </p> 
 
