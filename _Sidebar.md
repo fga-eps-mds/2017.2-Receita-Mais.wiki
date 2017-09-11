@@ -1,7 +1,7 @@
 ﻿<h1 align="center">Grupo 2</h1>
 
   <h3>Release 1</h3>
-
+      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Folha-de-Estilo">Folha de Estilo</a></li>
   <h4>Gerência do Projeto</h4>
     <ul>
       <li>
@@ -109,7 +109,6 @@
             </ul>
          </details>
       </li>
-      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Folha-de-Estilo">Folha de Estilo</a></li>
     </ul>
 
  <h4>Desenvolvimento de Software</h4>
