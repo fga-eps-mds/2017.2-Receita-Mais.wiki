@@ -3,22 +3,22 @@
 Data|Versão|Descrição|Autor
 -|-|-|-
 24/08|1.0|Estrutura básica do documento, inicio da Introdução e do Tamanho e Desempenho|Hiroshi
-28/08|2.0|Adição do Definições, Referências e Começar Representação de Arquitetura|Guilherme
-28/08|2.1|Finalização do Tópico Representação de Arquitetura|Guilherme
-29/08|2.2|Adição do Tópico Visão de Casos de Uso|Natália Rodrigues
-29/08|2.3|Adição dos Tópicos Tamanho e Desempenho e Qualidade|Lucas kishima
-29/08|2.4|Iniciando tópico Visão de Implementação|Felipe Borges
-30/08|2.5|Adição do Tópico Restrições e Metas de Arquitetura|Mateus Nóbrega
-30/08|2.6|Conclusão do tópico Visão de Implementa|Felipe Borges
-30/08|2.7|estruturação do tópico Introdução Visão Geral de acordo com os tópicos do documento e seus conteúdos|Felipe Borges
-31/08|2.8|Ajustes no Tópico Visão de Casos de Uso|Natália Rodrigues
-31/08|2.9|Adição do Tópico Visão Lógica|Michel Camargo
-31/08|3.0|Ajustes no Tópico Restrições e Metas de Arquitetura|Mateus Nóbrega
-31/08|3.1|Ajustes no Tópico Introdução Escopo, Restrições e Metas e Referências|Hiroshi
-31/08|**3.2** |Revisão|Hiroshi, Felipe Borges, Guilherme
-31/08|3.3|Revisão dos Tópicos Tamanho e desempenho e Qualidade |Lucas Kishima
-31/08|3.4|Revisão do Tópico Visão Lógica |Michel Camargo
-02/09|**3.5** |Revisão do Diagrama de pacotes e do Diagrama de classes|Felipe e Mateus
+28/08|1.1|Adição do Definições, Referências e Começar Representação de Arquitetura|Guilherme
+28/08|1.2|Finalização do Tópico Representação de Arquitetura|Guilherme
+29/08|1.3|Adição do Tópico Visão de Casos de Uso|Natália Rodrigues
+29/08|1.4|Adição dos Tópicos Tamanho e Desempenho e Qualidade|Lucas kishima
+29/08|1.5|Iniciando tópico Visão de Implementação|Felipe Borges
+30/08|1.6|Adição do Tópico Restrições e Metas de Arquitetura|Mateus Nóbrega
+30/08|1.7|Conclusão do tópico Visão de Implementa|Felipe Borges
+30/08|1.8|estruturação do tópico Introdução Visão Geral de acordo com os tópicos do documento e seus conteúdos|Felipe Borges
+31/08|1.9|Ajustes no Tópico Visão de Casos de Uso|Natália Rodrigues
+31/08|1.10|Adição do Tópico Visão Lógica|Michel Camargo
+31/08|1.11|Ajustes no Tópico Restrições e Metas de Arquitetura|Mateus Nóbrega
+31/08|1.12|Ajustes no Tópico Introdução Escopo, Restrições e Metas e Referências|Hiroshi
+31/08|**2.0** |Revisão|Hiroshi, Felipe Borges, Guilherme
+31/08|2.1|Revisão dos Tópicos Tamanho e desempenho e Qualidade |Lucas Kishima
+31/08|2.2|Revisão do Tópico Visão Lógica |Michel Camargo
+02/09|**2.3** |Revisão do Diagrama de pacotes e do Diagrama de classes|Felipe e Mateus
 
 ___
 ## Sumário
@@ -40,7 +40,7 @@ ___
     - 5.1 [Visão Geral](#5_1)
     - 5.2 [Visão de Implantação](#5_2)
     - 5.3 [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#5_3)
-6. [Tamanho e Desempenho](#6)
+6. [Desempenho](#6)
 7. [Qualidade](#7)
 ___
 
@@ -48,10 +48,10 @@ ___
 ### 1. <a name="1"> Introdução</a>
 #### 1.1 <a name="1_1">Finalidade</a>
 
-Este documento tem como objetivo apresentar uma visão da arquitetura escolhida para o _software_. Para isso são utilizadas abordagens diversas em diferentes aspectos do sistema, de modo a explicitar as decisões arquiteturais que foram tomadas pela equipe durante a definição do escopo. Cada tópico irá explicar e formalizar as decisões com base nos requisitos do sistema.
+Este documento tem como objetivo apresentar a arquitetura escolhida para a aplicação do Receituário Médico. Para isso utilizamos diferentes características do projeto como casos de usos, restrições e requisitos, qualidade, desempenho dentre outros para justificar as decisões arquiteturais tomadas pela equipe de desenvolvimento na definição do escopo.
 
 #### 1.2 <a name="1_2">Escopo</a>
-Serão descritos neste documento, os componentes de *software*, padrões, plataformas de desenvolvimento e *frameworks* utilizados para o desenvolvimento do sistema que tem como foco auxiliar os profissionais da saúde durante a prescrição de medicamentos, exames e orientações. O documento explora a arquitetura para o sistema explicitando suas características como metas e restrições arquiteturais desenvolvido por alunos da disciplina de Métodos de Desenvolvimento de *Software* da Faculdade Gama.
+Serão descritos neste documento, os componentes de *software*, padrões, plataformas de desenvolvimento e *frameworks* utilizados para o desenvolvimento do sistema que tem como foco auxiliar os profissionais da saúde durante a prescrição de medicamentos, exames e orientações. O documento explora a arquitetura para o sistema explicitando suas características como metas e restrições arquiteturais desenvolvido por alunos da disciplina de Métodos de Desenvolvimento de *Software* da Universidade de Brasília.
 
 #### 1.3 <a name="1_3">Visão Geral</a>
 
@@ -107,13 +107,13 @@ A arquitetura do Django, de acordo com o DjangoBook, segue o padrão MVC da sua 
 
 ![MTV](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_arq/MTV.jpg "MTV")
 
-**Figura 1**- Diagrama do um *MTV*, retirado no [site](http://www.devmedia.com.br/guia/python/37024).
+**Figura 1**- Diagrama do um *MTV*, retirado no [site](http://www.devmedia.com.br/guia/python/37024) em 03/09/2017.
 ___
 ### 3. <a name="3">Restrições e Metas de Arquitetura</a>
 #### 3.1 <a name="3_1">Metas</a>
-O sistema deve garantir a privacidade dos dados inseridos em seu banco de dados, ele deve ser eficiente e conseguir responder às requisições em poucos segundos. Ela também deverá atender aos recursos não funcionais, como o estruturamento de código, para que a manutenção do sistema ocorra de modo versátil.
+O sistema deve garantir a privacidade dos dados inseridos em seu banco de dados, ele deve ser eficiente e conseguir responder às requisições em poucos segundos. Ela também deverá atender aos requisitos não funcionais, como o estruturamento de código, para que assim seja garantida a manutenibilidade do sistema.
 #### 3.2 <a name="3_2">Restrições</a>
-O sistema vai ser suportado nos navegadores Google Chrome 60, Safari, Mozilla Firefox 55, Opera 47 e Microsoft Edge. O desenvolvimento do mesmo será feito na linguagem de programação Python, versão 3.6, com a *framework* de desenvolvimento web Django, versão 1.11.4, com modelo MTV. A conexão com a internet deverá ser obrigatória e a aplicação também deverá ser responsiva.
+O sistema vai ser suportado nos navegadores Google Chrome 60, Safari, Mozilla Firefox 55, Opera 47 e Microsoft Edge. O desenvolvimento do mesmo será feito na linguagem de programação Python, versão 3.6, com a *framework* de desenvolvimento *web* Django, versão 1.11.4, com modelo *MTV* *(adaptação da implementação do modelo MVC no framework Django)*. A conexão com a internet deverá ser obrigatória e a aplicação também deverá ser responsiva.
 ___
 ### 4. <a name="4">Visão de Caso de Uso</a>
 #### 4.1 <a name="4_1">Atores</a>
@@ -132,8 +132,8 @@ Profissionais da Saúde|Os profissionais da saúde estarão aptos a se cadastrar
 
 Caso de Uso|Descrição
 -|-
-UC01 - Manter Profissionais de saúde|Este caso de uso permite ao profissional da saúde a criação, edição ou exclusão do seu cadastro.
-UC02 - Manter Pacientes|Este caso de uso permite aos pacientes a criação, edição ou exclusão do seu cadastro.
+UC01 - Manter Profissional de Saúde|Este caso de uso permite ao profissional da saúde a criação, edição ou exclusão do seu cadastro.
+UC02 - Manter Paciente|Este caso de uso permite aos pacientes a criação, edição ou exclusão do seu cadastro.
 UC03 - Realizar Login|Este caso de uso permite a profissionais da saúde e pacientes a realização de *login* e *logout*, ou seja, permite a entrada e saída do sistema.
 UC04 - Pesquisar Receituário|Este caso de uso permite que o usuário profissional da da saúde faça pesquisas pelos receituários existentes na base de dados do sistema.
 UC05 - Favoritar Receituário|Este caso de uso permite que o profissional da saúde marque como favoritos receituários pesquisados.
@@ -143,14 +143,14 @@ UC08 - Enviar Exames|Este caso de permite que os pacientes enviem seus exames ao
 UC09 - Consultar Histórico|Este caso de uso permite aos pacientes a realização de consultas ao seu histórico de receituários.
 UC10 - Visualizar Exames|Este caso de uso possibilita aos pacientes a visualização dos seus exames.
 UC11 - Visualizar Receitas|Este caso de uso possibilita aos pacientes a visualização das suas receitas.
-UC12 - Manter Recomendação|Este caso de uso permite ao profissional da saúde a criação, edição ou exclusão de uma recomendação.
-UC13 - Manter Medicamento|Este caso de uso permite ao profissional da saúde a criação, edição ou exclusão de um medicamento.
-UC14 - Manter Exame|Este caso de uso permite ao profissional da saúde a criação, edição ou exclusão de uma exame.
+UC12 - Manter Recomendação|Este caso de uso permite ao profissional da saúde a criação, edição, listagem ou exclusão de uma recomendação.
+UC13 - Manter Medicamento|Este caso de uso permite ao profissional da saúde a criação, edição, listagem ou exclusão de um medicamento.
+UC14 - Manter Exame|Este caso de uso permite ao profissional da saúde a criação, edição, listagem ou exclusão de uma exame.
 ___
 ### 5. <a name="5">Visão Lógica</a>
 #### 5.1 <a name="5_1">Visão Geral</a>
 
-As principais classes do ponto de vista da arquitetura do *software* e as implementações funcionalidades são divididas pacotes que representam as camadas do modelo MTV. A divisão em pacotes está representada no diagrama abaixo.
+As principais classes do ponto de vista da arquitetura do *software* e as implementações das funcionalidades são divididas pacotes que representam as camadas do modelo MTV. A divisão em pacotes está representada no diagrama abaixo.
 
 #### 5.2 <a name="5_2">Visão de Implantação</a>
 
@@ -197,7 +197,7 @@ Visão geral da aplicação do ponto de vista de pacotes e aplicativos dentro da
   <tr>
     <td rowspan=2><i>messenger</i></td>
     <td>Message</td>
-    <td>Classe responsável pela comunicação entre profissionais da saúde e pacientes</td>
+    <td>Classe responsável pela comunicação entre profissionais da saúde e pacientes.</td>
   </tr>
   <tr>
     <td>File</td>
@@ -217,7 +217,7 @@ Visão geral da aplicação do ponto de vista de pacotes e aplicativos dentro da
   <tr>
     <td><i>recipe<i></td>
     <td> PrescriptionView</td>
-    <td>Classe responsável por realizar as ações da prescrição, contém os métodos e interage com o banco de dados</td>
+    <td>Classe responsável por realizar as ações da prescrição, contém os métodos e interage com o banco de dados.</td>
   </tr>
   <tr>
     <td rowspan=2><i>user</i></td>
@@ -226,7 +226,7 @@ Visão geral da aplicação do ponto de vista de pacotes e aplicativos dentro da
   </tr>
   <tr>
     <td>PatientView</td>
-    <td>contém as funcionalidades do paciente.</td>
+    <td>Contém as funcionalidades do paciente.</td>
   </tr>
 </table>
 
@@ -239,12 +239,12 @@ Descrição das principais camadas do sistema e suas classes:
 
 
 
-### 6. <a name="6">Tamanho e Desempenho</a>
+### 6. <a name="6">Desempenho</a>
 
-Devido à quantidade de receitas que serão mantidas no banco de dados, o tamanho do sistema tende a ser grande, haja vista que é previsto o processamento de um grande volume de dados. O desempenho do sistema será afetado por fatores como a velocidade da conexão do usuário com a internet, a quantidade de requisições sendo realizadas e a quantidade de filtros utilizados durante as buscas.
+O desempenho do sistema será afetado por fatores como a velocidade da conexão do usuário com a internet, a quantidade de requisições sendo realizadas e a quantidade de filtros utilizados durante as buscas.
 
 ___
 ### 7. <a name="7">Qualidade</a>
 
-O padrão de arquitetura MTV organiza as camadas da aplicação de forma que elas se tornem mais independentes, ou seja, cada camada possui sua responsabilidade, tornando o código mais organizado e compreensível, possibilitando uma melhor visualização de onde se encontra cada aspecto do produto e seus casos de uso.
+O padrão de arquitetura MTV organiza as camadas da aplicação de forma que elas se tornem mais independentes, ou seja, cada camada possui sua responsabilidade. A estruturação do código e implementação deverá ser compreensível e organizada de modo a possibilitar uma melhor visualização de onde se encontra cada aspecto do produto e a implementação de cada caso de uso.
 ___
