@@ -7,6 +7,7 @@
       <li>
          <details><summary>Início do Projeto</summary>
             <ul>
+<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o">Plano de Gerenciamento de Integração</a></li>
                <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Termo-De-Abertura-De-Projeto">Termo de Abertura do Projeto</a></li>
                <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Estrutura-Anal%C3%ADtica-do-Projeto">Estrutura Analítica do Projeto</a></li>
             </ul>
