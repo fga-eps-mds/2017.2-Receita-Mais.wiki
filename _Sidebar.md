@@ -93,6 +93,14 @@
             </ul>
          </details>
       </li>
+      <li>
+         <details><summary>Gerência de Partes Interessadas</summary>
+            <ul>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas">Plano de Gerenciamento das Partes Interessadas</a></li>
+               <li><a href="">X</a></li>
+            </ul>
+         </details>
+      </li>
      <li>
          <details><summary>Gerenciamento de Gamificação</summary>
             <ul>
