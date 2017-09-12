@@ -40,7 +40,7 @@
       <li>
          <details><summary>Gerenciamento de Tempo</summary>
             <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Tempo"></a>Plano Gerenciamento de Tempo</li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Tempo">Plano Gerenciamento de Tempo</a></li>
                <li><a href="">X</a></li>
             </ul>
          </details>
