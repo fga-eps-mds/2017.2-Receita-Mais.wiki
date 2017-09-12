@@ -3,7 +3,7 @@
 Data|Versão|Descrição|Autor
 -|-|-|-
 07/09|0.0|Criação da pagina|Guilherme, Hiroshi
-
+11/09|0.0|Inserção imagens|Guilherme, Hiroshi
 
 
 
