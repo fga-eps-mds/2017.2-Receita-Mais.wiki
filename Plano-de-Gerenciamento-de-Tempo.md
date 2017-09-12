@@ -50,7 +50,7 @@ No contexto do projeto, entende-se que a utilização de recursos como equipamen
 
 ## 3.4 Estimar as durações das atividades
 
-Segundo o PMBOK a precisão das estimativas de duração de uma atividade pontual pode ser aperfeiçoada considerando-se o seu grau de incerteza e risco. Como a equipe ainda é inexperiente em avaliar durações será utilizada a técnica de revisão e avaliação de programa que usa três estimativas para definir uma faixa aproximada  para duração de atividades. 
+Segundo o PMBOK, a precisão das estimativas de duração de uma atividade pontual pode ser aperfeiçoada considerando-se o seu grau de incerteza e risco. Como a equipe ainda é inexperiente em avaliar durações será utilizada a técnica de revisão e avaliação de programa que usa três estimativas para definir uma faixa aproximada  para duração de atividades. 
 
 A estimativa de duração de cada atividade será feita a partir da estimativa beta, onde é dada a estimativa mais provável, a estimativa do otimista e a estimativa do pessimista para o cálculo do tempo estimado, que é calculado da seguinte forma:
 
@@ -80,7 +80,7 @@ Na situação de se entregar a atividade atrasada, a atividade deve ser replanej
 
 # 4. Medição do desempenho
 
-Segundo o PMBOK gerenciamento do valor agregado (GVA) é uma  metodologia que combina escopo, cronograma, e medições de recursos para avaliar o desempenho e progresso do projeto. Esse método será utilizado para este propósito. O gerenciamento do valor agregado tem como linha de base a variação de prazos (VPR) e índice de desempenho de prazo (IDP).
+Segundo o PMBOK, gerenciamento do valor agregado (GVA) é uma  metodologia que combina escopo, cronograma, e medições de recursos para avaliar o desempenho e progresso do projeto. Esse método será utilizado para este propósito. O gerenciamento do valor agregado tem como linha de base a variação de prazos (VPR) e índice de desempenho de prazo (IDP).
 
 A variação de prazos (VPR) é uma medida de desempenho do cronograma que é expresso pela diferença entre o valor agregado (VA) e o valor planejado (VP), portanto, a variação de prazos será igualado a zero quando o projeto terminar.
 
