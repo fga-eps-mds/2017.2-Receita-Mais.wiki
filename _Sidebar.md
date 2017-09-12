@@ -1,6 +1,7 @@
 ﻿<h1 align="center">Grupo 2</h1>
 
   <h3>Release 1</h3>
+<ul>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Folha-de-Estilo">Folha de Estilo</a></li>
   <h4>Gerência do Projeto</h4>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o">Plano de Gerenciamento de Integração</a></li>
@@ -19,6 +20,7 @@
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-e-Configura%C3%A7%C3%A3o-de-Software">Plano de Gerenciamento de Configuração de Software</a></li>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas">Plano de Gerenciamento das Partes Interessadas</a></li>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gamifica%C3%A7%C3%A3o">Plano de Gerenciamento de Gamificação</a></li>
+</ul>
 
  <h4>Desenvolvimento de Software</h4>
   <summary></summary>
