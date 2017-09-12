@@ -3,113 +3,22 @@
   <h3>Release 1</h3>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Folha-de-Estilo">Folha de Estilo</a></li>
   <h4>Gerência do Projeto</h4>
-    <ul>
-      <li>
-         <details><summary>Início do Projeto</summary>
-            <ul>
-<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o">Plano de Gerenciamento de Integração</a></li>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Termo-De-Abertura-De-Projeto">Termo de Abertura do Projeto</a></li>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Estrutura-Anal%C3%ADtica-do-Projeto">Estrutura Analítica do Projeto</a></li>
-            </ul>
-         </details>
-      </li>
-      <li>
-         <details><summary>Gerenciamento do Projeto</summary>
-            <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-do-Projeto">Plano de Gerenciamento do Projeto</a></li>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Estrutura-Anal%C3%ADtica-do-Projeto">Estrutura Analítica do Projeto</a></li>
-            </ul>
-         </details>
-      </li>
-      <li>
-         <details><summary>Gerenciamento do Escopo</summary>
-            <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-do-Escopo">Plano de Gerenciamento do Escopo</a></li>
-               <li><a href="">X</a></li>
-            </ul>
-         </details>
-      </li>
-       <li>
-         <details><summary>Gerenciamento de Comunicação</summary>
-            <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o">Plano de Gerenciamento de Comunicação</a></li>
-               <li><a href="">X</a></li>
-            </ul>
-         </details>
-      </li>
-      <li>
-         <details><summary>Gerenciamento de Tempo</summary>
-            <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Tempo">Plano Gerenciamento de Tempo</a></li>
-               <li><a href="">X</a></li>
-            </ul>
-         </details>
-      </li>
-      <li>
-         <details><summary>Gerenciamento de Risco</summary>
-            <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Riscos">Plano de Gerenciamento de Risco</a></li>
-               <li><a href="">X</a></li>
-            </ul>
-         </details>
-      </li>
-     <li>
-         <details><summary>Gerenciamento de Custo</summary>
-            <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Custo">Plano de Gerenciamento de Custo</a></li>
-               <li><a href="">Relatório de Custos</a></li>
-            </ul>
-         </details>
-      </li>
-     <li>
-         <details><summary>Gerenciamento de Qualidade</summary>
-            <ul>
-               <li><a href="">Plano de Gerenciamento de Qualidade</a></li>
-               <li><a href="">X</a></li>
-            </ul>
-         </details>
-      </li>
-     <li>
-         <details><summary>Gerenciamento de RH</summary>
-            <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos">Plano de Gerenciamento de Recursos Humanos</a></li>
-               <li><a href=" ">Plano de Treinamentos</a></li>
-               <li><a href=" ">Atas dos Treinamentos</a></li>
-            </ul>
-         </details>
-      </li>
-      <li>
-         <details><summary>Gerenciamento de Aquisições</summary>
-            <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es">Plano de Gerenciamento de Aquisições</a></li>
-            </ul>
-         </details>
-      </li>
-      <li>
-         <details><summary>Gerência de Configuração de Software</summary>
-            <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-e-Configura%C3%A7%C3%A3o-de-Software">Plano de Gerenciamento de Configuração de Software</a></li>
-               <li><a href="">X</a></li>
-            </ul>
-         </details>
-      </li>
-      <li>
-         <details><summary>Gerência de Partes Interessadas</summary>
-            <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas">Plano de Gerenciamento das Partes Interessadas</a></li>
-               <li><a href="">X</a></li>
-            </ul>
-         </details>
-      </li>
-     <li>
-         <details><summary>Gerenciamento de Gamificação</summary>
-            <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gamifica%C3%A7%C3%A3o">Plano de Gerenciamento de Gamificação</a></li>
-               <li><a href="">Relatório de Execução da Gamificação</a></li>
-            </ul>
-         </details>
-      </li>
-    </ul>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o">Plano de Gerenciamento de Integração</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Termo-De-Abertura-De-Projeto">Termo de Abertura do Projeto</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Estrutura-Anal%C3%ADtica-do-Projeto">Estrutura Analítica do Projeto</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-do-Projeto">Plano de Gerenciamento do Projeto</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Estrutura-Anal%C3%ADtica-do-Projeto">Estrutura Analítica do Projeto</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-do-Escopo">Plano de Gerenciamento do Escopo</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o">Plano de Gerenciamento de Comunicação</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Tempo">Plano de Gerenciamento de Tempo</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Riscos">Plano de Gerenciamento de Risco</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Custo">Plano de Gerenciamento de Custo</a></li>
+     <li><a href="">Plano de Gerenciamento de Qualidade</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos">Plano de Gerenciamento de Recursos Humanos</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es">Plano de Gerenciamento de Aquisições</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-e-Configura%C3%A7%C3%A3o-de-Software">Plano de Gerenciamento de Configuração de Software</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas">Plano de Gerenciamento das Partes Interessadas</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gamifica%C3%A7%C3%A3o">Plano de Gerenciamento de Gamificação</a></li>
 
  <h4>Desenvolvimento de Software</h4>
   <summary></summary>
