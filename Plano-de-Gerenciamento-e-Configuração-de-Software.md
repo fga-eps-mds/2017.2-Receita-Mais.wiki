@@ -11,6 +11,7 @@
 | 27/08 | 0.4 | Uso de Issues  | Ronyell  |
 | 27/08 | 0.4 | Ferramentas  | João Paulo |
 | 27/08 | 1.0 | Versão 1 do Documento  | João Paulo |
+| 11/09 | 1.0 | Adicionando imagem da política de branchs  | Thiago Nogueira |
 
 
 ---
