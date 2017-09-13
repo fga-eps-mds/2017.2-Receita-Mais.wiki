@@ -130,7 +130,7 @@ O fluxo se inicia quando o sistema detecta uma entrada inválida no campo de nú
 
 O fluxo se inicia quando o sistema detecta uma entrada inválida no campo de sexo.
 
-1. O usuário profissional da saúde preenche de forma inválida, ou não preenche, o campo “Sexo” (RN07);
+1. O usuário profissional da saúde não preenche o campo “Sexo” (RN07);
 2. O sistema exibe uma mensagem de erro;
 3. O sistema retorna ao passo de preenchimento do campo;
 
@@ -176,7 +176,7 @@ RN|Campo|Formato|Obrigatoriedade|Valor
 **RN04** |Email|String (5 a 50 caracteres alfanuméricos)|Sim|exemplo@exemplo.com
 **RN05** |Data de Nascimento|Data (10 caracteres alfanuméricos)|Sim|dd/mm/yyyy
 **RN06** |Número de Celular|String (até 11 caracteres numéricos)|Não|6199999999
-**RN07** |Sexo|Caracter|Sim|M ou F
+**RN07** |Sexo|Caixa de Seleção|Sim|M ou F
 **RN08** |Senha|String (6 a 12 caracteres alfanuméricos)|Sim|--
 **RN09** |Confirmação de Senha|String (6 a 12 caracteres alfanuméricos)|Sim|--
 
