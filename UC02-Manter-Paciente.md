@@ -124,7 +124,7 @@ RN|Campo|Formato|Obrigatoriedade|Valor
 **RN02** |Data de Nascimento|Data (10 caracteres)|Sim|dd/mm/yyyy
 **RN03** |Documento de identificação(CPF, Certidão de nascimento ou RG)|String de até 32 caracteres|Sim|999.000.999-00
 **RN04** |Número de Telefone|String (até 11 caracteres)|Não|6199999999
-**RN05** |Senha|String (6 a 12 caracteres)|Sim|--
-**RN06** |Confirmação de Senha|String (6 a 12 caracteres)|Sim|--
-**RN07** |Sexo|Caixa de seleção com as opcões M ou F|Sim|M ou F
+**RN05** |Senha|String (6 a 12 caracteres alfanuméricos)|Sim|--
+**RN06** |Confirmação de Senha|String (6 a 12 caracteres alfanuméricos)|Sim|--
+**RN07** |Sexo|Caixa de seleção|Sim|M ou F
 ___
