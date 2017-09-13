@@ -28,7 +28,7 @@
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Detalhamento-dos-Riscos">Detalhamento dos Riscos</a></li>
 </ul>
 
-<b>Custos</b>
+<p align="center"><b>Custos</b></p>
 <ul>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Custo">Plano de Gerenciamento de Custo</a></li>
 </ul>
