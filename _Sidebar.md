@@ -18,7 +18,7 @@
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Tempo">Plano de Gerenciamento de Tempo</a></li>
 </ul>
 
-<b>Riscos</b>
+<b align="center">Riscos</b>
 <ul>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Riscos">Plano de Gerenciamento de Risco</a></li>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Detalhamento-dos-Riscos">Detalhamento dos Riscos</a></li>
@@ -34,12 +34,12 @@
      <li><a href="">Plano de Gerenciamento de Qualidade</a></li>
 </ul>
     
-<b>Recursos Humanos</b>
+<b align="center">Recursos Humanos</b>
 <ul>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos">Plano de Gerenciamento de Recursos Humanos</a></li>
 </ul>
 
-<b>Aquisições</b>
+<b align="center">Aquisições</b>
 <ul>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es">Plano de Gerenciamento de Aquisições</a></li>
 
@@ -49,7 +49,7 @@
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas">Plano de Gerenciamento das Partes Interessadas</a></li>
 </ul>
 
-<b>Gamificação</b>
+<b align="center">Gamificação</b>
 <ul>  
     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gamifica%C3%A7%C3%A3o">Plano de Gerenciamento de Gamificação</a></li>
 </ul>
