@@ -56,7 +56,7 @@
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Documento-de-Arquitetura">Documento de Arquitetura</a></li>
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso">Especificações de Casos de Uso</a></li>
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Especifica%C3%A7%C3%A3o-Suplementar">Especificação Suplementar</a></li>
-        <li><a href="">Especificações de Casos de Teste</a></li>
+        <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Teste">Especificações de Casos de Teste</a></li>
         <li><a href="">Relatório de Execução de Casos de Teste</a></li>
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Protótipo-de-Baixa-Fidelidade">Protótipo de Baixa Fidelidade</a></li>
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Protótipo-de-Alta-Fidelidade-V1">Protótipo de Alta Fidelidade Versão 1</a></li>
