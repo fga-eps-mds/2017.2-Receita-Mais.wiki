@@ -8,4 +8,4 @@ ___
 
 ## Índice
 
-<a href="TC-UC02-Manter Paciente.md">TC-UC02 - Manter Paciente</a>
+<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/TC-UC02-Manter-Paciente">TC-UC02 - Manter Paciente</a>
