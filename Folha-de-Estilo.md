@@ -245,7 +245,7 @@ class MyModel(models.Model):
 * #### 11.2. Instruções de importação que não são mais usadas devem ser removidas quando o código for alterado.
 * #### 11.3 Se uma importação não utilizada precisa permanecer para compatibilidade com versões anteriores, marque o final dela com `# NOQA`.
 * #### 11.4. Todos os espaços em branco à direita do código devem ser removidos. 
-* #### 11.5. O comprimento máximo da linha é de 80 caracteres.As exceções são:
+* #### 11.5. O comprimento máximo da linha é de 120 caracteres.As exceções são:
   * Declarações de importação longas.
   * URL's nos comentários.
   
