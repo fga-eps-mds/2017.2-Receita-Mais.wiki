@@ -10,9 +10,10 @@
 
 # 1. Introdução
 
-<p align="justify"> O presente documento tem como propósito esclarecer como ocorrerá o processos para identificar, definir e integrar todos os demais processos e atividades que ocorrem durante o gerenciamento de um projeto.
+<p align="justify"> O presente documento tem como propósito esclarecer como ocorrerão os processos para identificar, definir e integrar todos os demais processos e atividades que ocorrem durante o gerenciamento de um projeto.
 
-O plano de gerenciamento de integração possibilita embasamento para a equipe  que auxilia na escolha mais correta de alocação de recurso para as primeiras atividades e é através deste plano que será gerado artefatos essenciais como o termo de abertura e o termo de gerenciamento de projeto que são fundamentais para o desenvolvimento do projeto. O plano também auxilia de forma eficiente a integrar todas as áreas dos projeto fazendo assim um gerenciamento entre suas dependências.
+O plano de gerenciamento de integração possibilita o embasamento da equipe  na escolha mais correta de alocação de recurso para as primeiras atividades. É através deste plano que será gerado artefatos essenciais como o termo de abertura e o termo de gerenciamento de projeto. O plano também auxilia de forma eficiente a integrar todas as áreas dos projeto fazendo assim um gerenciamento entre suas dependências
+
 </p>
 
 # 2. Processo de Gerenciamento de Integração
@@ -25,13 +26,14 @@ O plano de gerenciamento de integração possibilita embasamento para a equipe  
 
 # 3. Desenvolver o Termo de Abertura do Projeto
 
-<p align="justify"> O primeiro processo do gerenciamento de integração é desenvolver o termo de abertura do projeto. Esse processo gera o artefato que autoriza formalmente o início do projeto,  apenas após a confecção do termo de abertura que os gerentes podem usar os recurso organizacionais que foram planejados. Nesse documento deve estar contido os limites bem definidos do projeto, pois é com um limite bem definido que se torna possível definir tempo, custo e risco.</p>
+<p align="justify"> O primeiro processo do gerenciamento de integração é desenvolver o termo de abertura do projeto. Esse processo gera o artefato que autoriza formalmente o início do projeto,  apenas após a confecção do termo de abertura que os gerentes podem usar os recursos organizacionais que foram planejados. Nesse documento deve estar contido os limites bem definidos do projeto, pois é com um limite bem definido que se torna possível definir tempo, custo e risco.</p>
 
 <p align="justify">Termo de Abertura do Projeto: <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Termo-De-Abertura-De-Projeto">Termo de Abertura do Projeto</a>. </p> 
 
 # 4. Desenvolver o Plano de Gerenciamento do Projeto
 
-<p align="justify">O processo de desenvolver plano de gerenciamento do projeto pode ser realizada logo após a confecção do termo de abertura do projeto, está atividade tem como insumo de entrada o termo e tem como saída o artefato do plano de gerenciamento do projeto.
+<p align="justify">
+O processo de desenvolver plano de gerenciamento do projeto deve ser realizado logo após a confecção do termo de abertura do projeto, esta atividade tem como insumo de entrada o termo e tem como saída o artefato do plano de gerenciamento do projeto.
 
 Esse plano tem como propósito definir, preparar e coordenar todos os demais planos que serão utilizados durante o projeto. O planejamento, execução e monitoramento do projeto também se encontra neste artefato.
 </p>
@@ -40,32 +42,32 @@ Esse plano tem como propósito definir, preparar e coordenar todos os demais pla
 
 # 5. Orientar e Gerenciar
 
-<p align="justify"> Este processo devido ao nosso cenário é realizado apenas pela equipe de GPP, pois os membros dessa equipe devem possuir a liderança sobre o projeto que está sendo desenvolvido na disciplina, e é papel da equipe de GPP se articular para poder receber as mudanças e agir sobre elas. As principais atividades que a equipe de gerência deve tomar são:
+<p align="justify"> Este processo devido ao nosso cenário é realizado apenas pela equipe de GPP, pois os membros dessa equipe devem possuir a liderança sobre o projeto que está sendo desenvolvido na disciplina, e é papel da equipe de GPP se articular para receber as mudanças e agir sobre elas. As principais atividades que a equipe de gerência deve tomar são:
 
-* Treinar e gerenciar os membros da equipe de desenvolvimento visando alcançar os objetivos do projeto ;
+* Treinar e gerenciar os membros da equipe de desenvolvimento visando alcançar os objetivos do projeto;
 
 * Gerenciar recursos da melhor forma possível;
 
-* Gerenciar riscos e implementar atividades de resposta a riscos;
+* Gerenciar riscos e implementar atividades de resposta aos riscos;
 
 * Implementar os padrões e métodos planejados;
 
-* Estabelecer os canais de comunicação entre os membros das equipes de gerenciamento e desenvolvimento com o cliente e stakeholders;
+* Estabelecer os canais de comunicação entre os membros das equipes de gerenciamento e desenvolvimento com o cliente e _stakeholders_;
 
 * Coletar os dados de desempenho, como custo e cronograma;
 
-* Estar pronta para mudanças no escopo;
+* Estar pronto para mudanças no escopo;
 
 * Gerenciar as partes interessadas e seu engajamento;
 
 # 6. Monitorar e Controlar
 
 <p align="justify"> Este processo tem como meta acompanhar, analisar e registrar o progresso do que ficou definido como meta no plano de gerenciamento de projeto. É nesta atividade que as partes interessadas podem ter um feedback da situação atual do projeto, possibilitando assim previsões de orçamento, cronograma e escopo baseado nos dados que foram levantados durante esse processo. O monitoramento contínuo fornece à equipe de gerenciamento uma compreensão clara da saúde do projeto.
-O processo pode ser detalhado conforme os tópicos abaixo:
+Este processo pode ser detalhado da seguinte maneira :
 
 * Comparação do desempenho real do projeto com o plano de gerenciamento do projeto;
 
-* Avaliação do desempenho para determinar se quaisquer ações corretivas ou preventivas são indicadas e então recomendá-las, se necessário; 
+* Avaliação do desempenho para determinar se quaisquer ações corretivas ou preventivas são indicadas e então recomendá-las, se necessário;
 
 * Identificação de novos riscos e a análise, acompanhamento e monitoramento dos riscos existentes, garantindo que sejam identificados, que o seu status seja relatado e que os planos apropriados de resposta a riscos sejam implementados;
 
@@ -80,7 +82,7 @@ O processo pode ser detalhado conforme os tópicos abaixo:
 
 # 7. Controle Integrado de Mudanças
 
-<p align="justify"> Este é o processo tem objetivo de avaliar toda solicitação de mudança, gerenciar essas mudanças, realizar as alterações nos planos de gerenciamento e comunicar as partes interessadas da realização destas mudanças. As mudanças podem ser solicitadas por qualquer um dos interessados tanto a equipe de GPP, quanto a equipe de MDS como o cliente. Para solicitar uma mudança ela primeiramente deve ser documentada, pois é necessário a aprovação da equipe de GPP para que ela possa ocorrer.</p>
+<p align="justify"> Este tem o objetivo de avaliar toda solicitação de mudança, gerenciar essas mudanças, realizar as alterações nos planos de gerenciamento e comunicar as partes interessadas da realização destas mudanças. As mudanças podem ser solicitadas por qualquer um dos interessados tanto a equipe de GPP, quanto a equipe de MDS como o cliente. Para solicitar uma mudança ela primeiramente deve ser documentada, pois é necessário a aprovação da equipe de GPP para que ela possa ocorrer.</p>
 
 # 8. Referências Bibliográficas
 
