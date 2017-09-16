@@ -1,6 +1,6 @@
 ﻿<h1 align="center">Grupo 2</h1>
 
-<h2>Release 1</h2>
+<h3>Release 1</h3>
 
 <ul>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Folha-de-Estilo">Folha de Estilo</a></li>
