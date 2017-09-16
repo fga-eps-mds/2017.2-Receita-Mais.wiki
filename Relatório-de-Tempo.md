@@ -22,10 +22,13 @@ As atividades foram estimadas, como o planejado no plano de gerenciamento de tem
 
 # 4. Caminho Crítico
 
-# Imagem
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/magens/images_doc_tempo/CaminhoCritico.png)
+
 
 # 5. Versões do Cronograma
 
 ## Versão 2
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/magens/images_doc_tempo/CronogramaV2.png)
 
 ## Versão 1
