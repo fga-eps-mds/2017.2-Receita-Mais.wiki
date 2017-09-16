@@ -43,11 +43,13 @@
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es">Plano de Gerenciamento de Aquisições</a></li>
 
 </ul>
-
-<p align="center"><b>Gamificação</b></p>
+<hr>
+<p><b>Gamificação</b></p>
 <ul>  
     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gamifica%C3%A7%C3%A3o">Plano de Gerenciamento de Gamificação</a></li>
 </ul>
+<hr>
+
 
  <h4>Desenvolvimento de Software</h4>
   <summary></summary>
