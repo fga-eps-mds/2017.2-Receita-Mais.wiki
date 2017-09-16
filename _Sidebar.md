@@ -29,29 +29,29 @@
 </ul>
 
 <hr>
+
 <p><b>Custos</b></p>
 <ul>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Custo">Plano de Gerenciamento de Custo</a></li>
 </ul>
-<hr>
 
 <hr>
+
 <p><b>Qualidade</b></p>
 <ul>
      <li><a href="">Plano de Gerenciamento de Qualidade</a></li>
 </ul>
+
 <hr>
 
-
-<hr>    
 <p><b>Aquisições</b></p>
 <ul>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es">Plano de Gerenciamento de Aquisições</a></li>
 
 </ul>
-<hr>
 
 <hr>
+
 <p><b>Gamificação</b></p>
 <ul>  
     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gamifica%C3%A7%C3%A3o">Plano de Gerenciamento de Gamificação</a></li>
