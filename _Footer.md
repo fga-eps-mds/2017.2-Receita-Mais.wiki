@@ -1,1 +1,1 @@
-> Receituário Médico - GPP-MDS 2017.2
+> Receituário Médico - GPP/MDS 2017.2
