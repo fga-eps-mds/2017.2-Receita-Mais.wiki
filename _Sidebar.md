@@ -18,15 +18,44 @@
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-do-Projeto">Plano de Gerenciamento do Projeto</a></li>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Estrutura-Anal%C3%ADtica-do-Projeto">Estrutura Analítica do Projeto</a></li>
 </ul>
+
 <hr>
 
 <ul>
-     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Estrutura-Anal%C3%ADtica-do-Projeto">Estrutura Analítica do Projeto</a></li>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-do-Escopo">Plano de Gerenciamento do Escopo</a></li>
+
+</ul>
+
+<hr>
+
+<ul>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o">Plano de Gerenciamento de Comunicação</a></li>
+</ul>
+
+<hr>
+
+<ul>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Tempo">Plano de Gerenciamento de Tempo</a></li>
+</ul>
+
+<hr>
+
+<ul>
+
     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos">Plano de Gerenciamento de Recursos Humanos</a></li>
+
+</ul>
+
+<hr>
+
+<ul>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-e-Configura%C3%A7%C3%A3o-de-Software">Plano de Gerenciamento de Configuração de Software</a></li>
+</ul>
+
+<hr>
+
+<ul>
+
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas">Plano de Gerenciamento das Partes Interessadas</a></li>
 
 </ul>
