@@ -5,7 +5,14 @@ Data|Versão|Descrição|Autor
 08/09|1.2|Adição da Test Case 03|Michel Camargo
 
 ___
+## Introdução
 
-## Índice
+Este documento busca expor os testes que devem ser realizados para a certificação do funcionamento de cada caso de uso do sistema.
+
+___
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/TC-UC01-Manter-Profissional-da-Sa%C3%BAde">TC-UC01 - Manter Profissional da Saúde</a>
 
 <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/TC-UC02-Manter-Paciente">TC-UC02 - Manter Paciente</a>
+
+
