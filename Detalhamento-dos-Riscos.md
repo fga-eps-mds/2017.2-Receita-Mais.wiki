@@ -829,7 +829,7 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 		  </tr>
 		  <tr class="row83">
 			<td class="column0 style3 s"><b>Intervenção Recomendada</b></td>
-			<td class="column1 style4 s style5" colspan="2">Planejar a comunicação entre a equipe, utilizando, por exemplo utilização de canais de comunicação como telegram, hangouts e slack </td>
+			<td class="column1 style4 s style5" colspan="2">Planejar a comunicação entre a equipe, utilizando, por exemplom canais de comunicação alternativos como telegram, hangouts e slack </td>
 		  </tr>
 		</tbody>
 	</table>
