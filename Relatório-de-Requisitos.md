@@ -50,6 +50,27 @@
 
 ### 3.1 Planejamento para a entrevista
 
+<p align="justify">Para a entrevista, foi elaborado uma série de perguntas a serem feitas para o cliente:</p>
+
+<p align="justify"><b>Perguntas para elicitar requisitos do sistema</b></p>
+
+1. O que seria o projeto?
+2. Qual a motivação da criação do sistema? Por que? Por que? ...
+3. Onde e por quem o sistema será utilizado?
+4. O que, se existe, facilita ou dificulta o seu trabalho?
+5. Em que plataformas esse sistema será utilizado?
+6. Qual a base de dados, se existe, será usada?
+7. Qual o nome do projeto?
+
+<p align="justify"><b>Avaliando Necessidades (needs) de Segurança, Desempenho e Suportabilidade</b></p>
+
+1. Existem requisitos especiais de licenciamento?
+2. Quais são suas expectativas sobre a segurança?
+3. Quais são suas expectativas sobre o desempenho?
+4. O sistema deverá funcionar todos os dias da semana?
+5. Existe algum requisito legal, de regulação ou de padronização que deva ser atendido?
+6. Existe alguma identidade visual a ser seguida?
+
 ### 3.2 Planejamento para a prototipação
 
 <p align="justify">Foi elaborado um <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Prot%C3%B3tipo-de-Baixa-Fidelidade">protótipo de baixa fidelidade</a>, com o intuito de auxiliar o time de desenvolvimento no desenvolvimento do protótipo de alta fidelidade.</p>
