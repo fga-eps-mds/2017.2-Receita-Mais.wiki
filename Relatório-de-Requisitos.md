@@ -3,6 +3,9 @@
 |    Data    | Versão |        Descrição        |       Autor     |
 |:----------:|:------:|:-----------------------:|:---------------:|
 |  |  1.0   |  Adição das técnicas de elicitação utilizadas  |  Marcelo Augusto  |
+|  |  1.1   |  Adição da documentação dos casos de uso  |  Marcelo Augusto  |
+|  |  1.2   |  Adição da priorização dos casos de uso  |  Marcelo Augusto  |
+
 
 # Índice
 
@@ -39,3 +42,21 @@
 <p align="justify">Existem dois grandes benefícios nesta técnica, o primeiro refere-se às necessidades confusas onde a prototipação tenta esclarecê-las e o segundo relaciona-se às novas necessidades que podem ser encontradas.</p>
 
 <p align="justify">A prototipação pode melhorar o entendimento de necessidades confusas, desse modo a prototipação visa desenvolver requisitos definidos anteriormente ou estabelecer novos requisitos, por esse aspecto a prototipação foi selecionada. Outro motivo pelo qual a prototipação foi escolhida é a oportunidade de validação de requisitos com o cliente, por essa característica a prototipação será usada após o <i>brainstorming</i>.</p>
+
+# 3. Planejamento das reuniões
+
+# 4. Elicitar Requisitos
+
+# 5. Documentar Requisitos
+
+<p align="justify">Os requisitos do projeto foram documento no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Documento-de-Vis%C3%A3o#5-recursos-do-produto">Documento de visão</a> e na matriz de rastreabilidade do projeto mostrada abaixo:</p>
+
+# 6. Mostrar priorização dos requisitos
+
+Os casos de uso priorizados para a Release 1 foram:
+
+### 2.1 <a name="2.1">[UC01 - Manter Profissional da Saúde](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/UC01----Manter-Profissional-da-Sa%C3%BAde)</a>
+
+### 2.2 <a name="2.2">[UC02 - Manter Paciente](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/UC02-Manter-Paciente)</a>
+
+### 2.3 <a name="2.3">[UC03 - Realizar Login](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/UC03-Realizar-login)</a>
