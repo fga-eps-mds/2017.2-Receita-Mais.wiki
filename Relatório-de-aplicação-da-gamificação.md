@@ -74,4 +74,10 @@ Neste caso, o resultado seria:
 
 # 4. Resultados da coleta semanais
 
-### 4.1 Semana 
+### 4.1 Semana 26/08 - 02/09
+
+### 4.2 Semana 03/09 - 08/09
+
+### 4.3 Semana 09/09 - 15/09
+
+### 4.4 Semana 16/09 - 22/09
