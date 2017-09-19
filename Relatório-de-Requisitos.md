@@ -5,6 +5,8 @@
 |  |  1.0   |  Adição das técnicas de elicitação utilizadas  |  Marcelo Augusto  |
 |  |  1.1   |  Adição da documentação dos casos de uso  |  Marcelo Augusto  |
 |  |  1.2   |  Adição da priorização dos casos de uso  |  Marcelo Augusto  |
+|  |  1.3   |  Adição do planejamento para o questionário  |  Marcelo Augusto  |
+|  |  1.4   |  Adição do planejamento para a prototipação  |  Marcelo Augusto  |
 
 
 # Índice
