@@ -72,7 +72,7 @@ Neste caso, o resultado seria:
 | Descobridor dos paranauês | Jogador3 |
 | Descobridor dos paranauês | Jogador4 |
 
-# 4. Resultados da coleta semanais
+# 4. Resultados das coletas semanais
 
 ### 4.1 Semana 26/08 - 02/09
 
