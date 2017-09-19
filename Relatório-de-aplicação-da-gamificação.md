@@ -81,7 +81,7 @@ Neste caso, o resultado seria:
 
 Este campo para avaliação é descrito logo abaixo:
 
-> <p align = "justify"> Lembre-se de colocar pontuação, o nome de quem está sendo avaliado e a justificativa da pontuação(Pontos fracos e fortes). _______________________________________________________________________________________________________________</p>
+> <p align = "justify"> Lembre-se de colocar pontuação, o nome de quem está sendo avaliado e a justificativa da pontuação(Pontos fracos e fortes). ______________________________________________________________________________________________________________________________________________________________________________________________________</p>
 
 # 5. Resultados das coletas semanais
 
