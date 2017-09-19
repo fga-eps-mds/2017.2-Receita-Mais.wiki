@@ -12,7 +12,25 @@
 
 [2. Processo de coleta de requisitos](#2-processo-de-coleta-de-requisitos)
 
+* [2.1 Definir técnicas de elicitação](#21-definir-t%C3%A9cnicas-de-elicita%C3%A7%C3%A3o)
+  
+* [2.2 Planejar reunião](#22-planejar-reuni%C3%A3o)
+  
+* [2.3 Elicitar os requisitos](#23-elicitar-requisitos)
+
+* [2.4 Análise e negociação dos requisitos](#24-an%C3%A1lise-e-negocia%C3%A7%C3%A3o-dos-requisitos)
+
+* [2.5 Documentar requisitos](#25-documentar-requisitos)
+
+* [2.6 Validar requisitos](#26-validar-requisitos)
+
 [3. Processo de priorização de requisitos](#3-processo-de-prioriza%C3%A7%C3%A3o-de-requisitos-no-rup)
+
+* [3.1 Elaborar a matriz de rastreabilidade](#31-elaborar-a-matriz-de-rastreabilidade)
+  
+* [3.2 Priorizar requisitos](#32-priorizar-requisitos)
+  
+* [3.3 Fazer iteração](#33-fazer-itera%C3%A7%C3%A3o)
 
 [4. Referências](#4-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
