@@ -74,7 +74,7 @@
 
 <p align = "justify">Este passo do processo servirá para o time de gerência prover orientação e instruções sobre como o escopo do projeto será gerenciado ao decorrer do mesmo. O principal objetivo dessa atividade é gerar o plano de gerenciamento do escopo que auxiliará toda a equipe nas fases seguintes do gerenciamento do escopo assim como também iniciar o plano de gerenciamento dos requisitos do projeto.</p>
 
-<p align = "justify">O foco da equipe nesta etapa é fazer reuniões com os steakholders para se obter informações necessárias para conseguir definir o escopo e elicitar os requisitos do projeto.</p>
+<p align = "justify">O foco da equipe nesta etapa é fazer reuniões com os <i>steakholders</i> para se obter informações necessárias para conseguir definir o escopo e elicitar os requisitos do projeto.</p>
 
 ### 2.2 Coletar os requisitos
 
@@ -82,9 +82,11 @@
 
 <p align = "justify">Coletar os requisitos é o segundo passo do processo de gerenciamento do escopo do projeto.</p>
 
-<p align = "justify">Nele será determinado e documentado os requisitos obtido através dos steakholders  para se conseguir atingir os objetidos do projeto. Ele é de suma importância, pois a coleta de requisitos fornece informações cruciais para o entendimento do escopo do projeto.</p>
+<p align = "justify">Nele será determinado e documentado os requisitos obtido através dos <i>steakholders</i>  para se conseguir atingir os objetidos do projeto. Ele é de suma importância, pois a coleta de requisitos fornece informações cruciais para o entendimento do escopo do projeto.</p>
 
-<p align = "justify">Serão utilizadas as técnicas de: Entrevista, Brainstorm, Questionários e Prototipação para a coleta de requisitos.</p>
+<p align = "justify">Serão utilizadas as técnicas de: Entrevista, <i>Brainstorm</i>, Questionários e Prototipação para a coleta de requisitos.</p>
+
+Mais detalhes acerca desta parte do processo estão descritas no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Requisitos">Plano de Gerenciamento de Requisitos.</a>
 
 ### 2.3 Definir o escopo
 
@@ -92,7 +94,7 @@
 
 <p align = "justify">Definir o escopo é o passo do processo onde ocorre o detalhamento do projeto, assim como os seus limites, serviços ou resultados ao se definir quais dos requisitos coletados serão incluídos ou excluídos do escopo do projeto.</p>
 
-<p align = "justify">Em detrimento do tamanho do projeto, ocorrerá uma priorização dos requisitos, de modo a abranger todos os requisitos coletados com os steakholders. Essa priorização acontecerá da opinião especializada dos gerentes do projeto e dos steakholders.</p>
+<p align = "justify">Em detrimento do tamanho do projeto, ocorrerá uma priorização dos requisitos, de modo a abranger todos os requisitos coletados com os <i>steakholders</i>. Essa priorização acontecerá da opinião especializada dos gerentes do projeto e dos <i>steakholders</i>.</p>
 
 ### 2.4 Criar EAP
 
