@@ -68,7 +68,7 @@ O calculo é feito da forma abaixo:
 
 Neste caso, o resultado seria:
 
-| Insígnia | Ganhador |
+| Insígnia | Ganhador(es) |
 |:----:|:------:|
 | O paladino | Jogador2 |
 | Descobridor dos paranauês | Jogador3 |
