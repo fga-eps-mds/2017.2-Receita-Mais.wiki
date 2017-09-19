@@ -79,6 +79,10 @@ Neste caso, o resultado seria:
 
 <p align = "justify">No questionário enviado para a equipe de MDS responder cada membro da equipe tem que dar uma pontuação para todos os membros restantes, e além disso existe um campo para o membro dar uma avaliação, boa ou ruim, que serve como um <i>feedback</i> do que o membro está achando do trabalho de cada colega de equipe. Vale ressaltar que estes <i>feedbacks</i> são anônimos, mas ainda assim são passados para os membros que recebem-nos como uma forma dele poder ver em o que está errando e o que os colegas de equipe estão achando do trabalho dele.</p>
 
+Este campo para avaliação é descrito logo abaixo:
+
+> <p align = "justify"> Lembre-se de colocar pontuação, o nome de quem está sendo avaliado e a justificativa da pontuação(Pontos fracos e fortes). _______________________________________________________________________________________________________________</p>
+
 # 5. Resultados das coletas semanais
 
 ### 4.1 Semana 26/08 - 02/09
