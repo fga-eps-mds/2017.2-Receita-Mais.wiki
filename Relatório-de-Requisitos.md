@@ -71,6 +71,8 @@
 5. Existe algum requisito legal, de regulação ou de padronização que deva ser atendido?
 6. Existe alguma identidade visual a ser seguida?
 
+<p align="justify">Juntamente com a entrevista poderá ser utilizado um <i>brainstorm</i>, ou seja, conforme o cliente for respondendo as perguntas ele pode ir dando novas ideias acerca do desenvolvimento do projeto, e após as suas ideias serem exploradas a equipe de elicitação verá quais outras perguntas do questionário acima foram respondidas e dará continuidade com as perguntas até então não respondidas.</p>
+
 ### 3.2 Planejamento para a prototipação
 
 <p align="justify">Foi elaborado um <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Prot%C3%B3tipo-de-Baixa-Fidelidade">protótipo de baixa fidelidade</a>, com o intuito de auxiliar o time de desenvolvimento no desenvolvimento do protótipo de alta fidelidade.</p>
