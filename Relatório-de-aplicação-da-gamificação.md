@@ -28,6 +28,13 @@
 
 # 3. Exemplo de planilha de coleta de pontos
 
+| Jogador | Horas trabalhadas | Reuniões comparecidas | Atraso nas reuniões | Pontuação na votação | Dias atrasados em entregas | Pontuação | Insígnia |
+|:----:|:------:|:---------:|:-----:|:----:|:------:|:---------:|:-----:|
+|Jogador1|8|1|0|10|0|23|Jovem Padawan|
+|Jogador2|7|1|0|8|1|19|O prata 2|
+|Jogador3|11|0|0|11|2|15|Muito abaixo das expectativas - Sem Insígnia|
+|Jogador4|15|1|1|11|0|27|Ronyell - Mito sagrado|
+
 # 4. Resultados da coleta semanais
 
 ### 4.1 Semana 
