@@ -6,7 +6,7 @@
 |:----:|:------:|:---------:|:-----:|
 | 19/09 | 1.0 | Criação do documento | Marcelo Augusto |
 | 19/09 | 1.2 | Adição do exemplo de questionário aplicado | Marcelo Augusto |
-| 19/09 | 1.3 | Adição do exemplo da planilha de coleta de pontos | Marcelo Augusto |
+| 19/09 | 1.3 | Adição do exemplo da planilha de coleta de insígnias | Marcelo Augusto |
 
 ---
 
