@@ -36,34 +36,34 @@
 
 # 2. Processo de coleta de requisitos
 
-**1. Definir técnicas de elicitação**
+### 2.1 Definir técnicas de elicitação
 
 <p align="justify">Nesta parte do processo serão definidas as técnicas que serão utilizadas para se fazer a elicitação dos requisitos junto aos <i>steakholders</i>.</p>
 
-**2. Planejar reunião**
+### 2.2 Planejar reunião
 
 <p align="justify">Nesta parte do processo será feito o planejamento da reunião, onde serão elaborados os questionários, entrevistas e outros dados necessários de acordo com as técnicas de elicitação escolhidas.</p>
 
-**3. Elicitar Requisitos**
+### 2.3 Elicitar Requisitos
 
 <p align="justify">Nesta parte do processo serão aplicada as técnicas de elicitação junto aos <i>steakholders</i> para identificar e entender as necessidades dos usuários com o objetivo de criar uma pré-rastreabilidade para o que posteriormente se transformará em requisitos funcionais e requisitos de qualidade da solução proposta.</p>
 
-**4. Análise e negociação dos requisitos**
+### 2.4 Análise e negociação dos requisitos
 
 <p align="justify">Não é raro os clientes e usuários solicitarem mais do que pode ser realizado ou então diferentes steakholders solicitarem requisitos conflitantes, e é para resolver esses problemas que serve esta fase do processo.
 Então, com os requisitos elicitados será analisado a consistência dos requisitos com todos os demais, a omissão ou ambiguidade nos mesmos, haverá também a priorização dos requisitos com base nas necessidades dos envolvidos além de haver a negociação do escopo com os envolvidos.</p>
 
-**5. Documentar Requisitos**
+### 2.5 Documentar Requisitos
 
 <p align="justify">Dentro dessa etapa será construído o documento de visão e a matriz de rastreabilidade com os requisitos funcionais, a especificação suplementar descrevendo os requisitos de qualidade, além de ser implementado os protótipos de baixa e alta fidelidade para melhor entendimento do sistema.</p>
 
-**6. Validar Requisitos**
+### 2.6 Validar Requisitos
 
 <p align="justify">Por fim, haverá a validação dos requisitos que deverá ocorrer junto ao cliente. Onde o mesmo poderá, ou não, aceitar os requisitos e levantar novos requisitos acerca do sistema.</p>
 
 # 3. Processo de priorização de requisitos no RUP
 
-**1. Elaborar a matriz de rastreabilidade**
+### 3.1 Elaborar a matriz de rastreabilidade
 
 <p align="justify">O primeiro passo do processo é realizar a confecção da matriz de rastreabilidade dos requisitos do nosso sistema, artefato que irá auxiliar o time a ter uma visão de todos os requisitos do sistema, assim como de onde cada um deles veio.</p>
 
@@ -84,11 +84,11 @@ A matriz de rastreabilidade seguirá o modelo abaixo:
 | P1 | O problema um é... |
 | P2 | O problema dois é... |
 
-**2. Priorizar Requisitos**
+### 3.2 Priorizar Requisitos
 
 <p align="justify">Nesta fase do processo ocorre a priorização. A priorização será feita pela equipe de gerência do projeto tomando como base a matriz de rastreabilidade. Após ser feita a priorização dos requisitos, os mesmos serão detalhados pela equipe de desenvolvimento.</p>
 
-**3. Fazer iteração**
+### 3.3 Fazer iteração
 
 <p align="justify">Nesta fase irá ocorrer a iteração da metodologia de desenvolvimento, ao final desta iteração pode haver ou não uma repriorização dos requisitos com base nos resultados e mudanças obtidas durante a iteração.</p>
 
