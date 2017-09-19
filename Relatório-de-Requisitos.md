@@ -43,6 +43,12 @@
 
 <p align="justify">A prototipação pode melhorar o entendimento de necessidades confusas, desse modo a prototipação visa desenvolver requisitos definidos anteriormente ou estabelecer novos requisitos, por esse aspecto a prototipação foi selecionada. Outro motivo pelo qual a prototipação foi escolhida é a oportunidade de validação de requisitos com o cliente, por essa característica a prototipação será usada após o <i>brainstorming</i>.</p>
 
+<p align="justify">Foi elaborado um <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Prot%C3%B3tipo-de-Baixa-Fidelidade">protótipo de baixa fidelidade</a>, com o intuito de auxiliar o time de desenvolvimento no desenvolvimento do protótipo de alta fidelidade.</p>
+
+<p align="justify">Após a elaboração do protótipo de baixa fidelidade foi elaborado a <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade-V1">primeira versão do protótipo de alta fidelidade </a>, que foi levada para ser validada juntamento com o cliente.</p>
+
+<p align="justify">Após a validação da primeira versão do protótipo de alta fidelidade, foi elaborado a <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade-V2">segunda versão do protótipo de alta fidelidade </a>, seguindo os apontamentos dados pelo cliente acerca do produto.</p>
+
 # 3. Planejamento das reuniões
 
 # 4. Elicitação dos Requisitos
