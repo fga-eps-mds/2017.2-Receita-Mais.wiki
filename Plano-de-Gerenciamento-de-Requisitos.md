@@ -6,7 +6,17 @@
 | 07/09/2017 | 1.1 | Descrição das fases do processo de coleta | Marcelo Augusto |
 | 10/09/2017 | 1.2 | Processo priorização e fases | Marcelo Augusto |
 
-## Sumário
+# Sumário
+
+[1. Introdução](#1-introdu%C3%A7%C3%A3o)
+
+[2. Processo de coleta de requisitos](#2-processo-de-coleta-de-requisitos)
+
+[3. Processo de priorização de requisitos](#3-processo-de-prioriza%C3%A7%C3%A3o-de-requisitos-no-rup)
+
+[4. Referências](#4-refer%C3%AAncias-bibliogr%C3%A1ficas)
+
+---
 
 # 1. Introdução
 
