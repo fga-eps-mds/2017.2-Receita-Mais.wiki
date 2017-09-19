@@ -57,6 +57,21 @@ O calculo é feito da forma abaixo:
 
 <p align = "justify">O resultado de ambas é dado por maioria simples dos votos, caso haja empate os jogadores que empataram com mais votos ganham a insígnia. Como por exemplo:</p>
 
+| Jogador | Votos recebidos Paladino | Votos recebidos Descobridor |
+|:----:|:------:|:---------:|
+| Jogador1 | 1 | 0 |
+| Jogador2 | 2 | 0 |
+| Jogador3 | 0 | 2 |
+| Jogador4 | 1 | 2 |
+
+Neste caso, o resultado seria:
+
+| Insígnia | Ganhador |
+|:----:|:------:|
+| O paladino | Jogador2 |
+| Descobridor dos paranauês | Jogador3 |
+| Descobridor dos paranauês | Jogador4 |
+
 # 4. Resultados da coleta semanais
 
 ### 4.1 Semana 
