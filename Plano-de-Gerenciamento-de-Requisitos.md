@@ -2,9 +2,9 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| 07/09/2017 | 1.0 | Introdução e Processo de coleta | Marcelo Augusto |
-| 07/09/2017 | 1.1 | Descrição das fases do processo de coleta | Marcelo Augusto |
-| 10/09/2017 | 1.2 | Processo priorização e fases | Marcelo Augusto |
+| 01/09/2017 | 1.0 | Introdução e Processo de coleta | Marcelo Augusto |
+| 01/09/2017 | 1.1 | Descrição das fases do processo de coleta | Marcelo Augusto |
+| 01/09/2017 | 1.2 | Processo priorização e fases | Marcelo Augusto |
 
 # Sumário
 
