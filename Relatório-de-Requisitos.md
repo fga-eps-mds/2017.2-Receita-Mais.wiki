@@ -57,6 +57,8 @@
 
 # 4. Elicitação dos Requisitos
 
+<p align="justify">Nesta parte serão expostos de onde cada requisito surgiu, ou seja, a sua pré-rastreabilidade.</p>
+
 # 5. Documentação dos Requisitos
 
 <p align="justify">Os requisitos do projeto foram documento no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Documento-de-Vis%C3%A3o#5-recursos-do-produto">Documento de visão</a> e na matriz de rastreabilidade do projeto mostrada abaixo:</p>
