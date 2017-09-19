@@ -22,13 +22,13 @@
 
 ## 2. Qual o motivo de gamificar a elaboração do projeto?
 
-<p align = "justify">Como um dos maiores riscos no decorrer dos projetos feitos na Universidade são a desistência por parte dos alunos e/ou desestímulo, o time de GPP quis buscar alguma opção que vise mitigar esses riscos, e então surgiu o tema da Gamificação que vem sendo estudado por alguns dos integrantes do time de GPP há algum tempo. </p>
+<p align = "justify">Como um dos maiores riscos no decorrer dos projetos feitos na Universidade é a desistência por parte dos alunos e/ou desestímulo, o time de GPP quis buscar alguma opção que vise mitigar esses riscos, e então surgiu o tema da Gamificação que vem sendo estudado por alguns dos integrantes do time de GPP há algum tempo. </p>
 
 ## 3. Como será feita a gamificação dentro do ambiente GPP-MDS
 
 <p align = "justify">A gamificação no ambiente GPP-MDS será feito com base em um sistema de recompensas dadas ao time de MDS de acordo com o esforço/agregação de valor empregados pelos membros do time na matéria. </p>
 
-<p align = "justify">Cada atividade entrega no prazo, hora trabalhada, assiduidade nas reuniões, votação da equipe acerca do esforço/agregação de valor e outros parâmetros valerão ronycoins e esses ronycoins devem ser trocados ao final de cada semana por uma insígnia. </p>
+<p align = "justify">Cada atividade entrega no prazo, hora trabalhada, assiduidade nas reuniões, votação da equipe acerca do esforço/agregação de valor e outros parâmetros valerão <i>ronycoins</i> e esses <i>ronycoins</i> devem ser trocados ao final de cada semana por uma insígnia. </p>
 
 <p align = "justify">No final de cada release será apresentado as insígnias conquistadas por cada integrante do time de MDS e poderão ser trocadas por recompensas.</p>
 
@@ -36,9 +36,9 @@
 
 ## 4.1. Com pontuação:
 
- * **Ronyell - Mito sagrado(Além das expectativas):** Quando o jogador consegue 30 ou mais ronycoins durante uma semana, considera-se que o mesmo teve um grande esforço e agregou um grande valor ao trabalho, ou seja, o jogador que foi além das expectativas esperadas~estipuladas pelo grupo de GPP, e por isso ele é considerado o mito sagrado.
-* **Jovem Padawan(Cumpriu as expectativas):** Quando o jogador entre 25 e 29 ronycoins durante uma semana, considera-se que o mesmo agregou valor de trabalho, ou seja, o jogador que  cumpriu com todas as expectativas dentro do prazo esperados pelo grupo de GPP, por isso é considerado Jovem Padawan.
-* **O prata 2(Abaixo das expectativas):** Quando o jogador consegue entre 20 e 24 ronycoins durante uma semana, considera-se que o mesmo teve um esforço baixo e agregou menos do que se era esperado ao trabalho e por isso ele é considerado o prata 2.
+ * **Ronyell - Mito sagrado(Além das expectativas):** Quando o jogador consegue 30 ou mais <i>ronycoins</i> durante uma semana, considera-se que o mesmo teve um grande esforço e agregou um grande valor ao trabalho, ou seja, o jogador que foi além das expectativas esperadas~estipuladas pelo grupo de GPP, e por isso ele é considerado o mito sagrado.
+* **Jovem Padawan(Cumpriu as expectativas):** Quando o jogador entre 25 e 29 <i>ronycoins</i> durante uma semana, considera-se que o mesmo agregou valor de trabalho, ou seja, o jogador que  cumpriu com todas as expectativas dentro do prazo esperados pelo grupo de GPP, por isso é considerado Jovem Padawan.
+* **O prata 2(Abaixo das expectativas):** Quando o jogador consegue entre 20 e 24 <i>ronycoins</i> durante uma semana, considera-se que o mesmo teve um esforço baixo e agregou menos do que se era esperado ao trabalho e por isso ele é considerado o prata 2.
 
 ## 4.2. Sem pontuação:
 
@@ -50,29 +50,30 @@
 
 <p align = "justify">A pontuação que definirá qual tipo de insígnia o aluno irá ganhar irá depender das suas atividades que foram passadas e foram concluídas, tendo essas atividades um peso na pontuação final.</p>
 
-<p align = "justify">A coleta de ronycoins durante o RUP será feita através de: </p>
+<p align = "justify">A coleta de <i>ronycoins</i> durante o RUP será feita através de: </p>
 
 * Horas trabalhadas
-  * O jogador ganha 1 ronycoins para cada hora trabalhada na semana, podendo acumular um total de 12 ronycoins por semana.
+  * O jogador ganha 1 <i>ronycoins</i> para cada hora trabalhada na semana, podendo acumular um total de 12 <i>ronycoins</i> por semana.
 
 * Assiduidade nas reuniões
-  * O jogador ganha 5 ronycoins à cada reunião que comparecer e perde 5 ronycoins a cada falta.
+  * O jogador ganha 5 <i>ronycoins</i> à cada reunião que comparecer e perde 5 <i>ronycoins</i> a cada falta.
 * Pontualidade nas reuniões 
-  * O jogador que chegar atrasado para uma reunião perderá 1 ronycoins. Sendo que existe um período de tolerância de 15 minutos.
+  * O jogador que chegar atrasado para uma reunião perderá 1 <i>ronycoins</i>. Sendo que existe um período de tolerância de 15 minutos.
 
 * Votação anônima
   * Insígnias com votação: Existirão campos para cada jogador escolher um dos membros para uma dada insígnia, o jogador com mais votos ganhará a insígnia.
-  * Insígnias com pontuação: Cada jogador receberá 10 ronycoins para atribuir entre os outros membros do time. Cada jogador receberá a quantidade de ronycoins que lhe foi atribuída pelos outros membros.
+  * Insígnias com pontuação: Cada jogador receberá 10 <i>ronycoins</i> para atribuir entre os outros membros do time. Cada jogador receberá a quantidade de <i>ronycoins</i> que lhe foi atribuída pelos outros membros.
 
 * Entrega de documento no prazo
-  * Os integrantes responsáveis pela confecção do documento perdem 1 ronycoins para cada dia de atraso na entrega, estipulada por GPP.
+  * Os integrantes responsáveis pela confecção do documento perdem 1 <i>ronycoins</i> para cada dia de atraso na entrega, estipulada por GPP.
 
 * Entrega de casos de uso no prazo
-  * (Só será utilizada a partir do momento que tivermos atividades de programação) 
+  * Cada caso de uso entregue no prazo resultará em 5 <i>ronycoins</i> para todos os membros estipulados para o caso de uso que contribuiram para o desenvolvimento do mesmo.
+  * Cada membro atribuído para o caso de uso perde 1 <i>ronycoin</i> por dia de atraso na entrega do mesmo.
 
 ## 6. Como coletar os ronycoins durante o Processo ágil?
 
-<p align = "justify">A coleta de ronycoins durante o processo ágil será feita através de: </p>
+<p align = "justify">A coleta de <i>ronycoins</i> durante o processo ágil será feita através de: </p>
 
 * Votação anônima
 
@@ -80,9 +81,9 @@
 
 * Pontualidade nas reuniões
 
-* Ronycoins de história feitos por Sprint
+* <i>Ronycoins</i> de história feitos por <i>Sprint</i>
 
-<p align = "justify"> O jogador pode ganhar ou perder ronycoins de acordo com o cumprimento ou não de prazos, assiduidade ou através da votação. </p>
+<p align = "justify"> O jogador pode ganhar ou perder <i>ronycoins</i> de acordo com o cumprimento ou não de prazos, assiduidade ou através da votação. </p>
 
 <p align = "justify"> Outros métodos de coleta de ronycoins podem ser adicionados no decorrer da Release 1 e 2. </p>
 
