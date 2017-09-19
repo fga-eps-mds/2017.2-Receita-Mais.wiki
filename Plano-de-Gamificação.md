@@ -36,9 +36,9 @@
 
 ## 4.1. Com pontuação:
 
- * **Ronyell - Mito sagrado(Além das expectativas):** Quando o jogador consegue 30 ou mais <i>ronycoins</i> durante uma semana, considera-se que o mesmo teve um grande esforço e agregou um grande valor ao trabalho, ou seja, o jogador que foi além das expectativas esperadas~estipuladas pelo grupo de GPP, e por isso ele é considerado o mito sagrado.
-* **Jovem Padawan(Cumpriu as expectativas):** Quando o jogador entre 25 e 29 <i>ronycoins</i> durante uma semana, considera-se que o mesmo agregou valor de trabalho, ou seja, o jogador que  cumpriu com todas as expectativas dentro do prazo esperados pelo grupo de GPP, por isso é considerado Jovem Padawan.
-* **O prata 2(Abaixo das expectativas):** Quando o jogador consegue entre 20 e 24 <i>ronycoins</i> durante uma semana, considera-se que o mesmo teve um esforço baixo e agregou menos do que se era esperado ao trabalho e por isso ele é considerado o prata 2.
+ * **Ronyell - Mito sagrado(Além das expectativas):** Quando o jogador consegue 26 ou mais <i>ronycoins</i> durante uma semana, considera-se que o mesmo teve um grande esforço e agregou um grande valor ao trabalho, ou seja, o jogador que foi além das expectativas esperadas~estipuladas pelo grupo de GPP, e por isso ele é considerado o mito sagrado.
+* **Jovem Padawan(Cumpriu as expectativas):** Quando o jogador entre 22 e 25 <i>ronycoins</i> durante uma semana, considera-se que o mesmo agregou valor de trabalho, ou seja, o jogador que  cumpriu com todas as expectativas dentro do prazo esperados pelo grupo de GPP, por isso é considerado Jovem Padawan.
+* **O prata 2(Abaixo das expectativas):** Quando o jogador consegue entre 17 e 21 <i>ronycoins</i> durante uma semana, considera-se que o mesmo teve um esforço baixo e agregou menos do que se era esperado ao trabalho e por isso ele é considerado o prata 2.
 
 ## 4.2. Sem pontuação:
 
