@@ -5,11 +5,19 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 19/09 | 1.0 | Criação do documento | Marcelo Augusto |
-
+| 19/09 | 1.2 | Adição do exemplo de questionário aplicado | Marcelo Augusto |
 
 ---
 
 # 1. Introdução
+
+<p align = "justify">Neste relatório será exposto os seguintes dados:</p>
+
+* **Exemplo de questionário aplicado na gamificação.**
+
+* **Exemplo de planilha utilizada para a coleta de pontos.**
+
+* **Resultado da coleta de ponto e ganhadores de cada insígnias.**
 
 # 2. Questionário aplicado
 
