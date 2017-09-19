@@ -54,6 +54,10 @@
 
 # 2. Processo de coleta de requisitos
 
+![Processo de coleta de requisitos](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_req/gerenciamentoRequisitos.png)
+
+<a href="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_req/gerenciamentoRequisitos.png">Processo de coleta de requisitos - Ampliar Imagem</a>
+
 ### 2.1 Definir técnicas de elicitação
 
 <p align="justify">Nesta parte do processo serão definidas as técnicas que serão utilizadas para se fazer a elicitação dos requisitos junto aos <i>steakholders</i>.</p>
@@ -81,6 +85,10 @@ Então, com os requisitos elicitados será analisado a consistência dos requisi
 
 # 3. Processo de priorização de requisitos no RUP
 
+![Processo de priorização de requisitos](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_req/priorizacao.png)
+
+<a href="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_req/priorizacao.png">Processo de priorização de requisitos - Ampliar Imagem</a>
+
 ### 3.1 Elaborar a matriz de rastreabilidade
 
 <p align="justify">O primeiro passo do processo é realizar a confecção da matriz de rastreabilidade dos requisitos do nosso sistema, artefato que irá auxiliar o time a ter uma visão de todos os requisitos do sistema, assim como de onde cada um deles veio.</p>
@@ -94,6 +102,10 @@ A matriz de rastreabilidade seguirá o modelo abaixo:
 * UC = User Case ou Caso de Uso
 
 <p align="justify">Onde cada problema pode resultar em uma ou mais necessidades, que pode resultar em uma ou mais características, que pode resultar em um ou mais requisitos que por fim, pode resultar em um ou mais casos de uso.</p>
+
+![Exemplo matriz de rastreabilidade](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_req/exemplo-matriz.png)
+
+<a href="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_req/exemplo-matriz.png">Exemplo matriz de rastreabilidade - Ampliar Imagem</a>
 
 <p align="justify">Também será feito uma tabela de descrição de cada elemento da matriz de rastreabilidade seguindo o formato:</p>
 
