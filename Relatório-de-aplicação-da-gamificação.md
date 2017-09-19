@@ -16,7 +16,7 @@
 
 * **Exemplo de questionário aplicado na gamificação.**
 
-* **Exemplo de planilha utilizada para a coleta de pontos.**
+* **Exemplo de como são coletadas as insígnias.**
 
 * **Resultado da coleta de pontos e ganhadores de cada insígnias por semana.**
 
@@ -27,7 +27,9 @@
 
 <a href="https://docs.google.com/forms/d/1LP9a_3RsYy5lLeXENkAHeGm8NLSFvQTJhkm2H_bCbvM/viewform?edit_requested=true">Exemplo de questionário aplicado aos membros do time de MDS.</a>
 
-# 3. Exemplo de planilha de coleta de pontos
+# 3. Exemplo de coleta de insígnias
+
+### 3.1 Relacionados à pontuação
 
 | Jogador | Horas trabalhadas | Reuniões comparecidas | Atraso nas reuniões | Pontuação na votação | Dias atrasados em entregas | Pontuação | Insígnia |
 |:----:|:------:|:---------:|:-----:|:----:|:------:|:---------:|:-----:|
@@ -44,7 +46,16 @@ O calculo é feito da forma abaixo:
 * Cada ponto na votação = 1 ponto.
 * Cada dia atrasado em entregas = -1 ponto.
 
-O total de pontos é dado pelo somatório de cada um dos itens acima, para cada jogador.
+<p align = "justify">O total de pontos é dado pelo somatório de cada um dos itens acima, para cada jogador.</p>
+
+### 3.2 Relacionados à votação
+
+<p align = "justify">Como dito no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gamifica%C3%A7%C3%A3o">plano de gerenciamento de gamificação</a>, existem insígnias que são coletavas através de uma votação, são elas:</p>
+
+* Insígnia do paladino.
+* Insígnia do descobridor dos paranauês.
+
+<p align = "justify">O resultado de ambas é dado por maioria simples dos votos, caso haja empate os jogadores que empataram com mais votos ganham a insígnia. Como por exemplo:</p>
 
 # 4. Resultados da coleta semanais
 
