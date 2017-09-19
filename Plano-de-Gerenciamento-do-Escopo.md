@@ -4,9 +4,9 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 29/08 | 0.1 | Introdução e Explicação do processo de gerenciamento de escopo | Marcelo Augusto |
-| 29/08 | 0.2 | Confecção do processo | Marcelo Augusto |
-| 03/09 | 0.3 | Descrição das fases do processo  | Marcelo Augusto |
+| 29/08 | 1.1 | Introdução e Explicação do processo de gerenciamento de escopo | Marcelo Augusto |
+| 29/08 | 1.2 | Confecção do processo | Marcelo Augusto |
+| 03/09 | 1.3 | Descrição das fases do processo  | Marcelo Augusto |
 
 ---
 
