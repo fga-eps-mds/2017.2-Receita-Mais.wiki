@@ -75,7 +75,7 @@ Neste caso, o resultado seria:
 
 # 4. <i>Feedbacks</i> para a equipe de MDS
 
-<p align = "justify">No questionário passado para a equipe cada membro da equipe tem que dar uma pontuação para todos os membros restantes, e além disso é dado uma mensagem que serve como um feedback do que o membro está achando do trabalho do colega. Vale ressaltar que estes feedbacks são anônimos, mas ainda assim são passados para os membros que recebem-nos como uma forma dele poder ver em o que está errando e o que os colegas de equipe estão achando do trabalho dele.</p>
+<p align = "justify">No questionário passado para a equipe cada membro da equipe tem que dar uma pontuação para todos os membros restantes, e além disso é dado uma mensagem que serve como um <i>feedback</i> do que o membro está achando do trabalho do colega. Vale ressaltar que estes <i>feedbacks</i> são anônimos, mas ainda assim são passados para os membros que recebem-nos como uma forma dele poder ver em o que está errando e o que os colegas de equipe estão achando do trabalho dele.</p>
 
 # 5. Resultados das coletas semanais
 
