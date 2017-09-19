@@ -1,1 +1,41 @@
-a
+# Histórico de Revisão
+
+|    Data    | Versão |        Descrição        |       Autor     |
+|:----------:|:------:|:-----------------------:|:---------------:|
+|  |  1.0   |  Adição das técnicas de elicitação utilizadas  |  Marcelo Augusto  |
+
+# Índice
+
+# 1. Introdução
+
+<p align="justify">O relatório dos requisitos é um artefato que é necessário para auxiliar o plano de gerenciamento de requisitos, relatando quais as decisões de projeto acerca dos requisitos foram tomadas no decorrer do projeto, decisões que ajudarão a analisar, documentar e gerenciar os requisitos.</p>
+
+# 2. Técnicas de elicitação utilizadas
+
+<p align="justify">A escolha de técnicas de elicitação varia em relação a vários fatores, como tipo da aplicação, habilidade da equipe, contexto, escala do problema, tecnologia usada, etc. A combinação de técnicas ajuda a diminuir riscos relacionados ao projeto, onde pontos fracos de uma técnica podem ser supridas por uso de outra técnica que a complemente. Dessa forma foram selecionadas três técnicas: entrevista, <i>brainstorming</i> e prototipação. As técnicas serão utilizadas de forma conjunta, quando necessário.</p>
+
+### 2.1 Entrevista
+
+<p align="justify">O objetivo da entrevista é o entendimento do problema. É necessário conhecer o cliente, quem serão os usuários e quais são as necessidades antes de propor soluções aos <i>stakeholders</i>. Nesta técnica foram aplicadas questões livres de contexto nos primeiros contatos com o cliente.</p>
+
+<p align="justify">A técnica exige que haja uma definição prévia de assuntos ou roteirização dos temas a serem debatidos durante a entrevista, para que não haja desvio de foco e desperdício de tempo, questões essas que foram definidas na fase planejar reunião do processo de coleta de requisitos, também é importante a documentação das respostas às indagações durante a entrevista.</p>
+
+<p align="justify">A técnica de entrevista foi escolhida por ter como característica o entendimento do real problema dos usuários. Ela nos dá uma compreensão global sobre o que os stakeholders fazem.</p>
+
+<p align="justify">Não somente objetiva a percepção global mas funciona para obter informações sobre aspectos específicos. A técnica será usada como primeiro contato com o cliente e para obtenção de informações específicas sobre os requisitos.</p>
+
+### 2.2 _Brainstorm_
+
+<p align="justify">O <i>brainstorming</i> é uma técnica baseada na criatividade onde são reunidos os <i>stakeholders</i> e coletados ideias durante algum período de tempo sem nenhuma crítica ou debate. Os participantes podem desenvolver ideias de outros participantes ou criar novas ideias, normalmente as ideias são registradas em uma lousa ou em papel.</p>
+
+<p align="justify">Após a fase de sugestões as ideias serão processadas e analisadas, assim elas serão discutidas com todo o grupo onde algumas serão escolhidas e priorizadas. A estimulação da criatividade é uma das consequências do <i>brainstorming</i> que induz a participação dos <i>stakeholders</i> durante todo o seu ciclo.</p>
+
+<p align="justify"><i>Brainstorming</i> foi escolhido para suprir a necessidade de cooperação entre os <i>stakeholders</i> e desenvolver a criatividade em relação aos requisitos. O <i>brainstorming</i> é uma técnica criativa e tem a capacidade de desenvolver requisitos inovadores com o intuito de projetar uma visão inicial do sistema.</p>
+
+### 2.3 Prototipação
+
+<p align="justify">A técnica de prototipação baseia-se na implementação de parte do sistema para auxiliar os próprios desenvolvedores e clientes para que ambas as partes entendam melhor os requisitos do sistemas. Os protótipos podem ser construídos em diversas situações, como por exemplo, encontrar requisitos funcionais adicionais e validação de requisitos.</p>
+
+<p align="justify">Existem dois grandes benefícios nesta técnica, o primeiro refere-se às necessidades confusas onde a prototipação tenta esclarecê-las e o segundo relaciona-se às novas necessidades que podem ser encontradas.</p>
+
+<p align="justify">A prototipação pode melhorar o entendimento de necessidades confusas, desse modo a prototipação visa desenvolver requisitos definidos anteriormente ou estabelecer novos requisitos, por esse aspecto a prototipação foi selecionada. Outro motivo pelo qual a prototipação foi escolhida é a oportunidade de validação de requisitos com o cliente, por essa característica a prototipação será usada após o <i>brainstorming</i>.</p>
