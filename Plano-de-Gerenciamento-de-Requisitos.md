@@ -126,4 +126,6 @@ A matriz de rastreabilidade seguirá o modelo abaixo:
 
 > <p align = "justify"> PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - _EUA: Project Management Institute_, 2013.</p>
 
-> <p align = "justify">ANGELO, Paulo. Dissertação de engenharia de requisitos, disponível em: <a href="http://www2.dbd.puc-rio.br/pergamum/tesesabertas/0521479_08_cap_02.pdf">Dissertação</a>, acesso em: 01/09/2017 </p>
+> <p align = "justify">ANGELO, Paulo. Dissertação de engenharia de requisitos, disponível em: <a href="http://www2.dbd.puc-rio.br/pergamum/tesesabertas/0521479_08_cap_02.pdf">Dissertação</a>, acesso em: 01 de setembro de 2017. </p>
+
+> GitHub, Trezentos - Disponível em: https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-dos-Requisitos. Acessado em: 31 de agosto de 2017.
