@@ -84,8 +84,6 @@ A matriz de rastreabilidade seguirá o modelo abaixo:
 
 # 4. Referências Bibliográficas
 
-# 8. Referências Bibliográficas
-
 > <p align = "justify"> PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - _EUA: Project Management Institute_, 2013.</p>
 
 > <p align = "justify">ANGELO, Paulo. Dissertação de engenharia de requisitos, disponível em: <a href="http://www2.dbd.puc-rio.br/pergamum/tesesabertas/0521479_08_cap_02.pdf">Dissertação</a>, acesso em: 01/09/2017 </p>
