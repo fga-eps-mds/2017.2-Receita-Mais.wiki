@@ -35,6 +35,16 @@
 |Jogador3|11|0|0|11|2|15|Muito abaixo das expectativas - Sem Insígnia|
 |Jogador4|15|1|1|11|0|27|Ronyell - Mito sagrado|
 
+O calculo é feito da forma abaixo:
+* Cada hora trabalhada = 1 ponto.
+* Cada reunião comparecida = 5 pontos.
+* Cada reunião não comparecida (sem justificativa plausível) = -5 pontos.
+* Cada atraso em reunião (15 minutos de tolerância) = -1 ponto.
+* Cada ponto na votação = 1 ponto.
+* Cada dia atrasado em entregas = -1 ponto.
+
+O total de pontos é dado pelo somatório de cada um dos itens acima, para cada jogador.
+
 # 4. Resultados da coleta semanais
 
 ### 4.1 Semana 
