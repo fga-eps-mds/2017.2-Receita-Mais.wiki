@@ -19,6 +19,9 @@
 
 * **Resultado da coleta de ponto e ganhadores de cada insígnias.**
 
+<p align = "justify">Com o intuito de expor como foi realizado o acompanhamento da gamificação no decorrer do projeto.</p>
+
+
 # 2. Questionário aplicado
 
 <a href="https://docs.google.com/forms/d/1LP9a_3RsYy5lLeXENkAHeGm8NLSFvQTJhkm2H_bCbvM/viewform?edit_requested=true">Exemplo de questionário aplicado aos membros do time de MDS.</a>
