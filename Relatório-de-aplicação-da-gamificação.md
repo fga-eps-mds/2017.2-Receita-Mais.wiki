@@ -72,7 +72,12 @@ Neste caso, o resultado seria:
 | Descobridor dos paranauês | Jogador3 |
 | Descobridor dos paranauês | Jogador4 |
 
-# 4. Resultados das coletas semanais
+
+# 4. <i>Feedbacks</i> para a equipe de MDS
+
+<p align = "justify">No questionário passado para a equipe cada membro da equipe tem que dar uma pontuação para todos os membros restantes, e além disso é dado uma mensagem que serve como um feedback do que o membro está achando do trabalho do colega. Vale ressaltar que estes feedbacks são anônimos, mas ainda assim são passados para os membros que recebem-nos como uma forma dele poder ver em o que está errando e o que os colegas de equipe estão achando do trabalho dele.</p>
+
+# 5. Resultados das coletas semanais
 
 ### 4.1 Semana 26/08 - 02/09
 
