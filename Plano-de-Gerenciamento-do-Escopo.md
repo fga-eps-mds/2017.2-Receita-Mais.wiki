@@ -86,7 +86,7 @@
 
 <p align = "justify">Serão utilizadas as técnicas de: Entrevista, <i>Brainstorm</i>, Questionários e Prototipação para a coleta de requisitos.</p>
 
-Mais detalhes acerca desta parte do processo estão descritas no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Requisitos">Plano de Gerenciamento de Requisitos.</a>
+<p align = "justify">Mais detalhes acerca desta parte do processo estão descritas no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Requisitos">Plano de Gerenciamento de Requisitos.</a></p>
 
 ### 2.3 Definir o escopo
 
