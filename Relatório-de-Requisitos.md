@@ -53,7 +53,7 @@
 
 <p align="justify">Após a elaboração do protótipo de baixa fidelidade foi elaborado a <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade-V1">primeira versão do protótipo de alta fidelidade </a>, que foi levada para ser validada juntamento com o cliente.</p>
 
-<p align="justify">Após a validação da primeira versão do protótipo de alta fidelidade, foi elaborado a <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade-V2">segunda versão do protótipo de alta fidelidade </a>, seguindo os apontamentos dados pelo cliente acerca do produto.</p>
+<p align="justify">Após a validação da primeira versão do protótipo de alta fidelidade, foi elaborado a <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade-V2">segunda versão do protótipo de alta fidelidade</a>, seguindo os apontamentos dados pelo cliente acerca da versão inicial.</p>
 
 # 4. Elicitação dos Requisitos
 
