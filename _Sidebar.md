@@ -45,6 +45,8 @@
 
 <ul>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Requisitos">Plano de Gerenciamento de Requisitos</a></li>
+
+<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Tempo"> Relatório de Requisitos</a></li>
 </ul>
 
 <hr>
