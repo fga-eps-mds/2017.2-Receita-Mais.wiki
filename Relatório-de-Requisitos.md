@@ -7,6 +7,7 @@
 |  |  1.2   |  Adição da priorização dos casos de uso  |  Marcelo Augusto  |
 |  |  1.3   |  Adição do planejamento para o questionário  |  Marcelo Augusto  |
 |  |  1.4   |  Adição do planejamento para a prototipação  |  Marcelo Augusto  |
+|  |  1.5   |  Adição da matriz de pré-rastreabilidade dos requisitos  |  Marcelo Augusto  |
 
 
 # Índice
@@ -60,6 +61,21 @@
 # 4. Elicitação dos Requisitos
 
 <p align="justify">Nesta parte serão expostos de onde cada requisito surgiu, ou seja, a sua pré-rastreabilidade.</p>
+
+|    Requisito    | Entrevista |        <i>Brainstorm</i>        |       Prototipação     |
+|:----------:|:------:|:-----------------------:|:---------------:|
+|Gerenciar e manter usuários.|<b>X</b>|||
+|Facilitar a prescrição de medicamentos e exames.|<b>X</b>|||
+|Facilitar a realização de orientações quanto ao que foi prescrito a seus pacientes.|<b>X</b>|||
+|Otimizar o tempo gasto pelo usuário profissional da saúde.|<b>X</b>|||
+|Disponibilizar ao profissional da saúde as informações referentes a cada paciente.|<b>X</b>|||
+|Possibilitar ao profissional da saúde a criação de um padrão personalizado de receita.|<b>X</b>|||
+|Permitir a realização de pesquisas sobre medicamentos, exames e receitas prescritas por outros profissionais.|<b>X</b>|||
+|Dar ao profissional de saúde a possibilidade de marcar como favoritas receitas já prescritas.|<b>X</b>|||
+|Permitir que o profissional de saúde convide pacientes para ter acesso à plataforma e participe do círculo de comunicação.|<b>X</b>|||
+|Oferecer suporte aos pacientes, com possibilidade de gerar feedbacks sobre atendimentos, medicações e comunicação direta entre os profissionais de saúde e paciente.|<b>X</b>|||
+|Garantir o acompanhamento de todas as receitas por parte dos pacientes.|<b>X</b>|||
+|Permitir que o paciente envie exames ao profissionais de saúde, de acordo com o que se fizer necessário.|<b>X</b>|||
 
 # 5. Documentação dos Requisitos
 
