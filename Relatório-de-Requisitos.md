@@ -45,7 +45,9 @@
 
 # 3. Planejamento das reuniões
 
-### 3.3 Planejamento para a prototipação
+### 3.1 Planejamento para a entrevista
+
+### 3.2 Planejamento para a prototipação
 
 <p align="justify">Foi elaborado um <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Prot%C3%B3tipo-de-Baixa-Fidelidade">protótipo de baixa fidelidade</a>, com o intuito de auxiliar o time de desenvolvimento no desenvolvimento do protótipo de alta fidelidade.</p>
 
