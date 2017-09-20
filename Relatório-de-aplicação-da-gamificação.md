@@ -127,7 +127,7 @@ Este campo para avaliação é descrito logo abaixo:
 |:----:|:------:|:------:|
 | O paladino | Guilherme Marques | 5 |
 
-<b>Nenhum jogador atingiu a marca de três pontos na votação para o descobridor dos paranauês.</b>
+<b>Nenhum jogador atingiu a marca de três votos na votação para o descobridor dos paranauês.</b>
 
 ### 4.3 Semana 6 (09/09 - 15/09)
 
