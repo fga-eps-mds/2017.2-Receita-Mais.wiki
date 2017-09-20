@@ -8,6 +8,7 @@
 | 19/09 | 1.2 | Adição do exemplo de questionário aplicado | Marcelo Augusto |
 | 19/09 | 1.3 | Adição do exemplo da planilha de coleta de insígnias | Marcelo Augusto |
 | 19/09 | 1.4 | Adição da seção feedbacks para a equipe de MDS | Marcelo Augusto |
+| 20/09 | 1.5 | Adição dos resultados da semana 4 e 5 | Marcelo Augusto |
 
 
 ---
@@ -107,6 +108,26 @@ Este campo para avaliação é descrito logo abaixo:
 | Descobridor dos paranauês | Felipe Borges| 3 |
 
 ### 4.2 Semana 5 (03/09 - 08/09)
+
+* <b> Insígnias por pontos </b>
+
+| Jogador | Horas trabalhadas | Reuniões comparecidas | Atraso nas reuniões | Pontuação na votação | Dias atrasados em entregas | Pontuação | Insígnia |
+|:----:|:------:|:---------:|:-----:|:----:|:------:|:---------:|:-----:|
+|Felipe Borges    |13|5 |0 |11|0 |29|Jovem Padawan|
+|Michel Camargo   |4 |-5|0 |8 |0 |7 |Muito abaixo das expectativas - Sem Insígnia|
+|Guilherme Marques|14|5 |0 |12|0 |31|Ronyell - Mito sagrado|
+|Mateus Nascimento|8 |5 |0 |10|0 |23|O prata 2|
+|Lucas Hiroshi    |13|5 |0 |12|0 |30|Ronyell - Mito sagrado|
+|Natália Maria    |14|5 |0 |9 |0 |28|Jovem Padawan|
+|Lucas Kishima    |13|5 |-1|9 |0 |26|Jovem Padawan|
+
+* <b> Insígnias por votação </b>
+
+| Insígnia | Ganhador(es) | Votos |
+|:----:|:------:|:------:|
+| O paladino | Guilherme Marques | 5 |
+
+<b>Nenhum jogador atingiu a marca de três pontos na votação para o descobridor dos paranauês.</b>
 
 ### 4.3 Semana 6 (09/09 - 15/09)
 
