@@ -8,7 +8,7 @@
 | 19/09 | 1.2 | Adição do exemplo de questionário aplicado | Marcelo Augusto |
 | 19/09 | 1.3 | Adição do exemplo da planilha de coleta de insígnias | Marcelo Augusto |
 | 19/09 | 1.4 | Adição da seção feedbacks para a equipe de MDS | Marcelo Augusto |
-| 20/09 | 1.5 | Adição dos resultados da semana 4 e 5 | Marcelo Augusto |
+| 20/09 | 1.5 | Adição dos resultados parciais das semanas 4, 5 e 6 | Marcelo Augusto |
 
 
 ---
