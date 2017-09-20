@@ -125,16 +125,8 @@ Este campo para avaliação é descrito logo abaixo:
 ### 5.1 Semana 4 (26/08 - 02/09)
 
 * <b> Insígnias por pontos </b>
+![Semana 4](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana4.PNG)
 
-| Jogador | Horas trabalhadas | Reuniões comparecidas | Atraso nas reuniões | Pontuação na votação | Dias atrasados em entregas | Pontuação | Insígnia |
-|:----:|:------:|:---------:|:-----:|:----:|:------:|:---------:|:-----:|
-|Felipe Borges    |14|5|0 |14|0 |33|Ronyell - Mito sagrado|
-|Michel Camargo   |9 |5|-1|4 |0 |17|Abaixo das expectativas - Sem Insígnia|
-|Guilherme Marques|14|5|0 |13|0 |32|Ronyell - Mito sagrado|
-|Mateus Nascimento|14|5|0 |12|0 |31|Ronyell - Mito sagrado|
-|Lucas Hiroshi    |14|5|0 |10|0 |29|Jovem Padawan|
-|Natália Maria    |14|5|0 |10|0 |29|Jovem Padawan|
-|Lucas Kishima    |12|5|-1|7 |0 |23|O prata 2|
 
 * <b> Insígnias por votação </b>
 
@@ -147,16 +139,7 @@ Este campo para avaliação é descrito logo abaixo:
 
 * <b> Insígnias por pontos </b>
 
-| Jogador | Horas trabalhadas | Reuniões comparecidas | Atraso nas reuniões | Pontuação na votação | Dias atrasados em entregas | Pontuação | Insígnia |
-|:----:|:------:|:---------:|:-----:|:----:|:------:|:---------:|:-----:|
-|Felipe Borges    |13|5 |0 |11|0 |29|Jovem Padawan|
-|Michel Camargo   |4 |-5|0 |8 |0 |7 |Muito abaixo das expectativas - Sem Insígnia|
-|Guilherme Marques|14|5 |0 |12|0 |31|Ronyell - Mito sagrado|
-|Mateus Nascimento|8 |5 |0 |10|0 |23|O prata 2|
-|Lucas Hiroshi    |13|5 |0 |12|0 |30|Ronyell - Mito sagrado|
-|Natália Maria    |14|5 |0 |9 |0 |28|Jovem Padawan|
-|Lucas Kishima    |13|5 |-1|9 |0 |26|Jovem Padawan|
-
+![Semana 5](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana5.PNG)
 * <b> Insígnias por votação </b>
 
 | Insígnia | Ganhador(es) | Votos |
@@ -168,16 +151,7 @@ Este campo para avaliação é descrito logo abaixo:
 ### 5.3 Semana 6 (09/09 - 15/09)
 
 * <b> Insígnias por pontos </b>
-
-| Jogador | Horas trabalhadas | Reuniões comparecidas | Atraso nas reuniões | Pontuação na votação | Dias atrasados em entregas | Pontuação | Insígnia |
-|:----:|:------:|:---------:|:-----:|:----:|:------:|:---------:|:-----:|
-|Felipe Borges    |14|5 |0 |10|0 |29|Jovem Padawan|
-|Michel Camargo   |5 |5 |-1|8 |0 |17|Abaixo das expectativas - Sem Insígnia|
-|Guilherme Marques|9 |5 |0 |12|0 |26|Jovem Padawan|
-|Mateus Nascimento|11|5 |0 |11|0 |27|Jovem Padawan|
-|Lucas Hiroshi    |14|5 |0 |10|0 |29|Jovem Padawan|
-|Natália Maria    |14|5 |0 |11|0 |30|Ronyell - Mito sagrado|
-|Lucas Kishima    |11|5 |0 |9 |0 |25|Jovem Padawan|
+![Semana 6](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana6.PNG)
 
 * <b> Insígnias por votação </b>
 
