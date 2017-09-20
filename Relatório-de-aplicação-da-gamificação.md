@@ -133,4 +133,25 @@ Este campo para avaliação é descrito logo abaixo:
 
 ### 4.3 Semana 6 (09/09 - 15/09)
 
+* <b> Insígnias por pontos </b>
+
+| Jogador | Horas trabalhadas | Reuniões comparecidas | Atraso nas reuniões | Pontuação na votação | Dias atrasados em entregas | Pontuação | Insígnia |
+|:----:|:------:|:---------:|:-----:|:----:|:------:|:---------:|:-----:|
+|Felipe Borges    |14|5 |0 |10|0 |29|Jovem Padawan|
+|Michel Camargo   |5 |5 |-1|8 |0 |17|Abaixo das expectativas - Sem Insígnia|
+|Guilherme Marques|9 |5 |0 |12|0 |26|Jovem Padawan|
+|Mateus Nascimento|11|5 |0 |11|0 |27|Jovem Padawan|
+|Lucas Hiroshi    |14|5 |0 |10|0 |29|Jovem Padawan|
+|Natália Maria    |14|5 |0 |11|0 |30|Ronyell - Mito sagrado|
+|Lucas Kishima    |11|5 |0 |9 |0 |25|Jovem Padawan|
+
+* <b> Insígnias por votação </b>
+
+| Insígnia | Ganhador(es) | Votos |
+|:----:|:------:|:------:|
+| Descobridor dos paranauês | Guilherme Marques | 3 |
+| Descobridor dos paranauês | Lucas Hiroshi | 3 |
+
+<b>Nenhum jogador atingiu a marca de três votos na votação para o paladino.</b>
+
 ### 4.4 Semana 7 (16/09 - 22/09)
