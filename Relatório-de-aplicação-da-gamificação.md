@@ -88,7 +88,7 @@ Este campo para avaliação é descrito logo abaixo:
 
 # 5. Resultados das coletas semanais
 
-### 4.1 Semana 4 (26/08 - 02/09)
+### 5.1 Semana 4 (26/08 - 02/09)
 
 * <b> Insígnias por pontos </b>
 
@@ -109,7 +109,7 @@ Este campo para avaliação é descrito logo abaixo:
 | O paladino | Felipe Borges | 5 |
 | Descobridor dos paranauês | Felipe Borges| 3 |
 
-### 4.2 Semana 5 (03/09 - 08/09)
+### 5.2 Semana 5 (03/09 - 08/09)
 
 * <b> Insígnias por pontos </b>
 
@@ -131,7 +131,7 @@ Este campo para avaliação é descrito logo abaixo:
 
 <b>Nenhum jogador atingiu a marca de três votos na votação para o descobridor dos paranauês.</b>
 
-### 4.3 Semana 6 (09/09 - 15/09)
+### 5.3 Semana 6 (09/09 - 15/09)
 
 * <b> Insígnias por pontos </b>
 
@@ -154,4 +154,8 @@ Este campo para avaliação é descrito logo abaixo:
 
 <b>Nenhum jogador atingiu a marca de três votos na votação para o paladino.</b>
 
-### 4.4 Semana 7 (16/09 - 22/09)
+### 5.4 Semana 7 (16/09 - 22/09)
+
+# 6. Premiações e Ganhadores
+
+### 6.1 Premiação 1 (27/09)
