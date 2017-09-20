@@ -8,6 +8,7 @@
 |  |  1.3   |  Adição do planejamento para o questionário  |  Marcelo Augusto  |
 |  |  1.4   |  Adição do planejamento para a prototipação  |  Marcelo Augusto  |
 |  |  1.5   |  Adição da matriz de pré-rastreabilidade dos requisitos  |  Marcelo Augusto  |
+|  |  1.6   | Adição da matriz de rastreabilidade vertical | Marcelo Augusto |
 
 
 # Índice
@@ -102,7 +103,7 @@
 
 # 5. Documentação dos Requisitos
 
-<p align="justify">Os requisitos do projeto foram documento no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Documento-de-Vis%C3%A3o#5-recursos-do-produto">Documento de visão</a> e na matriz de rastreabilidade do projeto mostrada abaixo:</p>
+<p align="justify">Os requisitos do projeto foram documento no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Documento-de-Vis%C3%A3o#5-recursos-do-produto">Documento de visão</a> e na matriz de rastreabilidade vertical do projeto mostrada abaixo:</p>
 
 # 6. Priorização dos requisitos
 
