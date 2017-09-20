@@ -63,9 +63,11 @@ O calculo é feito da forma abaixo:
 | Jogador | Votos recebidos Paladino | Votos recebidos Descobridor |
 |:----:|:------:|:---------:|
 | Jogador1 | 1 | 0 |
-| Jogador2 | 2 | 0 |
-| Jogador3 | 0 | 2 |
-| Jogador4 | 1 | 2 |
+| Jogador2 | 4 | 0 |
+| Jogador3 | 0 | 3 |
+| Jogador4 | 1 | 3 |
+| Jogador5 | 0 | 0 |
+| Jogador6 | 0 | 0 |
 
 Neste caso, o resultado seria:
 
