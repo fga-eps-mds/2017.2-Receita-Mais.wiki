@@ -107,6 +107,16 @@
 
 ### 5.1 Matriz de rastreabilidade
 
+<p align="justify">Foram levantados três problemas principais de acordo com as técnicas de elicitação utilizadas junto ao cliente, e a partir dos problemas foram levantadas as necessidades, características, requisitos e por fim os casos de uso. Segue abaixo a rastreabilidade de cada um dos problemas.</p>
+
+![Problema 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_req/matrizp1.png)
+
+![Problema 2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_req/matrizp2.png)
+
+![Problema 3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_req/matrizp3.png)
+
+Para visualizar a matriz completa <a href="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_req/matriz.png">clique aqui</a>.
+
 # 6. Priorização dos requisitos
 
 Os casos de uso priorizados para a Release 1 foram:
