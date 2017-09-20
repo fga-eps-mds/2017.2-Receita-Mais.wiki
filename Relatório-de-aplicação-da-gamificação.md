@@ -126,7 +126,7 @@ Este campo para avaliação é descrito logo abaixo:
 
 * <b> Insígnias por pontos </b>
 ![Semana 4](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana4.PNG)
-
+[Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana4.PNG)
 
 * <b> Insígnias por votação </b>
 
@@ -140,6 +140,8 @@ Este campo para avaliação é descrito logo abaixo:
 * <b> Insígnias por pontos </b>
 
 ![Semana 5](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana5.PNG)
+[Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana5.PNG)
+
 * <b> Insígnias por votação </b>
 
 | Insígnia | Ganhador(es) | Votos |
@@ -152,6 +154,8 @@ Este campo para avaliação é descrito logo abaixo:
 
 * <b> Insígnias por pontos </b>
 ![Semana 6](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana6.PNG)
+[Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana5.PNG)
+
 
 * <b> Insígnias por votação </b>
 
