@@ -85,10 +85,10 @@ Este campo para avaliação é descrito logo abaixo:
 
 # 5. Resultados das coletas semanais
 
-### 4.1 Semana 26/08 - 02/09
+### 4.1 Semana 4 (26/08 - 02/09)
 
-### 4.2 Semana 03/09 - 08/09
+### 4.2 Semana 5 (03/09 - 08/09)
 
-### 4.3 Semana 09/09 - 15/09
+### 4.3 Semana 6 (09/09 - 15/09)
 
-### 4.4 Semana 16/09 - 22/09
+### 4.4 Semana 7 (16/09 - 22/09)
