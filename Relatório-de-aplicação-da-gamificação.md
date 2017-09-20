@@ -13,6 +13,40 @@
 
 ---
 
+# Sumário
+
+[1. Introdução](#1-introdu%C3%A7%C3%A3o)
+
+[2. Questionário Aplicado](#2-question%C3%A1rio-aplicado)
+
+[3. Exemplo de coleta de insígnias](#3-exemplo-de-coleta-de-ins%C3%ADgnias)
+
+
+* [3.1 Relacionados à pontuação](#31-relacionados-%C3%A0-pontua%C3%A7%C3%A3o)
+  
+* [3.2 Relacionados à votação](#32-relacionados-%C3%A0-vota%C3%A7%C3%A3o)
+
+
+[4. Feedbacks para a equipe de MDS](#4-feedbacks-para-a-equipe-de-mds)
+
+
+[5. Resultados das coletas semanais](#5-resultados-das-coletas-semanais)
+
+
+* [5.1 Semana 4 (26/08 - 02/09)](#51-semana-4-2608---0209)
+  
+* [5.2 Semana 5 (03/09 - 08/09)](#52-semana-5-0309---0809)
+
+* [5.3 Semana 6 (09/09 - 15/09)](#53-semana-6-0909---1509)
+
+* [5.4 Semana 7 (16/09 - 22/09)](#54-semana-7-1609---2209)
+
+[6. Premiações e Ganhadores](#6-premia%C3%A7%C3%B5es-e-ganhadores)
+
+* [6.1 Premiação 1 (27/09)](#61-premia%C3%A7%C3%A3o-1-2709)
+
+---
+
 # 1. Introdução
 
 <p align = "justify">Neste relatório será exposto os seguintes dados:</p>
