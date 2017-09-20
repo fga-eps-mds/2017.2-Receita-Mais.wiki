@@ -35,10 +35,10 @@
 
 | Jogador | Horas trabalhadas | Reuniões comparecidas | Atraso nas reuniões | Pontuação na votação | Dias atrasados em entregas | Pontuação | Insígnia |
 |:----:|:------:|:---------:|:-----:|:----:|:------:|:---------:|:-----:|
-|Jogador1|8|1|0|10|0|23|Jovem Padawan|
-|Jogador2|7|1|0|8|1|19|O prata 2|
-|Jogador3|11|0|0|11|2|15|Muito abaixo das expectativas - Sem Insígnia|
-|Jogador4|15|1|1|11|0|27|Ronyell - Mito sagrado|
+|Jogador1|10|5|0|10|0|25|Jovem Padawan|
+|Jogador2|8|5|0|8|1|20|O prata 2|
+|Jogador3|11|-5|0|11|-2|15|Muito abaixo das expectativas - Sem Insígnia|
+|Jogador4|12|5|0|13|0|30|Ronyell - Mito sagrado|
 
 O calculo é feito da forma abaixo:
 * Cada hora trabalhada = 1 ponto.
