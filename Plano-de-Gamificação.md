@@ -53,7 +53,7 @@
 <p align = "justify">A coleta de <i>ronycoins</i> durante o RUP será feita através de: </p>
 
 * Horas trabalhadas
-  * O jogador ganha 1 <i>ronycoins</i> para cada hora trabalhada na semana, podendo acumular um total de 12 <i>ronycoins</i> por semana.
+  * O jogador ganha 1 <i>ronycoins</i> para cada hora trabalhada na semana, podendo acumular um total de 14 <i>ronycoins</i> por semana.
 
 * Assiduidade nas reuniões
   * O jogador ganha 5 <i>ronycoins</i> à cada reunião que comparecer e perde 5 <i>ronycoins</i> a cada falta.
