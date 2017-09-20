@@ -87,6 +87,25 @@ Este campo para avaliação é descrito logo abaixo:
 
 ### 4.1 Semana 4 (26/08 - 02/09)
 
+* <b> Insígnias por pontos </b>
+
+| Jogador | Horas trabalhadas | Reuniões comparecidas | Atraso nas reuniões | Pontuação na votação | Dias atrasados em entregas | Pontuação | Insígnia |
+|:----:|:------:|:---------:|:-----:|:----:|:------:|:---------:|:-----:|
+|Felipe Borges    |14|5|0 |14|0 |33|Ronyell - Mito sagrado|
+|Michel Camargo   |9 |5|-1|4 |0 |17|Abaixo das expectativas - Sem Insígnia|
+|Guilherme Marques|14|5|0 |13|0 |32|Ronyell - Mito sagrado|
+|Mateus Nascimento|14|5|0 |12|0 |31|Ronyell - Mito sagrado|
+|Lucas Hiroshi    |14|5|0 |10|0 |29|Jovem Padawan|
+|Natália Maria    |14|5|0 |10|0 |29|Jovem Padawan|
+|Lucas Kishima    |12|5|-1|7 |0 |23|O prata 2|
+
+* <b> Insígnias por votação </b>
+
+| Insígnia | Ganhador(es) | Votos |
+|:----:|:------:|:------:|
+| O paladino | Felipe Borges | 5 |
+| Descobridor dos paranauês | Felipe Borges| 3 |
+
 ### 4.2 Semana 5 (03/09 - 08/09)
 
 ### 4.3 Semana 6 (09/09 - 15/09)
