@@ -105,12 +105,14 @@
 
 <p align="justify">Os requisitos do projeto foram documento no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Documento-de-Vis%C3%A3o#5-recursos-do-produto">Documento de visão</a> e na matriz de rastreabilidade vertical do projeto mostrada abaixo:</p>
 
+### 5.1 Matriz de rastreabilidade
+
 # 6. Priorização dos requisitos
 
 Os casos de uso priorizados para a Release 1 foram:
 
-### 2.1 <a name="2.1">[UC01 - Manter Profissional da Saúde](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/UC01----Manter-Profissional-da-Sa%C3%BAde)</a>
+### 6.1 <a name="2.1">[UC01 - Manter Profissional da Saúde](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/UC01----Manter-Profissional-da-Sa%C3%BAde)</a>
 
-### 2.2 <a name="2.2">[UC02 - Manter Paciente](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/UC02-Manter-Paciente)</a>
+### 6.2 <a name="2.2">[UC02 - Manter Paciente](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/UC02-Manter-Paciente)</a>
 
-### 2.3 <a name="2.3">[UC03 - Realizar Login](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/UC03-Realizar-login)</a>
+### 6.3 <a name="2.3">[UC03 - Realizar Login](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/UC03-Realizar-login)</a>
