@@ -62,6 +62,7 @@
 
 * Votação anônima
   * Insígnias com votação: Existirão campos para cada jogador escolher um dos membros para uma dada insígnia, o jogador com mais votos ganhará a insígnia.
+> caso haja um empate ambos os jogadores ganham a insígnia, devendo existir NO MÍNIMO 3 votos em cada jogador ganhador.
   * Insígnias com pontuação: Cada jogador receberá 10 <i>ronycoins</i> para atribuir entre os outros membros do time. Cada jogador receberá a quantidade de <i>ronycoins</i> que lhe foi atribuída pelos outros membros.
 
 * Entrega de documento no prazo
