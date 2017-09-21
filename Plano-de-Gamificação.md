@@ -48,7 +48,7 @@
 * **Descobridor dos paranauês:** Insígnia dada ao jogador que mais descobriu coisas novas e trouxe para o grupo durante a semana, onde esta insígnia será definida apenas por votação.
 * **Commitador de bugs:** Insígnia definida à partir das semanas que tivermos atividades de programação, onde esta insígnia será definida apenas por votação.
 
-## 5. Como coletar os carlacoinsdurante o RUP?
+## 5. Como coletar os <i>carlacoins</i> durante o RUP?
 
 <p align = "justify">A pontuação que definirá qual tipo de insígnia o aluno irá ganhar irá depender das suas atividades que foram passadas e foram concluídas, tendo essas atividades um peso na pontuação final.</p>
 
@@ -74,7 +74,7 @@
   * Cada caso de uso entregue no prazo resultará em 5 <i>carlacoins</i> para todos os membros estipulados para o caso de uso que contribuiram para o desenvolvimento do mesmo.
   * Cada membro atribuído para o caso de uso perde 1 <i>carlacoin</i> por dia de atraso na entrega do mesmo.
 
-## 6. Como coletar os carlacoinsdurante o Processo ágil?
+## 6. Como coletar os <i>carlacoins</i> durante o Processo ágil?
 
 <p align = "justify">A coleta de <i>carlacoins</i> durante o processo ágil será feita através de: </p>
 
@@ -84,7 +84,7 @@
 
 * Pontualidade nas reuniões
 
-* <i>carlacoins</i> de história feitos por <i>Sprint</i>
+* Pontos de história feitos por <i>Sprint</i>
 
 <p align = "justify"> O jogador pode ganhar ou perder <i>carlacoins</i> de acordo com o cumprimento ou não de prazos, assiduidade ou através da votação. </p>
 
