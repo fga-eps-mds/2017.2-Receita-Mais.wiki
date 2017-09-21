@@ -97,6 +97,8 @@
 * <b>1 Jovem Padawan = 2 O prata 2</b>
 * <b>1 Ronyell - Mito sagrado = 1 O paladino = 1 Descobridor dos paranauês</b>
 
+<b>TODAS AS INSÍGNIAS DOS TIPO: Ronyell - Mito sagrado, O Paladino e Descobridor dos paranauês</b> expiram ao final de cada premiação, assim como todas as insígnias gastas para recuperação de prêmios.
+
 ### 7.1. <i>Stickers</i>
 
 > 3 Insígnias Ronyell - Mito sagrado
