@@ -89,11 +89,11 @@
 |    Requisito    | Entrevista |        <i>Brainstorm</i>        |       Prototipação     |
 |:----------:|:------:|:-----------------------:|:---------------:|
 |Gerenciar e manter usuários.|<b>X</b>|||
-|Facilitar a prescrição de medicamentos e exames.|<b>X</b>|<b>X</b>|<b>X</b>|
+|Facilitar a prescrição de medicamentos e exames.||<b>X</b>|<b>X</b>|
 |Facilitar a realização de orientações quanto ao que foi prescrito a seus pacientes.|<b>X</b>|<b>X</b>||
 |Otimizar o tempo gasto pelo usuário profissional da saúde.|<b>X</b>|<b>X</b>||
-|Disponibilizar ao profissional da saúde as informações referentes a cada paciente.|<b>X</b>|<b>X</b>||
-|Possibilitar ao profissional da saúde a criação de um padrão personalizado de receita.|<b>X</b>|<b>X</b>|<b>X</b>|
+|Disponibilizar ao profissional da saúde as informações referentes a cada paciente.||<b>X</b>||
+|Possibilitar ao profissional da saúde a criação de um padrão personalizado de receita.||<b>X</b>|<b>X</b>|
 |Permitir a realização de pesquisas sobre medicamentos, exames e receitas prescritas por outros profissionais.|<b>X</b>|||
 |Dar ao profissional de saúde a possibilidade de marcar como favoritas receitas já prescritas.|<b>X</b>|<b>X</b>|<b>X</b>|
 |Permitir que o profissional de saúde convide pacientes para ter acesso à plataforma e participe do círculo de comunicação.|<b>X</b>|||
