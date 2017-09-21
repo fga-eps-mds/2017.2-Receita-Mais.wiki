@@ -34,13 +34,13 @@
 
 ## 4. Divisão do esquema de insígnias:
 
-## 4.1. Com pontuação:
+### 4.1. Com pontuação:
 
  * **Ronyell - Mito sagrado(Além das expectativas):** Quando o jogador consegue 30 ou mais <i>ronycoins</i> durante uma semana, considera-se que o mesmo teve um grande esforço e agregou um grande valor ao trabalho, ou seja, o jogador que foi além das expectativas esperadas~estipuladas pelo grupo de GPP, e por isso ele é considerado o mito sagrado.
 * **Jovem Padawan(Cumpriu as expectativas):** Quando o jogador entre 25 e 29 <i>ronycoins</i> durante uma semana, considera-se que o mesmo agregou valor de trabalho, ou seja, o jogador que  cumpriu com todas as expectativas dentro do prazo esperados pelo grupo de GPP, por isso é considerado Jovem Padawan.
 * **O prata 2(Abaixo das expectativas):** Quando o jogador consegue entre 20 e 24 <i>ronycoins</i> durante uma semana, considera-se que o mesmo teve um esforço baixo e agregou menos do que se era esperado ao trabalho e por isso ele é considerado o prata 2.
 
-## 4.2. Sem pontuação:
+### 4.2. Sem pontuação:
 
 * **O paladino:** Insígnia dada ao jogador que mais ajudou os outros durante a semana, onde esta insígnia será definida apenas por votação.
 * **Descobridor dos paranauês:** Insígnia dada ao jogador que mais descobriu coisas novas e trouxe para o grupo durante a semana, onde esta insígnia será definida apenas por votação.
@@ -90,4 +90,41 @@
 
 ## 7. Premiações
 
-<p align = "justify">Serão feitas ao final de cada mês de trabalho. </p>
+<p align = "justify">Valores das insígnias para resgate de prêmios.</p>
+
+* <b>1 Ronyell - Mito sagrado = 2 Jovem Padawan</b>
+* <b>1 Ronyell - Mito sagrado = 4 O prata 2</b>
+* <b>1 Jovem Padawan = 2 O prata 2</b>
+* <b>1 Ronyell - Mito sagrado = 1 O paladino = 1 Descobridor dos paranauês</b>
+
+### 7.1. <i>Stickers</i>
+
+> 3 Insígnias Ronyell - Mito sagrado
+
+Exemplos de combinações para resgate do prêmio:
+
+* 1 Ronyell - Mito sagrado + 4 Jovem Padawan
+
+* 2 Ronyell - Mito sagrado + 4 O prata 2
+
+* 1 Ronyell - Mito sagrado + 2 Jovem Padawan + 4 O Prata 2
+
+### 7.2. Combo <i>BigMac McDonald's</i>
+
+> Primeiro colocado no <i>ranking</i> geral.
+
+### 7.3. Caixa de bombom
+
+> Segundo colocado no <i>ranking</i> geral.
+
+### 7.4. 2 RU's
+
+> Terceiro colocado no <i>ranking</i> geral.
+
+### 7.5. Critérios de desempate
+
+1. O jogador que tiver mais insígnias <b>Ronyell - Mito Sagrado</b>.
+2. O jogador que tiver mais insígnias <b>O Paladino</b>.
+3. O Jogador que tiver mais insígnias <b>O Descobridor dos paranauês</b>.
+4. O Jogador que tiver mais insígnias <b>Jovem Padawan</b>.
+5. Média de horas trabalhadas (No RUP) ou quantidade de pontos entregues (No ágil).
