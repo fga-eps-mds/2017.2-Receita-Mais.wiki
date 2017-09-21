@@ -55,7 +55,7 @@
 
 * **Exemplo de como são coletadas as insígnias.**
 
-* **Resultado da coleta de pontos e ganhadores de cada insígnias por semana.**
+* **Resultado da coleta de <i>carlacoins</i> e ganhadores de cada insígnias por semana.**
 
 <p align = "justify">Com o intuito de expor como foi realizado o acompanhamento da gamificação no decorrer do projeto.</p>
 
@@ -76,14 +76,14 @@
 |Jogador4|12|5|0|13|0|30|Ronyell - Mito sagrado|
 
 O calculo é feito da forma abaixo:
-* Cada hora trabalhada = 1 ponto.
-* Cada reunião comparecida = 5 pontos.
-* Cada reunião não comparecida (sem justificativa plausível) = -5 pontos.
-* Cada atraso em reunião (15 minutos de tolerância) = -1 ponto.
-* Cada ponto na votação = 1 ponto.
-* Cada dia atrasado em entregas = -1 ponto.
+* Cada hora trabalhada = 1 <i>carlacoin</i>.
+* Cada reunião comparecida = 5 <i>carlacoins</i>.
+* Cada reunião não comparecida (sem justificativa plausível) = -5 <i>carlacoins</i>.
+* Cada atraso em reunião (15 minutos de tolerância) = -1 <i>carlacoin</i>.
+* Cada <i>carlacoin</i> na votação = 1 <i>carlacoin</i>.
+* Cada dia atrasado em entregas = -1 <i>carlacoin</i>.
 
-<p align = "justify">O total de pontos é dado pelo somatório de cada um dos itens acima, para cada jogador.</p>
+<p align = "justify">O total de <i>carlacoins</i> é dado pelo somatório de cada um dos itens acima, para cada jogador.</p>
 
 ### 3.2 Relacionados à votação
 
@@ -124,7 +124,7 @@ Este campo para avaliação é descrito logo abaixo:
 
 ### 5.1 Semana 4 (26/08 - 02/09)
 
-* <b> Insígnias por pontos </b>
+* <b> Insígnias por <i>carlacoins</i> </b>
 ![Semana 4](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana4.PNG)
 [Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana4.PNG)
 
@@ -137,7 +137,7 @@ Este campo para avaliação é descrito logo abaixo:
 
 ### 5.2 Semana 5 (03/09 - 08/09)
 
-* <b> Insígnias por pontos </b>
+* <b> Insígnias por <i>carlacoins</i> </b>
 
 ![Semana 5](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana5.PNG)
 [Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana5.PNG)
@@ -152,7 +152,7 @@ Este campo para avaliação é descrito logo abaixo:
 
 ### 5.3 Semana 6 (09/09 - 15/09)
 
-* <b> Insígnias por pontos </b>
+* <b> Insígnias por <i>carlacoins</i> </b>
 ![Semana 6](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana6.PNG)
 [Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana5.PNG)
 
