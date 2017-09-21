@@ -119,13 +119,11 @@ Exemplos de combinações para resgate do prêmio:
 
 * Caso o primeiro colocado tenha obtido <b>NO MÍNIMO</b> 5 insígnias dos tipos: <b>Ronyell - Mito Sagrado</b> ou <b>O Paladino</b> ou <b>O Descobridor dos paranauês</b> no mês.
 
-### 7.3. Caixa de bombom
+### 7.3. Barra de chocolate
 
 > Segundo colocado no <i>ranking</i> geral.
 
 * Caso o segundocolocado tenha obtido <b>NO MÍNIMO</b> 4 insígnias dos tipos:<b>Ronyell - Mito Sagrado</b> ou <b>O Paladino</b> ou <b>O Descobridor dos paranauês</b> no mês.
-
-### 7.4. 2 RU's
 
 > Terceiro colocado no <i>ranking</i> geral.
 
