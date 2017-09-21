@@ -30,7 +30,7 @@
 
 <p align = "justify">A gamificação no ambiente GPP-MDS será feito com base em um sistema de recompensas dadas ao time de MDS de acordo com o esforço/agregação de valor empregados pelos membros do time na matéria. </p>
 
-<p align = "justify">Cada atividade entrega no prazo, hora trabalhada, assiduidade nas reuniões, votação da equipe acerca do esforço/agregação de valor e outros parâmetros valerão <i>ronycoins</i> e esses <i>ronycoins</i> devem ser trocados ao final de cada semana por uma insígnia. </p>
+<p align = "justify">Cada atividade entrega no prazo, hora trabalhada, assiduidade nas reuniões, votação da equipe acerca do esforço/agregação de valor e outros parâmetros valerão <i>carlacoins</i> e esses <i>carlacoins</i> devem ser trocados ao final de cada semana por uma insígnia. </p>
 
 <p align = "justify">No final de cada release será apresentado as insígnias conquistadas por cada integrante do time de MDS e poderão ser trocadas por recompensas.</p>
 
@@ -38,9 +38,9 @@
 
 ### 4.1. Com pontuação:
 
- * **Ronyell - Mito sagrado(Além das expectativas):** Quando o jogador consegue 30 ou mais <i>ronycoins</i> durante uma semana, considera-se que o mesmo teve um grande esforço e agregou um grande valor ao trabalho, ou seja, o jogador que foi além das expectativas esperadas~estipuladas pelo grupo de GPP, e por isso ele é considerado o mito sagrado.
-* **Jovem Padawan(Cumpriu as expectativas):** Quando o jogador entre 25 e 29 <i>ronycoins</i> durante uma semana, considera-se que o mesmo agregou valor de trabalho, ou seja, o jogador que  cumpriu com todas as expectativas dentro do prazo esperados pelo grupo de GPP, por isso é considerado Jovem Padawan.
-* **O prata 2(Abaixo das expectativas):** Quando o jogador consegue entre 20 e 24 <i>ronycoins</i> durante uma semana, considera-se que o mesmo teve um esforço baixo e agregou menos do que se era esperado ao trabalho e por isso ele é considerado o prata 2.
+ * **Ronyell - Mito sagrado(Além das expectativas):** Quando o jogador consegue 30 ou mais <i>carlacoins</i> durante uma semana, considera-se que o mesmo teve um grande esforço e agregou um grande valor ao trabalho, ou seja, o jogador que foi além das expectativas esperadas~estipuladas pelo grupo de GPP, e por isso ele é considerado o mito sagrado.
+* **Jovem Padawan(Cumpriu as expectativas):** Quando o jogador entre 25 e 29 <i>carlacoins</i> durante uma semana, considera-se que o mesmo agregou valor de trabalho, ou seja, o jogador que  cumpriu com todas as expectativas dentro do prazo esperados pelo grupo de GPP, por isso é considerado Jovem Padawan.
+* **O prata 2(Abaixo das expectativas):** Quando o jogador consegue entre 20 e 24 <i>carlacoins</i> durante uma semana, considera-se que o mesmo teve um esforço baixo e agregou menos do que se era esperado ao trabalho e por isso ele é considerado o prata 2.
 
 ### 4.2. Sem pontuação:
 
@@ -48,35 +48,35 @@
 * **Descobridor dos paranauês:** Insígnia dada ao jogador que mais descobriu coisas novas e trouxe para o grupo durante a semana, onde esta insígnia será definida apenas por votação.
 * **Commitador de bugs:** Insígnia definida à partir das semanas que tivermos atividades de programação, onde esta insígnia será definida apenas por votação.
 
-## 5. Como coletar os ronycoins durante o RUP?
+## 5. Como coletar os carlacoinsdurante o RUP?
 
 <p align = "justify">A pontuação que definirá qual tipo de insígnia o aluno irá ganhar irá depender das suas atividades que foram passadas e foram concluídas, tendo essas atividades um peso na pontuação final.</p>
 
-<p align = "justify">A coleta de <i>ronycoins</i> durante o RUP será feita através de: </p>
+<p align = "justify">A coleta de <i>carlacoins</i> durante o RUP será feita através de: </p>
 
 * Horas trabalhadas
-  * O jogador ganha 1 <i>ronycoins</i> para cada hora trabalhada na semana, podendo acumular um total de 14 <i>ronycoins</i> por semana.
+  * O jogador ganha 1 <i>carlacoins</i> para cada hora trabalhada na semana, podendo acumular um total de 14 <i>carlacoins</i> por semana.
 
 * Assiduidade nas reuniões
-  * O jogador ganha 5 <i>ronycoins</i> à cada reunião que comparecer e perde 5 <i>ronycoins</i> a cada falta.
+  * O jogador ganha 5 <i>carlacoins</i> à cada reunião que comparecer e perde 5 <i>carlacoins</i> a cada falta.
 * Pontualidade nas reuniões 
-  * O jogador que chegar atrasado para uma reunião perderá 1 <i>ronycoins</i>. Sendo que existe um período de tolerância de 15 minutos.
+  * O jogador que chegar atrasado para uma reunião perderá 1 <i>carlacoins</i>. Sendo que existe um período de tolerância de 15 minutos.
 
 * Votação anônima
   * Insígnias com votação: Existirão campos para cada jogador escolher um dos membros para uma dada insígnia, o jogador com mais votos ganhará a insígnia.
 > caso haja um empate ambos os jogadores ganham a insígnia, devendo existir NO MÍNIMO 3 votos em cada jogador ganhador.
-  * Insígnias com pontuação: Cada jogador receberá 10 <i>ronycoins</i> para atribuir entre os outros membros do time. Cada jogador receberá a quantidade de <i>ronycoins</i> que lhe foi atribuída pelos outros membros.
+  * Insígnias com pontuação: Cada jogador receberá 10 <i>carlacoins</i> para atribuir entre os outros membros do time. Cada jogador receberá a quantidade de <i>carlacoins</i> que lhe foi atribuída pelos outros membros.
 
 * Entrega de documento no prazo
-  * Os integrantes responsáveis pela confecção do documento perdem 1 <i>ronycoins</i> para cada dia de atraso na entrega, estipulada por GPP.
+  * Os integrantes responsáveis pela confecção do documento perdem 1 <i>carlacoins</i> para cada dia de atraso na entrega, estipulada por GPP.
 
 * Entrega de casos de uso no prazo
-  * Cada caso de uso entregue no prazo resultará em 5 <i>ronycoins</i> para todos os membros estipulados para o caso de uso que contribuiram para o desenvolvimento do mesmo.
-  * Cada membro atribuído para o caso de uso perde 1 <i>ronycoin</i> por dia de atraso na entrega do mesmo.
+  * Cada caso de uso entregue no prazo resultará em 5 <i>carlacoins</i> para todos os membros estipulados para o caso de uso que contribuiram para o desenvolvimento do mesmo.
+  * Cada membro atribuído para o caso de uso perde 1 <i>carlacoin</i> por dia de atraso na entrega do mesmo.
 
-## 6. Como coletar os ronycoins durante o Processo ágil?
+## 6. Como coletar os carlacoinsdurante o Processo ágil?
 
-<p align = "justify">A coleta de <i>ronycoins</i> durante o processo ágil será feita através de: </p>
+<p align = "justify">A coleta de <i>carlacoins</i> durante o processo ágil será feita através de: </p>
 
 * Votação anônima
 
@@ -84,11 +84,11 @@
 
 * Pontualidade nas reuniões
 
-* <i>Ronycoins</i> de história feitos por <i>Sprint</i>
+* <i>carlacoins</i> de história feitos por <i>Sprint</i>
 
-<p align = "justify"> O jogador pode ganhar ou perder <i>ronycoins</i> de acordo com o cumprimento ou não de prazos, assiduidade ou através da votação. </p>
+<p align = "justify"> O jogador pode ganhar ou perder <i>carlacoins</i> de acordo com o cumprimento ou não de prazos, assiduidade ou através da votação. </p>
 
-<p align = "justify"> Outros métodos de coleta de ronycoins podem ser adicionados no decorrer da Release 1 e 2. </p>
+<p align = "justify"> Outros métodos de coleta de <i>carlacoins</i> podem ser adicionados no decorrer da Release 1 e 2. </p>
 
 ## 7. Premiações
 
