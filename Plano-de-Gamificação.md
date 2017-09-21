@@ -16,13 +16,17 @@
 
 <p align = "justify"> Gamificação é o uso de mecânicas e dinâmicas de jogos para engajar pessoas, resolver problemas e melhorar o aprendizado, motivando ações e comportamentos em ambientes fora do contexto de jogos. </p>
 
-<p align = "justify"> O principal objetivo é aumentar o engajamento e despertar a curiosidade dos usuários e, além dos desafios propostos nos jogos, na gamificação as recompensas também são itens cruciais para o sucesso.</p>
+<p align = "justify"> O principal objetivo é aumentar o engajamento e despertar a curiosidade dos usuários e, além dos desafios propostos nos jogos, na gamificação as recompensas também são itens cruciais para o sucesso. É possível estabelecer metas baseadas em atividades comuns do cotidiano de uma empresa e estabelecer métricas de pontuação baseadas em conquistas e utilizando as métricas definidas, é possível criar diversos tipos de premiações (recompensas virtuais)(SILVA, 2017)</p>
 
 <p align = "justify"> A gamificação é, basicamente, usar ideias e mecanismos de jogos para incentivar alguém a fazer algo.</p>
 
 > Fonte: https://www.edools.com/o-que-e-gamificacao/
 
 ## 2. Qual o motivo de gamificar a elaboração do projeto?
+
+<p align = "justify">Engajar os membros de uma equipe ou empresa é visto por muitos autores como desafiado. Alguns estudos apontaram que funcionários desengajados se tornam muito onerosos para as empresas. Foi encontrado em um pesquisa Gallup(2009) que cerca de 17% dos funcionários das empresas americanas estavam desengajados, e essa falta de engajamento custava cerca de 370 bilhões de dólares em prejuízos, isso se deve a perda de produtividade dos funcionários.Pessoas desengajadas impactam muito em um projeto. Além da baixa produtividade pode ocorrer o aumento da rotatividade, a qualidade do produto ou processo.</p>
+
+<p align = "justify">A gamificação está se mostrando muito eficiente, pois os membros de uma equipe e como estão sendo gerenciados está se tornando cada vez mais uma peça fundamental para aumentar a vantagem competitiva de uma empresa. Os gerentes precisam se adequar a esse novo paradigma de tentar ao máximo cativar os funcionários e clientes, só assim será possível atingir a produtividade, lucratividade e manter os funcionários satisfeitos.</p>
 
 <p align = "justify">Como um dos maiores riscos no decorrer dos projetos feitos na Universidade é a desistência por parte dos alunos e/ou desestímulo, o time de GPP quis buscar alguma opção que vise mitigar esses riscos, e então surgiu o tema da Gamificação que vem sendo estudado por alguns dos integrantes do time de GPP há algum tempo. </p>
 
@@ -136,3 +140,8 @@ Exemplos de combinações para resgate do prêmio:
 3. O Jogador que tiver mais insígnias <b>O Descobridor dos paranauês</b>.
 4. O Jogador que tiver mais insígnias <b>Jovem Padawan</b>.
 5. Média de horas trabalhadas (No RUP) ou quantidade de pontos entregues (No ágil).
+
+# 8 Referências
+https://monografias.ufrn.br/jspui/bitstream/123456789/4184/1/tcc_gamificacao.pdf
+https://repositorio.ufsc.br/xmlui/bitstream/handle/123456789/176717/345810.pdf?sequence=1&isAllowed=y
+www.teses.usp.br/teses/disponiveis/12/12139/tde.../GustavoPerriGalegaleVC.pdf
