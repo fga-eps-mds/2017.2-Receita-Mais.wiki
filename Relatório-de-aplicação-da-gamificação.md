@@ -170,4 +170,6 @@ Este campo para avaliação é descrito logo abaixo:
 
 # 6. Premiações e Ganhadores
 
-### 6.1 Premiação 1 (27/09)
+### 6.1 Ranking geral do mês 1
+
+### 6.2 Premiação 1 (27/09)
