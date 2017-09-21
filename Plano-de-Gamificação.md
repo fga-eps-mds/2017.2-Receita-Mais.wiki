@@ -5,6 +5,8 @@
 | 08/08/2017 |   1.0    | Inserção do plano de gamificação |  Marcelo Augusto   |
 | 08/08/2017 |   1.1    | Pontos, Insígnias e Como coletar pontos |  Thiago Nogueira   |
 | 12/08/2017 |   1.2    | Edição de alguns pontos no plano de gamificação |  Marcelo Augusto   |
+| 21/09/2017 |   1.3    | Adição dos critérios das premiações e premiações |  Marcelo Augusto   |
+
 
 ---
 
