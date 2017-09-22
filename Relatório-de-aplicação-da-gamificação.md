@@ -139,6 +139,7 @@ Este campo para avaliação é descrito logo abaixo:
 * Insignias coletadas
 
 ![Semana 4](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/insignias4.png)
+
 [Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/insignias4.png)
 
 
