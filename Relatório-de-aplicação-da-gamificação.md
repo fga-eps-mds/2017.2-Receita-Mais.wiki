@@ -160,6 +160,7 @@ Este campo para avaliação é descrito logo abaixo:
 * Insignias coletadas
 
 ![Semana 5](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/insignias5.png)
+
 [Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/insignias5.png)
 
 
@@ -167,6 +168,7 @@ Este campo para avaliação é descrito logo abaixo:
 
 * <b> Insígnias por <i>carlacoins</i> </b>
 ![Semana 6](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana6.png)
+
 [Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana6.png)
 
 
@@ -182,6 +184,7 @@ Este campo para avaliação é descrito logo abaixo:
 * Insignias coletadas
 
 ![Semana 6](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/insignias6.png)
+
 [Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/insignias6.png)
 
 ### 5.4 Semana 7 (16/09 - 22/09)
