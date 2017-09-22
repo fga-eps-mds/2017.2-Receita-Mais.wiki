@@ -125,8 +125,8 @@ Este campo para avaliação é descrito logo abaixo:
 ### 5.1 Semana 4 (26/08 - 02/09)
 
 * <b> Insígnias por <i>carlacoins</i> </b>
-![Semana 4](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana4.PNG)
-[Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana4.PNG)
+![Semana 4](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana4.png)
+[Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana4.png)
 
 * <b> Insígnias por votação </b>
 
@@ -139,8 +139,8 @@ Este campo para avaliação é descrito logo abaixo:
 
 * <b> Insígnias por <i>carlacoins</i> </b>
 
-![Semana 5](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana5.PNG)
-[Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana5.PNG)
+![Semana 5](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana5.png)
+[Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana5.png)
 
 * <b> Insígnias por votação </b>
 
@@ -153,8 +153,8 @@ Este campo para avaliação é descrito logo abaixo:
 ### 5.3 Semana 6 (09/09 - 15/09)
 
 * <b> Insígnias por <i>carlacoins</i> </b>
-![Semana 6](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana6.PNG)
-[Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana5.PNG)
+![Semana 6](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana6.png)
+[Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana6.png)
 
 
 * <b> Insígnias por votação </b>
