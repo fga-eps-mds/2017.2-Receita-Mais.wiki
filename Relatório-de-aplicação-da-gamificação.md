@@ -136,7 +136,7 @@ Este campo para avaliação é descrito logo abaixo:
 | O paladino | Felipe Borges | 5 |
 | Descobridor dos paranauês | Felipe Borges| 3 |
 
-* Insignias coletadas
+* <b>Insignias coletadas</b>
 
 ![Semana 4](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/insignias4.png)
 
@@ -158,7 +158,7 @@ Este campo para avaliação é descrito logo abaixo:
 
 <b>Nenhum jogador atingiu a marca de três votos na votação para o descobridor dos paranauês.</b>
 
-* Insignias coletadas
+* <b>Insignias coletadas</b>
 
 ![Semana 5](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/insignias5.png)
 
@@ -182,7 +182,7 @@ Este campo para avaliação é descrito logo abaixo:
 
 <b>Nenhum jogador atingiu a marca de três votos na votação para o paladino.</b>
 
-* Insignias coletadas
+* <b>Insignias coletadas</b>
 
 ![Semana 6](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/insignias6.png)
 
