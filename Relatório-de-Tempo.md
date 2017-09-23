@@ -18,7 +18,7 @@ As atividades foram definidas de acordo com a necessidade, levando em conta a es
 
 # 3. Estimativa de Duração das Atividades
 
-As atividades foram estimadas, como o planejado no plano de gerenciamento de tempo. Após a definição das atividades que seriam realizadas, cada um dos membros da equipe de gerência do projeto estimou o valor de todas as atividades com a técnica de revisão e avaliação de programa, onde foi estimado o tempo do otimista, do pessimista e o tempo mais provável. Foi retirado a média dos valores de cada uma das atividades e está é a estimativa final. As estimativas feitas podem ser encontradas na seguinte [planilha](https://docs.google.com/spreadsheets/d/1NBtoaHHou1IizicxLA1GrYJfJ3D-qiGbTcNIOANaeEM/edit?usp=sharing). 
+As atividades foram estimadas, como o planejado no plano de gerenciamento de tempo. Após a definição das atividades que seriam realizadas, cada um dos membros da equipe de gerência do projeto estimou o valor de todas as atividades com a técnica de revisão e avaliação de programa, onde foi estimado o tempo do otimista, do pessimista e o tempo mais provável. Foi retirado a média dos valores de cada uma das atividades e está é a estimativa final. As estimativas feitas podem ser encontradas na seguinte [planilha](https://docs.google.com/spreadsheets/d/1NBtoaHHou1IizicxLA1GrYJfJ3D-qiGbTcNIOANaeEM/edit?usp=sharing). As planilhas relacionadas a cada semana de trabalho se encontram no [Google Drive](https://drive.google.com/drive/folders/0B8NzTf6s1EyBUUxJRlZKZ1ZrazQ?usp=sharing).
 
 # 4. Caminho Crítico
 
