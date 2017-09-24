@@ -71,7 +71,7 @@
 <hr>
 
 <ul>
-      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Riscos">Plano de Gerenciamento de Risco</a></li>
+      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Riscos">Plano de Gerenciamento de Riscos</a></li>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Detalhamento-dos-Riscos">Detalhamento dos Riscos</a></li>
 </ul>
 
