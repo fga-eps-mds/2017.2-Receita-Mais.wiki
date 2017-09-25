@@ -121,7 +121,7 @@ Exemplos de combinações para resgate do prêmio:
 
 > Primeiro colocado no <i>ranking</i> geral.
 
-* Caso o primeiro colocado tenha obtido <b>NO MÍNIMO</b> 5 insígnias dos tipos: <b>Ronyell - Mito Sagrado</b> ou <b>O Paladino</b> ou <b>O Descobridor dos paranauês</b> no mês.
+* Caso o primeiro colocado tenha obtido <b>NO MÍNIMO</b> 4 insígnias dos tipos: <b>Ronyell - Mito Sagrado</b> ou <b>O Paladino</b> ou <b>O Descobridor dos paranauês</b> no mês.
 
 ### 7.3. Barra de chocolate
 
