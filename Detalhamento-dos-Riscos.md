@@ -807,7 +807,7 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 		  </tr>
 		  <tr class="row78">
 			<td class="column0 style10 s"><b>Monitoramento</b></td>
-			<td class="column1 style11 s style12" colspan="2">Verificar opinião do especialista</td>
+			<td class="column1 style11 s style12" colspan="2">Verificar opinião do especialista (Carla Rocha ou coaches)</td>
 		  </tr>
 		  <tr class="row79">
 			<td class="column0 style13 s"><b>Intervenção Recomendada</b></td>
