@@ -215,4 +215,8 @@ Este campo para avaliação é descrito logo abaixo:
 
 [Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/rankingSetembro.png)
 
+
 ### 6.2 Premiação 1 (27/09)
+![Semana 7](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/podiumSetembro.png)
+
+[Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/podiumSetembro.png)
