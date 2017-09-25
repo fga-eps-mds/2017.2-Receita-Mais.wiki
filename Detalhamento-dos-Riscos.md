@@ -163,8 +163,8 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 		  </tr>
 		  <tr class="row15">
 			<td class="column0 style2 s">RN15</td>
-			<td class="column1 style2 s">Estimativa equivocada</td>
-			<td class="column2 style2 s">Erro na estimação do esforço necessário para o cumprimento da atividade</td>
+			<td class="column1 style2 s">Erro na estimação do esforço necessário para o cumprimento da atividade</td>
+			<td class="column2 style2 s">Integrantes da equipe de gerência inexperientes</td>
 			<td class="column3 style2 s">Sobrecarga para alguns membros</td>
 			<td class="column4 style2 s">Estimativa</td>
 		  </tr>
