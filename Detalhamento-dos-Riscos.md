@@ -802,7 +802,7 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 		  </tr>
 		  <tr class="row77">
 			<td class="column0 style2 s">RN20</td>
-			<td class="column1 style2 s">Transferir</td>
+			<td class="column1 style2 s">Mitigar</td>
 			<td class="column2 style2 s">Equipe de gerência de projeto</td>
 		  </tr>
 		  <tr class="row78">
