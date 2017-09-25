@@ -121,19 +121,25 @@ Exemplos de combinações para resgate do prêmio:
 
 > Primeiro colocado no <i>ranking</i> geral.
 
-* Caso o primeiro colocado tenha obtido <b>NO MÍNIMO</b> 4 insígnias dos tipos: <b>Ronyell - Mito Sagrado</b> ou <b>O Paladino</b> ou <b>O Descobridor dos paranauês</b> no mês.
+* Caso o primeiro colocado tenha obtido <b>NO MÍNIMO</b> 4 insígnias dos tipos: <b>Ronyell - Mito Sagrado</b>, <b>O Paladino</b> ou <b>O Descobridor dos paranauês</b> no mês.
+
+> Caso o jogador não tenha conseguido o número mínimo de insígnias necessários para a coleta do prêmio, a equipe de GPP julgará se o mesmo ganhará a premiação.
 
 ### 7.3. Barra de chocolate
 
 > Segundo colocado no <i>ranking</i> geral.
 **2 Barras**
 
-* Caso o segundo colocado tenha obtido <b>NO MÍNIMO</b> 3 insígnias dos tipos: <b>Ronyell - Mito Sagrado</b> ou <b>O Paladino</b> ou <b>O Descobridor dos paranauês</b> no mês.
+* Caso o segundo colocado tenha obtido <b>NO MÍNIMO</b> 3 insígnias dos tipos: <b>Ronyell - Mito Sagrado</b>, <b>O Paladino</b> ou <b>O Descobridor dos paranauês</b> no mês.
+
+> Caso o jogador não tenha conseguido o número mínimo de insígnias necessários para a coleta do prêmio, a equipe de GPP julgará se o mesmo ganhará a premiação.
 
 > Terceiro colocado no <i>ranking</i> geral.
 **1 Barras**
 
-* Caso o terceiro colocado tenha obtido <b>NO MÍNIMO</b> 2 insígnias dos tipos: <b>Ronyell - Mito Sagrado</b> ou <b>O Paladino</b> ou <b>O Descobridor dos paranauês</b> no mês.
+* Caso o terceiro colocado tenha obtido <b>NO MÍNIMO</b> 2 insígnias dos tipos: <b>Ronyell - Mito Sagrado</b>, <b>O Paladino</b> ou <b>O Descobridor dos paranauês</b> no mês.
+
+> Caso o jogador não tenha conseguido o número mínimo de insígnias necessários para a coleta do prêmio, a equipe de GPP julgará se o mesmo ganhará a premiação.
 
 ### 7.5. Critérios de desempate
 
