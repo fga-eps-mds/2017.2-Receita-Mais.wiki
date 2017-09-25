@@ -676,7 +676,7 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 		  </tr>
 		  <tr class="row49">
 			<td class="column0 style17 s">RN13</td>
-			<td class="column1 style18 s">Mitigar</td>
+			<td class="column1 style18 s">Transferir</td>
 			<td class="column2 style19 s">Equipe de Gerência de Projeto</td>
 		  </tr>
 		  <tr class="row50">
@@ -685,7 +685,7 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 		  </tr>
 		  <tr class="row51">
 			<td class="column0 style20 s"><b>Intervenção Recomendada</b></td>
-			<td class="column1 style21 s style12" colspan="2">Redistribuir atividades entre os membros motivados.</td>
+			<td class="column1 style21 s style12" colspan="2"> Comunicar à Rocha Carla e redistribuir atividades entre os membros motivados.</td>
 		  </tr>
 		  <tr class="row52">
 			<td class="column0 style1 s"><b>ID</b></td>
