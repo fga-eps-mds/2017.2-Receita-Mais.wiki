@@ -128,7 +128,7 @@ Exemplos de combinações para resgate do prêmio:
 > Segundo colocado no <i>ranking</i> geral.
 **2 Barras**
 
-* Caso o segundocolocado tenha obtido <b>NO MÍNIMO</b> 4 insígnias dos tipos:<b>Ronyell - Mito Sagrado</b> ou <b>O Paladino</b> ou <b>O Descobridor dos paranauês</b> no mês.
+* Caso o segundo colocado tenha obtido <b>NO MÍNIMO</b> 3 insígnias dos tipos: <b>Ronyell - Mito Sagrado</b> ou <b>O Paladino</b> ou <b>O Descobridor dos paranauês</b> no mês.
 
 > Terceiro colocado no <i>ranking</i> geral.
 **1 Barras**
