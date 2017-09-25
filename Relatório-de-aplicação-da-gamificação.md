@@ -189,6 +189,24 @@ Este campo para avaliação é descrito logo abaixo:
 [Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/insignias6.png)
 
 ### 5.4 Semana 7 (16/09 - 22/09)
+* <b> Insígnias por <i>carlacoins</i> </b>
+
+![Semana 7](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana7.png)
+[Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/semana7.png)
+
+* <b> Insígnias por votação </b>
+
+| Insígnia | Ganhador(es) | Votos |
+|:----:|:------:|:------:|
+| O paladino | Guilherme Marques | 3 |
+| Descobridor dos paranauês | Mateus Nóbrga | 4 |
+
+* <b>Insignias coletadas</b>
+
+![Semana 7](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/insignias7.png)
+
+[Ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/insignias7.png)
+
 
 # 6. Premiações e Ganhadores
 
