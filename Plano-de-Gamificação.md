@@ -132,8 +132,6 @@ Exemplos de combinações para resgate do prêmio:
 
 * Caso o segundo colocado tenha obtido <b>NO MÍNIMO</b> 3 insígnias dos tipos: <b>Ronyell - Mito Sagrado</b>, <b>O Paladino</b> ou <b>O Descobridor dos paranauês</b> no mês.
 
-> Caso o jogador não tenha conseguido o número mínimo de insígnias necessários para a coleta do prêmio, a equipe de GPP julgará se o mesmo ganhará a premiação.
-
 > Terceiro colocado no <i>ranking</i> geral.
 **1 Barras**
 
