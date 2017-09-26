@@ -8,12 +8,41 @@
 |05/09/2017|0.3|Documentação dos Riscos|Ronyell Henrique|
 |05/09/2017|1.0|Respostas aos Riscos e Responsabilidades|Ronyell Henrique|
 
+---
+
+# Sumário
+
+[1. Introdução](#1-introdu%C3%A7%C3%A3o)
+
+* [1.1 Objetivos](#11-objetivos)
+  
+* [1.2 Referências](#12-refer%C3%AAncias)
+
+[2. Identificação dos Riscos](#2-identifica%C3%A7%C3%A3o-dos-riscos)
+
+* [2.1 Comparação Análoga e Check-Lists](#21-compara%C3%A7%C3%A3o-an%C3%A1loga-e-check-lists)
+  
+* [2.2 SWOT](#22-swot)
+
+[3. Documentação dos Riscos](#3-documenta%C3%A7%C3%A3o-dos-riscos)
+
+* [3.1 Registro](#31-registro)
+  
+* [3.2 Priorização](#32-prioriza%C3%A7%C3%A3o)
+
+[4. Resposta aos Riscos e Responsabilidades](#4--resposta-aos-riscos-e-responsabilidades)
+
+* [4.1 Riscos Negativos](#41-riscos-negativos)
+  
+* [4.2 Riscos Positivos](#42-riscos-positivos)
+ 
+---
 
 # 1. Introdução
 
 ## 1.1 Objetivos  
 
-O objetivo deste documento é discriminar os riscos referentes ao projeto seguindo o processo definido no plano de gerenciamento de riscos. Portanto, as atividades de identificação, análise quantitativa e qualitativa dos riscos estão presentes nesse artefato.
+<p align = "justify">O objetivo deste documento é discriminar os riscos referentes ao projeto seguindo o processo definido no plano de gerenciamento de riscos. Portanto, as atividades de identificação, análise quantitativa e qualitativa dos riscos estão presentes nesse artefato.</p>
 
 ## 1.2 Referências
 
@@ -33,12 +62,13 @@ O objetivo deste documento é discriminar os riscos referentes ao projeto seguin
 # 2. Identificação dos Riscos
 
 ## 2.1 Comparação Análoga e Check-Lists
-A comparação análogo tem como base a ideia de que nenhum projeto é único e inovador, portanto, é feita a identificação de projetos similares para que os dados providos por estes possam ser utilizados para uma elaboração mais coerente com o projeto. 
-Dado que o contexto dos projetos realizados nas disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software são similares, o uso da comparação análoga para o levantamento de check-list foi usado com a utilização dos dados dos seguintes projetos: Missão Nascente, Wikilegis, Trezentos, Plataforma de Jogos e Escola X.
+<p align = "justify">A comparação análogo tem como base a ideia de que nenhum projeto é único e inovador, portanto, é feita a identificação de projetos similares para que os dados providos por estes possam ser utilizados para uma elaboração mais coerente com o projeto. </p>
+
+<p align = "justify">Dado que o contexto dos projetos realizados nas disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software são similares, o uso da comparação análoga para o levantamento de check-list foi usado com a utilização dos dados dos seguintes projetos: Missão Nascente, Wikilegis, Trezentos, Plataforma de Jogos e Escola X.</p>
 
 ## 2.2 SWOT
 
-A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (Forças, Oportunidades, Fraquezas e Ameaças) foi usada para verificar estes pontos de vista aplicados ao contexto da equipe, esta foi usada para levantamento dos prováveis riscos do projeto. A análise do ambiente interno é feita através de duas bases: Forças e Fraquezas. As forças são as vantagens internas, enquanto as fraquezas são as desvantagens. Portanto, tende-se a trabalhar para ressaltar as forças e diminuir as fraquezas. A análise externa, por outro lado, é obtido através dos dois outros quadrantes: Oportunidades e Ameaças.
+<p align = "justify">A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (Forças, Oportunidades, Fraquezas e Ameaças) foi usada para verificar estes pontos de vista aplicados ao contexto da equipe, esta foi usada para levantamento dos prováveis riscos do projeto. A análise do ambiente interno é feita através de duas bases: Forças e Fraquezas. As forças são as vantagens internas, enquanto as fraquezas são as desvantagens. Portanto, tende-se a trabalhar para ressaltar as forças e diminuir as fraquezas. A análise externa, por outro lado, é obtido através dos dois outros quadrantes: Oportunidades e Ameaças.</p>
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/FOFA.png)
 
