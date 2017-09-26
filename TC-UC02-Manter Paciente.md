@@ -17,7 +17,7 @@ ___
 
 * **Dados Necessários**
 
-<p align = "justify">Nome, Data de nascimento, CPF, Número de telefone, Sexo, Senha e Confirmação de Senha.</p>
+<p align = "justify">Nome, Data de nascimento, documento de identificação, Número de telefone, Sexo, Senha e Confirmação de Senha.</p>
 
 ___
 **TC 02 - Falha no cadastro do paciente**
@@ -36,7 +36,7 @@ ___
 
 * **Dados Necessários**
 
-<p align = "justify">Nome, Data de nascimento, CPF, Número de telefone, Sexo, Senha e Confirmação de Senha.</p>
+<p align = "justify">Nome, Data de nascimento, documento de identificação, Número de telefone, Sexo, Senha e Confirmação de Senha.</p>
 
 ___
 **TC 03 - Dados do paciente editados com sucesso**
