@@ -97,6 +97,6 @@ ___
 
 RN|Campo|Formato|Obrigatoriedade|Valor
 -|-|-|-|-
-**RN01** |Email|String (5 a 30 caracteres)|Sim|exemplo@exemplo.com
+**RN01** |Email|String (5 a 50 caracteres)|Sim|exemplo@exemplo.com
 **RN02** |Senha|String (6 a 12 caracteres)|Sim|--
 ___
