@@ -36,10 +36,10 @@
 
 | Ferramenta | Versão | Descrição |
 |:----:|:------:|:---------:|
-| Atom | - | Editor de Texto |
+| Atom | 1.19.6 | Editor de Texto |
 | Docker | 17.06.2-ce| Ferramenta de isolamento de ambiente|
 | Docker-Compose | 1.16.0| Ferramenta de gerenciamento de containers Docker|
-| Git | - | Ferramenta para versionamento |
+| Git | 2.4.7 | Ferramenta para versionamento |
 | GitHub | - | Local de hospedagem do repositório do projeto |
 | Heroku | - | Ferramenta para deploy contínuo  |
 | Travis | - | Ferramenta para integração contínua  |
