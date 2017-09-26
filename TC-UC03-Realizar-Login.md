@@ -112,4 +112,4 @@ ___
 
 * **Dados Necessários**
 
-<p align = "justify">E-mail e senha</p>
+<p align = "justify">E-mail e senha.</p>
