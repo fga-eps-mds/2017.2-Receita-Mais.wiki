@@ -5,7 +5,7 @@
 | 07/09/2017 | 1.0 | Processo de Gerenciamento de Integração | Thiago Nogueira|
 | 07/09/2017 | 1.1 | Construção do documento | Thiago Nogueira|
 | 10/09/2017 | 1.2 | Passando para Wiki | Thiago Nogueira|
-| 26/09/2017 | 1.2 | Revisão final | Marcelo Augusto |
+| 26/09/2017 | 1.3 | Revisão final | Marcelo Augusto |
 
 ## Sumário
 
@@ -77,7 +77,7 @@ Esse plano tem como propósito definir, preparar e coordenar todos os demais pla
 
 # 6. Monitorar e Controlar
 
-<p align="justify"> Este processo tem como meta acompanhar, analisar e registrar o progresso do que ficou definido como meta no plano de gerenciamento de projeto. É nesta atividade que as partes interessadas podem ter um feedback da situação atual do projeto, possibilitando assim previsões de orçamento, cronograma e escopo baseado nos dados que foram levantados durante esse processo. O monitoramento contínuo fornece à equipe de gerenciamento uma compreensão clara da saúde do projeto.
+<p align="justify"> Este processo tem como meta acompanhar, analisar e registrar o progresso do que ficou definido como meta no plano de gerenciamento de projeto. É nesta atividade que as partes interessadas podem ter um <i>feedback</i> da situação atual do projeto, possibilitando assim previsões de orçamento, cronograma e escopo baseado nos dados que foram levantados durante esse processo. O monitoramento contínuo fornece à equipe de gerenciamento uma compreensão clara da saúde do projeto.
 Este processo pode ser detalhado da seguinte maneira :
 
 * Comparação do desempenho real do projeto com o plano de gerenciamento do projeto;
