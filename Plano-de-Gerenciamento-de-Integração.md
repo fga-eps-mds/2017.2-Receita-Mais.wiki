@@ -5,6 +5,7 @@
 | 07/09/2017 | 1.0 | Processo de Gerenciamento de Integração | Thiago Nogueira|
 | 07/09/2017 | 1.1 | Construção do documento | Thiago Nogueira|
 | 10/09/2017 | 1.2 | Passando para Wiki | Thiago Nogueira|
+| 26/09/2017 | 1.2 | Revisão final | Marcelo Augusto |
 
 ## Sumário
 
@@ -26,11 +27,9 @@
 
 # 1. Introdução
 
-<p align="justify"> O presente documento tem como propósito esclarecer como ocorrerão os processos para identificar, definir e integrar todos os demais processos e atividades que ocorrem durante o gerenciamento de um projeto.
+<p align="justify"> O presente documento tem como propósito esclarecer como ocorrerão os processos para identificar, definir e integrar todos os demais processos e atividades que ocorrem durante o gerenciamento de um projeto.</p>
 
-O plano de gerenciamento de integração possibilita o embasamento da equipe  na escolha mais correta de alocação de recurso para as primeiras atividades. É através deste plano que será gerado artefatos essenciais como o termo de abertura e o termo de gerenciamento de projeto. O plano também auxilia de forma eficiente a integrar todas as áreas dos projeto fazendo assim um gerenciamento entre suas dependências
-
-</p>
+<p align="justify">O plano de gerenciamento de integração possibilita o embasamento da equipe  na escolha mais correta de alocação de recurso para as primeiras atividades. É através deste plano que será gerado artefatos essenciais como o termo de abertura e o termo de gerenciamento de projeto. O plano também auxilia de forma eficiente a integrar todas as áreas dos projeto fazendo assim um gerenciamento entre suas dependências.</p>
 
 # 2. Processo de Gerenciamento de Integração
 
