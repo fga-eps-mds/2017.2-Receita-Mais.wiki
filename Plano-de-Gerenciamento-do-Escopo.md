@@ -7,6 +7,7 @@
 | 29/08 | 1.1 | Introdução e Explicação do processo de gerenciamento de escopo | Marcelo Augusto |
 | 29/08 | 1.2 | Confecção do processo | Marcelo Augusto |
 | 03/09 | 1.3 | Descrição das fases do processo  | Marcelo Augusto |
+| 26/09 | 1.4 | Revisando a descrição das técnicas de elicitação da coleta de requisitos  | Marcelo Augusto |
 
 ---
 
@@ -84,7 +85,7 @@
 
 <p align = "justify">Nele será determinado e documentado os requisitos obtido através dos <i>steakholders</i>  para se conseguir atingir os objetidos do projeto. Ele é de suma importância, pois a coleta de requisitos fornece informações cruciais para o entendimento do escopo do projeto.</p>
 
-<p align = "justify">Serão utilizadas as técnicas de: Entrevista, <i>Brainstorm</i>, Questionários e Prototipação para a coleta de requisitos.</p>
+<p align = "justify">Serão utilizadas as técnicas de: Entrevista, <i>Brainstorm</i> e Prototipação para a coleta de requisitos.</p>
 
 <p align = "justify">Mais detalhes acerca desta parte do processo estão descritas no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Requisitos">Plano de Gerenciamento de Requisitos.</a></p>
 
