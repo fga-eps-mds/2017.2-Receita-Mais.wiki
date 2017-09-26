@@ -136,4 +136,5 @@ O tempo estimado será a média das estimativas feitas pelos membros da equipe d
 
 # 5. Cronograma
 
-< Link do cronograma >
+O cronograma pode ser visto no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Tempo">Relatório de tempo</a>.
+
