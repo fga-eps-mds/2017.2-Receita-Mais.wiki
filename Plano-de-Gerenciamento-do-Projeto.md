@@ -133,7 +133,7 @@
 
 <p align = "justify">No [Termo de Abertura do Projeto][Termo de Abertura do Projeto] a linha de base do custo está resumida levando-se em consideração o tempo trabalhado, em horas, e o custo de aquisição de equipamentos.</p>
 
-<p align = "justify">Uma descrição mais detalhada sobre a previsão e controle de custos durante o projeto pode ser observado no [Plano de Gerenciamento de Custo]().</p>
+<p align = "justify">Uma descrição mais detalhada sobre a previsão e controle de custos durante o projeto pode ser observado no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Custo">Plano de Gerenciamento de Custo</a>.</p>
 
 ## 5. Monitoramento e Controle
 
