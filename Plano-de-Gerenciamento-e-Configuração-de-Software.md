@@ -36,11 +36,14 @@
 
 | Ferramenta | Versão | Descrição |
 |:----:|:------:|:---------:|
-| GitHub | - | Ferramenta para versionamento  |
+| Atom | - | Editor de Texto |
+| Docker | 17.06.2-ce| Ferramenta de isolamento de ambiente|
+| Docker-Compose | 1.16.0| Ferramenta de gerenciamento de containers Docker|
 | CircleCI | 2.0 | Ferramenta para integração contínua  |
+| GitHub | - | Ferramenta para versionamento  |
 | Heroku | - | Ferramenta para deploy contínuo  |
 | VirtualEnv | 15.0.1 | Ambiente virtual de desenvolvimento  |
-| Atom | - | Editor de Texto |
+
 
 ## 3. Políticas
 
