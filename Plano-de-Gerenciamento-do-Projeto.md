@@ -39,7 +39,7 @@
 
 <p align = "justify">O presente documento tem o objetivo de mostrar como será feito o processo de gerenciamento do projeto, assim como o seu ciclo de vida, suas baselines e o monitoramento e controle do projeto para manter a equipe de desenvolvimento alinhada quanto ao gerenciamento do projeto.</p>
 
-   * <p align = "justify">O gerenciamento de projetos é a aplicação de conhecimentos, habilidades, ferramentas e técnicas às atividades do projeto a fim de cumprir os seus requisitos. A aplicação do conhecimento requer o gerenciamento eficaz dos processos de gerenciamento do projeto. (PMBOK 5º Edição, Pg. 47)</p>
+   > <p align = "justify">O gerenciamento de projetos é a aplicação de conhecimentos, habilidades, ferramentas e técnicas às atividades do projeto a fim de cumprir os seus requisitos. A aplicação do conhecimento requer o gerenciamento eficaz dos processos de gerenciamento do projeto. (PMBOK 5º Edição, Pg. 47)</p>
 
 <p align = "justify">Os planos de gerenciamento do trabalho são todos baseados no PMBOK, que traz um processo de gerenciamento de projetos de uma forma ampla e consolidada. Este gerenciamento é considerado como uma “Boa prática”, significando que existe um acordo geral de que os planos de gerenciamento de projeto aumentam a chance de sucesso do software de forma significativa (PMBOK 5º Edição, 2013).</p>
 
@@ -69,7 +69,7 @@
 
  ### 2.2. Descrições dos ciclos de vida utilizados
 
-<p align = "justify">Como o projeto se situa em contexto de união de duas disciplinas do curso de Engenharia de Software, GPP e MDS, o ciclo de vida do projeto ocorre de uma maneira pouco vista. Durante a realização do projeto os _stakeholders_ vivenciarão duas diferentes abordagens, sendo na primeira fase uma abordagem tradicional e na segunda fase uma abordagem guiada por métodos adaptativos.</p>
+<p align = "justify">Como o projeto se situa em contexto de união de duas disciplinas do curso de Engenharia de <i>Software</i>, GPP e MDS, o ciclo de vida do projeto ocorre de uma maneira pouco vista. Durante a realização do projeto os <i>stakeholders</i> vivenciarão duas diferentes abordagens, sendo na primeira fase uma abordagem tradicional e na segunda fase uma abordagem guiada por métodos adaptativos.</p>
 
  #### 2.2.1 Adaptativo:
 <p align = "justify">“Em um ciclo de vida adaptativo, o produto é desenvolvido através de múltiplas iterações e um escopo detalhado é definido para cada iteração somente no início da mesma.” (PMBOK 5º Edição Pg. 38, 201)</p>
