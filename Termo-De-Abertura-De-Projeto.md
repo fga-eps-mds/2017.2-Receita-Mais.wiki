@@ -25,28 +25,30 @@
 
 <p align = "justify"> No mercado há poucos sistemas relacionados ao receituário e ao <i>feedback</i> tanto para o médico quanto para o paciente e os que existem não são integrados. Para conseguir realizar uma consulta médica é necessário a utilização de vários sistemas simultâneos cada um realizando sua parte específica, por conta da utilização de diferentes sistemas o médico precisa cadastrar o paciente diversas vezes durante a consulta o que torna um processo lento e sem fluidez.</p>
 
-O < Receituário Médico > vem com uma abordagem diferenciada que tenta integrar as principais funcionalidades que o médico utiliza em uma consulta para fazer com que o seu trabalho seja o mais fácil e fluido possível e integre diferentes funções para que se tenha um sistema mais robusto que atendam melhor às necessidades dos médicos.</p>
+<p align = "justify">O < Receituário Médico > vem com uma abordagem diferenciada que tenta integrar as principais funcionalidades que o médico utiliza em uma consulta para fazer com que o seu trabalho seja o mais fácil e fluido possível e integre diferentes funções para que se tenha um sistema mais robusto que atendam melhor às necessidades dos médicos.</p>
 
 
 ## 4. Objetivos do Projeto
 
 <p align = "justify"> O principal objetivo do projeto é poder facilitar a prescrição de receitas por médicos aos seus pacientes fazendo assim com que o médico use melhor o tempo da consulta. O médico passa grande parte de uma consulta prescrevendo os medicamentos em folha ou até mesmo digitando no sistema. A solução proposta agirá justamente nesse ponto para minimizar o tempo com que uma receita é prescrita.</p> 
+
 <p align = "justify"> Outro objetivo do projeto é fazer com que após a emissão da receita o paciente possa ter uma plataforma de fácil acesso por onde conseguirá acessar suas receitas e até mesmo entrar em contato com o médico para maiores informações ou para o esclarecimento de qualquer possível dúvida.</p>
 
 ## 5. Requisitos de Alto Nível
 
-<p align = "justify"> O < Receituário Médico > será uma plataforma web para melhorar a manipulação de receitas médicas entre os pacientes e os médicos, sem a necessidade de pagamento para a utilização do mesmo. Entre os requisitos de alto nível elencados temos:</p>
+<p align = "justify"> O < Receituário Médico > será uma plataforma <i>web</i> para melhorar a manipulação de receitas médicas entre os pacientes e os médicos, sem a necessidade de pagamento para a utilização do mesmo. Entre os requisitos de alto nível elencados temos:</p>
 
 * O sistema deve ser de fácil manuseio;
 
 * As principais funcionalidades, como a geração de receita, devem ter seu processo realizado de forma a economizar o máximo de tempo possível;
 
-* O design deve ser simples e minimalista;
+* O <i>design</i> deve ser simples e minimalista;
 
 * Deve haver uma confidencialidade dos dados presentes no sistema, tendo as informações dos pacientes resguardadas.
 
 
 ## 6. Riscos
+
 <p align = "justify"> Os principais riscos do desenvolvimento do < Receituário Médico > e suas expectativas medidas preventivas são: </p>
 
 **Riscos** | **Plano de Ação** 
@@ -54,14 +56,17 @@ O < Receituário Médico > vem com uma abordagem diferenciada que tenta integrar
 Membros da equipe trancar ou abandonar a disciplina. | Distribuir as tarefas entre os membros remanescentes, de forma a não causar um _overhead_ em nenhum dos membros.
 Equipe de desenvolvimento não conseguir se adaptar as tecnologias escolhidas para a elaboração do projeto. | Realização de treinamentos com o intuito de disseminar o conhecimento entre a equipe de desenvolvimento.
 As ferramentas propostas não conseguirem serem instaladas pelos membros da equipe de desenvolvimento. | Configurar o ambiente através de um ambiente virtual.
-O tamanho da equipe, que dificulta a comunicação, o encontro de horários comuns durante a semana para reuniões e o gerenciamento dos membros. | Manter uma boa integração entre a equipe, exigindo feedbacks constantes entre os membros da equipe de desenvolvimento para diminuir a dificuldade de comunicação, utilizar meios de comunicação que todos tenham o hábito de olhar a todo momento, marcar encontros nos finais de semana para que todos membros do grupo possam comparecer, marcar reuniões semanais e fazer o acompanhamento dos membros.
+O tamanho da equipe, que dificulta a comunicação, o encontro de horários comuns durante a semana para reuniões e o gerenciamento dos membros. | Manter uma boa integração entre a equipe, exigindo _feedbacks_ constantes entre os membros da equipe de desenvolvimento para diminuir a dificuldade de comunicação, utilizar meios de comunicação que todos tenham o hábito de olhar a todo momento, marcar encontros nos finais de semana para que todos membros do grupo possam comparecer, marcar reuniões semanais e fazer o acompanhamento dos membros.
 Membros da equipe fazendo estágio, podendo causar uma falta de comprometimento por causa do pouco tempo livre do membro. | Comunicar o membro que não estiver comprometido com o trabalho acerca do que se é esperado do mesmo, e exigir um maior comprometimento do mesmo. Caso a situação perdure o caso será levado para a professora Carla.
 
 ## 7. Resumo do Cronograma de Marcos
 
 <p align = "justify"> O Projeto tem como base dois principais marcos, que representam entregas do produto, são eles: <i>Release</i> 1 e <i>Release</i> 2. O cronograma do projeto é baseado nas datas pré-determinadas nas matérias de Métodos de Desenvolvimento de <i>Software</i>  e de Gestão de Portfólios e Projetos de <i>Software</i> . As principais datas e as mais importantes atividades serão descritas abaixo: </p> 
+
 <p align = "justify"> <b> Início do projeto (08/08/2017) </b> - começo do projeto. </p> 
+
 <p align = "justify"> <b> <i>Release 1</i>  (16/09/2017) </b>- uma versão funcional do sistema com algumas funcionalidades implementadas, além disso, espera-se que exista uma documentação demonstrando a perspectiva tradicional do projeto.</p>
+
 <p align = "justify"> <b> <i>Release 2</i>  (13/12/2017)</b> - o restante do escopo previamente definido com a utilização da abordagem ágil.</p>
 
 ## 8. Resumo do Orçamento
@@ -140,7 +145,7 @@ Membros da equipe fazendo estágio, podendo causar uma falta de comprometimento 
   * Cliente e idealizador da ideia do projeto.
 * Profissionais da área de saúde.
   * Profissionais de saúde que podem prescrever receitas médicas (médicos, nutricionistas, entre outros).
-* Equipe de Gerência de Projetos e Portfólios de Software.
+* Equipe de Gerência de Projetos e Portfólios de <i>Software</i>.
   * A equipe de Gerência de Projetos e Portfólios de Software (GPP) é composta por alunos da disciplina de mesmo nome da Universidade de Brasília campus gama, responsáveis pela gerência do projeto.
 
 |     Membro     |        E-mail       |
