@@ -14,6 +14,7 @@
 | 28/08 | 0.8 | Inserindo Monitoramento e Controle e Planos de Gerenciamento  | João Paulo |
 | 29/08 | 0.9 | Revisão do documento pelo Coach  | Daniel |
 | 30/08 | 1.0 | Documento estável na Wiki  | João Paulo |
+| 26/09 | 1.1 | Linkagem dos planos e revisão final  | Marcelo Augusto |
 
 ---
 
