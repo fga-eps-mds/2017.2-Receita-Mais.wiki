@@ -8,6 +8,42 @@
 |30/08/2017|0.4|Desenho do processo|João Paulo|
 |30/08/2017|1.0|Revisão|Thiago Nogueira|
 
+---
+
+# Sumário
+
+[1. Introdução](#1-introdu%C3%A7%C3%A3o)
+
+* [1.1 Objetivos](#11-objetivos)
+  
+* [1.2 Referências](#12-refer%C3%AAncias)
+
+[2. Modelo do cronograma do projeto](#2-modelo-do-cronograma-do-projeto)
+
+* [2.1 Abordagem](#21-abordagem)
+  
+* [2.2 Ferramenta](#22-ferramenta)
+
+[3. Processos de gerenciamento de tempo](#3-processos-de-gerenciamento-de-tempo)
+
+* [3.1 Definir as atividades](#31-definir-as-atividades)
+  
+* [3.2 Sequenciar as atividades](#32-sequenciar-as-atividades)
+
+* [3.3 Estimar os recursos das atividades](#33-estimar-os-recursos-das-atividades)
+
+* [3.4 Estimar as durações das atividades](#34-estimar-as-dura%C3%A7%C3%B5es-das-atividades)
+
+* [3.5 Desenvolver o cronograma](#35-desenvolver-o-cronograma)
+
+* [3.6 Controlar o cronograma](#36-controlar-o-cronograma)
+
+[4. Medição do desempenho](#4-medi%C3%A7%C3%A3o-do-desempenho)
+
+[5. Cronograma](#5-cronograma)
+
+---
+
 # 1. Introdução
 
 ## 1.1 Objetivos 
