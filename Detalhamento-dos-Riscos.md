@@ -61,14 +61,14 @@
 
 # 2. Identificação dos Riscos
 
-## 2.1 Comparação Análoga e Check-Lists
+## 2.1 Comparação Análoga e <i>Check-Lists</i>
 <p align = "justify">A comparação análogo tem como base a ideia de que nenhum projeto é único e inovador, portanto, é feita a identificação de projetos similares para que os dados providos por estes possam ser utilizados para uma elaboração mais coerente com o projeto. </p>
 
-<p align = "justify">Dado que o contexto dos projetos realizados nas disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software são similares, o uso da comparação análoga para o levantamento de check-list foi usado com a utilização dos dados dos seguintes projetos: Missão Nascente, Wikilegis, Trezentos, Plataforma de Jogos e Escola X.</p>
+<p align = "justify">Dado que o contexto dos projetos realizados nas disciplinas de Gestão de Portfólio e Projetos de <i>Software</i> e Métodos de Desenvolvimento de <i>Software</i> são similares, o uso da comparação análoga para o levantamento de <i>check-list</i> foi usado com a utilização dos dados dos seguintes projetos: Missão Nascente, <i>Wikilegis</i>, Trezentos, Plataforma de Jogos e Escola X.</p>
 
 ## 2.2 SWOT
 
-<p align = "justify">A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (Forças, Oportunidades, Fraquezas e Ameaças) foi usada para verificar estes pontos de vista aplicados ao contexto da equipe, esta foi usada para levantamento dos prováveis riscos do projeto. A análise do ambiente interno é feita através de duas bases: Forças e Fraquezas. As forças são as vantagens internas, enquanto as fraquezas são as desvantagens. Portanto, tende-se a trabalhar para ressaltar as forças e diminuir as fraquezas. A análise externa, por outro lado, é obtido através dos dois outros quadrantes: Oportunidades e Ameaças.</p>
+<p align = "justify">A técnica SWOT (<i>Strengths, Weaknesses, Opportunities and Threats</i>) ou FOFA (Forças, Oportunidades, Fraquezas e Ameaças) foi usada para verificar estes pontos de vista aplicados ao contexto da equipe, esta foi usada para levantamento dos prováveis riscos do projeto. A análise do ambiente interno é feita através de duas bases: Forças e Fraquezas. As forças são as vantagens internas, enquanto as fraquezas são as desvantagens. Portanto, tende-se a trabalhar para ressaltar as forças e diminuir as fraquezas. A análise externa, por outro lado, é obtido através dos dois outros quadrantes: Oportunidades e Ameaças.</p>
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/FOFA.png)
 
