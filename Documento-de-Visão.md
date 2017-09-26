@@ -59,11 +59,11 @@ ___
 
 ##### 1.1	<a name ="1_1">Propósito</a>
 
-O documento presente tem a finalidade de apresentar e estabelecer uma visão ampla sobre o *webapp* Receituário Médico de modo a deixar claro sua proposta, características e utilidade.
+<p align = "justify">O documento presente tem a finalidade de apresentar e estabelecer uma visão ampla sobre o *webapp* Receituário Médico de modo a deixar claro sua proposta, características e utilidade.</p>
 
 ##### 1.2	<a name="1_2">Escopo</a>
 
-Este projeto tem como finalidade suprir a necessidade de controle, gerenciamento de receitas médicas e de contato pós-consulta de forma rápida e eficiente.
+<p align = "justify">Este projeto tem como finalidade suprir a necessidade de controle, gerenciamento de receitas médicas e de contato pós-consulta de forma rápida e eficiente.</p>
 
 ##### 1.3	<a name=1_3>Definições, acrônimos e abreviações</a>
 
@@ -95,15 +95,15 @@ Sendo dividido em:
 * **Descrições dos Envolvidos e dos Usuários:** esta seção descreve o perfil das partes interessadas no projeto;
 * **Visão Geral do Produto:** Esta seção fornece uma visualização de alto nível das capacidades do produto, interfaces para outros aplicativos e configurações dos sistemas;
 * **Recursos do Produto:** breve descrição dos recursos do produto;
-* **Restrições:** as restrições de design, restrições externas, como requisitos operacionais ou regulamentares;
+* **Restrições:** as restrições de *design*, restrições externas, como requisitos operacionais ou regulamentares;
 
 ___
 ### 2. <a name="2">Posicionamento</a>
 
 ##### 2.1 <a name="2_1">Oportunidade de Negócio</a>
-Atualmente, um profissional de saúde usa uma quantia considerável de tempo em uma consulta escrevendo uma prescrição. O paciente também pode acumular muitas receitas e gerenciá-las pode se tornar trabalhoso.
+<p align = "justify">Atualmente, um profissional de saúde usa uma quantia considerável de tempo em uma consulta escrevendo uma prescrição. O paciente também pode acumular muitas receitas e gerenciá-las pode se tornar trabalhoso.</p>
 
-Nosso projeto oferecerá uma automatização da geração de prescrições e possibilitará que o paciente entre em contato com o profissional de saúde numa eventual necessidade de acompanhamento ou esclarecimento de dúvidas
+<p align = "justify">Nosso projeto oferecerá uma automatização da geração de prescrições e possibilitará que o paciente entre em contato com o profissional de saúde numa eventual necessidade de acompanhamento ou esclarecimento de dúvidas.</p>
 
 ##### 2.2 <a name="2_2">Descrição do problema</a>
 
@@ -128,9 +128,9 @@ ___
 
 Nome|Descrição|Responsabilidade
 --|--|--
-Equipe de Desenvolvimento|Estudantes da disciplina Métodos de Desenvolvimento de *Software* da FGA.|Desenvolvimento, Testes, Documentação e Implementação do Software.
+Equipe de Desenvolvimento|Estudantes da disciplina Métodos de Desenvolvimento de *Software* da FGA.|Desenvolvimento, Testes, Documentação e Implementação do *Software*.
 Equipe de Gestão de Processo|Estudantes da disciplina Gestão de Portfólios e Projetos de *Software* da FGA.|Gerir o desenvolvimento do produto identificando problemas e apontando caminhos e soluções.
-Cliente|Médico pediatra formado pela UnB, Especialista em Medicina do Adolescente pela UnB, Especialista em Medicina Esportiva pela Universidade Federal de São Paulo.|Esclarecer os requisitos e validar o software.
+Cliente|Médico pediatra formado pela UnB, Especialista em Medicina do Adolescente pela UnB, Especialista em Medicina Esportiva pela Universidade Federal de São Paulo.|Esclarecer os requisitos e validar o *software*.
 Coachs|Estudantes da UnB, monitores da matéria de GPP e MDS.|Auxiliar as equipes de GPP e MDS durante o desenvolvimento do projeto.
 Professora|Professora na Universidade de Brasília, no campus FGA, atual professora das disciplinas MDS e GPP.|Avaliar e Auxiliar os estudantes das matérias de GPP e MDS.
 
@@ -144,7 +144,7 @@ Médicos|Todos os profissionais de saúde que utilizam a plataforma.
 
 ##### 3.2 <a name="3_2">Ambiente do Usuário</a>
 
-O sistema será utilizado nos *browsers* Google Chrome, Safari, Internet Explorer, Firefox, Opera e Edge.
+<p align = "justify">O sistema será utilizado nos *browsers* Google Chrome, Safari, Internet Explorer, Firefox, Opera e Edge.</p>
 
 
 ##### 3.3 <a name="3_3">Perfis dos Envolvidos</a>
@@ -179,7 +179,7 @@ Representante|Getúlio Bernardo Morato Filho
 -|-
 **Descrição**|Médico formado pela UnB, Especialista em Medicina do Adolescente pela UnB, Especialista em Medicina Esportiva pela Universidade Federal de São Paulo.
 **Tipo**|Cliente idealizador da ideia e com grande interesse no projeto.
-**Responsabilidade**|Estabelecer os requisitos e validar o software.
+**Responsabilidade**|Estabelecer os requisitos e validar o *software*.
 **Critérios de Sucesso**|Conseguir passar de maneira clara os requisitos.
 **Envolvimento**|Alto.
 **Problemas/Comentários**|-
@@ -203,7 +203,7 @@ Representante|Pacientes.
 
 Representante|Médico
 -|-
-**Descrição**|Formados em Medicina, usuários do software.
+**Descrição**|Formados em Medicina, usuários do *software*.
 **Tipo**|Formados em medicina.
 **Responsabilidade**|-
 **Critérios de Sucesso**|Gerenciar receituários, exames dos pacientes de maneira eficiente e fazer *feedback* mais eficiente.
@@ -224,26 +224,26 @@ Comunicar com o médico.|Sistema de mensagens para facilitar a comunicação com
 
 ![Euprescrevo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_visao/Euprescrevo.png "Figura 1 - Plataforma Euprescrevo")
 
-O EUPRESCREVO é um sistema *website* gratuito que tem como objetivo a prescrição segura, legível e integrada com todos os sistemas de gestão de saúde e de farmácias.
+<p align = "justify">O EUPRESCREVO é um sistema *website* gratuito que tem como objetivo a prescrição segura, legível e integrada com todos os sistemas de gestão de saúde e de farmácias.</p>
 
 
 ###### 3.5.2 *Memed*
 
 ![Memed](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_visao/Memed.png "Figura 2 - Plataforma Memed")
 
-O projeto  *Memed*  é um sistema *web*, android e ios gratuito para prescrição de receitas que tem como objetivo garantir que sejam receitados remédios com a maior perfeição para o paciente. A plataforma preza pela gratuidade do serviço e pela infraestrutura de entre médico, paciente e farmácia.
+<p align = "justify">O projeto  *Memed*  é um sistema *web*, android e ios gratuito para prescrição de receitas que tem como objetivo garantir que sejam receitados remédios com a maior perfeição para o paciente. A plataforma preza pela gratuidade do serviço e pela infraestrutura de entre médico, paciente e farmácia.</p>
 
 
 ###### 3.5.3 *DocsNote*
 
 ![DocsNote](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_visao/DocsNote.png "Figura 3 - Plataforma DocsNote")
 
-O *DocsNote* é um *webapp* para facilitar a comunicação entre pacientes e médicos que simplifica consultas médicas e diagnosticos de doenças.
+<p align = "justify">O *DocsNote* é um *webapp* para facilitar a comunicação entre pacientes e médicos que simplifica consultas médicas e diagnosticos de doenças.</p>
 
 ___
 ### 4. <a name="4">Visão Geral do Produto</a>
 
-O sistema irá oferecer uma plataforma de interação entre profissional de saúde e pacientes através de uma sistema web. O usuário profissional da saúde contará com ferramentas que irá auxiliá-lo a criar receitas, analisar como é usualmente tratado doenças por outros profissionais de saúde e se comunicar com seus pacientes, enquanto o usuário paciente terá acesso a suas receitas e contato com seu médico de forma rápida.
+<p align = "justify">O sistema irá oferecer uma plataforma de interação entre profissional de saúde e pacientes através de uma sistema *web*. O usuário profissional da saúde contará com ferramentas que irá auxiliá-lo a criar receitas, analisar como é usualmente tratado doenças por outros profissionais de saúde e se comunicar com seus pacientes, enquanto o usuário paciente terá acesso a suas receitas e contato com seu médico de forma rápida.</p>
 ___
 ### 5. <a name="5">Recursos do Produto</a>
 
@@ -275,18 +275,18 @@ ___
 
 ##### 6.1 <a name="6_1">Restrições de Design</a>
 
-O design será elegante e simples, pensado ao pormenor, onde apenas o essencial tem lugar à vista.
+<p align = "justify">O *design* será elegante e simples, pensado ao pormenor, onde apenas o essencial tem lugar à vista.</p>
 
 ##### 6.2 <a name="6_2">Restrições de Implementação</a>
 
-O sistema será desenvolvido utilizando a linguagem Python e o framework Django. Além disso, o sistema será desenvolvido com base no modelo de arquitetura conhecido como MTV(Model-template-view) que é considerada uma variação do MVC(Model-view-controller).
+<p align = "justify">O sistema será desenvolvido utilizando a linguagem Python e o *framework* Django. Além disso, o sistema será desenvolvido com base no modelo de arquitetura conhecido como *MTV* que é considerada uma variação do *MVC*.</p>
 
 ##### 6.3 <a name="6_3">Restrições de Segurança</a>
 
-O sigilo entre médico-paciente é um dos mais tradicionais preceitos morais da assistência em saúde, baseado nisso o sistema deve assegurar ao paciente a não exposição de circunstâncias de sua vida pessoal. O sigilo, nesse contexto, funciona como mecanismo de proteção ao paciente, logo, as informações do paciente como exames, diagnósticos e receitas só estarão disponíveis para seu médico.
+<p align = "justify">O sigilo entre médico-paciente é um dos mais tradicionais preceitos morais da assistência em saúde, baseado nisso o sistema deve assegurar ao paciente a não exposição de circunstâncias de sua vida pessoal. O sigilo, nesse contexto, funciona como mecanismo de proteção ao paciente, logo, as informações do paciente como exames, diagnósticos e receitas só estarão disponíveis para seu médico.</p>
 
 ##### 6.4 <a name="6_4">Restrições de Uso</a>
 
-Para o uso do sistema é necessário que o usuário tenha acesso a um dispositivo conectado à internet e que possua um navegador web compatível com o sistema. Caso o usuário do sistema não possua acesso à internet, o sistema deve mostrar uma página de erro.
+<p align = "justify">Para o uso do sistema é necessário que o usuário tenha acesso a um dispositivo conectado à internet e que possua um navegador *web* compatível com o sistema. Caso o usuário do sistema não possua acesso à internet, o sistema deve mostrar uma página de erro.</p>
 
 ___

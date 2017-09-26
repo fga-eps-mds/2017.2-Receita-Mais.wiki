@@ -19,21 +19,22 @@
 4. [Pós-condições](#4)
 5. [Regras de Negócio](#5)
 ___
-## 1. <a name="1">UC02 - Manter Paciente</a> 
+## 1. <a name="1">UC02 - Manter Paciente</a>
 
 ### 1.1. <a name="1.1">Descrição</a>
 
-O objetivo deste caso de uso é cadastrar, visualizar ou alterar o perfil do paciente no sistema.
+<p align = "justify">O objetivo deste caso de uso é cadastrar, visualizar ou alterar o perfil do paciente no sistema.</p>
 
 ### 1.2. <a name="1.2"> Atores</a>
 
-Paciente.
+<p align = "justify">Paciente.</p>
 
+___
 ## 2. <a name="2"> Fluxos de Eventos</a>
 
 ### 2.1 <a name="2.1">FP01 - Fluxo Principal</a>
 
-O fluxo se inicia quando o paciente deseja efetuar seu cadastro.
+<p align = "justify">O fluxo se inicia quando o paciente deseja efetuar seu cadastro.</p>
 
 1. Ao clicar no link enviado pelo médico, o paciente é direcionado à página de cadastro.
 2. O sistema apresenta os campos necessários para o cadastro do paciente(RN01, RN02, RN03, RN04, RN05, RN06 E RN07).
@@ -46,7 +47,7 @@ O fluxo se inicia quando o paciente deseja efetuar seu cadastro.
 
 #### 2.2.1 <a name="2.2.1">FA01 - Visualizar Perfil</a>
 
-O fluxo se inicia quando o paciente deseja visualizar seu perfil.
+<p align = "justify">O fluxo se inicia quando o paciente deseja visualizar seu perfil.</p>
 
 1. O paciente seleciona a opção “visualizar perfil”.
 2. O sistema apresenta os dados do paciente.
@@ -55,7 +56,7 @@ O fluxo se inicia quando o paciente deseja visualizar seu perfil.
 
 #### 2.2.2 <a name="2.2.2">FA02 - Alterar Perfil</a>
 
-O fluxo se inicia quando o paciente deseja alterar os dados do seu perfil.
+<p align = "justify">O fluxo se inicia quando o paciente deseja alterar os dados do seu perfil.</p>
 
 1. O paciente clica na opção “editar perfil”.
 2. O sistema apresenta os campos RN01, RN02, RN03, RN04, RN05, RN06 E RN07 para o paciente.
@@ -110,11 +111,11 @@ O fluxo se inicia quando o paciente deseja alterar os dados do seu perfil.
 ___
 ## 3. <a name="3">Pré-condições</a>
 
-Para o efetuar o cadastro do paciente, o mesmo precisa ter recebido um convite enviado pelo seu médico. Para a visualização ou alteração do seu perfil, o paciente deve estar logado no sistema.
+<p align = "justify">Para o efetuar o cadastro do paciente, o mesmo precisa ter recebido um convite enviado pelo seu médico. Para a visualização ou alteração do seu perfil, o paciente deve estar logado no sistema.</p>
 ___
 ## 4. <a name="4">Pós-condições</a>
 
-No final do caso de uso o perfil do paciente será criado, alterado ou visualizado de acordo com o fluxo seguido pelo paciente.
+<p align = "justify">No final do caso de uso o perfil do paciente será criado, alterado ou visualizado de acordo com o fluxo seguido pelo paciente.</p>
 ___
 ## 5. <a name="5">Regras de Negócio</a>
 

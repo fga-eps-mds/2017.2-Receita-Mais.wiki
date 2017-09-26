@@ -1,73 +1,79 @@
 ## TC UC 02 - Manter Paciente
 
-
+___
 **TC 01 - Paciente cadastrado com sucesso**
 
 * **Descrição**
 
-    O caso de teste verifica se o cadastro do paciente no sistema foi realizado com sucesso.
+<p align = "justify">O caso de teste verifica se o cadastro do paciente no sistema foi realizado com sucesso.</p>
+
 * **Pré-condições**
 
-	O paciente precisa estar conectado à internet e ter preenchido todos os campos de forma válida.
+<p align = "justify">O paciente precisa estar conectado à internet e ter preenchido todos os campos de forma válida.</p>
 
 * **Pós-condições**
 
-	Um paciente é adicionado ao banco de dados.
+<p align = "justify">Um paciente é adicionado ao banco de dados.</p>
 
 * **Dados Necessários**
 
-	Nome, Data de nascimento, CPF, Número de telefone, Sexo, Senha e Confirmação de Senha.
+<p align = "justify">Nome, Data de nascimento, CPF, Número de telefone, Sexo, Senha e Confirmação de Senha.</p>
 
+___
 **TC 02 - Falha no cadastro do paciente**
 
 * **Descrição**
 
-	O caso de teste verifica se o cadastro do paciente no sistema não foi realizado com sucesso.
+<p align = "justify">O caso de teste verifica se o cadastro do paciente no sistema não foi realizado com sucesso.</p>
 
 * **Pré-condições**
 
-	Preenchimento dos campos feita pelo paciente de forma inválida, tentativa de cadastro de um paciente já registrado no sistema ou falha na conexão com a internet.
+<p align = "justify">Preenchimento dos campos feita pelo paciente de forma inválida, tentativa de cadastro de um paciente já registrado no sistema ou falha na conexão com a internet.</p>
 
 * **Pós-condições**
 
-	O sistema irá exibir uma mensagem de erro.
+<p align = "justify">O sistema irá exibir uma mensagem de erro.</p>
 
 * **Dados Necessários**
 
-	Nome, Data de nascimento, CPF, Número de telefone, Sexo, Senha e Confirmação de Senha.
+<p align = "justify">Nome, Data de nascimento, CPF, Número de telefone, Sexo, Senha e Confirmação de Senha.</p>
 
+___
 **TC 03 - Dados do paciente editados com sucesso**
 
 * **Descrição**
 
-	O caso de teste verifica se os dados do paciente foram alterados no sistema com sucesso.
+<p align = "justify">O caso de teste verifica se os dados do paciente foram alterados no sistema com sucesso.</p>
 
 * **Pré-condições**
 
-	O paciente deve estar logado no sistema e os dados que o paciente queira alterar estejam preenchidos de forma válida.
+<p align = "justify">O paciente deve estar logado no sistema e os dados que o paciente queira alterar estejam preenchidos de forma válida.</p>
 
 * **Pós-condições**
 
-	Um paciente é alterado no banco de dados.
+<p align = "justify">Um paciente é alterado no banco de dados.</p>
 
 * **Dados Necessários**
 
-	Nome, Data de Nascimento, Número de telefone, Sexo e Senha.
+<p align = "justify">Nome, Data de Nascimento, Número de telefone, Sexo e Senha.</p>
 
+___
 **TC 04 - Falha ao editar dados do paciente**
 
 * **Descrição**
 
-	O caso de teste verifica se a alteração de dados do paciente no sistema não foi realizada com sucesso.
+<p align = "justify">O caso de teste verifica se a alteração de dados do paciente no sistema não foi realizada com sucesso.</p>
 
 * **Pré-condições**
 
-	O paciente deve estar logado no sistema, os dados que o paciente queira alterar estejam preenchidos de forma inválida ou falha na conexão com a internet.
+<p align = "justify">O paciente deve estar logado no sistema, os dados que o paciente queira alterar estejam preenchidos de forma inválida ou falha na conexão com a internet.</p>
 
 * **Pós-condições**
 
-	O sistema irá exibir uma mensagem de erro e indicará quais campos foram preenchidos incorretamente, para que o usuário os altere de forma correta.
+<p align = "justify">O sistema irá exibir uma mensagem de erro e indicará quais campos foram preenchidos incorretamente para que o usuário os altere de forma correta.</p>
 
 * **Dados Necessários**
 
-    Nome, Data de Nascimento, Número de telefone, Sexo e Senha.
+<p align = "justify">Nome, Data de Nascimento, Número de telefone, Sexo e Senha.</p>
+
+___

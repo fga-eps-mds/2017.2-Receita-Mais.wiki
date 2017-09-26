@@ -30,12 +30,13 @@ ___
 
 ### <a name="1_1">1.1 Finalidade</a>
 
-Este documento tem como finalidade a especificação suplementar e dos requisitos de qualidade relacionados ao sistema “Receituário Médico”, que não foram devidamente abordados nos documentos de visão, de arquitetura e de especificação de casos de uso.
-Requisitos de qualidade são todos aqueles que descrevem os aspectos subjetivos do sistema e delimitam como a aplicação deverá realizar os requisitos funcionais já determinados. Exemplos são os requisitos de desempenho, de interface, as restrições e atributos relevantes do software em questão.
+<p align = "justify">Este documento tem como finalidade a especificação suplementar e dos requisitos de qualidade relacionados ao sistema “Receituário Médico”, que não foram devidamente abordados nos documentos de visão, de arquitetura e de especificação de casos de uso.</p>
+
+<p align = "justify">Requisitos de qualidade são todos aqueles que descrevem os aspectos subjetivos do sistema e delimitam como a aplicação deverá realizar os requisitos funcionais já determinados. Exemplos são os requisitos de desempenho, de interface, as restrições e atributos relevantes do *software* em questão.</p>
 
 ### <a name="1_2">1.2 Escopo </a>
 
-Este artefato documenta  as especificações relacionadas ao sistema “Receituário Médico”, que objetiva, principalmente, a otimização do tempo gasto pelo Profissional da Saúde ao fazer prescrições médicas a seus pacientes. Serão descritas, aqui, a usabilidade, a confiabilidade e a suportabilidade do sistema, assim como as restrições de design, requisitos de interface e, ainda, informações de legalidade, direitos autorais e outros.
+<p align = "justify">Este artefato documenta  as especificações relacionadas ao sistema “Receituário Médico”, que objetiva, principalmente, a otimização do tempo gasto pelo Profissional da Saúde ao fazer prescrições médicas a seus pacientes. Serão descritas, aqui, a usabilidade, a confiabilidade e a suportabilidade do sistema, assim como as restrições de design, requisitos de interface e, ainda, informações de legalidade, direitos autorais e outros.</p>
 
 ### 1.3 <a name="1_3">Definições, Acrônimos e Abreviações</a>
 
@@ -67,19 +68,19 @@ ___
 
 ## 2. <a name="2">Usabilidade</a>
 
-O sistema deverá possibilitar aos usuários uma interação simplificada, sendo de fácil aprendizagem de uso e manuseio, reduzindo, assim, na medida do possível, as ações dos usuários no sistema e otimizando o tempo de uso do mesmo. A aplicação proverá funcionalidades relevantes e utilizáveis para os usuários, assim como a prevenção de erros e, em casos inevitáveis dos mesmo, a exibição de mensagens informativas sobre tais, tendo possibilidade e descrição da solução. Ademais, o software possuirá linguagem intuitiva e inteligível para os usuários.
+<p align = "justify">O sistema deverá possibilitar aos usuários uma interação simplificada, sendo de fácil aprendizagem de uso e manuseio, reduzindo, assim, na medida do possível, as ações dos usuários no sistema e otimizando o tempo de uso do mesmo. A aplicação proverá funcionalidades relevantes e utilizáveis para os usuários, assim como a prevenção de erros e, em casos inevitáveis dos mesmo, a exibição de mensagens informativas sobre tais, tendo possibilidade e descrição da solução. Ademais, o software possuirá linguagem intuitiva e inteligível para os usuários.</p>
 
 ___
 
 ## 3. <a name="3">Confiabilidade</a>
 
-O sistema deverá garantir o armazenamento dos dados, de forma a não serem acessados por terceiros para fins indevidos; deverá garantir a privacidade de profissionais da saúde e pacientes cadastrados, que terão suas informações contidas na aplicação; o eventual acontecimento de falhas deve ser minimizado ao máximo pelo sistema, a fim de que o usuário se sinta confortável na utilização do mesmo.
+<p align = "justify">O sistema deverá garantir o armazenamento dos dados, de forma a não serem acessados por terceiros para fins indevidos; deverá garantir a privacidade de profissionais da saúde e pacientes cadastrados, que terão suas informações contidas na aplicação; o eventual acontecimento de falhas deve ser minimizado ao máximo pelo sistema, a fim de que o usuário se sinta confortável na utilização do mesmo.</p>
 
 ___
 
 ## 4. <a name="4">Suportabilidade</a>
 
-O sistema será suportado nos navegadores Google Chrome 60, Safari, Mozilla Firefox 55, Opera 47 e Microsoft Edge, em máquinas com acesso à Internet.
+<p align = "justify">O sistema será suportado nos navegadores Google Chrome 60, Safari, Mozilla Firefox 55, Opera 47 e Microsoft Edge, em máquinas com acesso à Internet.</p>
 
 ___
 
@@ -89,14 +90,14 @@ Na aplicação existem as seguintes restrições de *design*:
 
 * **Design Responsivo**: O nosso software deve se ajustar à resolução do dispositivo do usuário.
 * **Tempo**: O projeto deverá estar concluído em um período de 4 meses.
-* **Modelo**: É obrigatório o uso do modelo MVC na aplicação.
+* **Modelo**: É obrigatório o uso do modelo *MVC* na aplicação.
 * **Metodologia**: A equipe de desenvolvimento deverá trabalhar aproximadamente metade do prazo com o modelo de  processo RUP e outra metade no modelo Ágil.
 * **Github**: A ferramenta de versionamento de código é obrigatoriamente o Github.
 ___
 
 ## 6. <a name="6">Interfaces do Usuário</a>
 
-As telas de interface para o usuário estão listada a seguir, para maiores detalhes de design e interações com menus consulte este [link](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade-V1). 
+<p align = "justify">As telas de interface para o usuário estão listada a seguir, para maiores detalhes de design e interações com menus consulte este [link](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade-V1).</p>
 
 * Página inicial
 * Login para profissionais de saúde
@@ -119,6 +120,5 @@ ___
 
 ## 7. <a name="7">Avisos Legais, de Copyright e Outros</a>
 
-A licença acompanha os arquivos do projeto. A cópia e distribuição deste software e sua documentação é gratuita. A autoria da aplicação deverá ser mantida independente do propósito ou distribuição.
+<p align = "justify">A licença acompanha os arquivos do projeto. A cópia e distribuição deste software e sua documentação é gratuita. A autoria da aplicação deverá ser mantida independente do propósito ou distribuição.</p>
 ___
-

@@ -1,96 +1,96 @@
 ## TC UC 03 - Realizar Login
+
 ___
 **TC 01 - Login realizado com sucesso**
 
 * **Descrição**
 
-Verifica se o login do usuário independentemente do perfil foi realizado com sucesso.
+<p align = "justify">Verifica se o login do usuário independentemente do perfil foi realizado com sucesso.</p>
 
 * **Pré-Condições**
 
-Usuário preencheu os campos necessários e os dados foram validados de acordo com a base de dados.
+<p align = "justify">Usuário preencheu os campos necessários e os dados foram validados de acordo com a base de dados.</p>
 
 * **Pós-Condições**
 
-Usuário logado no sistema.
+<p align = "justify">Usuário logado no sistema.</p>
 
 * **Dados Necessários**
 
-E-mail e senha.
-___
+<p align = "justify">E-mail e senha.</p>
 
+___
 **TC 02 - Login não realizado/senha inválida**
 
 * **Descrição**
 
-Verifica se o login do usuário não foi realizado por motivo de senha inválida.
+<p align = "justify">Verifica se o login do usuário não foi realizado por motivo de senha inválida.</p>
 
 * **Pré-Condições**
 
-Usuário preencheu os dados necessários, porém a senha não corresponde com senha registrada na base de dados.
+<p align = "justify">Usuário preencheu os dados necessários, porém a senha não corresponde com senha registrada na base de dados.</p>
 
 * **Pós-Condições**
 
-Usuário não é logado no sistema e recebe mensagem de senha inválida.
+<p align = "justify">Usuário não é logado no sistema e recebe mensagem de senha inválida.</p>
 
 * **Dados Necessários**
 
-Senha.
-___
+<p align = "justify">E-mail e senha.</p>
 
+___
 **TC 03 - Login não realizado/usuário não encontrado**
 
 * **Descrição**
 
-Verifica se os dados informados pelo usuário estão cadastrados na base de dados.
+<p align = "justify">Verifica se os dados informados pelo usuário estão cadastrados na base de dados.</p>
 
 * **Pré-Condições**
 
-Usuário preencheu os dados necessários, porém o e-mail informado não foi localizado na base de dados.
+<p align = "justify">Usuário preencheu os dados necessários, porém o e-mail informado não foi localizado na base de dados.</p>
 
 * **Pós-Condições**
 
-Usuário não é logado no sistema e recebe aviso de não existência de usuário.
+<p align = "justify">Usuário não é logado no sistema e recebe aviso de não existência de usuário.</p>
 
 * **Dados Necessários**
 
-E-mail.
-___
+<p align = "justify">E-mail e senha.</p>
 
+___
 **TC 04 - Senha e/ou e-mail não informados**
 
 * **Descrição**
 
-Verifica se o usuário preencheu os campos e-mail e senha.
+<p align = "justify">Verifica se o usuário preencheu os campos e-mail e senha.</p>
 
 * **Pré-Condições**
 
-Usuário tenta efetuar login sem preencher dados de login.
+<p align = "justify">Usuário tenta efetuar login sem preencher dados de login.</p>
 
 * **Pós-Condições**
 
-Usuário não é logado no sistema e recebe notificação de não preenchimento.
+<p align = "justify">Usuário não é logado no sistema e recebe notificação de não preenchimento.</p>
 
 * **Dados Necessários**
 
-E-mail e senha.
-___
+<p align = "justify">E-mail e senha.</p>
 
+___
 **TC 05 - Perfil logado encaminhado para a página correta**
 
 * **Descrição**
 
-Verifica se a página carregada após login é a página correta para o perfil(profissional da saúde ou paciente)
+<p align = "justify">Verifica se a página carregada após login é a página correta para o perfil(profissional da saúde ou paciente).</p>
 
 * **Pré-Condições**
 
-Usuário realizar login com sucesso no sistema.
+<p align = "justify">Usuário realizar login com sucesso no sistema.</p>
 
 * **Pós-Condições**
 
-Após o login ser efetuado com sucesso, a página de receituário é carregada para o profissional da saúde ou a página do paciente é carregada para o paciente.
+<p align = "justify">Após o login ser efetuado com sucesso, a página de receituário é carregada para o profissional da saúde ou a página do paciente é carregada para o paciente.</p>
 
 * **Dados Necessários**
 
-E-mail e senha validados.
-___
+<p align = "justify">E-mail e senha validados.</p>

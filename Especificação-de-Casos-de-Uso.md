@@ -30,12 +30,12 @@ ___
 ### 1.1 <a name="1.1">Finalidade</a>
 
 
-Este documento tem como finalidade apresentar o processo de execução de cada caso de uso a ser implementado pelo sistema do Receituário Médico, desenvolvido e gerenciado pelos alunos das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software da Universidade de Brasília. Para o alcance de tal objetivo, será descrito, em detalhes, o comportamento do sistema ao interagir com os usuários.
+<p align = "justify">Este documento tem como finalidade apresentar o processo de execução de cada caso de uso a ser implementado pelo sistema do Receituário Médico, desenvolvido e gerenciado pelos alunos das disciplinas de Métodos de Desenvolvimento de *Software* e Gestão de Portfólios e Projetos de *Software* da Universidade de Brasília. Para o alcance de tal objetivo, será descrito, em detalhes, o comportamento do sistema ao interagir com os usuários.</p>
 
 
 ### 1.2 <a name="1.2">Escopo</a>
 
-Serão descritos, neste documento, os casos de uso a serem implementados no sistema, assim como seus respectivos fluxos de execução, as condições prévias e posteriores para cada caso de uso e, também, as regras de negócio adotadas pelo sistema, ao implementá-los. O documento explicita, de maneira objetiva e meticulosa, o que acontecerá na realização, pelo usuário, dos casos de uso implementados.
+<p align = "justify">Serão descritos, neste documento, os casos de uso a serem implementados no sistema, assim como seus respectivos fluxos de execução, as condições prévias e posteriores para cada caso de uso e, também, as regras de negócio adotadas pelo sistema, ao implementá-los. O documento explicita, de maneira objetiva e meticulosa, o que acontecerá na realização, pelo usuário, dos casos de uso implementados.</p>
 
 
 ### 1.3 <a name="1.3">Referências</a>

@@ -7,7 +7,7 @@ Data|Versão|Descrição|Autor
 ___
 ## Introdução
 
-Este documento busca expor os testes que devem ser realizados para a certificação do funcionamento de cada caso de uso do sistema.
+<p align = "justify">Este documento busca expor os testes que devem ser realizados para a certificação do funcionamento de cada caso de uso do sistema.</p>
 
 ___
 
@@ -16,5 +16,3 @@ ___
 <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/TC-UC02-Manter-Paciente">TC-UC02 - Manter Paciente</a>
 
 <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/TC-UC03-Realizar-Login">TC-UC03 - Realizar Login</a>
-
-
