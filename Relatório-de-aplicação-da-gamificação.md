@@ -9,6 +9,7 @@
 | 19/09 | 1.3 | Adição do exemplo da planilha de coleta de insígnias | Marcelo Augusto |
 | 19/09 | 1.4 | Adição da seção feedbacks para a equipe de MDS | Marcelo Augusto |
 | 20/09 | 1.5 | Adição dos resultados parciais das semanas 4, 5 e 6 | Marcelo Augusto |
+| 26/09 | 1.6 | Adição do ranking final e insignias por membro finais do mês 1 | Marcelo Augusto |
 
 
 ---
@@ -217,6 +218,19 @@ Este campo para avaliação é descrito logo abaixo:
 
 ### 6.2 Insignias coletadas mês 1
 
+![Felipe](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/felipefinal.png)
+
+![Hiroshi](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/hiroshifinal.png)
+
+![Guilherme](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/guilhermefinal.png)
+
+![Natália](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/nataliafinal.png)
+
+![Mateus](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/mateusfinal.png)
+
+![Kishima](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/kishimafinal.png)
+
+![Michel](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/michelfinal.png)
 
 ### 6.3 Premiação 1 (27/09)
 ![Semana 7](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/podiumSetembro.png)
