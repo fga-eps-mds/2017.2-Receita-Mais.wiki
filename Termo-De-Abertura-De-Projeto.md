@@ -8,8 +8,35 @@
 | 21/08/2017 | 0.4 | Introdução e Propósito e Justificativa  | Thiago Nogueira |
 | 21/08/2017 | 0.5 | Resumo do Cronograma de Marcos  | Ronyell Henrique |
 | 21/08/2017 | 0.6 | Resumo do Orçamento  | Ronyell Henrique |
-| 21/08/2017 | 1.0 | Gerência e Requisitos para Aprovação do Projeto  | João Paulo |
+| 21/08/2017 | 0.7 | Gerência e Requisitos para Aprovação do Projeto  | João Paulo |
+| 26/09/2017 | 1.0 | Revisão final  | Marcelo Augusto |
 
+
+## Sumário
+
+[1. Introdução](#1-introdu%C3%A7%C3%A3o)
+
+[2. Descrição do Projeto](#2-descri%C3%A7%C3%A3o-do-projeto)
+
+[3. Propósito e justificativa do projeto](#3-prop%C3%B3sito-e-justificativa-do-projeto)  
+
+[4. Objetivos do projeto](#4-objetivos-do-projeto)  
+
+[5. Requisitos de alto nível](#5-requisitos-de-alto-n%C3%ADvel)
+
+[6. Riscos](#6-riscos)
+
+[7. Resumo do cronograma de marcos](#7-resumo-do-cronograma-de-marcos)
+
+[8. Resumo do orçamento](#8-resumo-do-or%C3%A7amento)  
+
+[9. Partes interessadas](#9-lista-das-partes-interessadas) 
+
+[10. Requisitos para aprovação do projeto](#10-requisitos-para-a-aprova%C3%A7%C3%A3o-do-projeto) 
+
+[11. Gerência do projeto](#11-ger%C3%AAncia-do-projeto)
+
+[12. Referências](#12-refer%C3%AAncias-do-projeto) 
 
 ## 1. Introdução
 
