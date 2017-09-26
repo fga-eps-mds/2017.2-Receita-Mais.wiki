@@ -131,7 +131,7 @@
 
 <p align = "justify">A linha de base de custo corresponde ao orçamento planejado pela equipe de gerência do projeto.</p>
 
-<p align = "justify">No [Termo de Abertura do Projeto][Termo de Abertura do Projeto] a linha de base do custo está resumida levando-se em consideração o tempo trabalhado, em horas, e o custo de aquisição de equipamentos.</p>
+<p align = "justify">No <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Termo-De-Abertura-De-Projeto">Termo de abertura</a> a linha de base do custo está resumida levando-se em consideração o tempo trabalhado, em horas, e o custo de aquisição de equipamentos.</p>
 
 <p align = "justify">Uma descrição mais detalhada sobre a previsão e controle de custos durante o projeto pode ser observado no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Custo">Plano de Gerenciamento de Custo</a>.</p>
 
@@ -155,19 +155,21 @@
  * [Plano de Gerenciamento de Recursos Humanos][Plano de Gerenciamento de Recursos Humanos]
  * [Plano de Gerenciamento de Aquisições][Plano de Gerenciamento de Aquisições]
  * [Plano de Gerenciamento de Configuração de _Software_][Plano de Gerenciamento de Configuração de Software]
+ * [Plano de Gerenciamento das partes interessadas][Plano de Gerenciamento das partes interessadas]
 
 [Termo de Abertura do Projeto]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Termo-De-Abertura-De-Projeto
 [Estrutura Analítica do Projeto]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Estrutura-Anal%C3%ADtica-do-Projeto
 [Plano de Gerenciamento do Projeto]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-do-Projeto
-[Plano de Gerenciamento de Escopo]:https://
-[Plano de Gerenciamento de Comunicação]:https://
-[Plano de Gerenciamento de Tempo]:https://
-[Plano de Gerenciamento de Risco]:https://
-[Plano de Gerenciamento de Custo]:https://
+[Plano de Gerenciamento de Escopo]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-do-Escopo
+[Plano de Gerenciamento de Comunicação]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o
+[Plano de Gerenciamento de Tempo]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Tempo
+[Plano de Gerenciamento de Risco]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Riscos
+[Plano de Gerenciamento de Custo]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Custo
 [Plano de Gerenciamento de Qualidade]:https://
-[Plano de Gerenciamento de Recursos Humanos]:https://
-[Plano de Gerenciamento de Aquisições]:https://
-[Plano de Gerenciamento de Configuração de Software]:https://
+[Plano de Gerenciamento de Recursos Humanos]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos
+[Plano de Gerenciamento de Aquisições]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es
+[Plano de Gerenciamento de Configuração de Software]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-e-Configura%C3%A7%C3%A3o-de-Software
+[Plano de Gerenciamento das partes interessadas]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas
 
 ## 7. Referências Bibliográficas
 
