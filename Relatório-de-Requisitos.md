@@ -5,7 +5,7 @@
 |  |  1.0   |  Adição das técnicas de elicitação utilizadas  |  Marcelo Augusto  |
 |  |  1.1   |  Adição da documentação dos casos de uso  |  Marcelo Augusto  |
 |  |  1.2   |  Adição da priorização dos casos de uso  |  Marcelo Augusto  |
-|  |  1.3   |  Adição do planejamento para o questionário  |  Marcelo Augusto  |
+|  |  1.3   |  Adição do planejamento para a entrevista  |  Marcelo Augusto  |
 |  |  1.4   |  Adição do planejamento para a prototipação  |  Marcelo Augusto  |
 |  |  1.5   |  Adição da matriz de pré-rastreabilidade dos requisitos  |  Marcelo Augusto  |
 |  |  1.6   | Adição da matriz de rastreabilidade vertical | Marcelo Augusto |
@@ -72,7 +72,7 @@
 5. Existe algum requisito legal, de regulação ou de padronização que deva ser atendido?
 6. Existe alguma identidade visual a ser seguida?
 
-<p align="justify">Juntamente com a entrevista poderá ser utilizado um <i>brainstorm</i>, ou seja, conforme o cliente for respondendo as perguntas ele pode ir dando novas ideias acerca do desenvolvimento do projeto, e após as suas ideias serem exploradas a equipe de elicitação verá quais outras perguntas do questionário acima foram respondidas e dará continuidade com as perguntas até então não respondidas.</p>
+<p align="justify">Juntamente com a entrevista poderá ser utilizado um <i>brainstorm</i>, ou seja, conforme o cliente for respondendo as perguntas ele pode ir dando novas ideias acerca do desenvolvimento do projeto, e após as suas ideias serem exploradas a equipe de elicitação verá quais outras perguntas da entrevista acima foram respondidas e dará continuidade com as perguntas até então não respondidas.</p>
 
 ### 3.2 Planejamento para a prototipação
 
