@@ -8,6 +8,22 @@
 |15/09/2017|0.3|Caminho crítico|Ronyell Henrique|
 |15/09/2017|1.0|Cronograma|Ronyell Henrique|
 
+---
+
+# Sumário
+
+[1. Introdução](#1-introdu%C3%A7%C3%A3o)
+
+[2. Definição, Sequenciamento e Recursos das Atividades](#2-defini%C3%A7%C3%A3o-sequenciamento-e-recursos-das-atividades)
+
+[3. Estimativa de Duração das Atividades](#3-estimativa-de-dura%C3%A7%C3%A3o-das-atividades)
+
+[4. Caminho Crítico](#4-caminho-cr%C3%ADtico)
+
+[5. Versões do Cronograma](#5-vers%C3%B5es-do-cronograma)
+
+---
+
 # 1. Introdução
 
 <p align="justify">O objetivo deste documento é expor a execução do que foi planejado no plano de gerenciamento de tempo. O principal tópico do documento é o cronograma que está organizado em versões, onde a versão mais alta é a versão mais recente.</p>
