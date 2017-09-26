@@ -233,7 +233,7 @@ Visão geral da aplicação do ponto de vista de pacotes e aplicativos dentro da
 #### 5.3 <a name="5_3">Design Significativo do Ponto de Vista da Arquitetura</a>
 Descrição das principais camadas do sistema e suas classes:
 
-![Diagrama de Classes](imagens/images_doc_arq/mtv.png)
+![Diagrama de Classes](imagens/images_doc_arq/MTVv2.png)
 
 **Figura 4** - Diagrama de classes do sistema Receituário médico
 
