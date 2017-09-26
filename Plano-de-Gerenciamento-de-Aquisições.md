@@ -34,7 +34,7 @@
 
 ## 2. Processo de Aquisição
 
-IMAGEM
+![Processo de Aquisição](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_aquisicoes/processo_requisitos.jpg)
 
 ### 2.1. Solicitar Aquisição
 
