@@ -238,20 +238,6 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 		  </tr>
 		  <tr class="row2">
 			<td class="column0 style2 s">RP02</td>
-			<td class="column1 style2 s"><span style="font-style:italic; color:#000000; font-family:'Calibri'; font-size:11pt">Software</span> atender as necessidades do cliente</td>
-			<td class="column2 style2 s">Requisitos do projeto bem definidos</td>
-			<td class="column3 style2 s">Continuação do projeto após o término da disciplina</td>
-			<td class="column4 style2 s">Cliente</td>
-		  </tr>
-		  <tr class="row3">
-			<td class="column0 style2 s">RP03</td>
-			<td class="column1 style2 s">Facilidade de contato com o cliente</td>
-			<td class="column2 style2 s">Cliente interessado no projeto</td>
-			<td class="column3 style2 s">Cliente satisfeito com o sistema</td>
-			<td class="column4 style2 s">Cliente</td>
-		  </tr>
-		  <tr class="row4">
-			<td class="column0 style2 s">RP04</td>
 			<td class="column1 style2 s">Aceitação do produto no mercado</td>
 			<td class="column2 style2 s">Utilidade real para a aplicação</td>
 			<td class="column3 style2 s">Investimento no desenvolvimento da aplicação</td>
@@ -426,18 +412,6 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
           </tr>
           <tr class="row2">
             <td class="column0 style2 s">RP02</td>
-            <td class="column1 style2 s">Alta (4)</td>
-            <td class="column2 style2 s">Alto (4)</td>
-            <td class="column3 style2 s">Alta (16)</td>
-          </tr>
-          <tr class="row3">
-            <td class="column0 style2 s">RP03</td>
-            <td class="column1 style2 s">Alta (4)</td>
-            <td class="column2 style2 s">Alto (4)</td>
-            <td class="column3 style2 s">Alta (16)</td>
-          </tr>
-          <tr class="row4">
-            <td class="column0 style2 s">RP04</td>
             <td class="column1 style2 s">Alta (4)</td>
             <td class="column2 style2 s">Alto (4)</td>
             <td class="column3 style2 s">Alta (16)</td>
@@ -859,52 +833,13 @@ A técnica SWOT (Strengths, Weaknesses, Opportunities and Threats) ou FOFA (For�
 			<td class="column0 style3 s"><b>Intervenção Recomendada</b></td>
 			<td class="column1 style4 s style5" colspan="2">Exigir mais qualidade sobre as funcionalidades entregues.</td>
 		  </tr>
-
- <tr class="row0">
+  <tr class="row0">
 			<td class="column0 style1 s"><b>ID</b></td>
 			<td class="column1 style1 s"><b>Ação</b></td>
 			<td class="column2 style1 s"><b>Responsável</b></td>
 		  </tr>
 		  <tr class="row1">
 			<td class="column0 style2 s">RP02</td>
-			<td class="column1 style2 s">Aceitar</td>
-			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
-		  </tr>
-		  <tr class="row2">
-			<td class="column0 style3 s"><b>Monitoramento</b></td>
-			<td class="column1 style4 s style5" colspan="2">Verificar se as necessidades do cliente são supridas pelas funcionalidades implementadas.</td>
-		  </tr>
-		  <tr class="row3">
-			<td class="column0 style3 s"><b>Intervenção Recomendada</b></td>
-			<td class="column1 style4 s style5" colspan="2">Dar sequência ao projeto até sua completude.</td>
-		  </tr>
-
- <tr class="row0">
-			<td class="column0 style1 s"><b>ID</b></td>
-			<td class="column1 style1 s"><b>Ação</b></td>
-			<td class="column2 style1 s"><b>Responsável</b></td>
-		  </tr>
-		  <tr class="row1">
-			<td class="column0 style2 s">RP03</td>
-			<td class="column1 style2 s">Explorar</td>
-			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
-		  </tr>
-		  <tr class="row2">
-			<td class="column0 style3 s"><b>Monitoramento</b></td>
-			<td class="column1 style4 s style5" colspan="2">Verificar facilidade de comunicação com o cliente.</td>
-		  </tr>
-		  <tr class="row3">
-			<td class="column0 style3 s"><b>Intervenção Recomendada</b></td>
-			<td class="column1 style4 s style5" colspan="2">Procurar sempre validar os artefatos com o cliente.</td>
-		  </tr>
-
- <tr class="row0">
-			<td class="column0 style1 s"><b>ID</b></td>
-			<td class="column1 style1 s"><b>Ação</b></td>
-			<td class="column2 style1 s"><b>Responsável</b></td>
-		  </tr>
-		  <tr class="row1">
-			<td class="column0 style2 s">RP04</td>
 			<td class="column1 style2 s">Explorar</td>
 			<td class="column2 style2 s">Equipe de Gerência de Projeto</td>
 		  </tr>
