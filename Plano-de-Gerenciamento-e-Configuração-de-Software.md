@@ -39,11 +39,37 @@
 | Atom | - | Editor de Texto |
 | Docker | 17.06.2-ce| Ferramenta de isolamento de ambiente|
 | Docker-Compose | 1.16.0| Ferramenta de gerenciamento de containers Docker|
-| CircleCI | 2.0 | Ferramenta para integração contínua  |
-| GitHub | - | Ferramenta para versionamento  |
+| Git | - | Ferramenta para versionamento |
+| GitHub | - | Local de hospedagem do repositório do projeto |
 | Heroku | - | Ferramenta para deploy contínuo  |
-| VirtualEnv | 15.0.1 | Ambiente virtual de desenvolvimento  |
+| Travis | - | Ferramenta para integração contínua  |
 
+2.1 Atom
+Editor de texto adotado como padrão pela equipe. É utilizado este editor de texto devido aos seus plugins que auxiliam de maneira impar no gerenciamento da equipe. É utilizado o plugin do flake8 que é faz a análise estática do código em tempo real, o que torna o código mais padronizado.
+
+2.2 Docker
+
+O Docker é um plataforma que permite que a criação, execute e faça deploy de containers. De maneira simples, um container é o empacotamento da sua aplicação mais as dependências dela. A plataforma será utilizada para executar a aplicação sem precisar instalar as dependências de forma direta em uma máquina, assim facilitando o desenvolvimento quando o deploy para o ambiente de produção.
+
+2.2 Docker-Compose
+
+Ferramenta utilizada para  a criação de ambientes isolados, que execute e faça deploy de containers. De maneira simples, um container é o empacotamento da sua aplicação mais as dependências dela. A plataforma será utilizada para executar a aplicação sem precisar instalar as dependências de forma direta em uma máquina, assim facilitando o desenvolvimento quando o deploy para o ambiente de produção.
+
+
+2.3 Git
+
+Ferramenta utilizada para o versionamento do código será utilizado o Git, consiste em uma ferramenta de controle de versão descentralizada, possibilitando o trabalho cooperativo entre várias pessoas no mesmo código. O método de utilização consiste em realizar as alterações locais versionando o código e quando conveniente é submetido ao repositório remoto.
+
+2.4 GitHub
+
+Ferramenta utilizada para a hospedagem do repositório, controle de versão, revisão de código, marcação de atividades para os membros de time e documentação do projeto.
+
+2.6 Heroku
+Ferramenta que será utilizada para realizar o deploy contínuo. É através dessa ferramenta que será possível disponibilizar o projeto em sua versão mais recente na web.
+
+2.7 Travis CI
+
+Ferramenta utilizada para realizar a integração contínua, é através desta ferramenta que os testes serão executados a cada envio de atualização das branchs(_push_). O Travis CI também será de extrema importância na checagem de _Pull Request_ e _deploy_ contínuo através do Heroku.
 
 ## 3. Políticas
 
