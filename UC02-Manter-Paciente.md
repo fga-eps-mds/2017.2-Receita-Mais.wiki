@@ -112,11 +112,15 @@ ___
 ## 3. <a name="3">Pré-condições</a>
 
 <p align = "justify">Para o efetuar o cadastro do paciente, o mesmo precisa ter recebido um convite enviado pelo seu médico. Para a visualização ou alteração do seu perfil, o paciente deve estar logado no sistema.</p>
+
 ___
+
 ## 4. <a name="4">Pós-condições</a>
 
 <p align = "justify">No final do caso de uso o perfil do paciente será criado, alterado ou visualizado de acordo com o fluxo seguido pelo paciente.</p>
+
 ___
+
 ## 5. <a name="5">Regras de Negócio</a>
 
 RN|Campo|Formato|Obrigatoriedade|Valor
