@@ -52,51 +52,46 @@
 | Travis | - | Ferramenta para integração contínua  |
 
 
-2.1 Atom
+### 2.1 Atom
 Editor de texto adotado como padrão pela equipe. É utilizado este editor de texto devido aos seus plugins que auxiliam de maneira impar no gerenciamento da equipe. É utilizado o plugin do _Flake8_ que é faz a análise estática do código em tempo real, o que torna o código mais padronizado.
 
-2.2 Coverage
+### 2.2 Coverage
 Ferramenta de execução de switch de teste que foi definida como padrão para o projeto. É uma ferramenta que a própria comunidade de Python Django recomenda para realização de testes unitários.
 
-2.3 Coveralls
+### 2.3 Coveralls
 Ferramenta para geração de relatórios de testes que será utilizada para facilitar a visualização dos dados obtidos através dos testes. É uma ferramenta que se tem uma grande adesão por parte da comunidade de desenvolvedores. Esta ferramenta possui uma simplicidade no seu manuseio, mas entrega de uma forma muito clara e simples um relatório sobre os testes.
  
-2.4 CodeClimate
+### 2.4 CodeClimate
 Ferramenta utilizada para análise estática de código adotada pela equipe. A escolha dessa ferramenta se deu a sua simplicidade de utilização e um diferencial crucial na escolha é por esta ferramenta possuir uma integração com o Github.
 
-2.5 Django
+### 2.5 Django
 Framework voltado para desenvolvimento web, utiliza-se da tecnologia de Python. A escolha desta framework se deu por ela atender todas as necessidades da equipe e satisfazer as necessidades do cliente. Um outro ponto que ajudou na escolha desta ferramenta se deu ao fato da equipe de GPP já possuir algumas experiências com a mesma.
 
-2.6 Docker
-
+### 2.6 Docker
 O Docker é um plataforma que permite que a criação, execute e faça deploy de containers. De maneira simples, um container é o empacotamento da sua aplicação mais as dependências dela. A plataforma será utilizada para executar a aplicação sem precisar instalar as dependências de forma direta em uma máquina, assim facilitando o desenvolvimento quando o deploy para o ambiente de produção.
 
-2.7 Docker-Compose
-
+### 2.7 Docker-Compose
 Ferramenta utilizada para  a criação de ambientes isolados, que execute e faça deploy de containers. De maneira simples, um container é o empacotamento da sua aplicação mais as dependências dela. A plataforma será utilizada para executar a aplicação sem precisar instalar as dependências de forma direta em uma máquina, assim facilitando o desenvolvimento quando o deploy para o ambiente de produção.
 
-2.8 Flake8
+### 2.8 Flake8
 Ferramenta utilizada para análise estática de código adotada pela equipe. A escolha dessa ferramenta se deu por ela possuir a integração com plugins do Átom o que possibilita uma análise em tempo real de como está sendo realizado o código. Está ferramenta também possibilita verificar se a folha de estilo está sendo seguida pelos membros. 
 
-2.9 Git
-
+### 2.9 Git
 Ferramenta utilizada para o versionamento do código será utilizado o Git, consiste em uma ferramenta de controle de versão descentralizada, possibilitando o trabalho cooperativo entre várias pessoas no mesmo código. O método de utilização consiste em realizar as alterações locais versionando o código e quando conveniente é submetido ao repositório remoto.
 
-2.10 GitHub
-
+### 2.10 GitHub
 Ferramenta utilizada para a hospedagem do repositório, controle de versão, revisão de código, marcação de atividades para os membros de time e documentação do projeto.
 
-2.11 Heroku
+### 2.11 Heroku
 Ferramenta que será utilizada para realizar o deploy contínuo. É através dessa ferramenta que será possível disponibilizar o projeto em sua versão mais recente na web.
 
-2.12 Sonar
+### 2.12 Sonar
 Ferramenta utilizada para análise estática de código adotada pela equipe. A escolha dessa ferramenta se deu por entregar a equipe de GPP algumas métricas que tinham sido estabelecidas no plano de qualidade.
 
-2.13 SourceMeter
+### 2.13 SourceMeter
 Plugin utilizado na ferramenta Sonar. A utilização deste plugin ocorreu pois, com a utilização do mesmo é possível customizar mais a análise do código fazendo com que o que será analisado será mais preciso e poderá ser utilizado de uma maneira melhor. 
 
-2.14 Travis CI
-
+### 2.14 Travis CI
 Ferramenta utilizada para realizar a integração contínua, é através desta ferramenta que os testes serão executados a cada envio de atualização das branchs(_push_). O Travis CI também será de extrema importância na checagem de _Pull Request_ e _deploy_ contínuo através do Heroku.
 
 ## 3. Políticas
