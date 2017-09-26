@@ -113,3 +113,22 @@ ___
 * **Dados Necessários**
 
 <p align = "justify">E-mail e senha.</p>
+
+___
+**TC 07 - Login não realizado/e-mail inválido**
+
+* **Descrição**
+
+<p align = "justify">Verifica se o e-mail inserido é válido de acordo com a regra de negócio.</p>
+
+* **Pré-Condições**
+
+<p align = "justify">Usuário preencheu os dados necessários porém o e-mail não está de acordo com a regra de negócio.</p>
+
+* **Pós-Condições**
+
+<p align = "justify">Usuário não é logado no sistema e recebe mensagem de e-mail inválido.</p>
+
+* **Dados Necessários**
+
+<p align = "justify">E-mail e senha.</p>
