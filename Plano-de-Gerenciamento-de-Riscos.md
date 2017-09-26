@@ -12,9 +12,10 @@
 ## 1. Introdução
 
 ### 1.1 Objetivos 
-O Gerenciamento de Riscos do Projeto se preocupa em identificar os riscos e planejar (no sentido de se preparar) para os riscos potenciais que possam causar algum impacto no projeto. Normalmente as organizações combinam vários destes processos em apenas um passo. 
 
-O mais importante é que todos os riscos sejam identificados, e para aqueles que possam causar grandes consequências (negativas) aos objetivos do projeto, sempre exista uma ação de resposta apropriada que reduza ou elimine o impacto do risco caso ele ocorra ou possa ocorrer. Também devemos nos preocupar aqui em aumentar o impacto ou probabilidade de um risco positivo e da mesma forma, ter uma ação de resposta.
+<p align = "justify">O Gerenciamento de Riscos do Projeto se preocupa em identificar os riscos e planejar (no sentido de se preparar) para os riscos potenciais que possam causar algum impacto no projeto. Normalmente as organizações combinam vários destes processos em apenas um passo.</p>
+
+<p align = "justify">O mais importante é que todos os riscos sejam identificados, e para aqueles que possam causar grandes consequências (negativas) aos objetivos do projeto, sempre exista uma ação de resposta apropriada que reduza ou elimine o impacto do risco caso ele ocorra ou possa ocorrer. Também devemos nos preocupar aqui em aumentar o impacto ou probabilidade de um risco positivo e da mesma forma, ter uma ação de resposta.</p>
 
 ### 1.2 Referências
 > PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
@@ -29,37 +30,37 @@ O mais importante é que todos os riscos sejam identificados, e para aqueles que
 
 ### 2.1 Planejar Gerenciamento de Riscos
 
-O planejamento do gerenciamento de riscos será feito para descrever as como atividades de gerenciamento de riscos serão estruturadas e executadas a durante o projeto. Nesta atividade será descrita a estrutura analítica dos riscos (EAR), definições de escala de impacto, através da matriz de prioridades, formato de documentação dos riscos e como será feito monitoramento e controle que será seguido.
+<p align = "justify">O planejamento do gerenciamento de riscos será feito para descrever as como atividades de gerenciamento de riscos serão estruturadas e executadas a durante o projeto. Nesta atividade será descrita a estrutura analítica dos riscos (EAR), definições de escala de impacto, através da matriz de prioridades, formato de documentação dos riscos e como será feito monitoramento e controle que será seguido.</p>
 
 ### 2.2 Identificar Riscos
 
-A identificação dos riscos será feita com base nas características observadas na equipe, no escopo do projeto, na tecnologia utilizada e afins. Os riscos serão caracterizados, permitindo que estas sejam analisadas nas atividades seguintes. Alguns métodos utilizados para o reconhecimento dos riscos que serão usados: comparação análoga, determinação de fatores de riscos e o uso da análise SWOT. 
+<p align = "justify">A identificação dos riscos será feita com base nas características observadas na equipe, no escopo do projeto, na tecnologia utilizada e afins. Os riscos serão caracterizados, permitindo que estas sejam analisadas nas atividades seguintes. Alguns métodos utilizados para o reconhecimento dos riscos que serão usados: comparação análoga, determinação de fatores de riscos e o uso da análise SWOT.</p> 
 
 ### 2.3 Realizar Análise Qualitativa dos Riscos
 
-A análise qualitativa, que consiste em priorização de risco através da avaliação e combinação de sua probabilidade de ocorrência e impacto, será feita com o auxílio da matriz de probabilidade e impacto. Além disso, a análise será feita com a assistência da estrutura analítica de riscos (EAR).
+<p align = "justify">A análise qualitativa, que consiste em priorização de risco através da avaliação e combinação de sua probabilidade de ocorrência e impacto, será feita com o auxílio da matriz de probabilidade e impacto. Além disso, a análise será feita com a assistência da estrutura analítica de riscos (EAR).</p>
 
 ### 2.4 Realizar Análise Quantitativa dos Riscos 
 
-Após a análise qualitativa dos riscos será feita a análise quantitativa dos riscos, que consiste em avaliar os efeitos da ocorrência do risco no projeto. Essa atividade é importante para que exista uma  relevância maior para as decisões tomadas sobre o projeto.
+<p align = "justify">Após a análise qualitativa dos riscos será feita a análise quantitativa dos riscos, que consiste em avaliar os efeitos da ocorrência do risco no projeto. Essa atividade é importante para que exista uma  relevância maior para as decisões tomadas sobre o projeto.</p>
 
 ### 2.5 Planejar Resposta aos Riscos
 
-As respostas ao riscos serão planejadas antes que estes aconteçam, dessa forma essa atividade ocorrerá após a análise dos riscos. Além de planejar a resposta ao risco será necessário planejar quem atuar sobre esse risco, portanto, serão delegados papéis e responsabilidades relacionadas aos riscos. 
+<p align = "justify">As respostas ao riscos serão planejadas antes que estes aconteçam, dessa forma essa atividade ocorrerá após a análise dos riscos. Além de planejar a resposta ao risco será necessário planejar quem atuar sobre esse risco, portanto, serão delegados papéis e responsabilidades relacionadas aos riscos.</p>
 
 ### 2.6 Controlar Riscos
 
-Essa atividade será feita para que haja um acompanhamento dos riscos identificados, e caso ocorram, aplicar o que foi planejado na atividade anterior. Essa atividade também é responsável pela identificação de novos riscos, replanejar e avaliar a eficácia do processo de gerenciamento de riscos do projeto.
+<p align = "justify">Essa atividade será feita para que haja um acompanhamento dos riscos identificados, e caso ocorram, aplicar o que foi planejado na atividade anterior. Essa atividade também é responsável pela identificação de novos riscos, replanejar e avaliar a eficácia do processo de gerenciamento de riscos do projeto.</p>
 
 ## 3. Matriz de Prioridades
 
-A matriz de prioridades será utilizada para qualificar os riscos segundo sua prioridade. Dessa forma, a matriz de prioridades utiliza dois atributos: probabilidade, que corresponde a chance de ocorrência do risco, e o impacto, que refere-se ao provável impacto do risco no projeto. Ambas medidas serão estipuladas pela equipe de gerência de projeto levando em consideração custo, escopo, tempo  e qualidade. 
+<p align = "justify">A matriz de prioridades será utilizada para qualificar os riscos segundo sua prioridade. Dessa forma, a matriz de prioridades utiliza dois atributos: probabilidade, que corresponde a chance de ocorrência do risco, e o impacto, que refere-se ao provável impacto do risco no projeto. Ambas medidas serão estipuladas pela equipe de gerência de projeto levando em consideração custo, escopo, tempo  e qualidade.</p>
 
-Os subtópicos abaixo especificam como será estimado a prioridade de cada risco e como estes devem ser categorizados. 
+<p align = "justify">Os subtópicos abaixo especificam como será estimado a prioridade de cada risco e como estes devem ser categorizados.</p>
 
 ### 3.1 Probabilidade
 
-A probabilidade (P) é dado pela estimativa da equipe de gerência. Este atributo verifica a possibilidade de ocorrência com base nos aspectos mais relevantes do projeto.
+<p align = "justify">A probabilidade (P) é dado pela estimativa da equipe de gerência. Este atributo verifica a possibilidade de ocorrência com base nos aspectos mais relevantes do projeto.</p>
 
   |**Probabilidade**   |**Intervalo(%)**  | **Peso**|
   |------------------- |----------------- |----------|
@@ -71,7 +72,7 @@ A probabilidade (P) é dado pela estimativa da equipe de gerência. Este atribut
 
 ### 3.2 Impacto
 
-Assim como a probabilidade é dada pela estimativa da equipe de gerência, o impacto é dado, também, pela estimativa da equipe de gerência analisando as principais variáveis do projeto.
+<p align = "justify">Assim como a probabilidade é dada pela estimativa da equipe de gerência, o impacto é dado, também, pela estimativa da equipe de gerência analisando as principais variáveis do projeto.</p>
 
   |**Impacto**   |**Descrição**                                       |**Peso**|
   |------------- |--------------------------------------------------- |----------|
@@ -84,7 +85,7 @@ Assim como a probabilidade é dada pela estimativa da equipe de gerência, o imp
 
 ### 3.3 Prioridade
 
-A prioridade é calculada com base no produto entre probabilidade (P)  e o impacto (I). Este atributo determina a ordenação mais indicada para o tomada de decisão relacionada aos riscos do projeto.
+<p align = "justify">A prioridade é calculada com base no produto entre probabilidade (P)  e o impacto (I). Este atributo determina a ordenação mais indicada para o tomada de decisão relacionada aos riscos do projeto.</p>
 
  | **P / I**    | Muito Baixo  | Baixo  | Médio   |Alto   |Muito Alto|
  | -------------| -------------| -------| ------- |------ |------------|
@@ -104,7 +105,7 @@ A prioridade é calculada com base no produto entre probabilidade (P)  e o impac
 
 ## 4. Estrutura Analítica dos Riscos
 
-A estrutura analítica dos riscos é uma forma de agrupar possíveis causas dos riscos. Dessa forma, a EAR será utilizada para definir quais as tomadas de decisão devem ser feitas, visto que, os grupos de riscos tendem a ter intervenções semelhantes.
+<p align = "justify">A estrutura analítica dos riscos é uma forma de agrupar possíveis causas dos riscos. Dessa forma, a EAR será utilizada para definir quais as tomadas de decisão devem ser feitas, visto que, os grupos de riscos tendem a ter intervenções semelhantes.</p>
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_riscos/EAR.png)
 
@@ -144,9 +145,9 @@ A estrutura analítica dos riscos é uma forma de agrupar possíveis causas dos 
 
 ## 5. Documentação dos Riscos
 
-Os riscos podem ser caracterizados em dois tipos: positivos, quando os riscos representam oportunidades que devem ser aproveitadas quando identificadas, e negativas, quando podem ser prejudiciais para o desenvolvimento do projeto.
+<p align = "justify">Os riscos podem ser caracterizados em dois tipos: positivos, quando os riscos representam oportunidades que devem ser aproveitadas quando identificadas, e negativas, quando podem ser prejudiciais para o desenvolvimento do projeto.</p>
 
-Os riscos serão registrados com um identificador único, descrição, causa, consequência, probabilidade, impacto, prioridade e categoria segundo a EAR . 
+<p align = "justify">Os riscos serão registrados com um identificador único, descrição, causa, consequência, probabilidade, impacto, prioridade e categoria segundo a EAR.</p>
 
 * **Identificador**: é um identificador único que está relacionado com o risco para que haja maior facilidade ao referenciar o risco. O identificador é caracterizado pelo prefixo “RN” para riscos negativos ou  “RP” para riscos positivos seguido de um número.
 
@@ -164,7 +165,7 @@ Os riscos serão registrados com um identificador único, descrição, causa, co
 
 * **Categoria**: é determinada pela categoria segundo a estrutura analítica dos riscos (EAR).
 
-Para melhor visualização dos dados essa características serão separadas em duas tabelas, uma de registro dos riscos e a outra de priorização dos riscos.
+<p align = "justify">Para melhor visualização dos dados essa características serão separadas em duas tabelas, uma de registro dos riscos e a outra de priorização dos riscos.</p>
 
 ### 5.1 Registro
 	
@@ -181,7 +182,7 @@ Para melhor visualização dos dados essa características serão separadas em d
 
 ## 6. Respostas aos riscos, Papéis e Responsabilidades
 
-Após o registro dos riscos estes deverão ser delegados papéis para combater o risco ou preveni-lo. Portanto, o registro será feito com o identificador do risco, a ação, intervenção recomendada, responsável e prazo.	
+<p align = "justify">Após o registro dos riscos estes deverão ser delegados papéis para combater o risco ou preveni-lo. Portanto, o registro será feito com o identificador do risco, a ação, intervenção recomendada, responsável e prazo.</p>	
 
 ### 6.1 Ação 
 
@@ -209,14 +210,14 @@ Determina qual prática será realizada para um determinado risco. Como existem 
 
 ### 6.2 Intervenção recomendada
 
-São descrições do que deve ser feito para controle do risco, de acordo com a ação planejada, seja o risco positivo ou negativo. Essas orientações serão feitas pelos membros da equipe de gerência de projeto.
+<p align = "justify">São descrições do que deve ser feito para controle do risco, de acordo com a ação planejada, seja o risco positivo ou negativo. Essas orientações serão feitas pelos membros da equipe de gerência de projeto.</p>
 
 ### 6.3 Responsável
 
-Indica quem será o responsável pelo monitoramento e controle do risco. Os responsáveis, geralmente, são os integrantes do time de gerência de projeto.
+<p align = "justify">Indica quem será o responsável pelo monitoramento e controle do risco. Os responsáveis, geralmente, são os integrantes do time de gerência de projeto.</p>
 
 ### 6.4 Monitoramento
-Descreve como será feito o monitoramento de riscos bem como sua periodicidade se necessário. Por exemplo, riscos que podem afetar o cronograma devem ser feitos constantemente.
+<p align = "justify">Descreve como será feito o monitoramento de riscos bem como sua periodicidade se necessário. Por exemplo, riscos que podem afetar o cronograma devem ser feitos constantemente.</p>
 
 
 ### 6.5 Registro
@@ -244,7 +245,7 @@ Descreve como será feito o monitoramento de riscos bem como sua periodicidade s
 
 ## 7. Controle dos Riscos	
 
-O monitoramento e controle de riscos será feito através de reuniões, tendo  reuniões periódicas entre os membros da equipe de desenvolvimento e gerência. Segundo o PMBOK gerenciamento dos riscos fica mais fácil quando é praticado com mais frequência.
+<p align = "justify">O monitoramento e controle de riscos será feito através de reuniões, tendo  reuniões periódicas entre os membros da equipe de desenvolvimento e gerência. Segundo o PMBOK gerenciamento dos riscos fica mais fácil quando é praticado com mais frequência.</p>
 
-O registro dessa atividade se encontra no documento < Relatório de Riscos >. Apontando os riscos que foram concretizados, as intervenções que foram feitas, pessoas envolvidas, causas do risco e uma análise sobre esses fatores.
+<p align = "justify">O registro dessa atividade se encontra no documento < Relatório de Riscos >. Apontando os riscos que foram concretizados, as intervenções que foram feitas, pessoas envolvidas, causas do risco e uma análise sobre esses fatores.</p>
 
