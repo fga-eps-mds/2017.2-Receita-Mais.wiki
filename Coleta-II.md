@@ -8,13 +8,23 @@
 
 * **LOC**
 
+![LOC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/locmaster1.png)
+
 * **AMLOC**
+
+![AMLOC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/amlocmaster1.png)
 
 * **AMCC**
 
+![AMCC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/amccmaster1.png)
+
 * **CD**
 
+![CD](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/cdmaster1.png)
+
 * **NLM**
+
+![NLM](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/nlmmaster.png)
 
 * **Duplicação de código**
 
