@@ -4,7 +4,7 @@
 
 <p align="justify">A maioria dos membros de MDS nunca tinham participado da gamificação de um contexto, mas mesmo sendo algo novo eles aderiram a ideia e se imergiram no contexto. As disputas por <i>carlacois</i> entre os membros se mostrou muito interessante, pois os membros de MDS passaram a ver atividades desestimulantes como uma atividade que possibilitava ganhar <i>carlacoins</i> e passaram a “jogar” o jogo. </p>
 
-<p algign=”justify”> A imersão dos jogadores evitou vários riscos que haviam sido mapeados no plano de risco, isso se mostrou muito positivo para a equipe de GPP. A atitude de tentar gamificar o contexto da matéria para motivar os membros de MDS no começo pareceu ser arriscada, pois demandaria muito tempo e um controle muito grande sobre isso. Entretanto a escolha de utilizar de técnicas de gamificação mostrou ser uma excelente alternativa para tentar mitigar riscos da disciplina como desmotivação, falta de feedback entre outros.</p>
+<p align="justify">A imersão dos jogadores evitou vários riscos que haviam sido mapeados no plano de risco, isso se mostrou muito positivo para a equipe de GPP. A atitude de tentar gamificar o contexto da matéria para motivar os membros de MDS no começo pareceu ser arriscada, pois demandaria muito tempo e um controle muito grande sobre isso. Entretanto a escolha de utilizar de técnicas de gamificação mostrou ser uma excelente alternativa para tentar mitigar riscos da disciplina como desmotivação, falta de feedback entre outros.</p>
 
 ## 2. <i>Feedbacks</i> de MDS acerca da gamificação
 
@@ -16,7 +16,7 @@
 ![Continuar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/continuarGamificacao.png)
 ![Notas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/notaGamificacao.png)
 
-<p align="justify">De acordo com os resultados obtidos do questionário, foi identificado que os membros de MDS gostaram do contexto da gamificação proposta e querem que ela continue durante a <i>Release</i>2.</p>
+<p align="justify">De acordo com os resultados obtidos do questionário, foi identificado que os membros de MDS gostaram do contexto da gamificação proposta e querem que ela continue durante a <i>Release</i> 2.</p>
 
 <p align="justify">Além das perguntas acima foi perguntando pedido também que os membros descrevessem como foi sua experiência com a gamificação nesta primeira etapa da matéria.</p>
 
