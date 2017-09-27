@@ -55,7 +55,7 @@
 </ul>
 
 <hr>
-Realizar reuniões semanais, Identificar pontos de deficit de monitoramento e controle e engajar a equipe nestes pontos
+
 <ul>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Requisitos">Plano de Gerenciamento de Requisitos</a></li>
 
