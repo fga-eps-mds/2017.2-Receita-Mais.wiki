@@ -8,15 +8,17 @@
 
 ---
 
-[1. Treinamento de metodologias](#1-treinamento-de-metodologias)
-[2. Treinamento de git](#2-treinamento-de-git)
-[3. Treinamento de artefatos](#3-treinamento-de-artefatos)
-[4. Treinamento de tec-prog](#4-treinamento-de-tec-prog)
-[5. Treinamento de banco de dados](#5-treinamento-de-banco-de-dados)
-[6. Treinamento de UML](#6-treinamento-de-uml)
-[7. Treinamento de configuração de ambiente](#7-treinamento-de-configura%C3%A7%C3%A3o-de-ambiente)
-[8. Treinamento de linguagem](#8-treinamento-de-linguagem)
-[9. Treinamento de testes](#9-treinamento-de-testes)
+1. [Treinamento de metodologias](#1-treinamento-de-metodologias)
+2. [Treinamento de git](#2-treinamento-de-git)
+3. [Treinamento de artefatos](#3-treinamento-de-artefatos)
+4. [Treinamento de tec-prog](#4-treinamento-de-tec-prog)
+5. [Treinamento de banco de dados](#5-treinamento-de-banco-de-dados)
+6. [Treinamento de UML](#6-treinamento-de-uml)
+7. [Treinamento de configuração de ambiente](#7-treinamento-de-configura%C3%A7%C3%A3o-de-ambiente)
+8. [Treinamento de linguagem](#8-treinamento-de-linguagem)
+9. [Treinamento de testes](#9-treinamento-de-testes)
+
+---
 
 ## Introdução
 
