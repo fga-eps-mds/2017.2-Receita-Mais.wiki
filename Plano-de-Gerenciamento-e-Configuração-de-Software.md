@@ -47,6 +47,7 @@
 | Git | 2.4.7 | Ferramenta para versionamento |
 | GitHub | - | Local de hospedagem do repositório do projeto |
 | Heroku | - | Ferramenta para deploy contínuo  |
+| PostgreSQL | X | Ferramenta gerenciadora de banco de dados |
 | Sonar | 4.5.7 | Ferramenta de análise estática de código |
 | SourceMeter | 8.2.0 | Plugin de análise estática |
 | Travis | - | Ferramenta para integração contínua  |
@@ -85,18 +86,24 @@ Ferramenta utilizada para a hospedagem do repositório, controle de versão, rev
 ### 2.11 Heroku
 Ferramenta que será utilizada para realizar o deploy contínuo. É através dessa ferramenta que será possível disponibilizar o projeto em sua versão mais recente na web.
 
-### 2.12 Sonar
+### 2.12 PostgreSQL
+Ferramenta gerenciadora de banco de dados escolhida pela equipe. A escolha da ferramenta se deu pelo fato da mesma atender as necessidades do projeto e já ter sido utilizada anteriormente pelos integrantes em outros projetos mostrando um resultado satisfatório.
+
+### 2.13 Sonar
 Ferramenta utilizada para análise estática de código adotada pela equipe. A escolha dessa ferramenta se deu por entregar a equipe de GPP algumas métricas que tinham sido estabelecidas no plano de qualidade.
 
-### 2.13 SourceMeter
+### 2.14 SourceMeter
 Plugin utilizado na ferramenta Sonar. A utilização deste plugin ocorreu pois, com a utilização do mesmo é possível customizar mais a análise do código fazendo com que o que será analisado será mais preciso e poderá ser utilizado de uma maneira melhor. 
 
-### 2.14 Travis CI
+### 2.15 Travis CI
 Ferramenta utilizada para realizar a integração contínua, é através desta ferramenta que os testes serão executados a cada envio de atualização das branchs(_push_). O Travis CI também será de extrema importância na checagem de _Pull Request_ e _deploy_ contínuo através do Heroku.
 
-## 3. Políticas
+## 3. Diagrama de integração entre as ferramentas
+![Ferramentas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gcs/ecossistema.png)
 
-### 3.1 Política de Commits
+## 4. Políticas
+
+### 4.1 Política de Commits
 
 <p align = "justify">Os commits devem ser feitos de forma sucinta descrevendo o que foi feito, portanto o commit deve ser atômico descrevendo a funcionalidade que foi implementada. Cada commit deve ser ligado a  alguma issue aberta no repositório do projeto, logo é necessário iniciar o commit com uma hash indicando qual a issue que o commit está relacionada. As issues representarão casos de uso durante a primeira release e história de usuário na segunda release. A mensagem deve seguir o seguinte padrão:</p>
 
@@ -104,7 +111,7 @@ Ferramenta utilizada para realizar a integração contínua, é através desta f
 
 <p align = "justify">Exemplo: “#1 - Creating user structure.”</p>
 
-### 3.2 Política de Branches
+### 4.2 Política de Branches
 
 ![Branchs](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gcs/PoliticaBranchs.png)
 
@@ -124,7 +131,7 @@ Ferramenta utilizada para realizar a integração contínua, é através desta f
 
 * Exemplo : "US01-UserStories".
 
-### 3.3 Política de Aprovação do Código
+### 4.3 Política de Aprovação do Código
 
 <p align = "justify">Após o término da funcionalidade, seja ela um caso de uso ou uma história de usuário, o membro responsável por tal funcionalidade deve integrar a branch da funcionalidade a branch devel e requerer um pull request da devel para a branch principal (master), onde o nome do pull request deverá ser igual ao nome da funcionalidade desenvolvida.</p>
 
@@ -132,7 +139,7 @@ Ferramenta utilizada para realizar a integração contínua, é através desta f
 
 <p align = "justify">Durante a Release 2 o código do pull request deverá ser analisado pelo  PO e caso cumpra os critérios de aceitação e tasks exigidas pela história de usuário o código será integrado a branch principal. O código só será integrado caso sejam feitos testes do código desenvolvido.</p>
 
-## 4. Uso de Issues
+## 5. Uso de Issues
 
 <p align = "justify">As issues do github serão usadas para se ter um maior controle sobre o que se é desenvolvido, portanto na metodologia tradicional as issues representarão os casos de uso e na metodologia ágil as issues representarão as histórias de usuário. </p>
 

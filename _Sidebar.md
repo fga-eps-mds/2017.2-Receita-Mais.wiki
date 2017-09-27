@@ -12,6 +12,10 @@
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Postmortem">Postmortem</a></li>
 </ul>
 
+<ul>
+      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Release-Notes">Release Notes</a></li>
+</ul>
+
   <h4>Gerência do Projeto</h4>
 
 <ul>
@@ -76,6 +80,7 @@
 
 <ul>
 <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas">Plano de Gerenciamento das Partes Interessadas</a></li>
+<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Acompanhamento-das-Partes-Interessadas">Acompanhamento das Partes Interessadas</a></li>
 </ul>
 
 <hr>
@@ -91,6 +96,7 @@
 <ul>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Custo">Plano de Gerenciamento de Custo</a></li>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Desempenho-de-Itera%C3%A7%C3%B5es">Relatório de Desempenho da Iteração</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Itera%C3%A7%C3%B5es">Relatório de Iterações</a></li>
 </ul>
 
 <hr>
@@ -112,6 +118,7 @@
 <ul>  
     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gamifica%C3%A7%C3%A3o">Plano de Gerenciamento de Gamificação</a></li>
     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-aplica%C3%A7%C3%A3o-da-gamifica%C3%A7%C3%A3o">Relatório de aplicação da Gamificação</a></li>
+<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Retrospectiva-da-Gamifica%C3%A7%C3%A3o">Retrospectiva da gamificação</a></li>
 </ul>
 
 <hr>

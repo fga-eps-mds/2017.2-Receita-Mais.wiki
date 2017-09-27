@@ -486,8 +486,8 @@
   </tr>
  <tr>
     <td align = "center"> Michel </th>
+    <td align = "center"> :white_check_mark: </th>
     <td align = "center"> </th>
-    <td align = "center"> :x: </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
@@ -498,7 +498,7 @@
   </tr>
  <tr>
     <td align = "center"> Guilherme </th>
-    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> :white_check_mark:</th>
     <td align = "center"> </th>
     <td align = "center"> <br></th>
   </tr>
@@ -510,7 +510,7 @@
   </tr>
  <tr>
     <td align = "center"> Lucas Kishima </th>
-    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> :white_check_mark:</th>
     <td align = "center"> </th>
     <td align = "center"> <br></th>
   </tr>
@@ -544,11 +544,12 @@
  <tr>
  <tr>
     <th colspan="1">Justificativa:</th>
-   <td colspan="3"> Linguagem de programação e framework usados para o <br/> desenvolvimento da solução em software.</th>
+   <td colspan="3"> Linguagem de programação e framework usados para<br/> o desenvolvimento da solução em software.
+</th>
   </tr>
 <tr>
     <th colspan="1">Conteúdo: </th>
-   <td colspan="3"> métodos, classes, form </th>
+   <td colspan="3"> métodos, classes, form  </th>
   </tr>
  <tr>
     <th>Nome</th>
@@ -558,8 +559,8 @@
   </tr>
  <tr>
     <td align = "center"> Michel </th>
+    <td align = "center"> :white_check_mark: </th>
     <td align = "center"> </th>
-    <td align = "center"> :x: </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
@@ -570,7 +571,7 @@
   </tr>
  <tr>
     <td align = "center"> Guilherme </th>
-    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> :white_check_mark:</th>
     <td align = "center"> </th>
     <td align = "center"> <br></th>
   </tr>
@@ -582,7 +583,7 @@
   </tr>
  <tr>
     <td align = "center"> Lucas Kishima </th>
-    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> :white_check_mark:</th>
     <td align = "center"> </th>
     <td align = "center"> <br></th>
   </tr>
@@ -602,7 +603,8 @@
 
 </table>
 
-## 9. Treinamento de Testes
+
+## 9. Treinamento de teste 
 
 <table >
   <tr>
@@ -611,7 +613,7 @@
  <tr>
     <th colspan="1">Instrutor:</th>
    <td colspan="2" align = "center"> Ronyell Henrique </th>
-    <td colspan="1" align = "center"> Data: 22/09/2017 </th>
+    <td colspan="1" align = "center"> Data: 26/09/2017 </th>
   </tr>
  <tr>
  <tr>
@@ -630,8 +632,8 @@
   </tr>
  <tr>
     <td align = "center"> Michel </th>
+    <td align = "center"> :white_check_mark: </th>
     <td align = "center"> </th>
-    <td align = "center"> :x: </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
@@ -642,7 +644,7 @@
   </tr>
  <tr>
     <td align = "center"> Guilherme </th>
-    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> :white_check_mark:</th>
     <td align = "center"> </th>
     <td align = "center"> <br></th>
   </tr>
@@ -654,7 +656,7 @@
   </tr>
  <tr>
     <td align = "center"> Lucas Kishima </th>
-    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> :white_check_mark:</th>
     <td align = "center"> </th>
     <td align = "center"> <br></th>
   </tr>

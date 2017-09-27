@@ -19,6 +19,7 @@ Data|Versão|Descrição|Autor
 31/08|2.1|Revisão dos Tópicos Tamanho e desempenho e Qualidade |Lucas Kishima
 31/08|2.2|Revisão do Tópico Visão Lógica |Michel Camargo
 02/09|**2.3** |Revisão do Diagrama de pacotes e do Diagrama de classes|Felipe e Mateus
+27/09|2.4|Formatação do Documento|Felipe, Guilherme e Mateus
 
 ___
 ## Sumário
@@ -48,10 +49,10 @@ ___
 ### 1. <a name="1"> Introdução</a>
 #### 1.1 <a name="1_1">Finalidade</a>
 
-Este documento tem como objetivo apresentar a arquitetura escolhida para a aplicação do Receituário Médico. Para isso utilizamos diferentes características do projeto como casos de usos, restrições e requisitos, qualidade, desempenho dentre outros para justificar as decisões arquiteturais tomadas pela equipe de desenvolvimento na definição do escopo.
+<p align="justify">Este documento tem como objetivo apresentar a arquitetura escolhida para a aplicação do Receituário Médico. Para isso utilizamos diferentes características do projeto como casos de usos, restrições e requisitos, qualidade, desempenho dentre outros para justificar as decisões arquiteturais tomadas pela equipe de desenvolvimento na definição do escopo.</p>
 
 #### 1.2 <a name="1_2">Escopo</a>
-Serão descritos neste documento, os componentes de *software*, padrões, plataformas de desenvolvimento e *frameworks* utilizados para o desenvolvimento do sistema que tem como foco auxiliar os profissionais da saúde durante a prescrição de medicamentos, exames e orientações. O documento explora a arquitetura para o sistema explicitando suas características como metas e restrições arquiteturais desenvolvido por alunos da disciplina de Métodos de Desenvolvimento de *Software* da Universidade de Brasília.
+<p align="justify">Serão descritos neste documento, os componentes de <i>software</i>, padrões, plataformas de desenvolvimento e <i>frameworks</i> utilizados para o desenvolvimento do sistema que tem como foco auxiliar os profissionais da saúde durante a prescrição de medicamentos, exames e orientações. O documento explora a arquitetura para o sistema explicitando suas características como metas e restrições arquiteturais desenvolvido por alunos da disciplina de Métodos de Desenvolvimento de <i>Software</i> da Universidade de Brasília.</p>
 
 #### 1.3 <a name="1_3">Visão Geral</a>
 
@@ -109,12 +110,17 @@ A arquitetura do Django, de acordo com o DjangoBook, segue o padrão MVC da sua 
 
 **Figura 1**- Diagrama do um *MTV*, retirado no [site](http://www.devmedia.com.br/guia/python/37024) em 03/09/2017.
 ___
+
 ### 3. <a name="3">Restrições e Metas de Arquitetura</a>
+
 #### 3.1 <a name="3_1">Metas</a>
-O sistema deve garantir a privacidade dos dados inseridos em seu banco de dados, ele deve ser eficiente e conseguir responder às requisições em poucos segundos. Ela também deverá atender aos requisitos não funcionais, como o estruturamento de código, para que assim seja garantida a manutenibilidade do sistema.
+<p align="justify">O sistema deve garantir a privacidade dos dados inseridos em seu banco de dados, ele deve ser eficiente e conseguir responder às requisições em poucos segundos. Ela também deverá atender aos requisitos não funcionais, como o estruturamento de código, para que assim seja garantida a manutenibilidade do sistema.</p>
+
 #### 3.2 <a name="3_2">Restrições</a>
-O sistema vai ser suportado nos navegadores Google Chrome 60, Safari, Mozilla Firefox 55, Opera 47 e Microsoft Edge. O desenvolvimento do mesmo será feito na linguagem de programação Python, versão 3.6, com a *framework* de desenvolvimento *web* Django, versão 1.11.4, com modelo *MTV* *(adaptação da implementação do modelo MVC no framework Django)*. A conexão com a internet deverá ser obrigatória e a aplicação também deverá ser responsiva.
+<p align="justify">O sistema vai ser suportado nos navegadores Google Chrome 60, Safari, Mozilla Firefox 55, Opera 47 e Microsoft Edge. O desenvolvimento do mesmo será feito na linguagem de programação Python, versão 3.6, com a <i>framework</i> de desenvolvimento <i>web</i> Django, versão 1.11.4, com modelo <i>MTV</i> (adaptação da implementação do modelo <i>MVC</i> no framework Django). A conexão com a internet deverá ser obrigatória e a aplicação também deverá ser responsiva.</p>
+
 ___
+
 ### 4. <a name="4">Visão de Caso de Uso</a>
 #### 4.1 <a name="4_1">Atores</a>
 
@@ -150,7 +156,7 @@ ___
 ### 5. <a name="5">Visão Lógica</a>
 #### 5.1 <a name="5_1">Visão Geral</a>
 
-As principais classes do ponto de vista da arquitetura do *software* e as implementações das funcionalidades são divididas pacotes que representam as camadas do modelo MTV. A divisão em pacotes está representada no diagrama abaixo.
+<p align="justify">As principais classes do ponto de vista da arquitetura do <i>software</i> e as implementações das funcionalidades são divididas pacotes que representam as camadas do modelo <i>MTV</i>. A divisão em pacotes está representada no diagrama abaixo.</p>
 
 #### 5.2 <a name="5_2">Visão de Implantação</a>
 
@@ -241,10 +247,11 @@ Descrição das principais camadas do sistema e suas classes:
 
 ### 6. <a name="6">Desempenho</a>
 
-O desempenho do sistema será afetado por fatores como a velocidade da conexão do usuário com a internet, a quantidade de requisições sendo realizadas e a quantidade de filtros utilizados durante as buscas.
+<p align="justify">O desempenho do sistema será afetado por fatores como a velocidade da conexão do usuário com a internet, a quantidade de requisições sendo realizadas e a quantidade de filtros utilizados durante as buscas.</p>
 
 ___
 ### 7. <a name="7">Qualidade</a>
 
-O padrão de arquitetura MTV organiza as camadas da aplicação de forma que elas se tornem mais independentes, ou seja, cada camada possui sua responsabilidade. A estruturação do código e implementação deverá ser compreensível e organizada de modo a possibilitar uma melhor visualização de onde se encontra cada aspecto do produto e a implementação de cada caso de uso.
+<p align="justify">O padrão de arquitetura <i>MTV</i> organiza as camadas da aplicação de forma que elas se tornem mais independentes, ou seja, cada camada possui sua responsabilidade. A estruturação do código e implementação deverá ser compreensível e organizada de modo a possibilitar uma melhor visualização de onde se encontra cada aspecto do produto e a implementação de cada caso de uso.</p> 
+
 ___
