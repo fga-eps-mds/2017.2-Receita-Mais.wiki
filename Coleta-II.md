@@ -44,13 +44,12 @@
 
 * **Cobertura**
 
-![NLM](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/coveragemaster1.png)
+![CR1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/coveragemaster1.png)
 
-<p align="justify"> Os testes tem como objetivo garantir a qualidade de um </i>software<i>. </p>
-<p align="justify"> A meta de cobertura de testes para a <i>Release I</i>   é de 30% de código, mas foram testados 90% do código fonte. Exatamente o objetivo da <i>Release II</i>. Para que esse objetivo fosse alcançado os integrantes de GPP auxiliaram os integrantes de MDS na execução dos casos de teste.</p>
+<p align="justify"> Os testes tem como objetivo garantir a qualidade de um </i>software<i>. A meta de cobertura de testes para a <i>Release I</i>   é de 30% de código, mas foram testados 90% do código fonte. Exatamente o objetivo da <i>Release II</i>. Para que esse objetivo fosse alcançado os integrantes de GPP auxiliaram os integrantes de MDS na execução dos casos de teste.</p>
 
-![NLM](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/coveragemaster2.png)
+![CR2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/coveragemaster2.png)
 
-![NLM](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/coveragemaster3.png)
+![CR3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/coveragemaster3.png)
 
-<p align="justify> Mesmo que a cobertura de testes esteja em torno de 90% alguns arquivos ainda são críticos e devem submetidos a testes. Principalmente os arquivos <i>confirmpasswordview</i>, <i>usermanager</i> e <i>resetpasswordview</i>. Recomenda-se que estes sejam testados para que o sistema tenha uma boa cobertura de testes.</p>
+<p align="justify"> Mesmo que a cobertura de testes esteja em torno de 90% alguns arquivos ainda são críticos e devem submetidos a testes. Principalmente os arquivos <i>confirmpasswordview</i>, <i>usermanager</i> e <i>resetpasswordview</i>. Recomenda-se que estes sejam testados para que o sistema tenha uma boa cobertura de testes.</p>
