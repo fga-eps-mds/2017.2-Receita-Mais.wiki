@@ -41,7 +41,7 @@
 
 <p align = "justify">Nessa iteração tivemos um índice de desempenho de prazos muito bom, pois todas as atividades planejadas foram realizadas, tendo o IDP com o valor 1,0 que indica que o projeto está dentro do prazo.Porém em contra partida tivemos o índice de desempenho de custos com um valor de 0,99 indicando que o projeto estava com um custo um pouco mais alto que o planejado.
 
-<p align = "justify">Os índices obtidos enquadram o projeto, nessa iteração, com um estado Ruim segundo a matriz de custos adotada para análise.Isso faz com que seja necessário modificar um pouco a maneira de estipular o tempo planejado para as atividades.
+<p align = "justify">Os índices obtidos enquadram o projeto, nessa iteração, com um estado Ruim segundo a matriz de Análise de Status adotada neste projeto.Isso faz com que seja necessário modificar um pouco a maneira de estipular o tempo planejado para as atividades.
    
 ### 2.1.4 Problemas e Aprendizados
 
