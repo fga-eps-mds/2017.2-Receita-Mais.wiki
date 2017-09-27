@@ -1,5 +1,5 @@
 ## Local
-ESCS
+ESCS - Escola Superior de Ciências da Saúde
 
 ## Data e Duração
 A reunião ocorreu no dia 21/08/2017, das 12h15m às 13h50m.
