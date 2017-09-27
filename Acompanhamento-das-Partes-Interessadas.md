@@ -11,10 +11,10 @@
 
 1. [Objetivo](#1-objetivo)
 2. [Engajamentos](#2-engajamentos)
-* 2.1[Engajamento Iteração 0](#21-engajamento-ao-final-da-iteração-0-0708-a-2108)
-* 2.2[Engajamento Iteração 1](#22-engajamento-ao-final-da-iteração-1-2208-a-2808)
-* 2.3[Engajamento Iteração 2](#23-engajamento-ao-final-da-iteração-2-2908-a-0709)
-* 2.4[Engajamento Iteração 3](#24-engajamento-ao-final-da-iteração-3-0809-a-2709)
+* 2.1 [Engajamento Iteração 0](#21-engajamento-ao-final-da-iteração-0-0708-a-2108)
+* 2.2 [Engajamento Iteração 1](#22-engajamento-ao-final-da-iteração-1-2208-a-2808)
+* 2.3 [Engajamento Iteração 2](#23-engajamento-ao-final-da-iteração-2-2908-a-0709)
+* 2.4 [Engajamento Iteração 3](#24-engajamento-ao-final-da-iteração-3-0809-a-2709)
 
 # 1. Objetivo
 
