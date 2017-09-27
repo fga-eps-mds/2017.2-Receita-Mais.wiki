@@ -25,8 +25,8 @@
 
 ## 4. Uso de <i>issues</i>
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_gcs/issues.png)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_gcs/issues1.png)
 
-[Imagem Ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_gcs/issues.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_gcs/issues1.png)
 
 <p align = "justify">Como especificado no plano de gerenciamento de configuração de <i>software</i>, deveriam ser feita uma <i>issue</i> para caso de uso na <i>Release</i> 1. Além destas <i>issues</i> foi criada uma outra <i>issue</i> para refatoração, <i>issue</i> que foi necessária para que fossem aplicadas as refatorações indicadas no relatório de qualidade (Coleta 1).</p>
