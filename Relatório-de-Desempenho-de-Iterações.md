@@ -18,6 +18,7 @@
 ### 2.1.1 Descrição
 
 <p align = "justify">A iteração 0 teve início no dia 07/08 e durou até dia 21/08, tendo uma duração de 14 dias. Essa iteração teve como objetivos principais:
+
  * Conhecer os integrantes da equipe do projeto, tanto membros de MDS como membros de GPP;
  * Realizar o planejamento inicial do projeto,principalmente pela realização de treinamentos;
  * Contato inicial com o cliente do projeto.
