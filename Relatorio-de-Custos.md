@@ -15,11 +15,21 @@
 
 ## Valor Agregado
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/custosit0.png)
 
-![Iteração 0]()
-![Iteração 1]()
-![Iteração 2]()
-![Iteração 3]()
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/custosit0.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/custosit1.png)
+
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/custosit1.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/custosit2.png)
+
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/custosit2.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/custosit3.png)
+
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/custosit3.png)
 
 
 ## Planejado x Real x Agregado
