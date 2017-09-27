@@ -59,15 +59,19 @@
 
 ![Duplicação3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/duplication3devel1.png)
 
+<p align = "justify">Durante o desenvolvimento inicial de sistemas por equipes menos experiêntes é muito comum haver duplicação de códigos, como pode ser visto nas fíguras acima. Foram encontradas <b>QUATRO</b> ocorrências de duplicação de código, pode-se perceber que todas essas ocorrências podem ser modularizadas de modo que o código fique mais modularizado, ou seja, deve-se deve-se refatorar o código fonte seguindo o princípio Do not Repeat Yourself (DRY), conforme especificado no 
+<a href="https://github.com/FGA-MED/MedeMais_2017-2/wiki/M%C3%A9tricas#m%C3%A9tricas-objetivo-02-c%C3%B3digo-fonte">plano de qualidade</a>.</p>
+
 * **Cobertura**
 
 ![AMCC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/coberturadevel1.png)
 
 <p align = "justify">Durante o desenvolvimento dos casos de uso na primeira iteração de desenvolvimento, em função da falta de conhecimento do time de desenvolvimento (MDS), não foram cobrados que os mesmos fizessem testes automatizados para a aplicação. Em função disso a cobertura do código está em 0%, que é considerado uma situação <b>MUITO CRÍTICA</b> quando se trata do desenvolvimento de um <i>software</i>.</p>
 
-<p align = "justify">Entretanto, esta foi uma situação planejada no começo da iteração, pois após a iteração de desenvolvimento dos casos de uso, haverá uma refatoração do código e teste dos mesmo, previdência esta definida no <a href="https://github.com/FGA-MED/MedeMais_2017-2/wiki/M%C3%A9tricas#m%C3%A9tricas-objetivo-02-c%C3%B3digo-fonte">plano de qualidade</a>, com o auxilio da equipe de GPP antes da entrega da Release 1 e serão coletadas as métricas novamente após esta refatoração.</p>
+<p align = "justify">Entretanto, esta foi uma situação planejada no começo da iteração, pois após a iteração de desenvolvimento dos casos de uso, haverá uma refatoração do código e teste dos mesmo, previdência esta definida no <a href="https://github.com/FGA-MED/MedeMais_2017-2/wiki/M%C3%A9tricas#m%C3%A9tricas-objetivo-02-c%C3%B3digo-fonte">plano de qualidade</a>, com o auxilio da equipe de GPP antes da entrega da <i>Release</i> 1 e serão coletadas as métricas novamente após esta refatoração.</p>
 
-<p align = "justify"></p>
+<a href="https://github.com/FGA-MED/MedeMais_2017-2/wiki/M%C3%A9tricas#m%C3%A9tricas-objetivo-02-c%C3%B3digo-fonte">plano de qualidade</a>
+
 <p align = "justify"></p>
 <p align = "justify"></p>
 <p align = "justify"></p>
