@@ -30,7 +30,7 @@
 
 ![AMCC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/amccdevel1.png)
 
-<p align = "justify">Complexidade ciclomática é o número de caminhos independentes que um software pode seguir em sua execução, logo, quanto menos caminhos independentes mais manutenível é o software.</p>
+<p align = "justify">Complexidade ciclomática é o número de caminhos independentes que um software pode seguir em sua execução, logo quanto menos caminhos independentes mais manutenível é o <i>software</i>.</p>
 
 <p align = "justify">Como pode ser visto na tabela acima, a maior parte das classes está em um nível <b>EXCELENTE</b>, entretanto temos mais uma vez as classes <i>UserForm</i>, <i>PatienteForm</i> e <i>UpdateUserForm</i> em um nível preocupante. Como já dito na análise da métrica AMLOC estas classes devem ser refatoradas, refatorando os métodos responsáveis por essa complexidade, na tentativa de o dividir em outros métodos, dando menos responsabilidade e evitando o uso de grandes estruturas de decisão.</p>
 
