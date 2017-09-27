@@ -27,12 +27,12 @@ Ronyell Henrique | :white_check_mark: | | |
 
 Aluno | Presente | Faltou | Falta justificada |
 :-----: | :--------: | :--------: | :--------: |
-Lucas Kishima |  | :white_check_mark:| |
+Lucas Kishima | :white_check_mark: | | |
 Felipe | :white_check_mark: | | |
 Lucas Hiroshi | :white_check_mark: | | |
 Guilherme  | :white_check_mark: | | |
 Mateus | :white_check_mark: | | |
 Natália | :white_check_mark: | | |
-Michel | | :white_check_mark: |  |
+Michel |:white_check_mark:  | |  |
 
 ***
