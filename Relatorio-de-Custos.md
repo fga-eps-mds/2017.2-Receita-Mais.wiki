@@ -34,15 +34,21 @@
 
 ## Planejado x Real x Agregado
 
-![Iteração 1]()
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/vpcrva.png)
+
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/vpcrva.png)
 
 ## VC x VP
 
-![Iteração 1]()
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/vpvpr.png)
+
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/vpvpr.png)
 
 
 ## IDC x IDP
 
-![Iteração 1]()
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/idcidp.png)
+
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/idcidp.png)
 
 ## Considerações
