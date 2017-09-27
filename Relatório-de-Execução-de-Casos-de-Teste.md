@@ -1,12 +1,12 @@
 Data|Versão|Descrição|Autor
 -|-|-|-
-25/09/2017|1.0|Adição do Relatório de Execução do TC01|Natália Rodrigues
-26/09/2017|1.1|Modificação do Relatório de Execução do TC01|Natália Rodrigues
+25/09/2017|1.0|Adição do Relatório de Execução do TC UC01|Natália Rodrigues
+26/09/2017|1.1|Modificação do Relatório de Execução do TC UC01|Natália Rodrigues
 26/09/2017|1.2|Criação da execução de teste do UC02|Lucas Kishima
 26/09/2017|1.3|Modificação da execução de teste do UC02|Lucas Kishima
-26/09/2017|1.4|Criação do relatório de execução do TC03|Michel Camargo
-27/09/2017|1.5|Modificação do relatório de execução do TC03|Michel Camargo
-27/09/2017|1.6|Modificação do Relatório de Execução do TC01| Natália Rodrigues
+26/09/2017|1.4|Criação do relatório de execução do TC UC03|Michel Camargo
+27/09/2017|1.5|Modificação do relatório de execução do TC UC03|Michel Camargo
+27/09/2017|1.6|Modificação do Relatório de Execução do TC UC01| Natália Rodrigues
 ___
 ## Introdução
 
