@@ -36,7 +36,7 @@
 
 ### 2.3 Atividades atrasadas[RN19]
 <p align = "justify"> As atividades atrasadas são causadas por erros de planejamento, no entanto, alguns outros riscos impactam diretamente nesse risco, como erros na estimativa do cronograma, dificuldade de comunicação, irresponsabilidade de alguns membros da equipe, enfim, grande parte dos riscos contribuem para a ocorrência deste.</p>
-<p align = "justify"> Durante a Release I foi observado que algumas atividades ficaram incompletas no prazo estipulado, não necessariamente o atraso foi de uma iteração para outra. Algumas destas foram replanejadas e realocadas. As tarefas que ficaram incompletas (no prazo estipulado) foram:</p>
+<p align = "justify"> Durante a <i>Release</i> I foi observado que algumas atividades ficaram incompletas no prazo estipulado, não necessariamente o atraso foi de uma iteração para outra. Algumas destas foram replanejadas e realocadas. As tarefas que ficaram incompletas (no prazo estipulado) foram:</p>
 
 * Elaborar Plano de Gerenciamento de Riscos - Iteração 2
 * Elaborar Protótipo de Alta Fidelidade - Iteração 2
@@ -53,7 +53,7 @@
 * UC03 - Login - Testes - Iteração 3
 * Relatório de Qualidade - Iteração 3
 
-<p align = "justify">A implementação dos casos de uso atrasou acarretando em atrasos também nos testes e no relatório de casos de teste, a tentativa de mitigar esse risco foi transferir para a equipe de gerência de software a realização dos testes, quando o planejado seria o pareamento entre os membros de gerência e de desenvolvimento para a realização desta atividade. No entanto, o grupo de desenvolvimento se mostrou proativo e participou da implementação dos testes garantindo uma cobertura de testes satisfatório para a Release I.</p>
+<p align = "justify">A implementação dos casos de uso atrasou acarretando em atrasos também nos testes e no relatório de casos de teste, a tentativa de mitigar esse risco foi transferir para a equipe de gerência de <i>software</i> a realização dos testes, quando o planejado seria o pareamento entre os membros de gerência e de desenvolvimento para a realização desta atividade. No entanto, o grupo de desenvolvimento se mostrou proativo e participou da implementação dos testes garantindo uma cobertura de testes satisfatório para a <i>Release</i> I.</p>
 <p align = "justify">Algumas destas atividades foram entregues ainda na mesma iteração, porém, com alguns dias de atraso, algumas tarefas das listadas acima fazem parte do caminho crítico. Atividades atrasadas contribuem para erros no cronograma [RN17] e erros no planejamento do projeto [RN16].</p>
 
 ### 2.4 Erros no cronograma [RN17]
@@ -76,4 +76,9 @@ As maiores dificuldades de tomada de decisão foram observadas em relação aos 
 ### 2.7 Custos equivocados [RN18]
 <p align = "justify">Em um “trabalho real” o custo é a principal problemática de uma empresa, é nesse quesito que é determinado o lucro ou prejuízo. Portanto, esse risco é um dos principais do projeto. O risco de custos equivocados tem como principal causa a dificuldade na estimativa de tempo necessário para a realização das tarefas, essas tarefas foram estimadas com base na experiência de cada um dos membros de gestão de projetos. 
 No entanto, os custos não foram seguidos como o esperado. Algumas das atividades, assim como especificadas no risco de atividades atrasadas [RN19], foram replanejadas e adiadas para iterações diferentes. Todas as atividades os custos planejados e o custo real se encontram na seguinte <a href="https://docs.google.com/spreadsheets/d/13UBM0vaUdh34jiBploaN1PqpXX0mkBhUwtDXcc8Feb4/edit?usp=sharing">planilha</a>. </p>
+
+### 2.8 Dificuldade com a tecnologia [RN01]
+<p align = "justify">Foi constatado que os integrantes de MDS tiveram problemas com a utilização da tecnologia. Grande parte dos integrantes da equipe de desenvolvimento declararam alguma dificuldade no uso das tecnologias utilizadas no projeto, isso se dá pelo fato de nenhum dos membro havia tido experiência com as ferramentas utilizadas no projeto alguns. Outro problema encontrado, já descrito no risco de comunicação [RN21] foi a necessidade de refazer alguns treinamentos por conta da entrada de dois novos membros durante a iteração 0.</p>
+<p align = "justify"> Assim como o descrito no detalhamento dos riscos, O risco [RN01] foi mitigado com a aplicação de treinamentos de linguagem. Outras medidas tomadas foram a utilização de pareamento para que os integrantes buscassem o conhecimento de forma conjunta e o apoio do grupo de gerência de projeto com o desenvolvimento dos casos de uso. Por conta desta dificuldade todos os casos de uso foram entregues atrasados, como os casos de uso fazem parte do caminho crítico houve uma reação em cadeia em relação aos testes. </p>
+<p align = "justify">Este risco afeta principalmente o cronograma [RN17] e dificulta a entrega das atividades [RN19]. </p>
 
