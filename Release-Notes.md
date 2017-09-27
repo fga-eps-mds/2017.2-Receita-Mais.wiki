@@ -12,17 +12,17 @@
 
 ## Funcionalidades Pendentes
 
-- [] UC04 - Pesquisar Receituário
-- [] UC05 - Favoritar Receituário
-- [] UC06 - Convidar
-- [] UC07 - Conversar
-- [] UC08 - Enviar Exames
-- [] UC09 - Consultar Histórico
-- [] UC10 - Visualizar Exames
-- [] UC11 - Visualizar Receitas
-- [] UC12 - Manter Recomendação
-- [] UC13 - Manter Medicamento
-- [] UC14 - Manter Exame
+- [x] UC04 - Pesquisar Receituário
+- [x] UC05 - Favoritar Receituário
+- [x] UC06 - Convidar
+- [x] UC07 - Conversar
+- [x] UC08 - Enviar Exames
+- [x] UC09 - Consultar Histórico
+- [x] UC10 - Visualizar Exames
+- [x] UC11 - Visualizar Receitas
+- [x] UC12 - Manter Recomendação
+- [x] UC13 - Manter Medicamento
+- [x] UC14 - Manter Exame
 
 ## Release 01 
 
