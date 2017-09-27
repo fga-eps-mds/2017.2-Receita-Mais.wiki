@@ -86,7 +86,7 @@ No entanto, os custos não foram seguidos como o esperado. Algumas das atividade
 <p align = "justify">Como os membros de desenvolvimento não tinham conhecimento suficiente para a produção de um sistema com visual atrativo. As atividades planejadas para mitigar esse projeto foram gradativos com o desenvolvimento de um protótipo de baixa fidelidade, com uma versão inicial do protótipo de alta fidelidade no qual foi validada com o cliente que sugeriu melhorias e com a versão final desse protótipo.</p>
 <p align = "justify">Além da criação dos protótipos, a criação do <i>front-end</i> da aplicação foi transferindo para o membro de gerência de projeto com mais familiaridade com design e com a utilização do <i>bootstrap</i> como <i>framework</i> de visualização.</p> 
 
-# 3. Riscos por Iteração (Ocorrência ou Controle)
+# 3. Riscos por Iteração
 
 ### 3.1 Iteração 0
 
