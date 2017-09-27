@@ -40,7 +40,9 @@
 
 ![AMLOC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/amlocdevel1.png)
 
-<p align = "justify"></p>
+<p align = "justify">Quanto mais atómico um método, mais fácil será fazer manutenção e testas os mesmos. Quando se encontram métodos em que o nível seja considerado <b>Regular</b> ou <b>Preocupante</b> a ação a ser tomada conforme o  <a href="https://github.com/FGA-MED/MedeMais_2017-2/wiki/M%C3%A9tricas#m%C3%A9tricas-objetivo-02-c%C3%B3digo-fonte">plano de qualidade</a> é refatorar os métodos da classe em questão, dividindo-o em funções atômicas para que eles se tornem mais manuteníveis.</p>
+
+<p align = "justify">Entretanto, ao se analisar as classes <i>UserForm</i>, <i>PatienteForm</i> e <i>UpdateUserForm</i> pode-se perceber que a quantidade de linha dessas classes crescem conforme a quantidade de dados que serão utilizadas para se cadastrar o usuário ou paciênte crescem. Mas ainda dá para se enxergar alguns pontos passíveis de refatoração.</p>
 
 <p align = "justify"></p>
 <p align = "justify"></p>
