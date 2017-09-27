@@ -6,7 +6,7 @@ A reunião ocorreu no dia 11/08/2017, das 14h às 18h.
 
 ## Pontos Abordados
 1. Apresentação dos membros de GPP e MDS
-2. Exposição inicial do escopo do projeto
+2. Exposição inicial do escopo dos projetos
 3. Treinamento de GIT
 4. Treinamento de documentação
 
