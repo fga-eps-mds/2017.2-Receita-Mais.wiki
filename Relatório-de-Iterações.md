@@ -12,7 +12,7 @@
 <p align = "justify"> A seguir estará listado as atividades planejadas para cada iteração, os recursos disponíveis, análise da iteração e qual é o planejamento da próxima etapa.  
 <br>
 
-* ## 2.2 Iteração 1 - (07/08 - 20/08 )
+* ## 2.2 Iteração 0 - (07/08 - 21/08 )
 <br>
   
   * ### 2.2.1 Atividades da Iteração   
@@ -41,7 +41,7 @@
 |  MDS    |  Natália |
 
 
-   * ### 2.1.4 Análise da iteração   
+   * ### 2.1.3 Análise da iteração   
        * Apresentar equipe   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)
        * Planejar Treinamentos para equipe   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
        * Treinamento sobre Metodologias de Desenvolvimento   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)
@@ -52,7 +52,7 @@
        * Treinamento de UML   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
        * Elicitar requisitos   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)      
   
-   * ### 2.1.5 Planejamento da Próxima Iteração    
+   * ### 2.1.4 Planejamento da Próxima Iteração    
         * Configuração de ambiente	
         * Termo de Abertura do Projeto	
         * EAP	
@@ -60,7 +60,7 @@
         * Documento de Visão	
         * Estudo de Python Django
   
-* ## 2.2 Iteração 1 - (21/08 - 27/08 )
+* ## 2.2 Iteração 1 - (22/08 - 28/08 )
   
  * ### 2.2.1 Atividades da Iteração     
     * Realizar configuração de ambiente	
@@ -95,7 +95,7 @@
      * Estudar a Tecnologia Python Django   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png) 	
 
 
-   * ### 2.2.5 Planejamento da Próxima Iteração    
+   * ### 2.2.4 Planejamento da Próxima Iteração    
         * Revisão do Documento de Visão	
         * Atualizar Cronograma	
         * Estudar a Tecnologia Python Django	
@@ -109,7 +109,7 @@
         * Planos de GPP	
   
   
-* ## 2.3 Iteração 2 - (28/08 - 08/09 )
+* ## 2.3 Iteração 2 - (29/08 - 08/09 )
   
  * ### 2.3.1 Atividades da Iteração     
       * Revisar Documento de Visão	
@@ -212,9 +212,9 @@
       * Estudo da Tecnologia	
       * Refatorar Documento de Arquitetura	
 
-* ## 2.2 Iteração 3 - (08/09 - 27/09 )
+* ## 2.4 Iteração 3 - (08/09 - 27/09 )
   
-* ### 2.2.1 Atividades da Iteração     
+* ### 2.4.1 Atividades da Iteração     
     * Estudo da Tecnologia	
     * Plano de Gerenciamento de Riscos(DIVIDA TÉCNICA)	
     * Protótipo de Alta Fidelidade (DIVIDA TÉCNICA)	
@@ -249,7 +249,7 @@
     * Estudo da Tecnologia	
     * Refatorar Documento de Arquitetura	
 
- * ### 2.2.2 Recursos   
+ * ### 2.4.2 Recursos   
 
 | Matéria | Recursos |  
 | ------- | -------- |  
@@ -265,7 +265,7 @@
 |  MDS    |  Natália |
 
 
- * ### 2.2.3 Análise da iteração      
+ * ### 2.4.3 Análise da iteração      
       * Estudo da Tecnologia   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
       * Finalizar Plano de Gerenciamento de Riscos   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
       * Finalizar Protótipo de Alta Fidelidade   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
