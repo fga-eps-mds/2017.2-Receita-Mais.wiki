@@ -14,7 +14,7 @@ A reunião ocorreu no dia 06/09/2017, das 21h às 22h.
 
 Aluno | Presente | Faltou | Falta justificada |
 :-----: | :--------: | :--------: | :--------: |
-Marcelo Augusto |  | | :heavy_multiplication_x:   |
+Marcelo Augusto | :white_check_mark: | |  |
 João Paulo | :white_check_mark: |  | |
 Thiago Nogueira | | | :heavy_multiplication_x:  |
 Ronyell Henrique | :white_check_mark: | | |
