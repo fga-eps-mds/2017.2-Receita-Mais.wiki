@@ -33,3 +33,25 @@
 <p align = "justify"> Da mesma forma, foi comunicado a Rocha Carla, que aconselhou a equipe a ter novamente uma conversa com o membro para determinar a sua permanência na equipe. E as tarefas alocadas a este foram redistribuídas e a alocação de tarefas para o membro na iteração seguinte foi menor. </p>
 <p align = "justify"> De maneira notória, após a reunião aconselhada, o membro se mostrou muito mais motivado e participativo, agregando mais valor a equipe e cumprindo suas tarefas. Inclusive, os outros integrantes da equipe de desenvolvimento reconheceram essa melhora. O membro se encontra sob observação, mas, como já foi dito, houve uma melhora na participação do integrante na última iteração.</p>
 <p align = "justify"> O risco de irresponsabilidade contribui para a ocorrência de atividades atrasadas [RN19], erros no cronograma [RN17], erros no planejamento do projeto [RN16] e  custos maiores [RN18].</p>
+
+### 2.3 Atividades atrasadas[RN19]
+<p align = "justify"> As atividades atrasadas são causadas por erros de planejamento, no entanto, alguns outros riscos impactam diretamente nesse risco, como erros na estimativa do cronograma, dificuldade de comunicação, irresponsabilidade de alguns membros da equipe, enfim, grande parte dos riscos contribuem para a ocorrência deste.</p>
+<p align = "justify"> Durante a Release I foi observado que algumas atividades ficaram incompletas no prazo estipulado, não necessariamente o atraso foi de uma iteração para outra. Algumas destas foram replanejadas e realocadas. As tarefas que ficaram incompletas (no prazo estipulado) foram:</p>
+* Elaborar Plano de Gerenciamento de Riscos - Iteração 2
+* Elaborar Protótipo de Alta Fidelidade - Iteração 2
+* Elaborar Plano de Gerenciamento de Requisitos - Iteração 2
+* Especificação de Casos de Uso - Iteração 2
+* Especificação de Casos de Teste - Iteração 2
+* Elaborar Plano de Gerenciamento das Partes Interessadas - Iteração 2
+* Elaborar Especificação Suplementar - Iteração 2
+* UC01 - Manter Profissional de Saúde - Implementação - Iteração 3
+* UC02 - Manter Paciente - Implementação - Iteração 3
+* UC03 - Login - Implementação - Iteração 3
+* UC01 - Manter Profissional de Saúde - Testes - Iteração 3
+* UC02 - Manter Paciente - Testes - Iteração 3
+* UC03 - Login - Testes - Iteração 3
+* Relatório de Qualidade - Iteração 3
+
+<p align = "justify">A implementação dos casos de uso atrasou acarretando em atrasos também nos testes e no relatório de casos de teste, a tentativa de mitigar esse risco foi transferir para a equipe de gerência de software a realização dos testes, quando o planejado seria o pareamento entre os membros de gerência e de desenvolvimento para a realização desta atividade. No entanto, o grupo de desenvolvimento se mostrou proativo e participou da implementação dos testes garantindo uma cobertura de testes satisfatório para a Release I.</p>
+<p align = "justify">Algumas destas atividades foram entregues ainda na mesma iteração, porém, com alguns dias de atraso, algumas tarefas das listadas acima fazem parte do caminho crítico. Atividades atrasadas contribuem para erros no cronograma [RN17] e erros no planejamento do projeto [RN16].
+
