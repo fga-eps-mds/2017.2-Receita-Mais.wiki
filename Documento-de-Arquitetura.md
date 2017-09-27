@@ -156,7 +156,7 @@ As principais classes do ponto de vista da arquitetura do *software* e as implem
 
 Visão geral da aplicação do ponto de vista de pacotes e aplicativos dentro da arquitetura do sistema.
 
-![Pacotes](imagens/images_doc_arq/diagrama_de_pacotes.png)
+![Pacotes](imagens/images_doc_arq/DiagramaPacotes.png)
 
 **Figura 3** - Diagrama de pacotes do sistema Receituário Médico
 
