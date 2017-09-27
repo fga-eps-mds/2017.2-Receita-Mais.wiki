@@ -2,7 +2,21 @@
 | Data   | Versão | Descrição da Alteração      | Autor(es)           |  
 |--------|--------|-----------------------------|-----------------|
 |20/09/2017| 1.0    | Criação do relatório         | Thiago Nogueira |   
+
+# Sumário
+
+[1. Objetivo do relatório das iterações ](#1-objetivo-do-relatório-das-iterações)
+
+[2. Plano das iterações](#2-plano-das-iterações)
+
+* [2.1 Iteração 0 - (07/08 - 21/08 )](#21-iteração-0---0708---2108-)
   
+* [2.2 Iteração 1 - (22/08 - 28/08 )](#22-iteração-1---2208---2808-)
+  
+* [2.3 Iteração 2 - (29/08 - 08/09 )](#23-iteração-2---2908---0809-)
+
+* [2.4 Iteração 3 - (08/09 - 27/09 )](#24-iteração-3---0809---2709-)
+
 # 1. Objetivo do relatório das iterações   
 
 <p align = "justify"> O presente relatório tem como propósito explicar o que foi planejado e como de fato aconteceu o andamento das atividades de cada iteração. Todas as 4 iterações que compuseram o projeto até o momento da confecção deste relatório ocorreram utilizando a metodologia tradicional se baseando no RUP.
