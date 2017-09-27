@@ -9,9 +9,15 @@
 
 # 1. Introdução
 
-<p align = "justify">Este relatório técnico tem como principal objetivo apresentar as medições feitas e análises propostas, anteriormente, no plano de medição.</b>
+<p align = "justify">Este relatório técnico tem como principal objetivo apresentar as medições feitas e análises propostas, anteriormente, no plano de medição.</p>
 
 # 2. Dicionário
+
+* AMCC - Complexidade ciclomática de McCabe.
+* LOC - Linhas por classe.
+* AMLOC - Linhas por método
+* CD - Densidade de comentários
+* NLM - Métodos por classe
 
 # 3. Coleta I
 
@@ -39,6 +45,10 @@
 ![NLM](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/nlmdevel1.png)
 
 * **Duplicação de código**
+
+<p align = "justify">Para a ferramenta utilizada <i>(CodeClimate)</i> um código é duplicado quando a massa é maior ou igual 32, ela é calculada pela arvore sintática que vai vendo se existe ou não similaridade.</p>
+
+<p align = "justify">Existem dois tipos de código duplicado, os idênticos e o similares(mesma estrutura, mas o conteúdo em si é diferente).</p>
 
 ![Duplicação1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/duplication1devel1.png)
 
