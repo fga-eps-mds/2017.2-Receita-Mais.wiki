@@ -54,5 +54,12 @@
 * Relatório de Qualidade - Iteração 3
 
 <p align = "justify">A implementação dos casos de uso atrasou acarretando em atrasos também nos testes e no relatório de casos de teste, a tentativa de mitigar esse risco foi transferir para a equipe de gerência de software a realização dos testes, quando o planejado seria o pareamento entre os membros de gerência e de desenvolvimento para a realização desta atividade. No entanto, o grupo de desenvolvimento se mostrou proativo e participou da implementação dos testes garantindo uma cobertura de testes satisfatório para a Release I.</p>
-<p align = "justify">Algumas destas atividades foram entregues ainda na mesma iteração, porém, com alguns dias de atraso, algumas tarefas das listadas acima fazem parte do caminho crítico. Atividades atrasadas contribuem para erros no cronograma [RN17] e erros no planejamento do projeto [RN16].
+<p align = "justify">Algumas destas atividades foram entregues ainda na mesma iteração, porém, com alguns dias de atraso, algumas tarefas das listadas acima fazem parte do caminho crítico. Atividades atrasadas contribuem para erros no cronograma [RN17] e erros no planejamento do projeto [RN16].</p>
+
+### 2.4 Erros no cronograma [RN17]
+<p align = "justify"> Os erros no cronograma ocorreram principalmente pela inexperiência da equipe de gerenciamento de projeto com a alocação de tempo para as tarefas para um grupo de desenvolvedores também inexperientes. Algumas tarefas, como o documento de arquitetura, documento de visão e os casos de uso, consumiram muito mais tempo que o planejado.</p>
+<p align = "justify">A partir dessa constatação foi feito um replanejamento das tarefas que dependiam dessas outras. O replanejamento foi baseado no adiamento das atividades, algumas delas estavam no caminho crítico como o verificado no Relatório de Tempo. As atividades atrasadas se encontram no risco de atividades incompletas [RN19].</p>
+<p align = "justify">Erros no cronograma contribuem para que os custos sejam discrepantes [RN18] e que as atividades fiquem incompletas [RN19], este último contribui para a ocorrência deste risco.</p>
+
+
 
