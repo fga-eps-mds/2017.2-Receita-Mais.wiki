@@ -135,8 +135,8 @@ No entanto, os custos não foram seguidos como o esperado. Algumas das atividade
 * Erros no cronograma [RN17]
 
 # 4. Considerações
-<p align = "justify">Os riscos que ocorreram envolvem toda a equipe do projeto. Por este motivo, ao final da Release I foi feito um questionário para que houvesse uma avaliação geral do projeto do ponto de vista dos desenvolvedores, sem que os participantes se  expressem sem se expor.</p>
-<p align = "justify">A equipe de desenvolvimento apontou como maior dificuldade a comunicação entre os membros durante o período da Release I, mas relatou que o grupo está mais comunicativo durante a última iteração.
+<p align = "justify">Os riscos que ocorreram envolvem toda a equipe do projeto. Por este motivo, ao final da <i>Release</i> I foi feito um questionário para que houvesse uma avaliação geral do projeto do ponto de vista dos desenvolvedores, sem que os participantes se  expressem sem se expor.</p>
+<p align = "justify">A equipe de desenvolvimento apontou como maior dificuldade a comunicação entre os membros durante o período da <i>Release</i> I, mas relatou que o grupo está mais comunicativo durante a última iteração.
 Quanto ao planejamento das atividades grande parte dos desenvolvedores acharam que o tempo alocado para cada atividade era o suficiente na maioria das tarefas.</p>
 <p align = "justify">Os membros da equipe de desenvolvimento também relataram a dificuldade de dividir atividades entre os membros e que esse problema foi tratado posteriormente. A relação entre a divisão justa das tarefas e o esforço necessário foi observada também na questão em que todo os membros da equipe acreditam que nem todos os integrantes se empenharam da mesma forma.</p> 
 <p align = "justify">As dificuldades com a tecnologia foram relatadas com um nível regular pela maior parte dos integrantes do grupo e que não foi a maior dificuldade para o projeto.</p>
