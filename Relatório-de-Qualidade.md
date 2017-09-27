@@ -39,9 +39,16 @@
 
 ![AMLOC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/amlocdevel1.png)
 
+
+<p align = "justify"></p>
+<p align = "justify"></p>
+<p align = "justify"></p>
+
 * **CD**
 
 ![CD](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/cddevel1.png)
+
+<p align = "justify">O código também é um documento do projeto, portanto, deve ser legível. Considerando que a linguagem é de tipagem dinâmica os comentários são muito importantes para o entendimento do mesmo. Mais uma vez, em detrimento da falta de experiência da equipe de desenvolvimento (MDS), a quantidade de comentários foi extremamente preocupante em boa parte das classes. Conforme especificado no <a href="https://github.com/FGA-MED/MedeMais_2017-2/wiki/M%C3%A9tricas#m%C3%A9tricas-objetivo-02-c%C3%B3digo-fonte">plano de qualidade</a> cabe-se definir para a <i>Release 2</i> uma política de aceitação de das funcionalidades apenas quando o mesmo estiver bem documentado, ou seja, com uma quantidade satisfatório de comentários por clase.</p>
 
 * **NLM**
 
@@ -72,10 +79,3 @@
 
 <p align = "justify">Entretanto, esta foi uma situação planejada no começo da iteração, pois após a iteração de desenvolvimento dos casos de uso, haverá uma refatoração do código e teste dos mesmo, previdência esta definida no <a href="https://github.com/FGA-MED/MedeMais_2017-2/wiki/M%C3%A9tricas#m%C3%A9tricas-objetivo-02-c%C3%B3digo-fonte">plano de qualidade</a>, com o auxilio da equipe de GPP antes da entrega da <i>Release</i> 1 e serão coletadas as métricas novamente após esta refatoração.</p>
 
-<a href="https://github.com/FGA-MED/MedeMais_2017-2/wiki/M%C3%A9tricas#m%C3%A9tricas-objetivo-02-c%C3%B3digo-fonte">plano de qualidade</a>
-
-
-<p align = "justify"></p>
-<p align = "justify"></p>
-<p align = "justify"></p>
-<p align = "justify"></p>
