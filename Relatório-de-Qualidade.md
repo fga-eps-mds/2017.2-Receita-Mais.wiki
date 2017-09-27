@@ -11,10 +11,8 @@
 
 Este relatório técnico tem como principal objetivo apresentar as medições feitas e análises propostas, anteriormente, no plano de medição.
 
-# 2. Resultados
+# 2. Coleta I
 
-## 2.1 Coleta I
+## 2.1 Resultados
 
-* **Resultados**
-
-* **Análises**
+## 2.2 Análises
