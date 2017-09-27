@@ -28,10 +28,10 @@
 
 | Logo| Ferramenta | Descrição |
 |:----:|:------:|:---------:|
-| | Telegram| Utilizado para mensagens rápidas, tirar dúvidas e marcar reuniões.  |
-| | Hangouts | Ferramenta utilizada para reuniões não presenciais.. |
-| | Google drive | Utilizado como ferramenta de comunicação estática, onde os artefatos são mantidos, caso necessário. |
-| | GitHub | Utilizado para disponibilizar e alterar documentos para todos através da wiki |
+| ![telegram](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time01-WikiLegis/imagens/telegram.png) | Telegram| Utilizado para mensagens rápidas, tirar dúvidas e marcar reuniões.  |
+| ![hangouts](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time01-WikiLegis/imagens/hangouts.png) | Hangouts | Ferramenta utilizada para reuniões não presenciais.. |
+| ![Google-drive](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time01-WikiLegis/imagens/Google-Drive.png) | Google drive | Utilizado como ferramenta de comunicação estática, onde os artefatos são mantidos, caso necessário. |
+| ![github](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time01-WikiLegis/imagens/github.png) | GitHub | Utilizado para disponibilizar e alterar documentos para todos através da wiki |
 | | Slack | Utilizado para acompanhar de forma simples o andamento das atividades. |
 
 ## 4. Estratégias de Comunicação
