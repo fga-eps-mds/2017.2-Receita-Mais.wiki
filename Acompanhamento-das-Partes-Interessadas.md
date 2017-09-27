@@ -66,7 +66,7 @@
 |-------------------|-------------------|------------|
 | Getúlio | A | Foi feita uma reunião presencial para validação do protótipo, mantendo-o apoiador e ciente do projeto. |
 | Professora da disciplina | A | Foi tido uma comunicação constante com a professora acerca do projeto e validado o cronograma, mantendo-a ciente do projeto e apoiadora. |
-| Coach GPP | A | Foi mandado os documentos para validação, mantendo o coach Daniel (GPP) ciente do projeto. |
+| Coach GPP | A | Foi mandado os documentos para validação, mantendo o coach Daniel (GPP) ciente do projeto. Foi colocado a coach Sabryna no drive do grupo para ela ter acesso livre aos documentos, mantendo-a ciente do projeto. |
 | Coach MDS | N | Nessa fase a coach Gabriela de MDS deixou de ser coach, dificultando o contato mantendo os coachs de MDS desinformados. |
 | Equipe de Desenvolvimento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
 | Equipe de Gerenciamento | L | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. Foram atribuidas atividades à equipe de desenvolvimento, e mitigado os possíveis riscos. Fazendo assim a equipe assumir o papel de liderança. |
@@ -76,7 +76,7 @@
 |-------------------|-------------------|------------|
 | Getúlio | D | Foi acordado com o cliente que do momento da validação do protótipo até a Release 1 do projeto não haveriam contato constante, tornando assim o cliente desinformado. |
 | Professora da disciplina | N | Foi tido uma comunicação constante com a professora acerca dos riscos do projeto. Tornando assim a professora ciente do andamento do projeto. |
-| Coach GPP | A | Foi mandado os documentos para validação, mantendo o coach Daniel (GPP) ciente do projeto. |
+| Coach GPP | A | Foi mandado os documentos para validação, mantendo o coach Daniel (GPP) ciente do projeto.  Foi colocado a coach Sabryna no drive do grupo para ela ter acesso livre aos documentos, mantendo-a ciente do projeto. |
 | Coach MDS | N | A equipe de GPP assumiu a responsabilidade de validação dos documentos, tornando os coachs desinformados em relação ao projeto. |
 | Equipe de Desenvolvimento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
 | Equipe de Gerenciamento | L | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. Foram atribuidas atividades à equipe de desenvolvimento, e mitigado os possíveis riscos. Fazendo assim a equipe assumir o papel de liderança. |
