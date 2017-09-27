@@ -38,7 +38,7 @@ ___
 
 ## Release 01 
 
-As Issues concluídas na Release 01, versão [v0.1.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/tree/receita_v1.0) foram:
+As Issues concluídas na Release 01, versão [v0.1.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/tree/receita_v0.1) foram:
 
 - [x] Realizar Login
 - [x] Manter Aluno
