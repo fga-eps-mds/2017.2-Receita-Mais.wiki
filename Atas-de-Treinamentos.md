@@ -503,15 +503,145 @@
 </table>
 
 ## 8. Treinamento de Linguagem
-* **Tema**: Python/Django
-* **Justificativa**: Linguagem de programação e framework usados para o desenvolvimento da solução em software.
-* **Conteúdo**: métodos, classes, form
-* **Data**: 08/09/2017
-* **Responsável**: João Paulo e Ronyell Henrique
+
+<table >
+  <tr>
+    <th colspan="4">Python/Django</th>
+  </tr>
+ <tr>
+    <th colspan="1">Instrutor:</th>
+   <td colspan="2" align = "center"> João Paulo e Ronyell Henrique </th>
+    <td colspan="1" align = "center"> Data: 08/09/2017 </th>
+  </tr>
+ <tr>
+ <tr>
+    <th colspan="1">Justificativa:</th>
+   <td colspan="3"> Linguagem de programação e framework usados para o <br/> desenvolvimento da solução em software.</th>
+  </tr>
+<tr>
+    <th colspan="1">Conteúdo: </th>
+   <td colspan="3"> métodos, classes, form </th>
+  </tr>
+ <tr>
+    <th>Nome</th>
+    <th>Presente</th>
+    <th>Falta</th>
+    <th>Falta Justificada<br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Michel </th>
+    <td align = "center"> </th>
+    <td align = "center"> :x: </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Felipe </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Guilherme </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Hiroshi </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Kishima </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Mateus </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+
+ <tr>
+    <td align = "center"> Natalia</th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+
+</table>
 
 ## 9. Treinamento de Testes
-* **Tema**: Pytest, Selenium
-* **Justificativa**: Ferramentas de teste utilizadas em python/django.
-* **Conteúdo**: teste de aceitação, teste unitário, teste de integração  
-* **Data**: 22/09/2017
-* **Responsável**: Ronyell Henrique
+
+<table >
+  <tr>
+    <th colspan="4">Pytest e Selenium</th>
+  </tr>
+ <tr>
+    <th colspan="1">Instrutor:</th>
+   <td colspan="2" align = "center"> Ronyell Henrique </th>
+    <td colspan="1" align = "center"> Data: 22/09/2017 </th>
+  </tr>
+ <tr>
+ <tr>
+    <th colspan="1">Justificativa:</th>
+   <td colspan="3"> Ferramentas de teste utilizadas em python/django.</th>
+  </tr>
+<tr>
+    <th colspan="1">Conteúdo: </th>
+   <td colspan="3"> teste de aceitação, teste unitário, teste de integração   </th>
+  </tr>
+ <tr>
+    <th>Nome</th>
+    <th>Presente</th>
+    <th>Falta</th>
+    <th>Falta Justificada<br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Michel </th>
+    <td align = "center"> </th>
+    <td align = "center"> :x: </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Felipe </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Guilherme </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Hiroshi </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Kishima </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Mateus </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+
+ <tr>
+    <td align = "center"> Natalia</th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+
+</table>
