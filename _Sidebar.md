@@ -93,7 +93,7 @@
 
 <ul>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Qualidade">Plano de Gerenciamento de Qualidade</a></li>
-     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relatorio-Metricas">Métricas coletadas</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Qualidade">Métricas coletadas</a></li>
 </ul>
 
 <hr>
