@@ -13,7 +13,7 @@
 [1. Introdução](#1-introdu%C3%A7%C3%A3o)
 
 [2. Riscos Ocorridos](#2-riscos-ocorridos)
-* [2.1 Dificuldade de comunicação entre os membros do grupo [RN21]](2.1-dificuldade-de-co)
+* [2.1 Dificuldade de comunicação entre os membros do grupo [RN21]](#2.1-dificuldade-de-co)
 
 ---
 
