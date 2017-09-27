@@ -1,5 +1,13 @@
 ---
 
+# Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+| 26/09 | 1.0 | Introdução, acompanhamento da política de commits e uso de issues | Marcelo Augusto |
+
+---
+
 ## 1. Introdução
 
 <p align = "justify">Este relatório tem como objetivo dispor como se ocorreu o acompanhamento dos seguintes pontos:</p>
