@@ -1,5 +1,3 @@
-# Introdução
-
 ## Funcionalidades Entregues
 
 - [x] UC01 - Manter Profissional de Saúde
