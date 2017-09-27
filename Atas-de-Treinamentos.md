@@ -50,9 +50,9 @@
   </tr>
  <tr>
     <td align = "center"> Lucas Kishima </th>
-    <td align = "center"> :white_check_mark: </th>
     <td align = "center"> </th>
-    <td align = "center"> <br></th>
+    <td align = "center"> </th>
+    <td align = "center"> :x: <br></th>
   </tr>
  <tr>
     <td align = "center"> Mateus </th>
@@ -70,19 +70,78 @@
 
 </table>
 
-
-* **Tema**: Metodologias de desenvolvimento de software 
-* **Justificativa**: Metodologias e processos usados no decorrer do projeto.
-* **Conteúdo**: RUP, Scrum, XP, Kanban, GoHorse, ciclos de vida do software
-* **Data**: 09/08/2017
-* **Responsável**: João Paulo
-
 ## 2. Treinamento de Git
-* **Tema**: Git/GitHub
 * **Justificativa**: Ferramenta usada para versionamento de código e de documentos.
-* **Conteúdo**: clone, commit, push, pull, merge, rebase, pull request
-* **Data**: 11/08/2017
-* **Responsável**: Ronyell Henrique
+
+<table >
+  <tr>
+    <th colspan="4">Git/GitHub</th>
+  </tr>
+ <tr>
+    <th colspan="1">Instrutor:</th>
+   <td colspan="2" align = "center"> Ronyell Henrique </th>
+    <td colspan="1" align = "center"> Data: 11/08/2017 </th>
+  </tr>
+ <tr>
+ <tr>
+    <th colspan="1">Objetivo:</th>
+   <td colspan="3"> Ensinar acerca da ferramenta usada para versionamento de código e de documentos.</th>
+  </tr>
+<tr>
+    <th colspan="1">Conteúdo:</th>
+   <td colspan="3"> clone, commit, push, pull, merge, rebase, pull request </th>
+  </tr>
+ <tr>
+    <th>Nome</th>
+    <th>Presente</th>
+    <th>Falta</th>
+    <th>Falta Justificada<br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Michel </th>
+    <td align = "center"> </th>
+    <td align = "center"> </th>
+    <td align = "center"> :x: <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Felipe </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Guilherme </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Hiroshi </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Kishima </th>
+    <td align = "center"> </th>
+    <td align = "center"> </th>
+    <td align = "center"> :x: <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Mateus </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+
+ <tr>
+    <td align = "center"> Natalia</th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+
+</table>
 
 ## 3. Treinamento de Artefatos
 * **Tema**: Artefatos do RUP
