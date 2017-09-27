@@ -13,7 +13,7 @@
 
 # 2. Dicionário
 
-* AMCC - Complexidade ciclomática de McCabe.
+* AMCC - Complexidade ciclomática média de McCabe.
 * LOC - Linhas por classe.
 * AMLOC - Linhas por método
 * CD - Densidade de comentários
