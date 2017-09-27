@@ -1,4 +1,82 @@
 ## 1. Treinamento de Metodologias
+
+<table >
+  <tr>
+    <th colspan="4">Metodologias de desenvolvimento de software</th>
+  </tr>
+ <tr>
+    <th colspan="1">Instrutor:</th>
+   <td colspan="2" align = "center"> João Paulo </th>
+    <td colspan="1" align = "center"> Data: 09/08/2017 </th>
+  </tr>
+ <tr>
+ <tr>
+    <th colspan="1">Objetivo:</th>
+   <td colspan="3"> Mostrar as metodologias e processos que serão<br/>  utilizados no docorrer do projeto./th>
+  </tr>
+<tr>
+    <th colspan="1">Conteúdo:</th>
+   <td colspan="3"> RUP, Scrum, XP, Kanban, GoHorse, ciclos de vida do software/th>
+  </tr>
+ <tr>
+    <th>Nome</th>
+    <th>Presente</th>
+    <th>Falta</th>
+    <th>Falta Justificada<br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Michel </th>
+    <td align = "center"> </th>
+    <td align = "center"> </th>
+    <td align = "center"> :x: <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Felipe </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Guilherme </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> João </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Hiroshi </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Kishima </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Mateus </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+
+ <tr>
+    <td align = "center"> Natalia</th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+
+</table>
+
+
 * **Tema**: Metodologias de desenvolvimento de software 
 * **Justificativa**: Metodologias e processos usados no decorrer do projeto.
 * **Conteúdo**: RUP, Scrum, XP, Kanban, GoHorse, ciclos de vida do software
