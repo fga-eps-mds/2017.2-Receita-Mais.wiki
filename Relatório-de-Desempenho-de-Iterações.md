@@ -4,6 +4,7 @@
 | :---: | :---: | --- | :---: |
 | 26/09/2017 | 1.0 | Criação do documento | Thiago Nogueira |
 | 27/09/2017 | 2.0 | Adição do Desempenho da Iteração 0 | João Paulo Nunes Soares |
+| 27/09/2017 | 3.0 | Adição do Desempenho da Iteração 1 | João Paulo Nunes Soares |
 
 # Sumário
 
