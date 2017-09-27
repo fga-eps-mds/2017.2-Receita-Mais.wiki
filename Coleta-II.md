@@ -43,6 +43,18 @@
 
 * **Duplicação de código**
 
+![CR2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/duplicationmaster1.png)
+
+![CR2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/duplicationmaster2.png)
+
+![CR2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/duplicationmaster3.png)
+
+![CR2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/duplicationmaster4.png)
+
+<p align="justify"> A duplicação de código é algo recorrente para programadores inexperientes, os principais problemas da duplicação são o retrabalho e a dificuldade de manutenção desse código. Com isso em alguns lugares é recomendado que utilize alguma estratégia para diminuir essa replicação de código, podendo ser herança para as <i>views</i> ou alguma outra técnica que permita esta diminuição.</p>
+<p align="justify"> Diante disso a ferramenta <i>code climate</i> detectou <b>DEZ</b> trechos de código duplicados. Recomenda-se que separem em métodos trechos que são usados em uma mesma classe, e se fizer sentido,
+ a utilização de herança caso trechos de código estejam duplicados em classes diferentes.</p>
+
 * **Cobertura**
 
 ![CR1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/coveragemaster1.png)
