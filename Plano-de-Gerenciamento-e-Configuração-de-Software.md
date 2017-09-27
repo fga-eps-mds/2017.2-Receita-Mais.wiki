@@ -96,8 +96,7 @@ Plugin utilizado na ferramenta Sonar. A utilização deste plugin ocorreu pois, 
 Ferramenta utilizada para realizar a integração contínua, é através desta ferramenta que os testes serão executados a cada envio de atualização das branchs(_push_). O Travis CI também será de extrema importância na checagem de _Pull Request_ e _deploy_ contínuo através do Heroku.
 
 ## 3. Diagrama de integração entre as ferramentas
-
-
+![Ferramentas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gcs/ecossistema.png)
 
 ## 4. Políticas
 
