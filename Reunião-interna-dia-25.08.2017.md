@@ -2,13 +2,13 @@
 Universidade de Brasília - FGA - Campus Gama
 
 ## Data e Duração
-A reunião ocorreu no dia 11/08/2017, das 14h às 18h.
+A reunião ocorreu no dia 25/08/2017, das 14h às 18h.
 
 ## Pontos Abordados
-1. Apresentação dos membros de GPP e MDS
-2. Exposição inicial do escopo dos projetos
-3. Treinamento de GIT
-4. Treinamento de documentação
+1. Alinhamento da equipe acerca da reunião com o cliente.
+2. <i>Brainstorm</i> para levantar os casos de uso.
+3. Elaboração do diagrama de casos de uso.
+
 
 ## Quadro de Presença
 
