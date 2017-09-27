@@ -10,10 +10,17 @@
 
 ---
 
+## 2. Política de <i>commits</i>
+
 <p align = "justify"></p>
 <p align = "justify"></p>
+
+## 3. Política de <i>branches</i>
+
 <p align = "justify"></p>
 <p align = "justify"></p>
-<p align = "justify"></p>
+
+## 4. Uso de <i>issues</i>
+
 <p align = "justify"></p>
 <p align = "justify"></p>
