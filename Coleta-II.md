@@ -17,15 +17,20 @@
 ![AMLOC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/amlocmaster1.png)
 
 <p align="justify"> Observa-se que grande parte das classe continuam com AMLOC aceitável, a classe <i>UserForm</i> estava em um nível crítico mas agora está em nível excelente, no entanto as responsabilidades foram transferidas para a classe filha <i>HealthProfessionalForm</i> que agora está em nível preocupante.</p>
-<p align="justify"> Tanto a classe <i>HealthProfessionalForm </i> quanto a <i>PatientForm</i> estão nesses níveis por conta da validação de entrada, com a necessidade de várias estruturas de decisão. Recomenda-se que as validações sejam quebradas em outras classes para que a complexidade ciclomática média da classe diminua.</p>
+<p align="justify"> Tanto a classe <i>HealthProfessionalForm </i> quanto a <i>PatientForm</i> estão em níveis críticos quanto a média de linhas por método da classe, recomenda-se que a classe o método <i>clean</i>, o único método da classe, seja quebrado em outros métodos.</p>
 
 * **AMCC**
 
 ![AMCC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/amccmaster1.png)
 
+<p align="justify"> Com o decorrer do projeto classes com muitas decisões a serem tomadas se tornam de difícil entendimento e manutenção, portanto, a complexidade média de uma classe deve permanecer em níveis controlados. No momento as classes críticas para o projeto são :  <i>HealthProfessionalForm </i>, <i>PatientForm</i> e <i>UpdateUserForm</i>. </p>
+<p align="justify"> As classes <i>HealthProfessionalForm </i>, <i>PatientForm</i> e <i>UpdateUserForm</i> estão nesses níveis por conta da validação de entrada, com a necessidade de várias estruturas de decisão. Recomenda-se que as validações sejam quebradas em outras métodos para que a complexidade ciclomática média da classe diminua.</p>
+
 * **CD**
 
 ![CD](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/cdmaster1.png)
+
+
 
 * **NLM**
 
