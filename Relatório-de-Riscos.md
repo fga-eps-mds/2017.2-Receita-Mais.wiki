@@ -121,7 +121,6 @@ No entanto, os custos não foram seguidos como o esperado. Algumas das atividade
 * Dificuldade de comunicação entre os membros do grupo [RN21]
 * Atividades atrasadas[RN19]
 * Irresponsabilidade dos membros com o projeto [RN13]
-* Custos equivocados [RN18]
 * Erros no cronograma [RN17]
 * Erros no planejamento do projeto [RN16]
 
@@ -131,7 +130,6 @@ No entanto, os custos não foram seguidos como o esperado. Algumas das atividade
 * Dificuldade com a tecnologia [RN01] 
 * Custos equivocados [RN18] 
 * Atividades atrasadas[RN19]
-* Custos equivocados [RN18]
 * Erros no cronograma [RN17]
 
 # 4. Considerações
