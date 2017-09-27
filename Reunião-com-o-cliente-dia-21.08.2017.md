@@ -20,8 +20,6 @@ Reconhecer o que é o projeto e elicitar os requisitos do mesmo.
 
 ## Quadro de Presença
 
-**GPP**
-
 Nome | Cargo |
 :-----: | :--------: |
 Getúlio | Cliente |
