@@ -66,7 +66,9 @@
 
 # 3. Processos de gerenciamento de tempo
 
-# IMAGEM DO PROCESSO
+![Processo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_tempo/processotempo.png)
+
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_tempo/processotempo.png)
 
 ## 3.1 Definir as atividades
 
