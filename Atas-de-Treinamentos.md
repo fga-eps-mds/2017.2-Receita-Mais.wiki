@@ -242,8 +242,8 @@
   </tr>
  <tr>
     <td align = "center"> Michel </th>
-    <td align = "center"> :x: </th>
     <td align = "center"> </th>
+    <td align = "center"> :x: </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
@@ -314,8 +314,8 @@
   </tr>
  <tr>
     <td align = "center"> Michel </th>
-    <td align = "center"> :x: </th>
     <td align = "center"> </th>
+    <td align = "center"> :x: </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
@@ -386,8 +386,8 @@
   </tr>
  <tr>
     <td align = "center"> Michel </th>
-    <td align = "center"> :x: </th>
     <td align = "center"> </th>
+    <td align = "center"> :x: </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
