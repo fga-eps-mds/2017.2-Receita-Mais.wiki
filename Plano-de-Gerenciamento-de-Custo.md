@@ -74,7 +74,7 @@
 
 * Valor Agregado(VA)
   * <p align = "justify">Valor agregado (VA) é a medida do trabalho executado expressa em termos do orçamento autorizado para tal trabalho. É o orçamento associado ao trabalho autorizado que foi concluído.</p>
-  * <p align = "justify">Ele é calculado por meio da multiplicação das horas planejadas pela porcentagem concluída de cada atividado.Tendo assim o valor agregado em reais.</p>
+  * <p align = "justify">Ele é calculado por meio da multiplicação do valor planejado para a atividade pela porcentagem concluída da mesma atividade ao fim do tempo planejado.Tendo assim o valor agregado em reais.</p>
 
 * Custo Real(CR)
   * <p align = "justify">O custo real representa o quanto foi gasto na execução do trabalho, sendo este calculado a partir da multiplicação das horas gastas pelos integrantes do projeto pelo preço da hora trabalhada.</p>
