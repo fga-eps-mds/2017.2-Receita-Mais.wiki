@@ -6,7 +6,6 @@
 
 ## Sumário
 
-
 1. [Planilha de Valor Agregado]()
 2. [Gráfico Planejado x Real x Agregado]()
 3. [Gráfico VC x VP]()
@@ -17,15 +16,15 @@
 ## Valor Agregado
 
 
+![Iteração 0]()
 ![Iteração 1]()
-![Iteração 1]()
+![Iteração 2]()
+![Iteração 3]()
 
 
 ## Planejado x Real x Agregado
 
 ![Iteração 1]()
-
-[Início]()
 
 ## VC x VP
 
