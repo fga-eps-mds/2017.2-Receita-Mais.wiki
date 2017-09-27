@@ -16,7 +16,7 @@
 
 [3. Riscos por Iteração](#3-riscos-por-itera%C3%A7%C3%A3o)
 
-[4. Considerações](#4-considera%C3%A7%C3%O3es)
+[4. Considerações](#4-Considera%C3%A7%C3%B5es)
 
 ---
 
