@@ -12,11 +12,11 @@
  <tr>
  <tr>
     <th colspan="1">Objetivo:</th>
-   <td colspan="3"> Mostrar as metodologias e processos que serão<br/>  utilizados no docorrer do projeto./th>
+   <td colspan="3"> Mostrar as metodologias e processos que serão<br/>  utilizados no docorrer do projeto.</th>
   </tr>
 <tr>
     <th colspan="1">Conteúdo:</th>
-   <td colspan="3"> RUP, Scrum, XP, Kanban, GoHorse, ciclos de vida do software/th>
+   <td colspan="3"> RUP, Scrum, XP, Kanban, GoHorse, ciclos de vida do software</th>
   </tr>
  <tr>
     <th>Nome</th>
