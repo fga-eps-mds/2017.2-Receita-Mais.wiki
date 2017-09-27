@@ -139,8 +139,15 @@
 | -R$ 5.916,81 | R$ 0,00 | 0,83 | 0,88 |
 
 ### 2.4.3 Análise de Indicadores
+<p align = "justify">Nessa iteração o índice de desempenho de prazos continuou em um estado ruim, pois nem todas as atividades foram entregues, tendo o IDP com o valor 0,88, que indica que o projeto está atrasado. Tivemos o índice de desempenho de custos piorando, tendo nessa iteração o valor de 0,83 indicando que o projeto estava com um custo real dessa iteração foi mais alto que o planejado.
+
+<p align = "justify">Os índices obtidos enquadram o projeto, nessa iteração, com o cronograma ineficiente. Isso faz com que seja necessário modificar um pouco a maneira de estipular o tempo planejado e a maneira com os membros devem realizar as atividades planejadas.</p>
 
 ### 2.4.4 Problemas e Aprendizados
+
+* Nosso principal problema esteve relacionado ao desconhecimento, por parte dos membros de GPP, das habilidades individuais dos membros de MDS.O que acabou levando a um planejamento errado do tempo estipulado.
+* Outro problema foi o desconhecimento dos membros de GPP em relação aos artefatos de gerência, o que levou a um planejamento que se demonstrou errado.
+* Desta iteração também tivemos um aprendizado em relação a melhor maneira de gerenciar os membros de MDS.Inicialmente, buscando com que MDS obtesse uma maior confiança e uma certa independência necessária para o projeto, os membros não foram alocados em atividades específicas, cabendo aos mesmos se separarem da forma que decidissem ser a mais conveniente.Isso se demonstrou uma escolha ruim, pois a média de horas trabalhadas entre os membros se tornou desigual o que acabou acarretando em problemas no desenvolvimento do Documento de Visão.
 
 # 3. Referências
 
