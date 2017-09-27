@@ -68,6 +68,10 @@
 <p align = "justify">Outro erro de planejamento que ocorreu foi a adição de tarefas não planejadas para as iterações, por exemplo não foi previsto as  tarefas de elaborar relatórios, em geral, inicialmente.</p>
 <p align = "justify">Erros no planejamento do projeto contribuem para os riscos de custos [RN18], erros no cronograma [RN17] e atividades podem ficar incompletas [RN19].</p>
 
+### 2.6 Dificuldade na tomada de decisão [RN20]
+<p align = "justify">Assim como no risco de erros de planejamento [RN16], a equipe de gerência de projeto se mostrou inexperiente com a gerência de um grupo. De acordo com o  que foi planejado, a equipe tentou tentou mitigar esse risco com a requisição de opinião de terceiros sobre alguns assuntos. As tomadas de decisão envolvem desde o gerenciamento de projeto até o gerenciamento das partes interessadas. 
+As maiores dificuldades de tomada de decisão foram observadas em relação aos riscos do projeto. Assim como o descrito no risco de irresponsabilidade dos membros com o projeto [RN13],  foi necessário uma opinião de um especialista, ou ao menos, mais experiente que a equipe para que fosse tomada uma decisão sobre o risco ocorrido.</p>
+<p align = "justify">A dificuldade na tomada de decisões afeta todos os outros riscos.</p>
 
 
 
