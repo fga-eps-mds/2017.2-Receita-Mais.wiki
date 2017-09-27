@@ -3,7 +3,7 @@ Data|Versão|Descrição|Autor
 07/09|1.0|Adição da Test Case 01|Lucas Kishima
 07/09|1.1|Adição da Test Case 02|Mateus Nóbrega
 08/09|1.2|Adição da Test Case 03|Michel Camargo
-
+26/09|1.3|Alterações na Test Case 01|Natália Rodrigues
 ___
 ## Introdução
 
