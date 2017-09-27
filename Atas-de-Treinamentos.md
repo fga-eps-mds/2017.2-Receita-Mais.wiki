@@ -431,11 +431,76 @@
 </table>
 
 ## 7. Treinamento de Configuração de Ambiente
-* **Tema**: Configuração de Ambiente
-* **Justificativa**: Necessidade de um ambiente isolado para desenvolvimento, através de um kernel do docker.
-* **Conteúdo**: linux, docker
-* **Data**: 12/09/2017
-* **Responsável**: João Paulo e Ronyell Henrique
+
+<table >
+  <tr>
+    <th colspan="4">Configuração de Ambiente</th>
+  </tr>
+ <tr>
+    <th colspan="1">Instrutor:</th>
+   <td colspan="2" align = "center"> João Paulo e Ronyell Henrique </th>
+    <td colspan="1" align = "center"> Data: 12/09/2017 </th>
+  </tr>
+ <tr>
+ <tr>
+    <th colspan="1">Justificativa:</th>
+   <td colspan="3"> Necessidade de um ambiente isolado para desenvolvimento,<br/> através de um kernel do docker.</th>
+  </tr>
+<tr>
+    <th colspan="1">Conteúdo: </th>
+   <td colspan="3"> linux, docker </th>
+  </tr>
+ <tr>
+    <th>Nome</th>
+    <th>Presente</th>
+    <th>Falta</th>
+    <th>Falta Justificada<br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Michel </th>
+    <td align = "center"> </th>
+    <td align = "center"> :x: </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Felipe </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Guilherme </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Hiroshi </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Kishima </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Mateus </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+
+ <tr>
+    <td align = "center"> Natalia</th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+
+</table>
 
 ## 8. Treinamento de Linguagem
 * **Tema**: Python/Django
