@@ -2,7 +2,10 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| 26/09/2017 | 1.0 |  | Marcelo Augusto |
+| 26/08/2017 | 1.0 | Iteração 0 | Marcelo Augusto |
+| 01/09/2017 | 1.1 | Iteração 1 | Marcelo Augusto |
+| 15/09/2017 | 1.2 | Iteração 2 | Marcelo Augusto |
+| 27/09/2017 | 1.3 | Iteração 3 | Marcelo Augusto |
 
 # Sumário
 
@@ -32,8 +35,8 @@
 
 ## 2.1 Engajamento ao final da Iteração 0 (07/08 a 21/08)
 
-## 2.1 Engajamento ao final da Iteração 1 (22/08 a 28/08)
+## 2.2 Engajamento ao final da Iteração 1 (22/08 a 28/08)
 
-## 2.1 Engajamento ao final da Iteração 2 (29/08 a 07/09)
+## 2.3 Engajamento ao final da Iteração 2 (29/08 a 07/09)
 
-## 2.1 Engajamento ao final da Iteração 3 (08/09 a 27/09)
+## 2.4 Engajamento ao final da Iteração 3 (08/09 a 27/09)
