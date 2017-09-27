@@ -1,6 +1,6 @@
 ## 1. Reuniões internas
 
-* [Reunião interna dia 11/08]()
+* [Reunião interna dia 11/08](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Reuni%C3%A3o-interna-dia-11-08)
 * [Reunião interna dia 18/08]()
 * [Reunião interna dia 25/08]()
 * [Reunião interna dia 01/09]()
