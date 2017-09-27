@@ -55,11 +55,17 @@
 
 ### 2.2.1 Descrição
 
+<p align = "justify">A iteração 1 teve início no dia 22/08 e durou até dia 28/08, tendo uma duração de 6 dias. Essa iteração teve como objetivos principais:
+
+ * Configurar inicialmente o ambiente dos membros, com um foco maior na configuração do sistema operacional.
+ * Confeccionar artefatos iniciais para gerenciamento por parte de GPP.
+ * Nivelamento da equipe a cerca do escopo do projeto, assim como seus objetivos e requisitos principais.
+
 ### 2.2.2 Indicadores e Custos
 
 | Tempo Planejado ( Em Horas ) |  Tempo Cumprido ( Em Horas )  |  
 |:---:|:---:|
-|  | |
+| 102:30 | 118:00 |
 
 | Valor Planejado |  Custo Real  |  Valor Agregado  |  
 |:---:|:---:|:---:|
@@ -71,7 +77,15 @@
 
 ### 2.2.3 Análise de Indicadores
 
+<p align = "justify">Nessa iteração o índice de desempenho de prazos continuou em um estado bom, pois todas as atividades planejadas foram realizadas, tendo o IDP com o valor 1, que indica que o projeto está dentro do prazo.Porém em contra partida tivemos o índice de desempenho de custos piorando, tendo nessa iteração o valor de 0,87 indicando que o projeto estava com um custo real dessa iteração foi mais alto que o planejado.
+
+<p align = "justify">Os índices obtidos enquadram o projeto, nessa iteração, com um estado Ruim segundo a matriz de Análise de Status adotada neste projeto.Isso faz com que seja necessário modificar um pouco a maneira de estipular o tempo planejado e a maneira com os membros devem realizar as atividades planejadas.
+
 ### 2.2.4 Problemas e Aprendizados
+
+* Nosso principal problema esteve relacionado ao desconhecimento, por parte dos membros de GPP, das habilidades individuais dos membros de MDS.O que acabou levando a um planejamento errado do tempo estipulado.
+* Outro problema foi o desconhecimento dos membros de GPP em relação aos artefatos de gerência, o que levou a um planejamento que se demonstrou errado.
+* Desta iteração também tivemos um aprendizado em relação a melhor maneira de gerenciar os membros de MDS.Inicialmente, buscando com que MDS obtesse uma maior confiança e uma certa independência necessária para o projeto, os membros não foram alocados em atividades específicas, cabendo aos mesmos se separarem da forma que decidissem ser a mais conveniente.Isso se demonstrou uma escolha ruim, pois a média de horas trabalhadas entre os membros se tornou desigual o que acabou acarretando em problemas no desenvolvimento do Documento de Visão.
 
 
 
