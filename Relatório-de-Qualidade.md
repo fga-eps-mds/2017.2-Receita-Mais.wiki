@@ -30,6 +30,10 @@
 
 ![AMCC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/amccdevel1.png)
 
+<p align = "justify">Complexidade ciclomática é o número de caminhos independentes que um software pode seguir em sua execução, logo, quanto menos caminhos independentes mais manutenível é o software.</p>
+
+<p align = "justify">Como pode ser visto na tabela acima, a maior parte das classes está em um nível <b>EXCELENTE</b>, entretanto temos mais uma vez as classes <i>UserForm</i>, <i>PatienteForm</i> e <i>UpdateUserForm</i> em um nível preocupante. Como já dito na análise da métrica AMLOC estas classes devem ser refatoradas, refatorando os métodos responsáveis por essa complexidade, na tentativa de o dividir em outros métodos, dando menos responsabilidade e evitando o uso de grandes estruturas de decisão.</p>
+
 * **LOC**
 
 ![LOC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/locdevel1.png)
@@ -43,9 +47,6 @@
 <p align = "justify">Quanto mais atómico um método, mais fácil será fazer manutenção e testas os mesmos. Quando se encontram métodos em que o nível seja considerado <b>Regular</b> ou <b>Preocupante</b> a ação a ser tomada conforme o  <a href="https://github.com/FGA-MED/MedeMais_2017-2/wiki/M%C3%A9tricas#m%C3%A9tricas-objetivo-02-c%C3%B3digo-fonte">plano de qualidade</a> é refatorar os métodos da classe em questão, dividindo-o em funções atômicas para que eles se tornem mais manuteníveis.</p>
 
 <p align = "justify">Entretanto, ao se analisar as classes <i>UserForm</i>, <i>PatienteForm</i> e <i>UpdateUserForm</i> pode-se perceber que a quantidade de linha dessas classes crescem conforme a quantidade de dados que serão utilizadas para se cadastrar o usuário ou paciênte crescem. Mas ainda dá para se enxergar alguns pontos passíveis de refatoração.</p>
-
-<p align = "justify"></p>
-<p align = "justify"></p>
 
 * **CD**
 
