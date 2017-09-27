@@ -15,4 +15,4 @@ ___
 
 <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Execu%C3%A7%C3%A3o-de-Teste:-UC02-Manter-Paciente">TC-UC02 - Manter Paciente</a>
 
-<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/TC-UC03-Realizar-Login-(Execu%C3%A7%C3%A3o-de-Casos-de-Teste)">TC-UC03 - Realizar Login</a>
+<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/TC-UC03-Realizar-Login-(Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-de-Casos-de-Teste)">TC-UC03 - Realizar Login</a>
