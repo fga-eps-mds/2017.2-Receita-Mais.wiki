@@ -27,7 +27,8 @@
 <p align = "justify">Foi cobrado do grupo de desenvolvimento que todos os <i>commits</i> deveriam ter a estrutura definida no plano de gerenciamento de configuração de <i>software</i>. Como pode-se ver na imagem acima, por exemplo, os <i>commits</i> da <i>UC02-MainTainPatient</i> seguiram a estrutura especificada. Caso houvessem algum <i>commit</i> identificado de forma não padrão, o membro que fez o dado <i>commit</i> recebia uma advertência.</p>
 
 ## 3. Política de <i>branches</i>
-
+![Branchs](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gcs/networkBranchs.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gcs/networkBranchs.png)
 <p align = "justify"></p>
 <p align = "justify"></p>
 
