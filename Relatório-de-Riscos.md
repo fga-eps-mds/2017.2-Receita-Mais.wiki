@@ -61,5 +61,13 @@
 <p align = "justify">A partir dessa constatação foi feito um replanejamento das tarefas que dependiam dessas outras. O replanejamento foi baseado no adiamento das atividades, algumas delas estavam no caminho crítico como o verificado no Relatório de Tempo. As atividades atrasadas se encontram no risco de atividades incompletas [RN19].</p>
 <p align = "justify">Erros no cronograma contribuem para que os custos sejam discrepantes [RN18] e que as atividades fiquem incompletas [RN19], este último contribui para a ocorrência deste risco.</p>
 
+### 2.5 Erros no planejamento do projeto [RN16]
+<p align = "justify">Os erros de planejamento ocorreram muito pela inexperiência da equipe de gerência.</p>
+<p align = "justify">De maneira equivocada as atividades foram alocadas inicialmente a toda equipe de desenvolvimento, no entanto, foi observado que existia uma dificuldade de divisão das atividades no grupo nesse grupo. Por este motivo, alguns membros ficaram sobrecarregados com muitas tarefas enquanto alguns não se empenharam tanto.</p>
+<p align = "justify">Nesse caso específico, não foi possível a prevenção como o planejado e então foi feita a tentativa de mitigação do risco, agora, alocando os recursos para cada atividade específica. Tanto o grupo de desenvolvimento quanto a equipe de gerência percebeu uma real melhoria na divisão das tarefas.</p>
+<p align = "justify">Outro erro de planejamento que ocorreu foi a adição de tarefas não planejadas para as iterações, por exemplo não foi previsto as  tarefas de elaborar relatórios, em geral, inicialmente.</p>
+<p align = "justify">Erros no planejamento do projeto contribuem para os riscos de custos [RN18], erros no cronograma [RN17] e atividades podem ficar incompletas [RN19].</p>
+
+
 
 
