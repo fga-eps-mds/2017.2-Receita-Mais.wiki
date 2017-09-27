@@ -39,15 +39,15 @@ Data|Versão|Descrição|Autor
   - 2.1 [Oportunidade de Negócio](#2_1)
   - 2.2 [Descrição do Problema](#2_2)
   - 2.3 [Instrução de Posição do Produto](#2_3)
-3. [Descrições da parte interessada e dos Usuários](#descricao)
+3. [Descrições da parte interessada e dos Usuários](#3)
   - 3.1 [Resumo dos Usuários](#3_1)
   - 3.2 [Ambiente do Usuário](#3_2)
   - 3.3 [Perfis dos Envolvidos](#3_3)
   - 3.4 [Perfis dos Usuários](#3_4)
   - 3.5 [Principais Necessidades dos Usuários ou dos Envolvidos](#3_5)
   - 3.6 [Alternativas e Concorrência](#3_6)
-4. [Visão Geral do Produto](#visao_geral)
-5. [Recursos do Produto](#recursos)
+4. [Visão Geral do Produto](#4)
+5. [Recursos do Produto](#5)
 6. [Restrições](#6)
   - 6.1 [Restrições de Design](#6_1)
   - 6.2 [Restrições de Implementação](#6_2)
@@ -60,7 +60,7 @@ ___
 
 ##### 1.1	<a name ="1_1">Propósito</a>
 
-<p align = "justify">O documento presente tem a finalidade de apresentar e estabelecer uma visão ampla sobre o *webapp* Receituário Médico de modo a deixar claro sua proposta, características e utilidade.</p>
+<p align = "justify">O documento presente tem a finalidade de apresentar e estabelecer uma visão ampla sobre o <i>webapp</i> Receituário Médico de modo a deixar claro sua proposta, características e utilidade.</p>
 
 ##### 1.2	<a name="1_2">Escopo</a>
 
@@ -148,7 +148,7 @@ Médicos|Todos os profissionais de saúde que utilizam a plataforma.
 
 ##### 3.2 <a name="3_2">Ambiente do Usuário</a>
 
-<p align = "justify">O sistema será utilizado nos *browsers* Google Chrome, Safari, Internet Explorer, Firefox, Opera e Edge.</p>
+<p align = "justify">O sistema será utilizado nos <i>browsers</i> Google Chrome, Safari, Internet Explorer, Firefox, Opera e Edge.</p>
 
 
 ##### 3.3 <a name="3_3">Perfis dos Envolvidos</a>
@@ -228,27 +228,27 @@ Comunicar com o médico.|Sistema de mensagens para facilitar a comunicação com
 
 ![Euprescrevo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_visao/Euprescrevo.png "Figura 1 - Plataforma Euprescrevo")
 
-<p align = "justify">O EUPRESCREVO é um sistema *website* gratuito que tem como objetivo a prescrição segura, legível e integrada com todos os sistemas de gestão de saúde e de farmácias.</p>
+<p align = "justify">O EUPRESCREVO é um sistema <i>website</i> gratuito que tem como objetivo a prescrição segura, legível e integrada com todos os sistemas de gestão de saúde e de farmácias.</p>
 
 
 ###### 3.5.2 *Memed*
 
 ![Memed](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_visao/Memed.png "Figura 2 - Plataforma Memed")
 
-<p align = "justify">O projeto  *Memed*  é um sistema *web*, android e ios gratuito para prescrição de receitas que tem como objetivo garantir que sejam receitados remédios com a maior perfeição para o paciente. A plataforma preza pela gratuidade do serviço e pela infraestrutura de entre médico, paciente e farmácia.</p>
+<p align = "justify">O projeto  <i>Memed</i>  é um sistema <i>web</i>, android e ios gratuito para prescrição de receitas que tem como objetivo garantir que sejam receitados remédios com a maior perfeição para o paciente. A plataforma preza pela gratuidade do serviço e pela infraestrutura de entre médico, paciente e farmácia.</p>
 
 
 ###### 3.5.3 *DocsNote*
 
 ![DocsNote](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_visao/DocsNote.png "Figura 3 - Plataforma DocsNote")
 
-<p align = "justify">O *DocsNote* é um *webapp* para facilitar a comunicação entre pacientes e médicos que simplifica consultas médicas e diagnosticos de doenças.</p>
+<p align = "justify">O <i>DocsNote</i> é um <i>webapp</i> para facilitar a comunicação entre pacientes e médicos que simplifica consultas médicas e diagnosticos de doenças.</p>
 
 ___
 
 ### 4. <a name="4">Visão Geral do Produto</a>
 
-<p align = "justify">O sistema irá oferecer uma plataforma de interação entre profissional de saúde e pacientes através de uma sistema *web*. O usuário profissional da saúde contará com ferramentas que irá auxiliá-lo a criar receitas, analisar como é usualmente tratado doenças por outros profissionais de saúde e se comunicar com seus pacientes, enquanto o usuário paciente terá acesso a suas receitas e contato com seu médico de forma rápida.</p>
+<p align = "justify">O sistema irá oferecer uma plataforma de interação entre profissional de saúde e pacientes através de uma sistema <i>web</i>. O usuário profissional da saúde contará com ferramentas que irá auxiliá-lo a criar receitas, analisar como é usualmente tratado doenças por outros profissionais de saúde e se comunicar com seus pacientes, enquanto o usuário paciente terá acesso a suas receitas e contato com seu médico de forma rápida.</p>
 
 ___
 
@@ -284,11 +284,11 @@ ___
 
 ##### 6.1 <a name="6_1">Restrições de Design</a>
 
-<p align = "justify">O *design* será elegante e simples, pensado ao pormenor, onde apenas o essencial tem lugar à vista.</p>
+<p align = "justify">O <i>design</i> será elegante e simples, pensado ao pormenor, onde apenas o essencial tem lugar à vista.</p>
 
 ##### 6.2 <a name="6_2">Restrições de Implementação</a>
 
-<p align = "justify">O sistema será desenvolvido utilizando a linguagem Python e o *framework* Django. Além disso, o sistema será desenvolvido com base no modelo de arquitetura conhecido como *MTV* que é considerada uma variação do *MVC*.</p>
+<p align = "justify">O sistema será desenvolvido utilizando a linguagem Python e o <i>framework</i> Django. Além disso, o sistema será desenvolvido com base no modelo de arquitetura conhecido como <i>MTV</i> que é considerada uma variação do <i>MVC</i>.</p>
 
 ##### 6.3 <a name="6_3">Restrições de Segurança</a>
 
@@ -296,6 +296,6 @@ ___
 
 ##### 6.4 <a name="6_4">Restrições de Uso</a>
 
-<p align = "justify">Para o uso do sistema é necessário que o usuário tenha acesso a um dispositivo conectado à internet e que possua um navegador *web* compatível com o sistema. Caso o usuário do sistema não possua acesso à internet, o sistema deve mostrar uma página de erro.</p>
+<p align = "justify">Para o uso do sistema é necessário que o usuário tenha acesso a um dispositivo conectado à internet e que possua um navegador <i>web</i> compatível com o sistema. Caso o usuário do sistema não possua acesso à internet, o sistema deve mostrar uma página de erro.</p>
 
 ___

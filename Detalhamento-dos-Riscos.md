@@ -221,9 +221,9 @@
 		  </tr>
 		  <tr class="row19">
 			<td class="column0 style2 s">RN19</td>
-			<td class="column1 style2 s">Atividades incompletas</td>
-			<td class="column2 style2 s">Ausência de monitoramento e controle</td>
-			<td class="column3 style2 s">Atraso na entrega das atividades</td>
+			<td class="column1 style2 s">Atividades atrasadas</td>
+			<td class="column2 style2 s">Dificuldade com a tecnologia e/ou desmotivação e/ou erros de planejamento</td>
+			<td class="column3 style2 s">Entregas incompletas</td>
 			<td class="column4 style2 s">Controle</td>
 		  </tr>
 		  <tr class="row20">
@@ -689,7 +689,7 @@
 		  </tr>
 		  <tr class="row51">
 			<td class="column0 style20 s"><b>Intervenção Recomendada</b></td>
-			<td class="column1 style21 s style12" colspan="2"> Comunicar à Rocha Carla e redistribuir atividades entre os membros motivados.</td>
+			<td class="column1 style21 s style12" colspan="2"> Comunicar à Carla Rocha e redistribuir atividades entre os membros motivados.</td>
 		  </tr>
 		  <tr class="row52">
 			<td class="column0 style1 s"><b>ID</b></td>

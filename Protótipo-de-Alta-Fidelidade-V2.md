@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 
 ### 1. <a name="1">Protótipo de Alta Fidelidade Versão 2</a>
 
-Algumas Páginas de exemplo para versão completa acessar o link acima.
+Algumas Páginas de exemplo para versão completa acessar este <a href = "https://xd.adobe.com/view/af1795f6-489c-49af-8ec5-202c4847fda4">link</a>.
 ___
 ![Prototipo1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_prototipo_alta_fidelidade_v2/Inicial.png)
 **Figura 1** - Pagina Inicial
@@ -47,7 +47,7 @@ ___
 ![Prototipo12](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_prototipo_alta_fidelidade_v2/Criar%20receituário%20–%20Inicial%20–%205.png)
 **Figura 12** - Criar receituário
 ___
-![Prototipo15](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_prototipo_alta_fidelidade_v2/Criar receituário Editar Padrao.png)
+![Prototipo15](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_prototipo_alta_fidelidade_v2/Criar%20receituário%20Editar%20Padrao.png)
 **Figura 13** - Editar Padrao de impressão
 ___
 ![Prototipo16](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_prototipo_alta_fidelidade_v2/Adicionar%20Pacientes%20–%201.png)

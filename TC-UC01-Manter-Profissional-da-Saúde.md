@@ -96,7 +96,7 @@ ___
 <p align = "justify">Nenhum.</p>
 
 ___
-**TC 06 - Conta não excluída**
+**TC 06 - Conta não excluída por inserção de senha inválida**
 
 * **Descrição**
 
@@ -104,11 +104,31 @@ ___
 
 * **Pré-Condições**
 
-<p align = "justify">Estar logado no sistema e durante a exclusão da conta ter preenchido o campo de confirmação de senha de forma incorreta, ou ter perdido sua conexão com à internet.</p>
+<p align = "justify">Estar logado no sistema e durante a exclusão da conta ter preenchido o campo de confirmação de senha de forma **inválida**, ou ter perdido sua conexão com à internet.</p>
 
 * **Pós-Condições**
 
 <p align = "justify">O sistema deve exibir uma mensagem informando que a conta não foi excluída e que a senha informada no campo confirmação de senha não é válida.</p>
+
+* **Dados Necessários**
+
+<p align = "justify">Nenhum.</p>
+
+___
+
+**TC 07 - Conta não excluída por inserção de senha errada**
+
+* **Descrição**
+
+<p align = "justify">Testa se a conta do profissional da  saúde não pode ser deletada.</p>
+
+* **Pré-Condições**
+
+<p align = "justify">Estar logado no sistema e durante a exclusão da conta ter preenchido o campo de confirmação de senha de forma **incorreta**, ou ter perdido sua conexão com à internet.</p>
+
+* **Pós-Condições**
+
+<p align = "justify">O sistema deve exibir uma mensagem informando que a conta não foi excluída e que a senha informada no campo confirmação de senha não está correta (não bate com o que foi inserido no campo de senha).</p>
 
 * **Dados Necessários**
 
