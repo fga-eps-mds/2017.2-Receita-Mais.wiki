@@ -10,5 +10,5 @@
 
 ## 2. Reuniões com o cliente
 
-* [Reunião com o cliente dia 20/08](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Reuni%C3%A3o-interna-dia-20.08.2017)
-* [Reunião com o cliente dia 05/09]()
+* [Reunião com o cliente dia 20/08](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Reuni%C3%A3o-com-o-cliente-dia-20.08.2017)
+* [Reunião com o cliente dia 05/09](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Reuni%C3%A3o-com-o-cliente-dia-05.09.2017)
