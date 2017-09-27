@@ -48,7 +48,9 @@
 
 ![CD](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/cddevel1.png)
 
-<p align = "justify">O código também é um documento do projeto, portanto, deve ser legível. Considerando que a linguagem é de tipagem dinâmica os comentários são muito importantes para o entendimento do mesmo. Mais uma vez, em detrimento da falta de experiência da equipe de desenvolvimento (MDS), a quantidade de comentários foi extremamente preocupante em boa parte das classes. Conforme especificado no <a href="https://github.com/FGA-MED/MedeMais_2017-2/wiki/M%C3%A9tricas#m%C3%A9tricas-objetivo-02-c%C3%B3digo-fonte">plano de qualidade</a> cabe-se definir para a <i>Release 2</i> uma política de aceitação de das funcionalidades apenas quando o mesmo estiver bem documentado, ou seja, com uma quantidade satisfatório de comentários por clase.</p>
+<p align = "justify">O código também é um documento do projeto, portanto, deve ser legível. Considerando que a linguagem é de tipagem dinâmica os comentários são muito importantes para o entendimento do mesmo.</p>
+
+<p align = "justify">Mais uma vez, em detrimento da falta de experiência da equipe de desenvolvimento (MDS), a quantidade de comentários foi extremamente preocupante em boa parte das classes. Conforme especificado no <a href="https://github.com/FGA-MED/MedeMais_2017-2/wiki/M%C3%A9tricas#m%C3%A9tricas-objetivo-02-c%C3%B3digo-fonte">plano de qualidade</a> cabe-se definir para a <i>Release 2</i> uma política de aceitação de das funcionalidades apenas quando o mesmo estiver bem documentado, ou seja, com uma quantidade satisfatório de comentários por clase.</p>
 
 * **NLM**
 
