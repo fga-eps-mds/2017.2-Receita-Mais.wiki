@@ -689,7 +689,7 @@
 		  </tr>
 		  <tr class="row51">
 			<td class="column0 style20 s"><b>Intervenção Recomendada</b></td>
-			<td class="column1 style21 s style12" colspan="2"> Comunicar à Rocha Carla e redistribuir atividades entre os membros motivados.</td>
+			<td class="column1 style21 s style12" colspan="2"> Comunicar à Carla Rocha e redistribuir atividades entre os membros motivados.</td>
 		  </tr>
 		  <tr class="row52">
 			<td class="column0 style1 s"><b>ID</b></td>
