@@ -24,7 +24,7 @@
     * Treinamento de Técnicas de Programação	
     * Treinamento de Banco de Dados	
     * Treinamento de UML	
-    * Elicitar requisitos(Reunião com cliente)	
+    * Elicitar requisitos
 
   * ### 2.1.2 Recursos    
 | Matéria | Recursos |  
@@ -50,7 +50,7 @@
        * Treinamento de Técnicas de Programação   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
        * Treinamento de Banco de Dados   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
        * Treinamento de UML   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
-       * Elicitar requisitos(Reunião com cliente)   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)      
+       * Elicitar requisitos   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)      
   
    * ### 2.1.5 Planejamento da Próxima Iteração    
         * Configuração de ambiente	
@@ -91,7 +91,7 @@
     * Elaborar Termo de Abertura do Projeto   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png) 	
     * Elaborar EAP   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png) 	
     * Elaborar Cronograma   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png) 	
-    * Elaborar Documento de Visão   ![wrong](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/cancel.png) 	
+    * Elaborar Documento de Visão   ![cancel](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/cancel.png) 	
     * Estudar a Tecnologia Python Django   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png) 	
 
 
@@ -131,7 +131,8 @@
         * Elaborar Plano de Gerenciamento de Aquisições	
         * Elaborar Plano de Gerenciamento de Configuração de Software	
         * Elaborar Plano de Gerenciamento de Comunicação	
-        * Elaborar Plano de Gerenciamento de Tempo	
+        * Elaborar Plano de Gerenciamento de Tempo
+	* Elaborar Plano de Gerenciamento de Requisitos
         * Elaborar Plano de Gerenciamento das Partes Interessadas	
         * Elaborar Protótipo de Alta Fidelidade	
 
@@ -158,13 +159,13 @@
         * Treinamento de Arquitetura   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
         * Diagramar casos de uso   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
         * Elaborar Documento de Arquitetura   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
-        * Elaborar Especificação de Casos de Uso   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
-        * Elaborar Especificação de Casos de Teste   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
+        * Elaborar Especificação de Casos de Uso   ![cancel](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/cancel.png)
+        * Elaborar Especificação de Casos de Teste   ![cancel](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/cancel.png)	
         * Elaborar Protótipo de Baixa Fidelidade   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
-        * Elaborar Especificação Suplementar   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
+        * Elaborar Especificação Suplementar   ![cancel](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/cancel.png)
         * Elaborar Plano de Gerenciamento do Projeto   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
         * Elaborar Plano de Gerenciamento do Escopo   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
-        * Elaborar Plano de Gerenciamento de Riscos   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
+        * Elaborar Plano de Gerenciamento de Riscos   ![cancel](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/cancel.png) 
         * Elaborar Gerenciamento de Custo   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)
         * Elaborar Plano de Gerenciamento de Integração   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
         * Elaborar Plano de Gerenciamento de Recursos Humanos   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
@@ -172,8 +173,9 @@
         * Elaborar Plano de Gerenciamento de Configuração de Software   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
         * Elaborar Plano de Gerenciamento de Comunicação   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
         * Elaborar Plano de Gerenciamento de Tempo   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
-        * Elaborar Plano de Gerenciamento das Partes Interessadas   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
-        * Elaborar Protótipo de Alta Fidelidade   ![check](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/checked.png)	
+        * Elaborar Plano de Gerenciamento das Partes Interessadas   ![cancel](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/cancel.png)	
+        * Elaborar Plano de Gerenciamento de Requistos   ![cancel](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/cancel.png)
+        * Elaborar Protótipo de Alta Fidelidade   ![cancel](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_iteracoes/cancel.png) 	
   
    
    * ### 2.3.5 Planejamento da Próxima Iteração   

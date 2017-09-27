@@ -1,5 +1,7 @@
 ﻿<h1 align="center">Grupo 2</h1>
 
+![logo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/logo/logo.png)
+
 <h3>Release 1</h3>
 
 <ul>
@@ -103,7 +105,7 @@
 
 <ul>  
     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gamifica%C3%A7%C3%A3o">Plano de Gerenciamento de Gamificação</a></li>
-    <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-aplica%C3%A7%C3%A3o-da-gamifica%C3%A7%C3%A3o">Relatório de aplicação da gamificação.</a></li>
+    <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-aplica%C3%A7%C3%A3o-da-gamifica%C3%A7%C3%A3o">Relatório de aplicação da Gamificação</a></li>
 </ul>
 
 <hr>
@@ -117,7 +119,7 @@
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso">Especificações de Casos de Uso</a></li>
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Especifica%C3%A7%C3%A3o-Suplementar">Especificação Suplementar</a></li>
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Teste">Especificações de Casos de Teste</a></li>
-        <li><a href="">Relatório de Execução de Casos de Teste</a></li>
+        <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relatorio-de-execu%C3%A7%C3%A3o-de-casos-de-teste">Relatório de Execução de Casos de Teste</a></li>
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Protótipo-de-Baixa-Fidelidade">Protótipo de Baixa Fidelidade</a></li>
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Protótipo-de-Alta-Fidelidade-V1">Protótipo de Alta Fidelidade Versão 1</a></li>
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Protótipo-de-Alta-Fidelidade-V2">Protótipo de Alta Fidelidade Versão 2</a></li>

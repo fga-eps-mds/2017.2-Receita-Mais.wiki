@@ -162,19 +162,23 @@ ___
 ## 3. Condições Prévias
 
 <p align = "justify">O usuário precisa ter acesso ao sistema. Para fazer a visualização, a alteração ou a exclusão do seu perfil, ele deve estar logado no sistema como profissional da saúde.</p>
+
 ___
+
 ## 4. Condições Posteriores
 
 <p align = "justify">Ao final do caso de uso, o perfil do usuário profissional da saúde estará criado, alterado ou excluído, se o mesmo já tiver sido criado anteriormente, assim como poderá ter sido visualizado, de acordo com o fluxo seguido pelo usuário.</p>
+
 ___
+
 ## 5. Regras de Negócio
 
 RN|Campo|Formato|Obrigatoriedade|Valor
 -|-|-|-|-
-**RN01** |Número do CRM|Inteiro (5 caracteres numéricos)|Sim|00000
+**RN01** |Número do CRM|String (5 caracteres numéricos)|Sim|00000
 **RN02** |UF do CRM|String (2 caracteres)|Sim|DF
 **RN03** |Nome|String (5 a 50 caracteres)|Sim|--
-**RN04** |Email|String (5 a 50 caracteres alfanuméricos)|Sim|exemplo@exemplo.com
+**RN04** |Email|String (6 a 150 caracteres alfanuméricos)|Sim|exemplo@exemplo.com
 **RN05** |Data de Nascimento|Data (10 caracteres alfanuméricos)|Sim|dd/mm/yyyy
 **RN06** |Número de Celular|String (até 11 caracteres numéricos)|Não|6199999999
 **RN07** |Sexo|Caixa de Seleção|Sim|M ou F

@@ -53,6 +53,7 @@ Data|Versão|Descrição|Autor
   - 6.2 [Restrições de Implementação](#6_2)
   - 6.3 [Restrições de Segurança](#6_3)
   - 6.4 [Restrições de Uso](#6_4)
+
 ___
 
 ### 1. <a name="1">Introdução</a>
@@ -98,6 +99,7 @@ Sendo dividido em:
 * **Restrições:** as restrições de *design*, restrições externas, como requisitos operacionais ou regulamentares;
 
 ___
+
 ### 2. <a name="2">Posicionamento</a>
 
 ##### 2.1 <a name="2_1">Oportunidade de Negócio</a>
@@ -122,7 +124,9 @@ ___
 |**Que**|faz o gerenciamento de prescrições e fornece uma interface de contato entre o profissional de saúde e o paciente |
 |**Diferente de**| prescrições manuais e aplicações como Euprescrevo e *Docsnote*|
 |**Nosso produto**|é uma solução que une as funções de prescrever e manter o contato com o paciente. |
+
 ___
+
 ### 3. <a name="3">Descrições da parte interessada e dos Usuários</a>
 
 
@@ -241,10 +245,13 @@ Comunicar com o médico.|Sistema de mensagens para facilitar a comunicação com
 <p align = "justify">O *DocsNote* é um *webapp* para facilitar a comunicação entre pacientes e médicos que simplifica consultas médicas e diagnosticos de doenças.</p>
 
 ___
+
 ### 4. <a name="4">Visão Geral do Produto</a>
 
 <p align = "justify">O sistema irá oferecer uma plataforma de interação entre profissional de saúde e pacientes através de uma sistema *web*. O usuário profissional da saúde contará com ferramentas que irá auxiliá-lo a criar receitas, analisar como é usualmente tratado doenças por outros profissionais de saúde e se comunicar com seus pacientes, enquanto o usuário paciente terá acesso a suas receitas e contato com seu médico de forma rápida.</p>
+
 ___
+
 ### 5. <a name="5">Recursos do Produto</a>
 
 O sistema oferece as seguintes funcionalidades aos usuários:
@@ -270,7 +277,9 @@ O sistema oferece as seguintes funcionalidades aos usuários:
 * Garantir o acompanhamento de todas as receitas por parte dos pacientes;
 
 * Permitir que o paciente envie exames ao profissionais de saúde, de acordo com o que se fizer necessário.
+
 ___
+
 ### 6. <a name="6">Restrições</a>
 
 ##### 6.1 <a name="6_1">Restrições de Design</a>

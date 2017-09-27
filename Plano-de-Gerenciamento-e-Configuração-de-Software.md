@@ -47,13 +47,13 @@
 | Git | 2.4.7 | Ferramenta para versionamento |
 | GitHub | - | Local de hospedagem do repositório do projeto |
 | Heroku | - | Ferramenta para deploy contínuo  |
-| Sonar | x | Ferramenta de análise estática de código |
-| SourceMeter | X | Plugin de análise estática |
+| Sonar | 4.5.7 | Ferramenta de análise estática de código |
+| SourceMeter | 8.2.0 | Plugin de análise estática |
 | Travis | - | Ferramenta para integração contínua  |
 
 
 ### 2.1 Atom
-Editor de texto adotado como padrão pela equipe. É utilizado este editor de texto devido aos seus plugins que auxiliam de maneira impar no gerenciamento da equipe. É utilizado o plugin do _Flake8_ que é faz a análise estática do código em tempo real, o que torna o código mais padronizado.
+Editor de texto adotado como padrão pela equipe. É utilizado este editor de texto devido aos seus plugins que auxiliam de maneira eficiente no gerenciamento da equipe. É utilizado o plugin do _Flake8_ que é faz a análise estática do código em tempo real, o que torna o código mais padronizado.
 
 ### 2.2 Coverage
 Ferramenta de execução de switch de teste que foi definida como padrão para o projeto. É uma ferramenta que a própria comunidade de Python Django recomenda para realização de testes unitários.

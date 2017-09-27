@@ -20,11 +20,11 @@ ___
 <p align = "justify">E-mail e senha.</p>
 
 ___
-**TC 02 - Login não realizado/senha inválida**
+**TC 02 - Login não realizado/senha incorreta**
 
 * **Descrição**
 
-<p align = "justify">Verifica se o login do usuário não foi realizado por motivo de senha inválida.</p>
+<p align = "justify">Verifica se o login do usuário não foi realizado por motivo de senha incorreta.</p>
 
 * **Pré-Condições**
 
@@ -32,7 +32,7 @@ ___
 
 * **Pós-Condições**
 
-<p align = "justify">Usuário não é logado no sistema e recebe mensagem de senha inválida.</p>
+<p align = "justify">Usuário não é logado no sistema e recebe mensagem de senha incorreta.</p>
 
 * **Dados Necessários**
 
@@ -94,3 +94,41 @@ ___
 * **Dados Necessários**
 
 <p align = "justify">E-mail e senha validados.</p>
+
+___
+**TC 06 - Login não realizado/senha inválida**
+
+* **Descrição**
+
+<p align = "justify">Verifica se a senha inserida é válida de acordo com a regra de negócio.</p>
+
+* **Pré-Condições**
+
+<p align = "justify">Usuário preencheu os dados necessários porém a senha não está de acordo com a regra de negócio.</p>
+
+* **Pós-Condições**
+
+<p align = "justify">Usuário não é logado no sistema e recebe mensagem de senha inválida.</p>
+
+* **Dados Necessários**
+
+<p align = "justify">E-mail e senha.</p>
+
+___
+**TC 07 - Login não realizado/e-mail inválido**
+
+* **Descrição**
+
+<p align = "justify">Verifica se o e-mail inserido é válido de acordo com a regra de negócio.</p>
+
+* **Pré-Condições**
+
+<p align = "justify">Usuário preencheu os dados necessários porém o e-mail não está de acordo com a regra de negócio.</p>
+
+* **Pós-Condições**
+
+<p align = "justify">Usuário não é logado no sistema e recebe mensagem de e-mail inválido.</p>
+
+* **Dados Necessários**
+
+<p align = "justify">E-mail e senha.</p>

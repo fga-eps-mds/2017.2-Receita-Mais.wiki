@@ -10,6 +10,7 @@ Data|Versão|Descrição|Autor
 09/09/2017|1.5|Revisão do tópico 7 |Felipe Borges
 
 ___
+
 ## Sumário
 
 1. [Introdução](#1)
@@ -121,4 +122,5 @@ ___
 ## 7. <a name="7">Avisos Legais, de Copyright e Outros</a>
 
 <p align = "justify">A licença acompanha os arquivos do projeto. A cópia e distribuição deste software e sua documentação é gratuita. A autoria da aplicação deverá ser mantida independente do propósito ou distribuição.</p>
+
 ___

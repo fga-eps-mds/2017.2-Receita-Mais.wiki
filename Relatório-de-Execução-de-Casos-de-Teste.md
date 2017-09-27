@@ -1,0 +1,16 @@
+Data|Versão|Descrição|Autor
+-|-|-|-
+25/09/2017|1.0|Adição do Tópico 1|Natália Rodrigues
+26/09/2017|1.1|Modificação do Tópico 1|Natália Rodrigues
+___
+## Introdução
+
+<p align = "justify">Este documento tem como objetivo expor os resultados dos testes descritos nas especificações de casos de teste.</p>
+
+___
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/TC-UC01-Manter-Profissional-da-Sa%C3%BAde-(Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o)">TC-UC01 - Manter Profissional da Saúde</a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/RelatorioExecucaoTC-UC02-Manter-Paciente">TC-UC02 - Manter Paciente</a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/RelatorioExecucaoTC-UC03-Realizar-Login">TC-UC03 - Realizar Login</a>
