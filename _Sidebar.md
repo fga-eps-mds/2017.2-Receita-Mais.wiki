@@ -55,7 +55,7 @@
 </ul>
 
 <hr>
-
+Realizar reuniões semanais, Identificar pontos de deficit de monitoramento e controle e engajar a equipe nestes pontos
 <ul>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Requisitos">Plano de Gerenciamento de Requisitos</a></li>
 
@@ -80,6 +80,7 @@
 
 <ul>
 <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas">Plano de Gerenciamento das Partes Interessadas</a></li>
+<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Acompanhamento-das-Partes-Interessadas">Acompanhamento das Partes Interessadas</a></li>
 </ul>
 
 <hr>
