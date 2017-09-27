@@ -98,7 +98,7 @@ ___
 
 ## 6. <a name="6">Interfaces do Usuário</a>
 
-<p align = "justify">As telas de interface para o usuário estão listada a seguir, para maiores detalhes de design e interações com menus consulte este [link](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade-V1).</p>
+<p align = "justify">As telas de interface para o usuário estão listada a seguir, para maiores detalhes de design e interações com menus consulte este <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade-V2">link</a>.</p>
 
 * Página inicial
 * Login para profissionais de saúde
