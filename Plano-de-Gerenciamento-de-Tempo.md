@@ -5,7 +5,7 @@
 |28/08/2017|0.1|Introdução|Ronyell Henrique|
 |28/08/2017|0.2|Processos de Gerenciamento de Tempo|Ronyell Henrique|
 |29/08/2017|0.3|Medição do desempenho/ Cronograma|Ronyell Henrique|
-|30/08/2017|0.4|Desenho do processo|João Paulo|
+|30/08/2017|0.4|Desenho do processo|Marcelo Augusto e João Paulo|
 |30/08/2017|1.0|Revisão|Thiago Nogueira|
 
 ---
@@ -70,7 +70,7 @@
 
 ## 3.1 Definir as atividades
 
-<p align = "justify">As atividades são definidas tendo como base a Estrutura Analótica do Projeto, onde cada atividade micro se encaixa em alguma das atividades macro. As entregas são subdivididas com o objetivo de serem mais facilmente gerenciáveis, portanto, a EAP tem como objetivo tornar o processo de gerência menos complexo.</p>
+<p align = "justify">As atividades são definidas tendo como base a Estrutura Analítica do Projeto, onde cada atividade micro se encaixa em alguma das atividades macro. As entregas são subdivididas com o objetivo de serem mais facilmente gerenciáveis, portanto, a EAP tem como objetivo tornar o processo de gerência menos complexo.</p>
 
 <p align = "justify">A organização do cronograma será baseado nas subdivisões geradas através da EAP, logo, as atividades serão alocadas em pacotes de trabalho, estes pacotes de trabalho são representações de valor para o cliente que pode acompanhar o desenvolvimento do projeto.</p>
 
