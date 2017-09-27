@@ -1,0 +1,39 @@
+### Histórico de Revisão
+
+| Data | Versão | Descrição | Autor(es) |
+| :---: | :---: | --- | :---: |
+| 26/09/2017 | 1.0 |  | Marcelo Augusto |
+
+# Sumário
+
+# 1. Objetivo
+
+<p align="justify"> O objetivo desse relatório é documentar e acompanhar o engajamento das partes interessadas.</p>
+
+# 2. Engajamento
+
+| ID | Engajamento | Descrição |
+|----|-------------|-----------|
+| D | Desinformado | Sem conhecimentos do projeto e impactos potenciais |
+| R | Resistente | Ciente do projeto e dos impactos potenciais e resiste às decisões |
+| N | Neutro | Ciente do projeto e neutro em relação às decisões |
+| A | Apoiador | Ciente do projeto e dos impactos potenciais e apoia as decisões |
+| L | Lidera | Ciente do projeto e dos impactos potenciais e ativamente engajado em garantir o sucesso do projeto |
+
+<p align="justify">Conforme disposto no plano de gerenciamento de partes interessadas, os engajamentos iniciais e desejados estão dispostos na tabela abaixo. O objetivo do time de GPP é alcançar os engajamentos desejados utilizando as estratégias definidas.</p>
+
+| Parte Interessada | Engajamento Atual | Engajamento Planejado | Estratégia |
+|-------------------|-------------------|-----------------------|------------|
+| Getúlio | A | A | Realizar reuniões de alinhamento e validação a cada iteração, Manter contato através das ferramentas de comunicação |
+| Professora da disciplina | A | A | Validar artefatos produzidos durante o fim das aulas, Manter wiki atualizada para acompanhamento do projeto |
+| Coachs | D | N | Incluir coachs nas ferramentas de comunicação, Convidar sempre que possível para as reuniões de alinhamento GPP/MDS, Manter wiki atualizada para acompanhamento do projeto |
+| Equipe de Desenvolvimento | A | A | Realizar reuniões de alinhamento semanais |
+| Equipe de Gerenciamento | A | L | Realizar reuniões semanais, Identificar pontos de deficit de monitoramento e controle e engajar a equipe nestes pontos |
+
+## 2.1 Engajamento ao final da Iteração 0
+
+## 2.1 Engajamento ao final da Iteração 1
+
+## 2.1 Engajamento ao final da Iteração 2
+
+## 2.1 Engajamento ao final da Iteração 3
