@@ -1,11 +1,14 @@
 ## 1. Reuniões internas
 
-* [11/08]()
-* [18/08]()
-* [25/08]()
-* [01/09]()
-* [06/09]()
-* [15/09]()
-* [22/09]()
+* [Reunião interna dia 11/08]()
+* [Reunião interna dia 18/08]()
+* [Reunião interna dia 25/08]()
+* [Reunião interna dia 01/09]()
+* [Reunião interna dia 06/09]()
+* [Reunião interna dia 15/09]()
+* [Reunião interna dia 22/09]()
 
 ## 2. Reuniões com o cliente
+
+* [Reunião com o cliente dia 20/08]()
+* [Reunião com o cliente dia 05/09]()
