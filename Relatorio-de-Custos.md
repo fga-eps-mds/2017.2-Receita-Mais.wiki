@@ -39,15 +39,16 @@
 
 ## VC x VP
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/vpvpr.png)
 
 [Imagem Ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/vpvpr.png)
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/vpvpr.png)
 
 ## IDC x IDP
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/idcidp.png)
+
 [Imagem Ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/idcidp.png)
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_custos/idcidp.png)
 
 ## Considerações
