@@ -20,7 +20,7 @@
 * CD - Densidade de comentários
 * NLM - Métodos por classe
 
-# 3. Coleta I (23/09)
+# <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Coleta-I">Coleta 1</a>
 
 <p align = "justify">Na release 1, em detrimento da metodologia só foram coletados as métricas em relação ao <b>Objetivo 02 (Código Fonte)</b> do plano de qualidade pelo motivo de que as métricas do <b>Objetivo 01 (Equipe do Projeto Receituário Médico (GPP/MDS))</b> são feitas através de artefatos que serão coletados apenas no desenvolvimento  ágil.</p>
 
