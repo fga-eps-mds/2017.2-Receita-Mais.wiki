@@ -37,6 +37,7 @@
 ### 2.3 Atividades atrasadas[RN19]
 <p align = "justify"> As atividades atrasadas são causadas por erros de planejamento, no entanto, alguns outros riscos impactam diretamente nesse risco, como erros na estimativa do cronograma, dificuldade de comunicação, irresponsabilidade de alguns membros da equipe, enfim, grande parte dos riscos contribuem para a ocorrência deste.</p>
 <p align = "justify"> Durante a Release I foi observado que algumas atividades ficaram incompletas no prazo estipulado, não necessariamente o atraso foi de uma iteração para outra. Algumas destas foram replanejadas e realocadas. As tarefas que ficaram incompletas (no prazo estipulado) foram:</p>
+
 * Elaborar Plano de Gerenciamento de Riscos - Iteração 2
 * Elaborar Protótipo de Alta Fidelidade - Iteração 2
 * Elaborar Plano de Gerenciamento de Requisitos - Iteração 2
