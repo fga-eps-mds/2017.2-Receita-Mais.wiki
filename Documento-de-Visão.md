@@ -162,7 +162,7 @@ Representante|Felipe Borges de Souza Chaves, Guilherme Marques Moreira da Silva,
 **Responsabilidade**|Desenvolvimento, Testes, Documentação e Implementação do *software*.
 **Critérios de Sucesso**|Finalizar o desenvolvimento e realizar entrega do *software* em tempo estipulado.
 **Envolvimento**|Alto.
-**Problemas/Comentários**|Desenvolver o produto em tempo estabelecido, equipe. Inexperiente na linguagem de programação utilizada, no padrão arquitetural e nas metodologias de desenvolvimento.
+**Problemas/Comentários**|A equipe é inexperiente na linguagem de programação utilizada no desenvolvimento, no padrão arquitetural e nas metodologias de desenvolvimento.
 
 
 ###### 3.3.2 Equipe de Gestão de Projeto
@@ -174,7 +174,8 @@ Representante|João Paulo Nunes Soares, Marcelo Augusto Araújo dos Reis, Ronyel
 **Responsabilidade**|Gerir o desenvolvimento do produto identificando problemas e apontando caminhos e soluções.
 **Critérios de Sucesso**|Manter a equipe focada no projeto, gerência dos riscos associados ao projeto e finalizar o desenvolvimento do projeto.
 **Envolvimento**|Alto.
-**Problemas/Comentários**|Não estar familiarizado com a tecnologia.
+**Problemas/Comentários**|Eles podem não serem familiarizados com a utilizaçao de plataformas o nosso projeto deve levar em conta isso.
+
 
 
 ###### 3.3.3 Cliente
@@ -182,7 +183,7 @@ Representante|João Paulo Nunes Soares, Marcelo Augusto Araújo dos Reis, Ronyel
 Representante|Getúlio Bernardo Morato Filho
 -|-
 **Descrição**|Médico formado pela UnB, Especialista em Medicina do Adolescente pela UnB, Especialista em Medicina Esportiva pela Universidade Federal de São Paulo.
-**Tipo**|Cliente idealizador da ideia e com grande interesse no projeto.
+**Tipo**|Cliente idealizador do projeto com grande interesse no seu desenvolvimento.
 **Responsabilidade**|Estabelecer os requisitos e validar o *software*.
 **Critérios de Sucesso**|Conseguir passar de maneira clara os requisitos.
 **Envolvimento**|Alto.
@@ -200,7 +201,7 @@ Representante|Pacientes.
 **Responsabilidade**|-
 **Critérios de Sucesso**|Acesso aos receituários médicos e comunicação constante com o médico.
 **Envolvimento**|Alto.
-**Problemas/Comentários**|Não estar familiarizado com tecnologia, computadores tablets, etc.
+**Problemas/Comentários**|Possuem faixas etárias diferentes. Eles podem não serem familiarizados com a utilizaçao de plataformas.
 
 
 ###### 3.4.2 Médico
@@ -212,7 +213,8 @@ Representante|Médico
 **Responsabilidade**|-
 **Critérios de Sucesso**|Gerenciar receituários, exames dos pacientes de maneira eficiente e fazer *feedback* mais eficiente.
 **Envolvimento**|Alto.
-**Problemas/Comentários**|Não estar familiarizado com tecnologia, computadores tablets, etc.
+**Problemas/Comentários**|A utilização não deve ser complexa e eles podem não estarem familiarizados com a utilizaçao de plataformas <i>online<i>.
+
 
 
 ##### 3.5 <a name="3_5">Principais Necessidades dos Usuários ou dos Envolvidos</a>
