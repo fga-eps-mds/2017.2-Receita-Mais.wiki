@@ -13,7 +13,12 @@
 [1. Introdução](#1-introdu%C3%A7%C3%A3o)
 
 [2. Riscos Ocorridos](#2-riscos-ocorridos)
-* [2.1 Dificuldade de comunicação entre os membros do grupo [RN21]](#2.1-dificuldade-de-comunicação)
+* [2.1 Dificuldade de comunicação entre os membros do grupo [RN21]
+](#2.1-dificuldade-de-comunica%C3%A7%C3%A3o-entre-os-membros-do-grupo-%5BRN21%5D)
+
+[3. Riscos por Iteração](#3-riscos-por-itera%C3%A7%C3%A3o)
+
+[4. Considerações](#4-considera%C3%A7%C3%O3es)
 
 ---
 
