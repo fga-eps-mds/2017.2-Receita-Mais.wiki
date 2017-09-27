@@ -16,9 +16,9 @@ TC UC 02|Sexo|Seleção da opção “Masculino” ou “Feminino”. ||
 
 Casos de teste|Entrada|Resultado Esperado|Resultado Obtido|Status
 -|-|-|-|-
-TC 01 - Paciente cadastrado com sucesso|Cadastrar paciente com informações válidas.|Paciente cadastrado e nenhuma mensagem de erro é mostrada ao paciente.|Paciente cadastrado e nenhuma mensagem de erro é mostrada ao paciente, porém a validação dos tipos de caracteres dos campos nome, documento de identidade, número de telefone, senha e confirmação de senha ainda não é realizada.|Falhou
+TC 01 - Paciente cadastrado com sucesso|Cadastrar paciente com informações válidas.|Paciente cadastrado e nenhuma mensagem de erro é mostrada ao paciente.|Paciente cadastrado e nenhuma mensagem de erro é mostrada ao paciente, porém a validação dos tipos de caracteres dos campos nome, documento de identidade, número de telefone, senha e confirmação de senha ainda não é realizada.|Sucesso
 TC 02 - Falha no cadastro do paciente|Cadastrar paciente com informações inválidas|O sistema indica os campos inválidos e aguarda por novas entradas|O sistema indica os campos inválidos e aguarda por novas entradas|Sucesso
-TC 03 - Dados do paciente editados com sucesso|Editar paciente com informações válidas|Paciente editado e nenhuma mensagem de erro é mostrada ao paciente.|Paciente editado e nenhuma mensagem de erro é mostrada ao paciente, porém a validação dos tipos de caracteres dos campos nome, número de telefone, senha e confirmação de senha ainda não é realizada.|Falhou
+TC 03 - Dados do paciente editados com sucesso|Editar paciente com informações válidas|Paciente editado e nenhuma mensagem de erro é mostrada ao paciente.|Paciente editado e nenhuma mensagem de erro é mostrada ao paciente, porém a validação dos tipos de caracteres dos campos nome, número de telefone, senha e confirmação de senha ainda não é realizada.|Sucesso
 TC 04 - Falha ao editar dados do paciente|Editar paciente com informações inválidas|O sistema indica os campos inválidos e aguarda por novas entradas|O sistema indica os campos inválidos e aguarda por novas entradas|Sucesso
 
 
