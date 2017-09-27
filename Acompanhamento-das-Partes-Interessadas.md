@@ -44,7 +44,7 @@
 
 | Parte Interessada | Engajamento Atual | O que foi realizado |
 |-------------------|-------------------|------------|
-| Getúlio | A | Foi realizado uma reunião no dia 21/08 para realizar o contato inicial com o cliente acerca do projeto. Conseguindo assim manter o cliente ciente do projeto e dos impactos do mesmo. |
+| Getúlio | A | Foi realizado uma reunião no dia 21/08 para realizar o contato inicial com o cliente acerca do projeto e elicitar os requisitos. Conseguindo assim manter o cliente ciente do projeto e dos impactos do mesmo. |
 | Professora da disciplina | A | Foi feito um contato constante com a professora durante as aulas para mantê-la ciente do projeto e suas dificuldades. |
 | Coachs | D | Não foi possível manter os coachs cientes do projeto nesta iteração pois só ao final da iteração que foi definido os trabalhos. |
 | Equipe de Desenvolvimento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
@@ -54,9 +54,9 @@
 
 | Parte Interessada | Engajamento Atual | O que foi realizado |
 |-------------------|-------------------|------------|
-| Getúlio | A | Foi realizado uma reunião no dia 21/08 para realizar o contato inicial com o cliente acerca do projeto. Conseguindo assim manter o cliente ciente do projeto e dos impactos do mesmo. |
-| Professora da disciplina | A | Foi feito um contato constante com a professora durante as aulas para mantê-la ciente do projeto e suas dificuldades. |
-| Coachs | D | Não foi possível manter os coachs cientes do projeto nesta iteração pois só ao final da iteração que foi definido os trabalhos. |
+| Getúlio | A | Foi mandado os documentos de Visão e Termo de abertura para o cliente validar, mantendo-o apoiador e ciente do projeto. |
+| Professora da disciplina | A | Foi tido uma comunicação constante com a professora acerca do projeto e validado a EAP, mantendo-a ciente do projeto e apoiadora. |
+| Coachs | N | Foi mandado os documentos para validação, mantendo o coach Daniel (GPP) e Gabriela (MDS) cientes do projeto. |
 | Equipe de Desenvolvimento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
 | Equipe de Gerenciamento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
 
@@ -64,18 +64,19 @@
 
 | Parte Interessada | Engajamento Atual | O que foi realizado |
 |-------------------|-------------------|------------|
-| Getúlio | A | Foi realizado uma reunião no dia 21/08 para realizar o contato inicial com o cliente acerca do projeto. Conseguindo assim manter o cliente ciente do projeto e dos impactos do mesmo. |
-| Professora da disciplina | A | Foi feito um contato constante com a professora durante as aulas para mantê-la ciente do projeto e suas dificuldades. |
-| Coachs | D | Não foi possível manter os coachs cientes do projeto nesta iteração pois só ao final da iteração que foi definido os trabalhos. |
+| Getúlio | A | Foi feita uma reunião presencial para validação do protótipo, mantendo-o apoiador e ciente do projeto. |
+| Professora da disciplina | A | Foi tido uma comunicação constante com a professora acerca do projeto e validado o cronograma, mantendo-a ciente do projeto e apoiadora. |
+| Coach GPP | A | Foi mandado os documentos para validação, mantendo o coach Daniel (GPP) ciente do projeto. |
+| Coach MDS | N | Nessa fase a coach Gabriela de MDS deixou de ser coach, dificultando o contato mantendo os coachs de MDS desinformados. |
 | Equipe de Desenvolvimento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
 | Equipe de Gerenciamento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
 
 ## 2.4 Engajamento ao final da Iteração 3 (08/09 a 27/09)
-
 | Parte Interessada | Engajamento Atual | O que foi realizado |
 |-------------------|-------------------|------------|
-| Getúlio | A | Foi realizado uma reunião no dia 21/08 para realizar o contato inicial com o cliente acerca do projeto. Conseguindo assim manter o cliente ciente do projeto e dos impactos do mesmo. |
-| Professora da disciplina | A | Foi feito um contato constante com a professora durante as aulas para mantê-la ciente do projeto e suas dificuldades. |
-| Coachs | D | Não foi possível manter os coachs cientes do projeto nesta iteração pois só ao final da iteração que foi definido os trabalhos. |
+| Getúlio | D | Foi acordado com o cliente que do momento da validação do protótipo até a Release 1 do projeto não haveriam contato constante, tornando assim o cliente desinformado. |
+| Professora da disciplina | N | Foi tido uma comunicação constante com a professora acerca dos riscos do projeto. Tornando assim a professora ciente do andamento do projeto. |
+| Coach GPP | A | Foi mandado os documentos para validação, mantendo o coach Daniel (GPP) ciente do projeto. |
+| Coach MDS | N | A equipe de GPP assumiu a responsabilidade de validação dos documentos, tornando os coachs desinformados em relação ao projeto. |
 | Equipe de Desenvolvimento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
 | Equipe de Gerenciamento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
