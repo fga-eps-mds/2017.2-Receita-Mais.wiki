@@ -30,10 +30,10 @@
 | Equipe de Desenvolvimento | A | A | Realizar reuniões de alinhamento semanais |
 | Equipe de Gerenciamento | A | L | Realizar reuniões semanais, Identificar pontos de deficit de monitoramento e controle e engajar a equipe nestes pontos |
 
-## 2.1 Engajamento ao final da Iteração 0
+## 2.1 Engajamento ao final da Iteração 0 (07/08 a 21/08)
 
-## 2.1 Engajamento ao final da Iteração 1
+## 2.1 Engajamento ao final da Iteração 1 (22/08 a 28/08)
 
-## 2.1 Engajamento ao final da Iteração 2
+## 2.1 Engajamento ao final da Iteração 2 (29/08 a 07/09)
 
-## 2.1 Engajamento ao final da Iteração 3
+## 2.1 Engajamento ao final da Iteração 3 (08/09 a 27/09)
