@@ -156,7 +156,7 @@
  <tr>
  <tr>
     <th colspan="1">Objetivo:</th>
-   <td colspan="3"> Mostrar os artefatos necessários nas fases do RUP..</th>
+   <td colspan="3"> Mostrar os artefatos necessários nas fases do RUP.</th>
   </tr>
 <tr>
     <th colspan="1">Conteúdo:</th>
@@ -215,25 +215,220 @@
 </table>
 
 ## 4. Treinamento de Tec. Prog.
-* **Tema**: Técnicas de Programação
-* **Justificativa**: Padronização do código.
-* **Conteúdo**: comentários, log, nomes significativos, padrões
-* **Data**: 16/08/2017
-* **Responsável**: João Paulo
+
+<table >
+  <tr>
+    <th colspan="4">Técnicas de Programação</th>
+  </tr>
+ <tr>
+    <th colspan="1">Instrutor:</th>
+   <td colspan="2" align = "center"> João Paulo </th>
+    <td colspan="1" align = "center"> Data: 16/08/2017 </th>
+  </tr>
+ <tr>
+ <tr>
+    <th colspan="1">Objetivo:</th>
+   <td colspan="3"> Mostrar os meios de padronização do código.</th>
+  </tr>
+<tr>
+    <th colspan="1">Conteúdo: </th>
+   <td colspan="3"> comentários, log, nomes significativos, padrões</th>
+  </tr>
+ <tr>
+    <th>Nome</th>
+    <th>Presente</th>
+    <th>Falta</th>
+    <th>Falta Justificada<br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Michel </th>
+    <td align = "center"> :x: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Felipe </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Guilherme </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Hiroshi </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Kishima </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Mateus </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+
+ <tr>
+    <td align = "center"> Natalia</th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+
+</table>
 
 ## 5. Treinamento de Banco de Dados
-* **Tema**: Banco de Dados
-* **Justificativa**: Utilização de um banco de dados relacional na aplicação.
-* **Conteúdo**: tabelas, relacionamentos, create, insert, select
-* **Data**: 17/08/2017
-* **Responsável**: Thiago Nogueira
+
+<table >
+  <tr>
+    <th colspan="4">Banco de Dados</th>
+  </tr>
+ <tr>
+    <th colspan="1">Instrutor:</th>
+   <td colspan="2" align = "center"> Thiago Nogueira </th>
+    <td colspan="1" align = "center"> Data: 17/08/2017 </th>
+  </tr>
+ <tr>
+ <tr>
+    <th colspan="1">Objetivo:</th>
+   <td colspan="3"> Utilização de um banco de dados relacional na aplicação.</th>
+  </tr>
+<tr>
+    <th colspan="1">Conteúdo: </th>
+   <td colspan="3"> tabelas, relacionamentos, create, insert, select</th>
+  </tr>
+ <tr>
+    <th>Nome</th>
+    <th>Presente</th>
+    <th>Falta</th>
+    <th>Falta Justificada<br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Michel </th>
+    <td align = "center"> :x: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Felipe </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Guilherme </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Hiroshi </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Kishima </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Mateus </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+
+ <tr>
+    <td align = "center"> Natalia</th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+
+</table>
 
 ## 6. Treinamento de UML
-* **Tema**: UML - Unified Modeling Language
-* **Justificativa**: A criação do documento de arquitetura inclui a concepção dos diagramas de classe, casos de uso e pacotes.
-* **Conteúdo**: Casos de uso, pacotes, classes
-* **Data**: 21/08/2017
-* **Responsável**: Marcelo Augusto
+
+<table >
+  <tr>
+    <th colspan="4">UML - Unified Modeling Language</th>
+  </tr>
+ <tr>
+    <th colspan="1">Instrutor:</th>
+   <td colspan="2" align = "center"> Marcelo Augusto </th>
+    <td colspan="1" align = "center"> Data: 21/08/2017 </th>
+  </tr>
+ <tr>
+ <tr>
+    <th colspan="1">Objetivo:</th>
+   <td colspan="3"> A criação do documento de arquitetura inclui a concepção <br/> dos diagramas de classe, casos de uso e pacotes.</th>
+  </tr>
+<tr>
+    <th colspan="1">Conteúdo: </th>
+   <td colspan="3"> Diagramas de casos de uso, pacotes, classes</th>
+  </tr>
+ <tr>
+    <th>Nome</th>
+    <th>Presente</th>
+    <th>Falta</th>
+    <th>Falta Justificada<br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Michel </th>
+    <td align = "center"> :x: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Felipe </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Guilherme </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Hiroshi </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Kishima </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Mateus </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+
+ <tr>
+    <td align = "center"> Natalia</th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+
+</table>
 
 ## 7. Treinamento de Configuração de Ambiente
 * **Tema**: Configuração de Ambiente
