@@ -22,6 +22,8 @@
 
 # 3. Coleta I (23/09)
 
+<p align = "justify">Na release 1, em detrimento da metodologia só foram coletados as métricas em relação ao <b>Objetivo 02 (Código Fonte)</b> do plano de qualidade pelo motivo de que as métricas do <b>Objetivo 01 (Equipe do Projeto Receituário Médico (GPP/MDS))</b> são feitas através de artefatos que serão coletados apenas no desenvolvimento  ágil.</p>
+
 ## 3.1 Resultados
 
 * **AMCC**
@@ -61,4 +63,11 @@
 
 ![AMCC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/coberturadevel1.png)
 
-## 3.2 Análises
+<p align = "justify">Durante o desenvolvimento dos casos de uso na primeira iteração de desenvolvimento, em função da falta de conhecimento do time de desenvolvimento (MDS), não foram cobrados que os mesmos fizessem testes automatizados para a aplicação. Em função disso a cobertura do código está em 0%, que é considerado uma situação <b>MUITO CRÍTICA</b> quando se trata do desenvolvimento de um <i>software</i>. Entretanto, esta foi uma situação planejada no começo da iteração, pois após a iteração de desenvolvimento dos casos de uso, haverá uma refatoração do código e teste dos mesmo com o auxilio da equipe de GPP.</p>
+
+<p align = "justify"></p>
+<p align = "justify"></p>
+<p align = "justify"></p>
+<p align = "justify"></p>
+<p align = "justify"></p>
+<p align = "justify"></p>
