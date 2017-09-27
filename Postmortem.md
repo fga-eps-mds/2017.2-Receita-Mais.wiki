@@ -41,6 +41,7 @@
 * Dependência alta entre as atividades do inicio do projeto
 * Desmotivação de membros no começo do projeto
 * Má distribuição de tarefas no começo do projeto
+* Falta de produtividade
 
 # 4 Melhorias
 * **Dificuldade na tomada de decisão**: Procurar especialistas que auxiliaram na decisão.
