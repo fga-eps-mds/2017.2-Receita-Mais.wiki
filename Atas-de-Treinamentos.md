@@ -84,7 +84,7 @@
  <tr>
  <tr>
     <th colspan="1">Objetivo:</th>
-   <td colspan="3"> Ensinar acerca da ferramenta usada para versionamento de código e de documentos.</th>
+   <td colspan="3"> Ensinar acerca da ferramenta usada para versionamento de <br/> código e de documentos.</th>
   </tr>
 <tr>
     <th colspan="1">Conteúdo:</th>
