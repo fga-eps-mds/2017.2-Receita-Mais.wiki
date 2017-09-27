@@ -4,6 +4,8 @@
 
 <p align="justify">A maioria dos membros de MDS nunca tinham participado da gamificação de um contexto, mas mesmo sendo algo novo eles aderiram a ideia e se imergiram no contexto. As disputas por <i>carlacois</i> entre os membros se mostrou muito interessante, pois os membros de MDS passaram a ver atividades desestimulantes como uma atividade que possibilitava ganhar <i>carlacoins</i> e passaram a “jogar” o jogo. </p>
 
+<p algign=”justify”> A imersão dos jogadores evitou vários riscos que haviam sido mapeados no plano de risco, isso se mostrou muito positivo para a equipe de GPP. A atitude de tentar gamificar o contexto da matéria para motivar os membros de MDS no começo pareceu ser arriscada, pois demandaria muito tempo e um controle muito grande sobre isso. Entretanto a escolha de utilizar de técnicas de gamificação mostrou ser uma excelente alternativa para tentar mitigar riscos da disciplina como desmotivação, falta de feedback entre outros.</p>
+
 ## 2. <i>Feedbacks</i> de MDS acerca da gamificação
 
 <p align="justify">Ao final da primeira <i>Release</i> foi passado um questionário para os membros do time de MDS darem um <i>feedback</i> acerca da gamificação que estavam inclusos, para avaliar a possibilidade de se continuar aplicando-a durante a <i>Release</i> 2. </p>
