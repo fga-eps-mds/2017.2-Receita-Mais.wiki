@@ -1,3 +1,19 @@
+---
+
+# Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+| 27/09 | 1.1 | Adição da introdução e atas de treinamento | Marcelo Augusto |
+
+---
+
+## Introdução
+
+<p align = "justify">Neste relatório será disposto as atas de todos os treinamentos realizados na <i>Release</i> 1.</p>
+
+---
+
 ## 1. Treinamento de Metodologias
 
 <table >
