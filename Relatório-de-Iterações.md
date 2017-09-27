@@ -9,7 +9,7 @@
 
 # 2. Plano das iterações    
 
-<p align = "justify"> A seguir estará listado as atividades planejadas para cada iteração, os recursos disponíveis, casos de uso se houver, análise da iteração e qual é o planejamento da próxima etapa.  
+<p align = "justify"> A seguir estará listado as atividades planejadas para cada iteração, os recursos disponíveis, análise da iteração e qual é o planejamento da próxima etapa.  
 <br>
 
 * ## 2.2 Iteração 1 - (07/08 - 20/08 )
