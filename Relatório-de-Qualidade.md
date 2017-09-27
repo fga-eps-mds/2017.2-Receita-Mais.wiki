@@ -47,6 +47,8 @@
 
 ![NLM](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/nlmdevel1.png)
 
+<p align = "justify">Ao se coletar a métrica de número de métodos por classe, pode-se ver que todas as classes tem um resultado <b>ÓTIMO</b>, indicando que elas estão tendo uma responsabilidade única conforme o desejado.</p>
+
 * **Duplicação de código**
 
 <p align = "justify">Para a ferramenta utilizada <i>(CodeClimate)</i> um código é duplicado quando a massa é maior ou igual 32, ela é calculada pela arvore sintática que vai vendo se existe ou não similaridade.</p>
@@ -72,7 +74,7 @@
 
 <a href="https://github.com/FGA-MED/MedeMais_2017-2/wiki/M%C3%A9tricas#m%C3%A9tricas-objetivo-02-c%C3%B3digo-fonte">plano de qualidade</a>
 
-<p align = "justify"></p>
+
 <p align = "justify"></p>
 <p align = "justify"></p>
 <p align = "justify"></p>
