@@ -16,7 +16,7 @@ A reunião ocorreu no dia 11/08/2017, das 14h às 18h.
 
 Aluno | Presente | Faltou | Falta justificada |
 :-----: | :--------: | :--------: | :--------: |
-Marcelo Augusto |  | |:x: |
+Marcelo Augusto |  | |:grey_exclamation:  |
 João Paulo | :white_check_mark: |  | |
 Thiago Nogueira | :white_check_mark: | | |
 Ronyell Henrique | :white_check_mark: | | |
@@ -26,12 +26,12 @@ Ronyell Henrique | :white_check_mark: | | |
 
 Aluno | Presente | Faltou | Falta justificada |
 :-----: | :--------: | :--------: | :--------: |
-Lucas Kishima |  | | :x:|
+Lucas Kishima |  | | :grey_exclamation: |
 Felipe | :white_check_mark: | | |
 Lucas Hiroshi | :white_check_mark: | | |
 Guilherme  | :white_check_mark: | | |
 Mateus | :white_check_mark: | | |
 Natália | :white_check_mark: | | |
-Michel | | | :x: |
+Michel | | | :grey_exclamation: |
 
 ***
