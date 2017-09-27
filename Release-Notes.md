@@ -2,13 +2,13 @@
 
 # Sumário
 
-[Funcionalidades Entregues](#1-introdu%C3%A7%C3%A3o)
+* [Funcionalidades Entregues](#funcionalidades-entregues)
 
-[Funcionalidades Alteradas](#2-processo-de-gerenciamento-de-escopo)
+* [Funcionalidades Alteradas](#funcionalidades-alteradas)
 
-[Funcionalidades Pendentes](#2-processo-de-gerenciamento-de-escopo)
+* [Funcionalidades Pendentes](#funcionalidades-pendentes)
 
-[Release 01]()
+* [Release 01](#release-01)
 
 ___
 
