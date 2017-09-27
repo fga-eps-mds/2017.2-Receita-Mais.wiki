@@ -11,7 +11,7 @@
 [5. Referências](#4-referências)  
 
 ---
-
+Tem alguém mexendo na wiki? Vou jogar as alterações lá agora.
 ## 1. Objetivo
 
 <p align = "justify">O presente plano tem como principal objetivo estabelecer os principais canais de comunicação que será utilizado entre a equipe de desenvolvimento, gerentes do projeto e os stakeholders. As ferramentas utilizadas tem principal função de facilitar a comunicação e torne eficiente a solução de dúvidas referentes ao andamento do projeto.</p>
@@ -32,7 +32,7 @@
 | ![hangouts](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time01-WikiLegis/imagens/hangouts.png) | Hangouts | Ferramenta utilizada para reuniões não presenciais.. |
 | ![Google-drive](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time01-WikiLegis/imagens/Google-Drive.png) | Google drive | Utilizado como ferramenta de comunicação estática, onde os artefatos são mantidos, caso necessário. |
 | ![github](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time01-WikiLegis/imagens/github.png) | GitHub | Utilizado para disponibilizar e alterar documentos para todos através da wiki |
-| ![github](https://i.imgur.com/8LN2D5R.png) | Slack | Utilizado para acompanhar de forma simples o andamento das atividades. |
+| ![slack](https://i.imgur.com/8LN2D5R.png) | Slack | Utilizado para acompanhar de forma simples o andamento das atividades. |
 
 ## 4. Estratégias de Comunicação
 
