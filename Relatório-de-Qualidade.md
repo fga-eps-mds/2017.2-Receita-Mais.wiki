@@ -4,6 +4,7 @@
 | :---: | :---: | --- | :---: |
 | 23/09/2017 | 1.0 | Adição dos resultados da primeira Coleta | Marcelo Augusto |
 | 23/09/2017 | 1.1 | Adição das análises da primeira Coleta | Marcelo Augusto|
+| 23/09/2017 | 1.2 | Adição do dicionário | Marcelo Augusto|
 
 ---
 
@@ -19,7 +20,7 @@
 * CD - Densidade de comentários
 * NLM - Métodos por classe
 
-# 3. Coleta I
+# 3. Coleta I (23/09)
 
 ## 3.1 Resultados
 
