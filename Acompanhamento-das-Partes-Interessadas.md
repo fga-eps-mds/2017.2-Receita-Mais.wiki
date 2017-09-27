@@ -42,6 +42,14 @@
 
 ## 2.1 Engajamento ao final da Iteração 0 (07/08 a 21/08)
 
+| Parte Interessada | Engajamento Atual | O que foi realizado |
+|-------------------|-------------------|------------|
+| Getúlio | A | Foi realizado uma reunião no dia 21/08 para realizar o contato inicial com o cliente acerca do projeto. |
+| Professora da disciplina | A | Validar artefatos produzidos durante o fim das aulas, Manter wiki atualizada para acompanhamento do projeto |
+| Coachs | D | Incluir coachs nas ferramentas de comunicação, Convidar sempre que possível para as reuniões de alinhamento GPP/MDS, Manter wiki atualizada para acompanhamento do projeto |
+| Equipe de Desenvolvimento | A | Realizar reuniões de alinhamento semanais |
+| Equipe de Gerenciamento | A | Realizar reuniões semanais, Identificar pontos de deficit de monitoramento e controle e engajar a equipe nestes pontos |
+
 ## 2.2 Engajamento ao final da Iteração 1 (22/08 a 28/08)
 
 ## 2.3 Engajamento ao final da Iteração 2 (29/08 a 07/09)
