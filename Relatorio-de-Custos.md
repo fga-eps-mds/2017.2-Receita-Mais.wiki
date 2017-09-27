@@ -53,4 +53,6 @@
 
 ## Considerações
 
-Para melhor visualização das tabelas acesse o link: [Google Drive](https://docs.google.com/spreadsheets/d/13UBM0vaUdh34jiBploaN1PqpXX0mkBhUwtDXcc8Feb4/edit?usp=sharing)
+* Para melhor visualização das tabelas acesse o link: [Google Drive](https://docs.google.com/spreadsheets/d/13UBM0vaUdh34jiBploaN1PqpXX0mkBhUwtDXcc8Feb4/edit?usp=sharing)
+
+* Caso deseje visualizar as horas trabalhadas por cada membro, acesse o link: [Google Drive](https://docs.google.com/spreadsheets/d/1QpeiYUbPawpwBMgXCagiQNzWikaeQOpsGGlM1UqQFRk/edit?usp=sharing)
