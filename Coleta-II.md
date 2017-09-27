@@ -24,7 +24,7 @@
 
 * **NLM**
 
-![NLM](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/nlmmaster.png)
+![NLM](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/nlmmaster1.png)
 
 * **Duplicação de código**
 
