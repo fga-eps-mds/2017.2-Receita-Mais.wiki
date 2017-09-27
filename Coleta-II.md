@@ -30,11 +30,15 @@
 
 ![CD](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/cdmaster1.png)
 
-
+<p align="justify"> O código fonte é também um documento, por isso deve estar explícito o que está sendo feito.
+ Essa necessidade faz com que seja importante o uso de comentários como parte da documentação do código.</p>
+<p align="justify"> Observa-se que grande parte das classes do projeto se encontram em um nível crítico de documentação. Essas deverão ser revisadas durante a primeira <i>sprint</i> da <i>release</i> II. Recomenda-se que novos trechos de código sejam somente aceitos caso tenham comentários suficientes.</p>
 
 * **NLM**
 
 ![NLM](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/nlmmaster1.png)
+
+<p align="justify"> As classes continuam com um número ótimo de métodos. Normalmente, quando uma classe tem poucos métodos ele tende a ser menos complexa, mas considerando algumas situações, aumentar o número de métodos seria fundamental para diminuir a complexidade da classe como um todo.</p>
 
 * **Duplicação de código**
 
@@ -42,6 +46,11 @@
 
 ![NLM](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/coveragemaster1.png)
 
+<p align="justify"> Os testes tem como objetivo garantir a qualidade de um </i>software<i>. </p>
+<p align="justify"> A meta de cobertura de testes para a <i>Release I</i>   é de 30% de código, mas foram testados 90% do código fonte. Exatamente o objetivo da <i>Release II</i>. Para que esse objetivo fosse alcançado os integrantes de GPP auxiliaram os integrantes de MDS na execução dos casos de teste.</p>
+
 ![NLM](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/coveragemaster2.png)
 
 ![NLM](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/coveragemaster3.png)
+
+<p align="justify> Mesmo que a cobertura de testes esteja em torno de 90% alguns arquivos ainda são críticos e devem submetidos a testes. Principalmente os arquivos <i>confirmpasswordview</i>, <i>usermanager</i> e <i>resetpasswordview</i>. Recomenda-se que estes sejam testados para que o sistema tenha uma boa cobertura de testes.</p>
