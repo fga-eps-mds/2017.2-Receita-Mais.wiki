@@ -8,6 +8,7 @@ Data|Versão|Descrição|Autor
 08/09/2017|1.3|Revisão no tópico de Avisos Legais.|Felipe Borges
 08/09/2017|1.4|Revisão e alterações nos tópicos 1, 2, 3 e 4.|Natália Rodrigues
 09/09/2017|1.5|Revisão do tópico 7 |Felipe Borges
+27/09/2017|1.6|Formatando e revisando Documento|Felipe, Guilherme e Mateus
 
 ___
 
@@ -28,12 +29,11 @@ ___
 ___
 
 ## 1. <a name="1">Introdução</a>
+<p align = "justify">Este documento captura os requisitos de qualidade relacionados ao sistema Receituário Médico que não foram contemplados nos documentos de Visão, de Arquitetura e na Especificação de Casos de Uso.</p>
 
 ### <a name="1_1">1.1 Finalidade</a>
 
-<p align = "justify">Este documento tem como finalidade a especificação suplementar e dos requisitos de qualidade relacionados ao sistema “Receituário Médico”, que não foram devidamente abordados nos documentos de visão, de arquitetura e de especificação de casos de uso.</p>
-
-<p align = "justify">Requisitos de qualidade são todos aqueles que descrevem os aspectos subjetivos do sistema e delimitam como a aplicação deverá realizar os requisitos funcionais já determinados. Exemplos são os requisitos de desempenho, de interface, as restrições e atributos relevantes do *software* em questão.</p>
+<p align = "justify">A finalidade deste documento é definir os requisitos de qualidade para o aplicativo Receituário Médico. </p>
 
 ### <a name="1_2">1.2 Escopo </a>
 
@@ -69,13 +69,19 @@ ___
 
 ## 2. <a name="2">Usabilidade</a>
 
-<p align = "justify">O sistema deverá possibilitar aos usuários uma interação simplificada, sendo de fácil aprendizagem de uso e manuseio, reduzindo, assim, na medida do possível, as ações dos usuários no sistema e otimizando o tempo de uso do mesmo. A aplicação proverá funcionalidades relevantes e utilizáveis para os usuários, assim como a prevenção de erros e, em casos inevitáveis dos mesmo, a exibição de mensagens informativas sobre tais, tendo possibilidade e descrição da solução. Ademais, o software possuirá linguagem intuitiva e inteligível para os usuários.</p>
+<p align = "justify">O sistema deverá possibilitar aos usuários uma interação simplificada e minimalista, sendo fácil aprender e ultilizar, reduzindo a quantidade ações dos usuários no sistema e otimizando o tempo de uso do mesmo. A aplicação proverá funcionalidades relevantes e utilizáveis para os usuários, assim como a prevenção de erros e, em casos inevitáveis dos mesmo a exibição de mensagens informativas sobre tais. Ademais, o software possuirá linguagem intuitiva e inteligível para os usuários.</p>
 
 ___
 
 ## 3. <a name="3">Confiabilidade</a>
 
-<p align = "justify">O sistema deverá garantir o armazenamento dos dados, de forma a não serem acessados por terceiros para fins indevidos; deverá garantir a privacidade de profissionais da saúde e pacientes cadastrados, que terão suas informações contidas na aplicação; o eventual acontecimento de falhas deve ser minimizado ao máximo pelo sistema, a fim de que o usuário se sinta confortável na utilização do mesmo.</p>
+O sistema deverá garantir:
+
+ * O armazenamento dos dados, de forma a não serem acessados por terceiros; 
+
+ * Deverá garantir a privacidade dos profissionais de saúde e dos pacientes cadastrados; 
+
+ * O eventual acontecimento de falhas deve ser minimizado ao máximo pelo sistema.
 
 ___
 
