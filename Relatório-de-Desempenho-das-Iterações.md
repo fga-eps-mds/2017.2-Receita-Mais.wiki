@@ -126,15 +126,15 @@
 
 | Tempo Planejado |  Tempo Cumprido  |  
 |:---:|:---:|
-| XXXXXXXXXXX | XXXXXXXXXXXXX |
+| 140:15 | 321:50 |
 
 | Valor Planejado |  Valor Real  |  Valor Agregado  |  
 |:---:|:---:|:---:|
-| XXXXXXXXX | XXXXXXXXX | XXXXXX | 
+| R$ 5.072,84 | R$ 11.640,71 | R$ 5.072,84 | 
 
 | Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
 |:---:|:---:|:---:| :---: |
-| XXXXXXX | XXXXXXXX | XXXXXXXXXX | XXXXXXXXX |
+| -R$ 5.916,81 | R$ 0,00 | 0,83 | 0,88 |
 
 ### 2.4.3 Análise de Indicadores
 
