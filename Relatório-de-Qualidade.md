@@ -71,7 +71,9 @@
 
 ![Duplicação3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/duplication3devel1.png)
 
-<p align = "justify">Durante o desenvolvimento inicial de sistemas por equipes menos experiêntes é muito comum haver duplicação de códigos, como pode ser visto nas fíguras acima. Foram encontradas <b>QUATRO</b> ocorrências de duplicação de código sendo que duas delas estão em uma classe já considerada problemática em relação as métricas AMLOC e AMCC, ou seja, pode-se melhorar tanto a métrica de AMLOC quanto a métrica de CD refatorando a clase <i>UserForm</i>, pode-se perceber que todas essas ocorrências podem ser modularizadas de modo que o código fique mais modularizado, ou seja, deve-se deve-se refatorar o código fonte seguindo o princípio <i>Do not Repeat Yourself</i> (DRY), conforme especificado no 
+<p align = "justify">Durante o desenvolvimento inicial de sistemas por equipes menos experiêntes é muito comum haver duplicação de códigos, como pode ser visto nas fíguras acima. Foram encontradas <b>QUATRO</b> ocorrências de duplicação de código sendo que duas delas estão em uma classe já considerada problemática em relação as métricas AMLOC e AMCC, ou seja, pode-se melhorar tanto a métrica de AMLOC quanto a métrica de CD refatorando a classe <i>UserForm</i>.
+
+<p align = "justify">A providência a ser tomada é modularizar classes em que se encontram essas duplicidades, ou seja, deve-se deve-se refatorar o código fonte seguindo o princípio <i>Do not Repeat Yourself</i> (DRY), conforme especificado no 
 <a href="https://github.com/FGA-MED/MedeMais_2017-2/wiki/M%C3%A9tricas#m%C3%A9tricas-objetivo-02-c%C3%B3digo-fonte">plano de qualidade</a>.</p>
 
 * **Cobertura**
