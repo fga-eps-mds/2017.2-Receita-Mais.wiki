@@ -2,9 +2,9 @@
 
 ## Funcionalidades Entregues
 
-- [x] Manter paciente
-- [x] Manter profissional de saúde
-- [x] Realizar Login
+- [x] UC01 - Manter Profissional de Saúde
+- [x] UC02 - Manter Paciente
+- [x] UC03 - Realizar Login
 
 ## Funcionalidades Alteradas 
 
@@ -12,8 +12,17 @@
 
 ## Funcionalidades Pendentes
 
-- [ ] 
-
+- [] UC04 - Pesquisar Receituário
+- [] UC05 - Favoritar Receituário
+- [] UC06 - Convidar
+- [] UC07 - Conversar
+- [] UC08 - Enviar Exames
+- [] UC09 - Consultar Histórico
+- [] UC10 - Visualizar Exames
+- [] UC11 - Visualizar Receitas
+- [] UC12 - Manter Recomendação
+- [] UC13 - Manter Medicamento
+- [] UC14 - Manter Exame
 
 ## Release 01 
 
