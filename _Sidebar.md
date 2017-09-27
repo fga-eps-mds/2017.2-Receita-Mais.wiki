@@ -60,7 +60,7 @@
 
 <ul>
 <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos">Plano de Gerenciamento de Recursos Humanos</a></li>
-<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Treinamentos">Treinamentos</a></li>
+<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Planejamento-de-Treinamentos">Planejamento de Treinamentos</a></li>
 </ul>
 
 <hr>
