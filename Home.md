@@ -15,8 +15,8 @@
 | Lucas Hiroshi Horinouchi            | lucas.hh@hotmail.com | [@Hiroshi18](https://github.com/Hiroshi18)   |
 | Lucas Kishima dos Santos           | lucaskishima2@gmail.com | [@lucaskishima](https://github.com/lucaskishima)   |
 | Mateus Nascimento Nóbrega            | mateusn@outlook.com | [@mateusnr](https://github.com/mateusnr)   |
-| Natália Maria Rodrigues Queiroz | nataliamrq@gmail.com | [@nahmrodrigues](https://github.com/nahmrodrigues)   |
 | Michel Martins de Camargo | michel.dcamargo@gmail.com | [@micheldcamargo](https://github.com/micheldcamargo)   |
+| Natália Maria Rodrigues Queiroz | nataliamrq@gmail.com | [@nahmrodrigues](https://github.com/nahmrodrigues)   |
 
 ## Coach
 |               Membro              |           Email           |       GitHub      |
