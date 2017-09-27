@@ -54,7 +54,7 @@
 * Relatório de Qualidade - Iteração 3
 
 <p align = "justify">A implementação dos casos de uso atrasou acarretando em atrasos também nos testes e no relatório de casos de teste, a tentativa de mitigar esse risco foi transferir para a equipe de gerência de <i>software</i> a realização dos testes, quando o planejado seria o pareamento entre os membros de gerência e de desenvolvimento para a realização desta atividade. No entanto, o grupo de desenvolvimento se mostrou proativo e participou da implementação dos testes garantindo uma cobertura de testes satisfatório para a <i>Release</i> I.</p>
-<p align = "justify">Além dos testes o atraso na entrega dos casos de uso dificultou a coleta das métricas para análise e refatoração do código que foi feito com muita proximidade da entrega da Release I. Essa refatoração foi feita pelos membros de gerência de projeto, mas não foi possível a refatoração por completo pela quantidade de tarefas necessárias para serem feitas. </p>
+<p align = "justify">Além dos testes o atraso na entrega dos casos de uso dificultou a coleta das métricas para análise e refatoração do código que foi feito com muita proximidade da entrega da <i>Release</i> I. Essa refatoração foi feita pelos membros de gerência de projeto, mas não foi possível a refatoração por completo pela quantidade de tarefas necessárias para serem feitas. </p>
 <p align = "justify">Algumas destas atividades foram entregues ainda na mesma iteração, porém, com alguns dias de atraso, algumas tarefas das listadas acima fazem parte do caminho crítico. Atividades atrasadas contribuem para erros no cronograma [RN17] e erros no planejamento do projeto [RN16].</p>
 
 ### 2.4 Erros no cronograma [RN17]
