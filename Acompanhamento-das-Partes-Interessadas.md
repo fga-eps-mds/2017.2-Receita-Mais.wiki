@@ -48,7 +48,7 @@
 | Professora da disciplina | A | Foi feito um contato constante com a professora durante as aulas para mantê-la ciente do projeto e suas dificuldades. |
 | Coachs | D | Não foi possível manter os coachs cientes do projeto nesta iteração pois só ao final da iteração que foi definido os trabalhos. |
 | Equipe de Desenvolvimento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
-| Equipe de Gerenciamento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
+| Equipe de Gerenciamento | L | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. Foram também feito as preparações e elicitações dos requisitos, e designado atividades, fazendo a equipe de gerenciamento assumir o papel de liderança. |
 
 ## 2.2 Engajamento ao final da Iteração 1 (22/08 a 28/08)
 
@@ -58,7 +58,7 @@
 | Professora da disciplina | A | Foi tido uma comunicação constante com a professora acerca do projeto e validado a EAP, mantendo-a ciente do projeto e apoiadora. |
 | Coachs | N | Foi mandado os documentos para validação, mantendo o coach Daniel (GPP) e Gabriela (MDS) cientes do projeto. |
 | Equipe de Desenvolvimento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
-| Equipe de Gerenciamento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
+| Equipe de Gerenciamento | L | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. Foram definidos o cronograma e EAP delimitando o escopo do projeto e atribuindo atividades à equipe de desenvolvimento, fazendo a equipe de gerenciamento assumir o papel de liderança. |
 
 ## 2.3 Engajamento ao final da Iteração 2 (29/08 a 07/09)
 
@@ -69,7 +69,7 @@
 | Coach GPP | A | Foi mandado os documentos para validação, mantendo o coach Daniel (GPP) ciente do projeto. |
 | Coach MDS | N | Nessa fase a coach Gabriela de MDS deixou de ser coach, dificultando o contato mantendo os coachs de MDS desinformados. |
 | Equipe de Desenvolvimento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
-| Equipe de Gerenciamento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
+| Equipe de Gerenciamento | L | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. Foram atribuidas atividades à equipe de desenvolvimento, e mitigado os possíveis riscos. Fazendo assim a equipe assumir o papel de liderança. |
 
 ## 2.4 Engajamento ao final da Iteração 3 (08/09 a 27/09)
 | Parte Interessada | Engajamento Atual | O que foi realizado |
@@ -79,4 +79,4 @@
 | Coach GPP | A | Foi mandado os documentos para validação, mantendo o coach Daniel (GPP) ciente do projeto. |
 | Coach MDS | N | A equipe de GPP assumiu a responsabilidade de validação dos documentos, tornando os coachs desinformados em relação ao projeto. |
 | Equipe de Desenvolvimento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
-| Equipe de Gerenciamento | A | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. |
+| Equipe de Gerenciamento | L | Foi realizado uma reunião semanal além de um contato constante com a equipe com a ferramenta telegram, conseguindo manter a equipe ciente do projeto. Foram atribuidas atividades à equipe de desenvolvimento, e mitigado os possíveis riscos. Fazendo assim a equipe assumir o papel de liderança. |
