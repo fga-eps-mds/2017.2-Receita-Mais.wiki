@@ -21,3 +21,5 @@
 * NLM - Métodos por classe
 
 # <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Coleta-I">3. Coleta 1</a>
+# <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Coleta-II">4. Coleta 2</a>
+
