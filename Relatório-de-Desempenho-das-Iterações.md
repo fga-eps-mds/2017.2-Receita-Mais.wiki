@@ -89,7 +89,6 @@
 * Desta iteração também tivemos um aprendizado em relação a melhor maneira de gerenciar os membros de MDS.Inicialmente, buscando com que MDS obtesse uma maior confiança e uma certa independência necessária para o projeto, os membros não foram alocados em atividades específicas, cabendo aos mesmos se separarem da forma que decidissem ser a mais conveniente.Isso se demonstrou uma escolha ruim, pois a média de horas trabalhadas entre os membros se tornou desigual o que acabou acarretando em problemas no desenvolvimento do Documento de Visão.
 
 
-
 ## 2.3 Iteração 2
 
 ### 2.3.1 Descrição
@@ -115,10 +114,7 @@
 
 ### 2.3.4 Problemas e Aprendizados
 
-* Nosso principal problema esteve relacionado ao desconhecimento, por parte dos membros de GPP, das habilidades individuais dos membros de MDS.O que acabou levando a um planejamento errado do tempo estipulado.
-* Outro problema foi o desconhecimento dos membros de GPP em relação aos artefatos de gerência, o que levou a um planejamento que se demonstrou errado.
-* Desta iteração também tivemos um aprendizado em relação a melhor maneira de gerenciar os membros de MDS.Inicialmente, buscando com que MDS obtesse uma maior confiança e uma certa independência necessária para o projeto, os membros não foram alocados em atividades específicas, cabendo aos mesmos se separarem da forma que decidissem ser a mais conveniente.Isso se demonstrou uma escolha ruim, pois a média de horas trabalhadas entre os membros se tornou desigual o que acabou acarretando em problemas no desenvolvimento do Documento de Visão.
-
+* Nosso principal problema foi realacionado com a comunicação da equipe e da irresponsabilidade de alguns membros da equipe, fazendo com que alguns membros ficassem sobrecarregados e alguns artefatos não entregues.
 
 ## 2.4 Iteração 3
 
@@ -145,9 +141,9 @@
 
 ### 2.4.4 Problemas e Aprendizados
 
-* Nosso principal problema esteve relacionado ao desconhecimento, por parte dos membros de GPP, das habilidades individuais dos membros de MDS.O que acabou levando a um planejamento errado do tempo estipulado.
-* Outro problema foi o desconhecimento dos membros de GPP em relação aos artefatos de gerência, o que levou a um planejamento que se demonstrou errado.
-* Desta iteração também tivemos um aprendizado em relação a melhor maneira de gerenciar os membros de MDS.Inicialmente, buscando com que MDS obtesse uma maior confiança e uma certa independência necessária para o projeto, os membros não foram alocados em atividades específicas, cabendo aos mesmos se separarem da forma que decidissem ser a mais conveniente.Isso se demonstrou uma escolha ruim, pois a média de horas trabalhadas entre os membros se tornou desigual o que acabou acarretando em problemas no desenvolvimento do Documento de Visão.
+* Como na iteração passada existiram atrasos de algumas atividades, isso refletiu no planejamento e na execução desta iteração, fazendo com que os membros trabalhassem mais para conseguir entregar as atividades atrasadas.
+* A equipe teve mais comunicação e se tornou, de certa forma, mais unida e uniforme. Os integrantes que estavam aparte da equipe se mostraram mais motivados para a realização das tarefas.
+* Mesmo com algumas dívidas técnicas para a próxima _Release_, a _Release_ I  foi uma boa experiência, tanto para a equipe de gerência quanto para a equipe de desenvolvimento. 
 
 # 3. Referências
 
