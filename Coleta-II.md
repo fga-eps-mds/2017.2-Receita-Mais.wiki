@@ -39,6 +39,7 @@
 ![NLM](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/nlmmaster1.png)
 
 <p align="justify"> As classes continuam com um número ótimo de métodos. Normalmente, quando uma classe tem poucos métodos ele tende a ser menos complexa, mas considerando algumas situações, aumentar o número de métodos seria fundamental para diminuir a complexidade da classe como um todo.</p>
+<p>Levando em consideração o AMCC das classes, as classes <i>HealthProfessionalForm </i>, <i>PatientForm</i> e <i>UpdateUserForm</i>, devem ter um acrescimo de mais métodos para difundir as responsabilidades.</p>
 
 * **Duplicação de código**
 
