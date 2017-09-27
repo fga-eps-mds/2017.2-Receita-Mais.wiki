@@ -26,10 +26,10 @@
 * Má distribuição de tarefas no começo do projeto
 
 # 4 Melhorias pra R2
-**Dificuldade na tomada de decisão**: Procurar especialistas que auxiliaram na decisão.
-**Irresponsabilidade e demotivação de alguns membros com o projeto**: Através da gamificação a equipe de GPP tentará engajar mais os membros.
-**Documentação da tecnologia do Django meio confusa**: A equipe começará a procurar não apenas na documentação oficial e começará a utilizar de fóruns onlines como o stack overflow para solucionar problemas.
-**Membro não poder participar das reuniões**: Marcar reuniões em outro horário ou via hangout. 
-**Falta de conhecimento da tecnologia**: Realização de mais dojos e cursos online da linguagem e do Framework utilizado
-**Má distribuição de tarefas no começo do projeto**: Planejar melhor as atividades, fazendo com que todos os membros tenham a mesma carga de trabalho.
+* **Dificuldade na tomada de decisão**: Procurar especialistas que auxiliaram na decisão.
+* **Irresponsabilidade e demotivação de alguns membros com o projeto**: Através da gamificação a equipe de GPP tentará engajar mais os membros.
+* **Documentação da tecnologia do Django meio confusa**: A equipe começará a procurar não apenas na documentação oficial e começará a utilizar de fóruns onlines como o stack overflow para solucionar problemas.
+* **Membro não poder participar das reuniões**: Marcar reuniões em outro horário ou via hangout. 
+* **Falta de conhecimento da tecnologia**: Realização de mais dojos e cursos online da linguagem e do Framework utilizado
+* **Má distribuição de tarefas no começo do projeto**: Planejar melhor as atividades, fazendo com que todos os membros tenham a mesma carga de trabalho.
  
