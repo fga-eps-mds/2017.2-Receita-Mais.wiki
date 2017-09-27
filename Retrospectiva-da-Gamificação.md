@@ -10,9 +10,9 @@
 
 <p align="justify">As perguntas do questionário e os resultados podem ser vistos abaixo:</p>
 
-[]()
-[]()
-[]()
+![Gostou](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/gostouGamificacao.png)
+![Continuar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/continuarGamificacao.png)
+![Notas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_doc_gamificacao/notaGamificacao.png)
 
 <p align="justify">De acordo com os resultados obtidos do questionário, foi identificado que os membros de MDS gostaram do contexto da gamificação proposta e querem que ela continue durante a <i>Release</i>2.</p>
 
