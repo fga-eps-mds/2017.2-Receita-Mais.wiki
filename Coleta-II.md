@@ -10,9 +10,14 @@
 
 ![LOC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/locmaster1.png)
 
+<p align="justify">O LOC de todas as classes permanece Ótimo, seguindo os parametros utilizados. Observa-se a adição de novas classes, como explicitado na introdução deste documento foi necessário a modularização dos arquivos gerais de <i>models</i>, <i>views</i> e <i>tests</i> para pastas com arquivos específicos para cada classe.</p>
+
 * **AMLOC**
 
 ![AMLOC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_rel_qualidade/amlocmaster1.png)
+
+<p align="justify"> Observa-se que grande parte das classe continuam com AMLOC aceitável, a classe <i>UserForm</i> estava em um nível crítico mas agora está em nível excelente, no entanto as responsabilidades foram transferidas para a classe filha <i>HealthProfessionalForm</i> que agora está em nível preocupante.</p>
+<p align="justify"> Tanto a classe <i>HealthProfessionalForm </i> quanto a <i>PatientForm</i> estão nesses níveis por conta da validação de entrada, com a necessidade de várias estruturas de decisão. Recomenda-se que as validações sejam quebradas em outras classes para que a complexidade ciclomática média da classe diminua.</p>
 
 * **AMCC**
 
