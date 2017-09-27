@@ -86,13 +86,16 @@ Ferramenta utilizada para a hospedagem do repositório, controle de versão, rev
 ### 2.11 Heroku
 Ferramenta que será utilizada para realizar o deploy contínuo. É através dessa ferramenta que será possível disponibilizar o projeto em sua versão mais recente na web.
 
-### 2.12 Sonar
+### 2.12 PostgreSQL
+Ferramenta gerenciadora de banco de dados escolhida pela equipe. A escolha da ferramenta se deu pelo fato da mesma atender as necessidades do projeto e já ter sido utilizada anteriormente pelos integrantes em outros projetos mostrando um resultado satisfatório.
+
+### 2.13 Sonar
 Ferramenta utilizada para análise estática de código adotada pela equipe. A escolha dessa ferramenta se deu por entregar a equipe de GPP algumas métricas que tinham sido estabelecidas no plano de qualidade.
 
-### 2.13 SourceMeter
+### 2.14 SourceMeter
 Plugin utilizado na ferramenta Sonar. A utilização deste plugin ocorreu pois, com a utilização do mesmo é possível customizar mais a análise do código fazendo com que o que será analisado será mais preciso e poderá ser utilizado de uma maneira melhor. 
 
-### 2.14 Travis CI
+### 2.15 Travis CI
 Ferramenta utilizada para realizar a integração contínua, é através desta ferramenta que os testes serão executados a cada envio de atualização das branchs(_push_). O Travis CI também será de extrema importância na checagem de _Pull Request_ e _deploy_ contínuo através do Heroku.
 
 ## 3. Diagrama de integração entre as ferramentas
