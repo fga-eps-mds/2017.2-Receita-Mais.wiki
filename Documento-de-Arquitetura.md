@@ -176,7 +176,7 @@ Visão geral da aplicação do ponto de vista de pacotes e aplicativos dentro da
   </tr>
   <tr>
     <td rowspan=4> <i>recipe</i> </td>
-    <td>Presciption</td>
+    <td>Prescription</td>
     <td>Classe que representa os dados gerais da receita médica.</td>
   </tr>
     <td>Medication</td>
