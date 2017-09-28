@@ -7,6 +7,7 @@ Data|Versão|Descrição|Autor
 26/09/2017|1.4|Criação do relatório de execução do TC UC03|Michel Camargo
 27/09/2017|1.5|Modificação do relatório de execução do TC UC03|Michel Camargo
 27/09/2017|1.6|Modificação do Relatório de Execução do TC UC01| Natália Rodrigues
+27/09/2017|1.7|Modificação do Relatório de Execução do TC UC01| Natália Rodrigues
 ___
 ## Introdução
 
