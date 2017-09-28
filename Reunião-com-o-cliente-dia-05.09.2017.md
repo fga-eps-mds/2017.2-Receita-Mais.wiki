@@ -2,7 +2,7 @@
 ESCS - Escola Superior de Ciências da Saúde
 
 ## Data e Duração
-A reunião ocorreu no dia 21/08/2017, das 13h às 14h15m.
+A reunião ocorreu no dia 05/09/2017, das 13h às 14h15m.
 
 ## Objetivo
 
