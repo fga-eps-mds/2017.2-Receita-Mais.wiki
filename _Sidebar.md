@@ -21,6 +21,10 @@
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/D%C3%ADvida-T%C3%A9cnica">Dívidas técnicas</a></li>
 </ul>
 
+<ul>
+      <li><a href="https://docs.google.com/presentation/d/1w44LZ9TwUL9h57ilROXCSq6ybhQer2QjSsrcsdbOEpY/edit?usp=sharing">Apresentação R1</a></li>
+</ul>
+
   <h4>Gerência do Projeto</h4>
 
 <ul>
