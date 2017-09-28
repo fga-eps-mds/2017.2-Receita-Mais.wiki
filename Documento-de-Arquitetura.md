@@ -139,7 +139,7 @@ Profissionais da Saúde|Os profissionais da saúde estarão aptos a se cadastrar
 Caso de Uso|Descrição
 -|-
 UC01 - Manter Profissional de Saúde|Este caso de uso permite ao profissional da saúde a criação, edição ou exclusão do seu cadastro.
-UC02 - Manter Paciente|Este caso de uso permite aos pacientes a criação, edição ou exclusão do seu cadastro.
+UC02 - Manter Paciente|Este caso de uso permite aos pacientes a criação e edição do seu cadastro.
 UC03 - Realizar Login|Este caso de uso permite a profissionais da saúde e pacientes a realização de *login* e *logout*, ou seja, permite a entrada e saída do sistema.
 UC04 - Pesquisar Receituário|Este caso de uso permite que o usuário profissional da da saúde faça pesquisas pelos receituários existentes na base de dados do sistema.
 UC05 - Favoritar Receituário|Este caso de uso permite que o profissional da saúde marque como favoritos receituários pesquisados.
