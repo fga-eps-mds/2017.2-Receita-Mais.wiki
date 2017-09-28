@@ -16,6 +16,11 @@
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Release-Notes">Release Notes</a></li>
 </ul>
 
+
+<ul>
+      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/D%C3%ADvida-T%C3%A9cnica">Dívidas técnicas</a></li>
+</ul>
+
   <h4>Gerência do Projeto</h4>
 
 <ul>
