@@ -36,7 +36,7 @@
 
 | Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
 |:---:|:---:|:---:| :---: |
-| R$ - 90,43 | R$ 0,00 | 0,99 | 1,00 |
+| R$ - 90,43 | R$ 0,00 | 0,96 | 1,00 |
 
 ### 2.1.3 Análise de Indicadores
 
@@ -74,7 +74,7 @@
 
 | Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
 |:---:|:---:|:---:| :---: |
-| R$ -560,64 | R$ 0,00 | 1,03  | 1,0 |
+| R$ -560,64 | R$ 0,00 | 0,87  | 1,0 |
 
 ### 2.2.3 Análise de Indicadores
 
@@ -101,20 +101,24 @@
 
 | Valor Planejado |  Valor Real  |  Valor Agregado  |  
 |:---:|:---:|:---:|
-| R$ 6.919,32 | R$ 7.565,56 | R$ 6.261,03 | 
+| R$ 7.498,04 | R$ 7.637,90 | R$ 6.690,85 | 
 
 | Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
 |:---:|:---:|:---:| :---: |
-| -R$ 913,90 | -R$ 774,04 | 1,14 | 0,89 |
+| -R$ 947,05 | -R$ 807,19 | 0,88 | 0,89 |
 
 ### 2.3.3 Análise de Indicadores
-<p align = "justify">Nessa iteração o índice de desempenho de prazos continuou em um estado ruim, pois nem todas as atividades foram entregues, tendo o IDP com o valor 0,89, que indica que o projeto está atrasado. Tivemos o índice de desempenho de custos piorando, tendo nessa iteração o valor de 1,14 indicando que o projeto estava com um custo real dessa iteração foi mais baixo que o planejado.
+<p align = "justify">Nessa iteração o índice de desempenho de prazos continuou em um estado ruim, pois nem todas as atividades foram entregues, tendo o IDP com o valor 0,89, que indica que o projeto está atrasado. Tivemos o índice de desempenho de custos piorando, tendo nessa iteração o valor de 0,88 indicando que o projeto estava com um custo real dessa iteração foi mais alto que o planejado.
 
-<p align = "justify">Os índices obtidos enquadram o projeto, nessa iteração, com a necessidade de mais dados.Isso faz com que seja necessário modificar um pouco a maneira de estipular o tempo planejado e a maneira com os membros devem realizar as atividades planejadas.</p>
+<p align = "justify">Os índices obtidos enquadram o projeto, nessa iteração, em um estado Ruim.Isso faz com que seja necessário modificar um pouco a maneira de estipular o tempo planejado e a maneira com os membros devem realizar as atividades planejadas.</p>
 
 ### 2.3.4 Problemas e Aprendizados
 
-* Nosso principal problema foi realacionado com a comunicação da equipe e da irresponsabilidade de alguns membros da equipe, fazendo com que alguns membros ficassem sobrecarregados e alguns artefatos não entregues.
+* Nosso principal problema foi relacionado com a comunicação da equipe e da irresponsabilidade de alguns membros da equipe, fazendo com que alguns membros ficassem sobrecarregados e alguns artefatos não entregues.
+
+* Outro problema encontrado pela equipe de GPP foi um trabalho realizado pela equipe de MDS muito maior que o planejado.Por muitas vezes as atividades gastavam um tempo até três vezes maior, mesmo sem motivos a vista pela equipe de GPP.
+
+* Outro problema notado foi que por muitas vezes as atividades possuiam seu planejamento sem levar em consideração que um membro de GPP auxiliava, fazendo com que o mesmo não entrasse no cálculo.
 
 ## 2.4 Iteração 3
 
@@ -124,26 +128,25 @@
 
 | Tempo Planejado |  Tempo Cumprido  |  
 |:---:|:---:|
-| 140:15 | 321:50 |
+| 174:45 | 338:20 |
 
 | Valor Planejado |  Valor Real  |  Valor Agregado  |  
 |:---:|:---:|:---:|
-| R$ 5.072,84 | R$ 11.640,71 | R$ 5.072,84 | 
+| R$ 6.320,71 | R$ 12.237,52 | R$ 7.127,90 | 
 
 | Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
 |:---:|:---:|:---:| :---: |
-| -R$ 5.916,81 | R$ 0,00 | 0,83 | 0,88 |
+| -R$ 5.109,62 | R$ 807,19 | 0,58 | 1,13 |
 
 ### 2.4.3 Análise de Indicadores
-<p align = "justify">Nessa iteração o índice de desempenho de prazos continuou em um estado ruim, pois nem todas as atividades foram entregues, tendo o IDP com o valor 0,88, que indica que o projeto está atrasado. Tivemos o índice de desempenho de custos piorando, tendo nessa iteração o valor de 0,83 indicando que o projeto estava com um custo real dessa iteração foi mais alto que o planejado.
-
-<p align = "justify">Os índices obtidos enquadram o projeto, nessa iteração, com o cronograma ineficiente. Isso faz com que seja necessário modificar um pouco a maneira de estipular o tempo planejado e a maneira com os membros devem realizar as atividades planejadas.</p>
+<p align = "justify">Nessa iteração o índice de desempenho de prazos continuou em um estado ruim, pois nem todas as atividades foram entregues, tendo o IDP com o valor 1,33, que indica que o projeto esta em dia pois todas as atividades planejadas foram completadas. Tivemos o índice de desempenho de custos piorando, tendo nessa iteração o valor de 0,58 indicando que o projeto estava com um custo real dessa iteração foi quase duas vezes mais alto que o planejado.
 
 ### 2.4.4 Problemas e Aprendizados
 
 * Como na iteração passada existiram atrasos de algumas atividades, isso refletiu no planejamento e na execução desta iteração, fazendo com que os membros trabalhassem mais para conseguir entregar as atividades atrasadas.
 * A equipe teve mais comunicação e se tornou, de certa forma, mais unida e uniforme. Os integrantes que estavam aparte da equipe se mostraram mais motivados para a realização das tarefas.
-* Mesmo com algumas dívidas técnicas para a próxima _Release_, a _Release_ I  foi uma boa experiência, tanto para a equipe de gerência quanto para a equipe de desenvolvimento. 
+* Mesmo com algumas dívidas técnicas para a próxima _Release_, a _Release_ I  foi uma boa experiência, tanto para a equipe de gerência quanto para a equipe de desenvolvimento.
+*  Outro problema observado e não esperado pela equipe de GPP, foi uma grande dificuldade com a tecnologia por parte dos membros de MDS , fazendo com que fosse necessário membros de GPP utilizassem muitas horas.
 
 # 3. Referências
 
