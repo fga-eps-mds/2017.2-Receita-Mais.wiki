@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| 26/09/2017 | 1.0 | Valor agregado, Planejado x Real x Agregado e IDC x IDP | Marcelo Augusto |
+| 26/09/2017 | 1.0 | Valor agregado, Planejado x Real x Agregado e IDC x IDP | Equipe de GPP |
 
 ## Sumário
 
