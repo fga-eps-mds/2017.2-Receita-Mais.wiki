@@ -34,82 +34,60 @@
 
 <hr>
 
-<ul>
-     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-do-Projeto">Plano de Gerenciamento do Projeto</a></li>
-     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Estrutura-Anal%C3%ADtica-do-Projeto---Vers%C3%A3o-I">Estrutura Analítica do Projeto - Versão I</a></li>
-</ul>
+
+* [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-do-Projeto)
+    * [Estrutura Analítica do Projeto - Versão I](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Estrutura-Anal%C3%ADtica-do-Projeto---Vers%C3%A3o-I)
 
 <hr>
 
-<ul>
-     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-do-Escopo">Plano de Gerenciamento do Escopo</a></li>
-     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Estrutura-Anal%C3%ADtica-do-Projeto---Vers%C3%A3o-II">Estrutura Analítica do Projeto - Versão II</a></li>
-     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Requisitos">Plano de Gerenciamento de Requisitos</a></li>
-
-<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Requisitos"> Relatório de Requisitos</a></li>
-
-</ul>
+* [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-do-Escopo)
+    * [Estrutura Analítica do Projeto - Versão II](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Estrutura-Anal%C3%ADtica-do-Projeto---Vers%C3%A3o-II)
+    * [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Requisitos)
+        * [Relatório de Requisitos](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Requisitos)
 
 <hr>
 
-<ul>
-     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o">Plano de Gerenciamento de Comunicação</a></li>
-     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Atas-de-Treinamentos">Atas de treinamentos</a></li>
-     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Atas-de-Reuni%C3%B5es">Atas de reuniões</a></li>
-</ul>
+* [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
+    * [Atas de treinamentos](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Atas-de-Treinamentos)
+    * [Atas de reuniões](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Atas-de-Reuni%C3%B5es)
 
 <hr>
 
-<ul>
-<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Tempo">Plano de Gerenciamento de Tempo</a></li>
-<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Tempo"> Relatório de Tempo</a></li>
-
-</ul>
+* [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Tempo)
+    * [Relatório de Tempo](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Tempo)
 
 <hr>
 
-<ul>
-<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos">Plano de Gerenciamento de Recursos Humanos</a></li>
-<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Planejamento-de-Treinamentos">Planejamento de Treinamentos</a></li>
-</ul>
+* [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
+    * [Planejamento de Treinamentos](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Planejamento-de-Treinamentos)
 
 <hr>
 
-<ul>
-<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-e-Configura%C3%A7%C3%A3o-de-Software">Plano de Gerenciamento de Configuração de Software</a></li>
-<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relatorio-de-Acompanhamento-da-Configura%C3%A7%C3%A3o-de-Software">Relatório de acompanhamento da configuração de Software</a></li>
-</ul>
+* [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-e-Configura%C3%A7%C3%A3o-de-Software)
+    * [Relatório de acompanhamento da configuração de Software](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relatorio-de-Acompanhamento-da-Configura%C3%A7%C3%A3o-de-Software)
 
 <hr>
 
-<ul>
-<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas">Plano de Gerenciamento das Partes Interessadas</a></li>
-<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Acompanhamento-das-Partes-Interessadas">Acompanhamento das Partes Interessadas</a></li>
-</ul>
+* [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
+    * [Acompanhamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Acompanhamento-das-Partes-Interessadas)
 
 <hr>
 
-<ul>
-      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Riscos">Plano de Gerenciamento de Riscos</a></li>
-      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Detalhamento-dos-Riscos">Detalhamento dos Riscos</a></li>
-      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Riscos"> Relatório de Riscos</a></li>
-</ul>
+* [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Riscos)
+    * [Detalhamento dos Riscos](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Detalhamento-dos-Riscos)
+    * [Relatório de Riscos](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Riscos)
 
 <hr>
 
-<ul>
-     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Custo">Plano de Gerenciamento de Custo</a></li>
-   <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relatorio-de-Custos">Relatório de Custos</a></li>
-     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Desempenho-das-Itera%C3%A7%C3%B5es">Relatório de Desempenho das Iterações</a></li>
-     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Itera%C3%A7%C3%B5es">Relatório de Iterações</a></li>
-</ul>
+* [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Custo)
+    * [Relatório de Custos](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relatorio-de-Custos)
+    * [Relatório de Desempenho das Iterações](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Desempenho-das-Itera%C3%A7%C3%B5es)
+    * [Relatório de Iterações](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Itera%C3%A7%C3%B5es)
 
 <hr>
 
-<ul>
-     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Qualidade">Plano de Gerenciamento de Qualidade</a></li>
-     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Qualidade">Relatório de Qualidade</a></li>
-</ul>
+* [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Qualidade)
+    * [Relatório de Qualidade](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Qualidade)
 
 <hr>
 
@@ -120,11 +98,9 @@
 
 <hr>
 
-<ul>  
-    <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gamifica%C3%A7%C3%A3o">Plano de Gerenciamento de Gamificação</a></li>
-    <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-aplica%C3%A7%C3%A3o-da-gamifica%C3%A7%C3%A3o">Relatório de aplicação da Gamificação</a></li>
-<li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Retrospectiva-da-Gamifica%C3%A7%C3%A3o">Retrospectiva da gamificação</a></li>
-</ul>
+* [Plano de Gerenciamento de Gamificação](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gamifica%C3%A7%C3%A3o)
+    * [Relatório de aplicação da Gamificação](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-aplica%C3%A7%C3%A3o-da-gamifica%C3%A7%C3%A3o)
+    * [Retrospectiva da gamificação](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Retrospectiva-da-Gamifica%C3%A7%C3%A3o)
 
 <hr>
 
