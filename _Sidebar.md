@@ -96,7 +96,7 @@
 <ul>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Plano-de-Gerenciamento-de-Custo">Plano de Gerenciamento de Custo</a></li>
    <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relatorio-de-Custos">Relatório de Custos</a></li>
-     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Desempenho-das-Itera%C3%A7%C3%B5es">Relatório de Desempenho da Iteração</a></li>
+     <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Desempenho-das-Itera%C3%A7%C3%B5es">Relatório de Desempenho das Iterações</a></li>
      <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Relat%C3%B3rio-de-Itera%C3%A7%C3%B5es">Relatório de Iterações</a></li>
 </ul>
 
