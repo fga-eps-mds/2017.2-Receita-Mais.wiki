@@ -180,7 +180,7 @@ RN|Campo|Formato|Obrigatoriedade|Valor
 **RN03** |Nome|String (5 a 50 caracteres)|Sim|--
 **RN04** |Email|String (6 a 150 caracteres alfanuméricos)|Sim|exemplo@exemplo.com
 **RN05** |Data de Nascimento|Data (10 caracteres alfanuméricos)|Sim|dd/mm/yyyy
-**RN06** |Número de Celular|String (até 11 caracteres numéricos)|Não|6199999999
+**RN06** |Número de Celular|String (de 10 até 11 caracteres numéricos)|Não|6199999999
 **RN07** |Sexo|Caixa de Seleção|Sim|M ou F
 **RN08** |Senha|String (6 a 12 caracteres alfanuméricos)|Sim|--
 **RN09** |Confirmação de Senha|String (6 a 12 caracteres alfanuméricos)|Sim|--
