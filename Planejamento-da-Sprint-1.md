@@ -22,3 +22,15 @@
 [4. Histórias da _Sprint_](#4-histórias-da-sprint)
 
 -------
+
+## 1. Papéis
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/papeis.png)
+
+## 2. Pareamento
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/pareamento.png)
+
+## 1. Agenda de Pareamento
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/agenda.png)
