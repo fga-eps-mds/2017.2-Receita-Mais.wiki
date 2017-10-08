@@ -50,6 +50,30 @@
 **Responsáveis:** Guilherme e Lucas Hiroshi.
 <br><br><br>
 
+**US12** - Eu, como administrador, desejo popular a tabela de doenças (CID) para ter as doenças disponíveis no banco.
+
+**Critérios de Aceitação:**
+- [ ] Criar _parser_ para cadastro de doenças.
+- [ ] Cadastrar principais doenças.
+
+_**Tasks:**_
+
+- [ ] Verificar a existência de alguma base de dados com as doenças disponíveis (ANS/OMS).
+
+**Responsáveis:** Marcelo e Michel.
+<br><br><br>
+
+
+**US13** - Eu, como profissional de saúde, desejo visualizar a tabela de medicamentos para ter conhecimento das doenças cadastradas no sistema.
+
+**Critérios de Aceitação:**
+- [ ] Criar página de visualização das doenças.
+- [ ] Aplicar _template_ para listagem de doenças.
+- [ ] Paginar listagem a partir de 20 itens.
+
+**Responsáveis:** Marcelo e Michel.
+<br><br><br>
+
 
 
 **US14** - Eu, como administrador, desejo popular a tabela de princípios ativos para ter os princípios ativos disponíveis no banco.
@@ -119,3 +143,14 @@ _**Tasks:**_
 - [ ] Padronizar dados validados de forma semelhante.
 
 **Responsáveis:** Ronyell.
+<br><br><br>
+
+
+
+**TS09** - Eu, como desenvolvedor, desejo aplicar _template_ nas páginas que ainda não estão com o padrão para padronizar a visualização do sistema.
+
+**Critérios de aceitação:**
+
+- [ ] Aplicar _template_ nas páginas que não estão padronizadas.
+
+**Responsáveis:** Marcelo e Michel.
