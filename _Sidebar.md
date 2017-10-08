@@ -5,12 +5,12 @@
  
 ## _Sprints_
 ### **_Sprint 0_**
- * [Planning][Sprint Planning 0]
- * [Results][Sprint Results 0]
+ * [Planejamento][Sprint Planning 0]
+ * [Resultados][Sprint Results 0]
 
  ### **_Sprint 1_**
- * [Planning][Sprint Planning 1]
- * [Results][Sprint Results 1]
+ * [Planejamento][Sprint Planning 1]
+ * [Resultados][Sprint Results 1]
 
 <h1>Release I</h1>
 
