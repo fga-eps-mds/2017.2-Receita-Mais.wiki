@@ -48,6 +48,7 @@
 - [ ] Paginar listagem a partir de 20 itens.
 
 **Responsáveis:** Guilherme e Lucas Hiroshi.
+<br><br><br>
 
 
 
@@ -63,6 +64,7 @@ _**Tasks:**_
 - [ ] Caso não exista verificar dados referente aos planos de saúde ou clínicas.
 
 **Responsáveis:** Thiago e Lucas Kishima.
+<br><br><br>
 
 
 
@@ -74,6 +76,7 @@ _**Tasks:**_
 - [ ] Paginar listagem a partir de 20 itens.
 
 **Responsáveis:** Thiago e Lucas Kishima.
+<br><br><br>
 
 
 
@@ -84,6 +87,7 @@ _**Tasks:**_
 - [ ] Permitir que apenas profissionais de saúde cadastrem princípios ativos personalizados.
 
 **Responsáveis:** Thiago e Lucas Kishima.
+<br><br><br>
 
 
 
@@ -94,6 +98,7 @@ _**Tasks:**_
 - [ ] Permitir que o princípio ativo seja editável apenas para o profissional de saúde que o registrou.
 
 **Responsáveis:** Thiago e Lucas Kishima.
+<br><br><br>
 
 
 
@@ -104,7 +109,7 @@ _**Tasks:**_
 - [ ] Paginar listagem a partir de 20 itens.
 
 **Responsáveis:** Thiago e Lucas Kishima.
-
+<br><br><br>
 
 
 **TS08** - Eu, como desenvolvedor, desejo refatorar a validação dos dados para que o sistema fique menos complexo.
