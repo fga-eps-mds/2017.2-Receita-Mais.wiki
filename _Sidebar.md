@@ -2,9 +2,17 @@
 
 ![logo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/logo/logo.png)
 <h3>Release II</h3>
+ 
+## _Sprints_
+### **_Sprint 0_**
+ * [Planning][Sprint Planning 0]
+ * [Results][Sprint Results 0]
 
+ ### **_Sprint 1_**
+ * [Planning][Sprint Planning 1]
+ * [Results][Sprint Results 1]
 
-<h3>Release I</h3>
+<h2>Release I</h2>
 
 <ul>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Folha-de-Estilo">Folha de Estilo</a></li>
@@ -120,3 +128,10 @@
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Protótipo-de-Alta-Fidelidade-V1">Protótipo de Alta Fidelidade Versão 1</a></li>
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Protótipo-de-Alta-Fidelidade-V2">Protótipo de Alta Fidelidade Versão 2</a></li>
     </ul>
+
+[Sprint Planning 0]:https://
+[Sprint Results 0]:https://
+
+[Sprint Planning 1]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Planejamento-da-Sprint-1
+[Sprint Results 1]:https://
+
