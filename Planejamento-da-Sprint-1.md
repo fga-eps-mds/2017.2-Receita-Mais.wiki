@@ -40,3 +40,77 @@
 ## 4. Planejamento das Histórias
 
 ## 5. Histórias da _Sprint_
+
+**US06** - Eu, como profissional de saúde, desejo visualizar meus exames personalizados para poder visualizar os exames personalizados cadastrados no sistema.
+
+**Critérios de Aceitação:**
+- [ ] Listar todos os exames personalizados cadastrados pelo profissional de saúde.
+- [ ] Paginar listagem a partir de 20 itens.
+
+**Responsáveis:** Guilherme e Lucas Hiroshi.
+
+
+
+**US14** - Eu, como administrador, desejo popular a tabela de princípios ativos para ter os princípios ativos disponíveis no banco.
+
+**Critérios de Aceitação:**
+- [ ] Criar _parser_ para cadastro de princípios ativos.
+- [ ] Cadastrar principais princípios ativos.
+
+_**Tasks:**_
+
+- [ ] Verificar a existência de alguma base de dados com os principais princípios ativos disponíveis (ANS/OMS).
+- [ ] Caso não exista verificar dados referente aos planos de saúde ou clínicas.
+
+**Responsáveis:** Thiago e Lucas Kishima.
+
+
+
+**US15** - Eu, como profissional de saúde, desejo visualizar a tabela de princípios ativos para ter conhecimento dos princípios ativos cadastrados no sistema.
+
+**Critérios de Aceitação:**
+- [ ] Criar página de visualização dos princípios ativos gerais.
+- [ ] Aplicar _template_ para listagem dos princípios ativos.
+- [ ] Paginar listagem a partir de 20 itens.
+
+**Responsáveis:** Thiago e Lucas Kishima.
+
+
+
+**US16** - Eu, como profissional de saúde, desejo registrar um princípio ativo personalizado para ter o princípio ativo disponível em meus exames.
+
+**Critérios de Aceitação:**
+- [ ] Criar princípio ativo personalizado.
+- [ ] Permitir que apenas profissionais de saúde cadastrem princípios ativos personalizados.
+
+**Responsáveis:** Thiago e Lucas Kishima.
+
+
+
+**US17** - Eu, como profissional de saúde, desejo editar um princípio ativo personalizado para atualizar as informações de um princípio ativo personalizado.
+
+**Critérios de Aceitação:**
+- [ ] Criar botão ou _link_  para editar princípio ativo específico .
+- [ ] Permitir que o princípio ativo seja editável apenas para o profissional de saúde que o registrou.
+
+**Responsáveis:** Thiago e Lucas Kishima.
+
+
+
+**US18** - Eu, como profissional de saúde, desejo visualizar meus princípios ativos personalizados para poder visualizar os princípios ativos personalizados cadastrados no sistema.
+
+**Critérios de Aceitação:**
+- [ ] Listar todos os princípios ativos personalizados cadastrados pelo profissional de saúde.
+- [ ] Paginar listagem a partir de 20 itens.
+
+**Responsáveis:** Thiago e Lucas Kishima.
+
+
+
+**TS08** - Eu, como desenvolvedor, desejo refatorar a validação dos dados para que o sistema fique menos complexo.
+
+**Critérios de Aceitação:**
+- [ ] Criar classes para validação.
+- [ ] Padronizar dados validados de forma semelhante.
+
+**Responsáveis:** Ronyell.
