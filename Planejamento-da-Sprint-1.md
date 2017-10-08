@@ -50,6 +50,58 @@
 **Responsáveis:** Guilherme e Lucas Hiroshi.
 <br><br><br>
 
+
+**US07** - Eu, como administrador, desejo popular a tabela de medicamentos para ter os medicamentos disponíveis no banco.
+
+**Critérios de Aceitação:**
+- [ ] Criar _parser_ para cadastro de medicamentos.
+- [ ] Cadastrar principais medicamentos.
+- [ ] Utilizar material disponibilizado pelo cliente.
+
+**Responsáveis:** Felipe e Mateus.
+<br><br><br>
+
+
+**US08** - Eu, como profissional de saúde, desejo visualizar a tabela de medicamentos para ter conhecimento dos medicamentos cadastrados no sistema.
+
+**Critérios de Aceitação:**
+- [ ] Criar página de visualização dos medicamentos gerais.
+- [ ] Aplicar _template_ para listagem dos medicamentos.
+- [ ] Paginar listagem a partir de 20 itens.
+
+**Responsáveis:** Felipe e Mateus.
+<br><br><br>
+
+
+**US09** - Eu, como profissional de saúde, desejo registrar um medicamento personalizado para ter o medicamento disponível em meus exames.
+
+**Critérios de Aceitação:**
+- [ ] Criar medicamento personalizado.
+- [ ] Permitir que apenas profissionais de saúde cadastrem medicamentos personalizados.
+
+**Responsáveis:** Felipe e Mateus.
+<br><br><br>
+
+
+**US10** - Eu, como profissional de saúde, desejo editar um medicamento manipulado para atualizar as informações de um exame manipulado.
+
+**Critérios de Aceitação:**
+- [ ] Criar botão ou _link_  para editar medicamento específico .
+- [ ] Permitir que o medicamento seja editável apenas para o profissional de saúde que o registrou.
+
+**Responsáveis:** Felipe e Mateus.
+<br><br><br>
+
+
+**US11** - Eu, como profissional de saúde, desejo visualizar meus medicamentos manipulados para poder visualizar os medicamentos  manipulados cadastrados no sistema.
+
+**Critérios de Aceitação:**
+- [ ] Listar todos os medicamentos  manipulados cadastrados pelo profissional de saúde.
+- [ ] Paginar listagem a partir de 20 itens.
+
+**Responsáveis:** Felipe e Mateus.
+<br><br><br>
+
 **US12** - Eu, como administrador, desejo popular a tabela de doenças (CID) para ter as doenças disponíveis no banco.
 
 **Critérios de Aceitação:**
