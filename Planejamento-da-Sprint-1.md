@@ -41,6 +41,62 @@
 
 ## 5. Histórias da _Sprint_
 
+**US01** - Eu, como usuário, desejo ativar minha conta para ter acesso as funcionalidades disponíveis no sistema.
+
+**Critérios de aceitação:**
+
+- [ ] Ao se cadastrar o usuário deve receber um email de confirmação.
+- [ ] O usuário deve clicar no _link_ para ativar a conta.
+- [ ] O usuário só pode acessar a conta caso tenha sido ativada.
+
+**Responsáveis:** João Paulo e Natália.
+<br><br><br>
+
+
+**US02** - Eu, como administrador, desejo popular a tabela de exames para ter os exames disponíveis no banco.
+
+**Critérios de Aceitação:**
+- [ ] Criar _parser_ para cadastro de exames.
+- [ ] Cadastrar principais exames.
+
+_**Tasks:**_
+
+- [ ] Verificar a existência de alguma base de dados com os principais exames disponíveis (ANS/OMS).
+- [ ] Caso não exista verificar dados referente aos planos de saúde ou clínicas.
+
+**Responsáveis:** Guilherme e Lucas Hiroshi.
+<br><br><br>
+
+
+**US03** - Eu, como profissional de saúde, desejo visualizar a tabela de exames para ter conhecimento dos exames cadastrados no sistema.
+
+**Critérios de Aceitação:**
+- [ ] Criar página de visualização dos exames gerais.
+- [ ] Aplicar _template_ para listagem dos exames.
+- [ ] Paginar listagem a partir de 20 itens.
+
+**Responsáveis:** Guilherme e Lucas Hiroshi.
+<br><br><br>
+
+**US04** - Eu, como profissional de saúde, desejo registrar um exame personalizado para ter o exame disponível em meus exames.
+
+**Critérios de Aceitação:**
+- [ ] Criar exame personalizado (herança).
+- [ ] Permitir que apenas profissionais de saúde cadastrem exames personalizados.
+
+**Responsáveis:** Guilherme e Lucas Hiroshi.
+<br><br><br>
+
+
+**US05** - Eu, como profissional de saúde, desejo editar um exame personalizado para atualizar as informações de um exame personalizado.
+
+**Critérios de Aceitação:**
+- [ ] Criar botão ou _link_  para editar exame específico .
+- [ ] Permitir que o exame seja editável apenas para o profissional de saúde que o registrou.
+
+**Responsáveis:** Guilherme e Lucas Hiroshi.
+<br><br><br>
+
 **US06** - Eu, como profissional de saúde, desejo visualizar meus exames personalizados para poder visualizar os exames personalizados cadastrados no sistema.
 
 **Critérios de Aceitação:**
@@ -185,6 +241,27 @@ _**Tasks:**_
 - [ ] Paginar listagem a partir de 20 itens.
 
 **Responsáveis:** Thiago e Lucas Kishima.
+<br><br><br>
+
+**TS02** - Eu, como desenvolvedor, desejo inserir um sistema de _logging_ para conseguir monitorar o funcionamento do sistema.
+
+**Critérios de aceitação:**
+
+- [ ] Criar sistema de _logging_.
+- [ ] Utilizar sistema de _logging_ em todas as classes criadas até então.
+
+**Responsáveis:** Ronyell.
+<br><br><br>
+
+**TS07** - Eu, como usuário desejo trocar a minha senha para ter mais segurança.
+
+**Critérios de aceitação:**
+
+- [ ] Permitir que somente o usuário modifique sua senha.
+- [ ] Utilizar dois campos para mudança de senha (nova senha e confirmação da nova senha).
+- [ ] Solicitar ao usuário a senha atual para a confirmação da mudança de senha.
+
+**Responsáveis:** João Paulo e Natália.
 <br><br><br>
 
 
