@@ -1,7 +1,7 @@
 ﻿<h1 align="center">Grupo 2</h1>
 
 ![logo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/logo/logo.png)
-<h3>Release II</h3>
+<h1>Release II</h1>
  
 ## _Sprints_
 ### **_Sprint 0_**
@@ -12,7 +12,7 @@
  * [Planning][Sprint Planning 1]
  * [Results][Sprint Results 1]
 
-<h2>Release I</h2>
+<h1>Release I</h1>
 
 <ul>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Folha-de-Estilo">Folha de Estilo</a></li>
