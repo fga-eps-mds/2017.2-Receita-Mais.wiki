@@ -2,7 +2,7 @@
 
 ![logo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/logo/logo.png)
 <h1>Release II</h1>
- 
+ * [Planejamento da _Release_]()
 ## _Sprints_
 ### **_Sprint 0_**
  * [Planejamento][Sprint Planning 0]
