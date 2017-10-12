@@ -19,7 +19,7 @@
 
 [3. Agenda de pareamento](#3-agenda-de-pareamento)
 
-[4. Planejamento das Histórias](#4-planejamento-das-histórias)
+[4. Priorização](#4-priorização)
 
 [5. Histórias da _Sprint_](#5-histórias-da-sprint)
 
@@ -37,7 +37,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/agenda.png)
 
-## 4. Planejamento das Histórias
+## 4. Priorização
 
 ## 5. Histórias da _Sprint_
 
