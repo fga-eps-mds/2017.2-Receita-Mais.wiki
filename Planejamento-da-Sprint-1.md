@@ -21,7 +21,9 @@
 
 [4. Priorização](#4-priorização)
 
-[5. Histórias da _Sprint_](#5-histórias-da-sprint)
+[5. Mudanças](#4-mudanças)
+
+[6. Histórias da _Sprint_](#5-histórias-da-sprint)
 
 -------
 
@@ -39,7 +41,9 @@
 
 ## 4. Priorização
 
-## 5. Histórias da _Sprint_
+## 5. Mudanças
+
+## 6. Histórias da _Sprint_
 
 **US01** - Eu, como usuário, desejo ativar minha conta para ter acesso as funcionalidades disponíveis no sistema.
 
