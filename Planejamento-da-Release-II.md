@@ -7,6 +7,16 @@ Quantidade de <i>Sprints</i>:  <i>sprints</i>
 
 ## 2. _Sprint Planning_, _Sprint Review_ e _Sprint Retrospective_
 
+* <p align = "justify">Os encontros para se fazer o planejamento, revisão e retrospectiva serão feitos no mesmo dia em detrimento da inviabilidade da equipe se reunir em dias diferentes para estas atividades. Este encontro deve ser preferencialmente presencial e será feito no último dia de cada <i>sprint</i>.</p>
+
+* Agenda:
+
+| Dia | Horário | Meio |
+|-----------|-----------| ---- |
+| 29/09 | 14:00  | Presencial |
+| 06/10 | 14:00  | Presencial |
+| 13/10 | 09:00 | Não presencial - Hangout |
+
 ## 3. _Daily Meeting_
 
 * <p align = "justify">O <i>daily meeting</i> acontecerá todos os dias em que não houver reunião presencial, preferencialmente pessoalmente.</p>
