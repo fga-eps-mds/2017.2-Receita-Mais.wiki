@@ -13,7 +13,7 @@ Quantidade de <i>Sprints</i>:  <i>sprints</i>
 
 | Dia | Horário | Meio |
 |-----------|-----------| ---- |
-| 29/09 | 14:00  | Presencial |
+| 02/09 | 14:00  | Presencial (Apenas planejamento da Sprint 0) |
 | 06/10 | 14:00  | Presencial |
 | 13/10 | 09:00 | Não presencial - Hangout |
 
