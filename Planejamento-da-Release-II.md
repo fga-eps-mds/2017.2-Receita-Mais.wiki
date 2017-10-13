@@ -4,7 +4,11 @@
 
 ## 3. _Daily Meeting_
 
-## 4. _Scrum Master_ e _Product Owner_.
+## 4. Papéis
+
+### 4.1 _Scrum Master_
+### 4.2 _Product Owner_
+### 4.3 Time de desenvolvimento
 
 ### 4.1 Como será escolhido?
 
