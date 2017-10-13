@@ -1,1 +1,17 @@
-.
+## 1. Duração das _Sprints_
+
+## 2. _Sprint Planning_, _Sprint Review_ e _Sprint Retrospective_
+
+## 3. _Daily Meeting_
+
+## 4. _Scrum Master_ e _Product Owner_.
+
+### 4.1 Como será escolhido?
+
+## 5. Definições de pronto.
+
+## 6. Ponto? ?
+
+## 7. _Roadmap_.
+
+## 8. _Product Backlog_
