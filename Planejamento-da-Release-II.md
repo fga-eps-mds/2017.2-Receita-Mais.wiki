@@ -10,8 +10,6 @@
 ### 4.2 _Product Owner_
 ### 4.3 Time de desenvolvimento
 
-### 4.1 Como será escolhido?
-
 ## 5. Definições de pronto.
 
 ## 6. Potuação das histórias
