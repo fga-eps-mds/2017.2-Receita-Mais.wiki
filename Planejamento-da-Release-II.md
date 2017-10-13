@@ -12,8 +12,16 @@ Quantidade de <i>Sprints</i>:  <i>sprints</i>
 ## 4. Papéis
 
 ### 4.1 _Scrum Master_
+
+* <p align = "justify">Será representado a cada <i>sprint</i> por um membro, preferencialmente de GPP. O <i>Scrum Master</i> é o principal responsável por fazer o time seguir os princípios do <i>Scrum</i> e também por aplicar as melhorias reportadas nas retrospectivas das <i>sprints</i> anteriores e previnir os riscos oriundos da <i>sprint</i>.</p>
+
 ### 4.2 _Product Owner_
+
+* <p align = "justify">Será representado a cada <i>sprint</i> por um membro, preferencialmente de GPP. O <i>Product Owner</i> gerencia o <i>backlog</i> da <i>release</i>, priorizando-o, atualizando-o e criando os seus critérios de aceitação.</p>
+
 ### 4.3 Time de desenvolvimento
+
+* <p align = "justify">Será representado pela equipe de GPP e MDS. O Time é responsável por desenvolver as histórias, testá-las, coletar e analisar métricas de código a fim de garantir a qualidade do produto, se auto-gerenciar através dos eventos do <i>Scrum</i> (Planejamento, Retrospectiva, Revisão da <i>Sprint</i> e Reunião Diária) e dos <i>Kanbans</i>, quadros de conhecimento, pareamento, presença, entre outros.</p>
 
 ## 5. Definições de pronto.
 
