@@ -41,11 +41,11 @@
 
 ## 4. Priorização
 
-<p allign="justfy"> A priorização das histórias da <i>sprint</i> foi baseada na dependência das outras funcionalidades com as funcionalidades implementadas durante esta <i>sprint</i>. Portando, o manter medicamento, manter exame, manter doença e manter princípio ativo foram priorizadas. Além dessas histórias as histórias relacionadas a autenticação dos usuários também foram priorizadas.</p>
+<p align="justify"> A priorização das histórias da <i>sprint</i> foi baseada na dependência das outras funcionalidades com as funcionalidades implementadas durante esta <i>sprint</i>. Portando, o manter medicamento, manter exame, manter doença e manter princípio ativo foram priorizadas. Além dessas histórias as histórias relacionadas a autenticação dos usuários também foram priorizadas.</p>
 
 ## 5. Mudanças
 
-<p allign="justfy"> Como relatado na <i>sprint 0</i>, uma das maiores dificuldades foi a incompatibilidade de horários, dessa forma, foi adotado o uso da agenda de pareamentos, uma vez que será cobrado que os membros cumpram o combinado com o pareamento.</p>
+<p align="justify"> Como relatado na <i>sprint 0</i>, uma das maiores dificuldades foi a incompatibilidade de horários, dessa forma, foi adotado o uso da agenda de pareamentos, uma vez que será cobrado que os membros cumpram o combinado com o pareamento.</p>
 
 ## 6. Histórias da _Sprint_
 
