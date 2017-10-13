@@ -11,11 +11,11 @@ Quantidade de <i>Sprints</i>:  <i>sprints</i>
 
 * Agenda:
 
-| Dia | Horário | Meio |
-|-----------|-----------| ---- |
-| 02/09 | 14:00  | Presencial (Apenas planejamento da Sprint 0) |
-| 06/10 | 14:00  | Presencial |
-| 13/10 | 09:00 | Não presencial - Hangout |
+| Dia | Horário | Meio | |
+|-----------|-----------| ---- | --- |
+| 02/09 | 14:00  | Presencial | Planejamento da sprint 0 |
+| 06/10 | 14:00  | Presencial | Revisão e retrospectiva da sprint 0 e Planejamento da sprint 1 |
+| 13/10 | 09:00 | Não presencial - Hangout | Revisão e retrospectiva da sprint 1 e Planejamento da sprint 2 |
 
 ## 3. _Daily Meeting_
 
