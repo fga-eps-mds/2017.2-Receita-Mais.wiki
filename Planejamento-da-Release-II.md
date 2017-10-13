@@ -1,4 +1,4 @@
-## 1. Duração das _Sprints_
+## 1. Planejamento da _Release_
 
 ## 2. _Sprint Planning_, _Sprint Review_ e _Sprint Retrospective_
 
