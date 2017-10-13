@@ -10,9 +10,9 @@
 
 ## 5. Definições de pronto.
 
-## 6. Ponto? ?
+## 6. Potuação das histórias
 
 ## 7. _Product Backlog_
 
-## 8. _Roadmap_.
+## 8. _Roadmap_
 
