@@ -25,6 +25,17 @@ Quantidade de <i>Sprints</i>:  <i>sprints</i>
 
 ## 5. Definições de pronto.
 
+Uma história de usuário está pronta quando as seguintes atividades forem finalizadas:
+
+| Atividade | Validação |
+|-----------|-----------|
+| Critérios de Aceitação | Todos os critérios de aceitação definidos pelo P.O foram devidamente implementados |
+| Cobertura de código | A funcionalidade implementada deve ter a cobertura de testes acima de 90%. |
+| Build | A build do projeto realizada pela ferramenta de integração contínua deve estar com o estado **passando**. |
+| Issues do CodeClimate | O código deve seguir os padrões de qualidade definidos no <a href="https://github.com/FGA-MED/MedeMais_2017-2/wiki">Gerenciamento de Qualidade.</a>  |
+
+> Caso alguma das atividades definidas pela equipe não seja finalizada, uma justificativa deve ser feita para efetuar a validação da História de Usuário.
+
 ## 6. Potuação das histórias
 
 ## 7. _Product Backlog_
