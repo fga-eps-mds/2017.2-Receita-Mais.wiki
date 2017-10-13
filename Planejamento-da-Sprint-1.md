@@ -41,7 +41,9 @@
 
 ## 4. Priorização
 
-<p align="justify"> A priorização das histórias da <i>sprint</i> foi baseada na dependência das outras funcionalidades com as funcionalidades implementadas durante esta <i>sprint</i>. Portando, o manter medicamento, manter exame, manter doença e manter princípio ativo foram priorizadas. Além dessas histórias as histórias relacionadas a autenticação dos usuários também foram priorizadas.</p>
+<p align="justify"> A priorização das histórias da <i>sprint</i> foi baseada na dependência das outras funcionalidades com as funcionalidades implementadas durante esta <i>sprint</i>. Portando, o manter medicamento, manter exame, manter doença e manter princípio ativo foram priorizados. Além dessas histórias, as histórias relacionadas a autenticação dos usuários também foram priorizadas.</p>
+
+<p align="justify"> Como na <i>sprint 1</i> existiram alguns empecilhos para a conclusão das histórias, como o adoecimento de alguns integrantes, a ausência dos membros de GPP e o planejamento falho de uma <i>sprint</i> incomum, algumas histórias foram passadas como dívida técnica.</p>
 
 ## 5. Mudanças
 
