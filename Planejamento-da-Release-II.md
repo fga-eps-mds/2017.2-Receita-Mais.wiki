@@ -58,7 +58,7 @@ Uma história de usuário está pronta quando as seguintes atividades forem fina
 
 ## 6. Pontuação das histórias
 
-<p align = "justify">A pontuação de uma história para a nossa equipe é a quantidade de esforço em horas estimado para se concluir a atividade no qual o trabalho que fosse realizado de forma exclusiva, sem interrupções e tudo que você precisasse estivesse disponível.</p>
+<p align = "justify">A pontuação de uma história para a nossa equipe é a quantidade de esforço em horas estimado para se concluir a atividade, de acordo com a definição de pronto, no qual o trabalho que fosse realizado de forma exclusiva, sem interrupções e tudo que você precisasse estivesse disponível.</p>
 
 >  Ou seja, 1 ponto = 1 hora de trabalho
 
