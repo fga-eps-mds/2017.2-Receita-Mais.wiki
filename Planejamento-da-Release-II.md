@@ -36,7 +36,7 @@ Uma história de usuário está pronta quando as seguintes atividades forem fina
 
 > Caso alguma das atividades definidas pela equipe não seja finalizada, uma justificativa deve ser feita para efetuar a validação da História de Usuário.
 
-## 6. Potuação das histórias
+## 6. Pontuação das histórias
 
 ## 7. _Product Backlog_
 
