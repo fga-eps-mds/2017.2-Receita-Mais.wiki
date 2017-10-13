@@ -9,6 +9,16 @@ Quantidade de <i>Sprints</i>:  <i>sprints</i>
 
 ## 3. _Daily Meeting_
 
+* <p align = "justify">O <i>daily meeting</i> acontecerá todos os dias em que não houver reunião presencial, preferencialmente pessoalmente.</p>
+
+| Dia da semana | Horário | Meio |
+|-----------|-----------| ---- |
+| Segunda | 20:00  | Não presencial - Hangout |
+| Terça | 16:05 | Presencial - Fga|
+| Quarta | 20:00 | Não presencial - Hangout |
+| Quinta | 16:05 | Presencial - Fga |
+| Sexta | 20:00 | Não presencial - Hangout |
+
 ## 4. Papéis
 
 ### 4.1 _Scrum Master_
