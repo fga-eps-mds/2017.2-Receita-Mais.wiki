@@ -49,6 +49,8 @@
 
 <p align="justify"> Como relatado na <i>sprint 0</i>, uma das maiores dificuldades foi a incompatibilidade de horários, dessa forma, foi adotado o uso da agenda de pareamentos para aumentar a produtividade da equipe ajustando para os melhores horários disponíveis dos membros da equipe, uma vez que será cobrado que os membros cumpram o combinado com o pareamento.</p>
 
+<p align="justify"> A equipe de GPP entrará só agora para o time, esse fato se deu pela prova de Desenho de <i>Software</i> ter ocorrido durante a <i>sprint</i> passada. Os membros da equipe de GPP formarão pares, preferencialmente, com algum membro da equipe de MDS. Isso ocorre para que seja difundido o conhecimento entre os membros do time, alinhando o conhecimento e tentando, ao máximo, eliminar "especialistas" no time.</p>
+
 ## 6. Histórias da _Sprint_
 
 **US01** - Eu, como usuário, desejo ativar minha conta para ter acesso as funcionalidades disponíveis no sistema.
