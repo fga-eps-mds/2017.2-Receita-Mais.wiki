@@ -1,5 +1,10 @@
 ## 1. Planejamento da _Release_
 
+Duração da <i>Release</i>:
+
+Quantidade de <i>Sprints</i>:  <i>sprints</i>
+
+
 ## 2. _Sprint Planning_, _Sprint Review_ e _Sprint Retrospective_
 
 ## 3. _Daily Meeting_
