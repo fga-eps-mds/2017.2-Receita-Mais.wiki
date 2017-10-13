@@ -58,6 +58,12 @@ Uma história de usuário está pronta quando as seguintes atividades forem fina
 
 ## 6. Pontuação das histórias
 
+<p align = "justify">A pontuação de uma história para a nossa equipe é a quantidade de esforço em horas estimado para se concluir a atividade no qual o trabalho que fosse realizado de forma exclusiva, sem interrupções e tudo que você precisasse estivesse disponível.</p>
+
+>  Ou seja, 1 ponto = 1 hora de trabalho
+
+<p align = "justify">Os pontos que utilizamos, são baseados principalmente na regra de Fibonacci. Sendo: 1, 2, 3, 5, 8, 13, 21. Temos também o ‘?’, utilizado quando ainda existem dúvidas e não consegue pontuar.</p>
+
 ## 7. _Product Backlog_
 
 ## 8. _Roadmap_
