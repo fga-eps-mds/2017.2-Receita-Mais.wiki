@@ -12,6 +12,7 @@
 
 ## 6. Ponto? ?
 
-## 7. _Roadmap_.
+## 7. _Product Backlog_
 
-## 8. _Product Backlog_
+## 8. _Roadmap_.
+
