@@ -131,7 +131,7 @@
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Protótipo-de-Alta-Fidelidade-V2">Protótipo de Alta Fidelidade Versão 2</a></li>
     </ul>
 
-[Sprint Planning 0]:https://
+[Sprint Planning 0]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Planejamento-da-Sprint-0
 [Sprint Results 0]:https://
 
 [Sprint Planning 1]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Planejamento-da-Sprint-1
