@@ -1,6 +1,6 @@
 **Número da _Sprint_**: 1
 
-**Data de Início**: 06/10/2017
+**Data de Início**: 07/10/2017
 
 **Data de Término**: 13/10/2017
 
