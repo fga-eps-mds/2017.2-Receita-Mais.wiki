@@ -41,7 +41,7 @@
 
 ## 4. Priorização
 
-<p align="justify"> A priorização das histórias da <i>sprint</i> foi baseada na dependência das outras funcionalidades com as funcionalidades implementadas durante esta <i>sprint</i>. Portanto a priorização foi realizada de acordo com o considerado primordial para o andamento do projeto pela equipe de desenvolvimento.Nesta sprint será desenvolvido a criação de receituário, o que irá servir de base para a continuação do projeto.</p>
+<p align="justify"> A priorização das histórias da <i>sprint</i> foi baseada na dependência das outras funcionalidades com as funcionalidades implementadas durante esta <i>sprint</i>. Portanto a priorização foi realizada de acordo com o considerado primordial para o andamento do projeto pela equipe de desenvolvimento. Nesta <i>sprint</i> será desenvolvido a criação de receituário, o que irá servir de base para a continuação do projeto.</p>
 
 ## 5. Mudanças
 
