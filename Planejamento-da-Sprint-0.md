@@ -33,7 +33,7 @@
 
 ## 3. Priorização
 
-<p align="justify"> A priorização das histórias da <i>sprint</i> foi baseada nas dividas técnicas provenientes da release 1.Assim, foram priorizadas as histórias técnicas consideradas fundamentais para o andamento do projeto.</p>
+<p align="justify"> A priorização das histórias da <i>sprint</i> foi baseada nas dividas técnicas provenientes da release 1. Assim, foram priorizadas as histórias técnicas consideradas fundamentais para o andamento do projeto.</p>
 
 ## 4. Histórias da _Sprint_
 
