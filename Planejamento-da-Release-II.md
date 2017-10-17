@@ -37,7 +37,7 @@ Quantidade de <i>Sprints</i>:  <i>sprints</i>
 
 ### 4.2 _Product Owner_
 
-* <p align = "justify">Será representado a cada <i>sprint</i> por um membro, preferencialmente de GPP. O <i>Product Owner</i> gerencia o <i>backlog</i> da <i>release</i>, priorizando-o, atualizando-o e criando os seus critérios de aceitação.</p>
+* <p align = "justify">Será representado a cada <i>sprint</i> por um membro, preferencialmente de GPP. O <i>Product Owner</i> é o representando direto do cliente e gerencia o <i>backlog</i> da <i>release</i>, priorizando-o, atualizando-o e criando os seus critérios de aceitação.</p>
 
 ### 4.3 Time de desenvolvimento
 
