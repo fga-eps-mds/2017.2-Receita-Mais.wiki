@@ -45,7 +45,7 @@
 
 ## 5. Mudanças
 
-<p align="justify"> Como relatado na <i>sprint 0</i>, uma das maiores dificuldades foi a incompatibilidade de horários, dessa forma, foi adotado o uso da agenda de pareamentos para aumentar a produtividade da equipe ajustando para os melhores horários disponíveis dos membros da equipe, uma vez que será cobrado que os membros cumpram o combinado com o pareamento.Como esta medida surtiu efeito durante a <i>sprint 1</i>, o seu uso será continuado. </p>
+<p align="justify"> Como relatado na <i>sprint 0</i>, uma das maiores dificuldades foi a incompatibilidade de horários, dessa forma, foi adotado o uso da agenda de pareamentos para aumentar a produtividade da equipe ajustando para os melhores horários disponíveis dos membros da equipe, uma vez que será cobrado que os membros cumpram o combinado com o pareamento. Como esta medida surtiu efeito durante a <i>sprint 1</i>, o seu uso será continuado. </p>
 
 ## 6. Histórias da _Sprint_
 
