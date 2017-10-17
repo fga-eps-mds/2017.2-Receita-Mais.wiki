@@ -67,7 +67,9 @@ Uma história de usuário está pronta quando as seguintes atividades forem fina
 
 >  Ou seja, 1 ponto = 1 hora de trabalho
 
-<p align = "justify">Os pontos que utilizamos, são baseados principalmente na regra de Fibonacci. Sendo: 1, 2, 3, 5, 8, 13, 21. Temos também o ‘?’, utilizado quando ainda existem dúvidas e não consegue pontuar.</p>
+<p align = "justify">Os pontos que utilizamos, são baseados principalmente na regra de Fibonacci. Sendo: 1, 2, 3, 5, 8, 13 e 21. Temos também o ‘?’, utilizado quando ainda existem dúvidas e não consegue pontuar.</p>
+
+<p align = "justify">Como é inviável cobrar 21 horas de trabalho em uma semana para uma dupla de pareamento o máximo de ponto possíveis para uma história em uma <i>sprint</i> de uma semana será 13 pontos. Caso uma história seja pontuada com 21 pontos ou mais, será feito uma <i>sprint</i> de duas semanas para conclusão das histórias ou a história em questão sofrerá um <i>rework</i>.</p>
 
 ## 7. _Product Backlog_
 
