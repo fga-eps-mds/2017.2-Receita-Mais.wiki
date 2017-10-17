@@ -1,14 +1,14 @@
 ## 1. Planejamento da _Release_
 
-Duração da <i>Release</i>: 30/09 a 13/12/
+Duração da <i>Release</i>: 30/09 a 13/12
 
 Quantidade de <i>Sprints</i>: 10 <i>sprints</i>
 
 | Sprint | Data Inicio | Data Fim | Foco |
 |-----------|-----------| ---- | --- |
 | 0 | 30/09 | 06/10 | Planejamento da equipe de GPP e Desenvolvimento de dívidas técnicas |
-| 1 | 07/10 | 13/10 | |
-| 2 | 04/10 | 20/10 | |
+| 1 | 07/10 | 13/10 | Criação e listagem da base de dados (Medicamentos, Doenças, Princípios ativos) |
+| 2 | 14/10 | 20/10 | Criação de prescrições |
 
 ## 2. _Sprint Planning_, _Sprint Review_ e _Sprint Retrospective_
 
