@@ -8,7 +8,7 @@ Quantidade de <i>Sprints</i>: 10 <i>sprints</i>
 |-----------|-----------| ---- | --- |
 | 0 | 30/09 | 06/10 | Planejamento da equipe de GPP e Desenvolvimento de dívidas técnicas |
 | 1 | 07/10 | 13/10 | Criação e listagem da base de dados (Medicamentos, Doenças, Princípios ativos) |
-| 2 | 14/10 | 20/10 | Criação de prescrições |
+| 2 | 14/10 | 20/10 | Criação do receituário |
 
 ## 2. _Sprint Planning_, _Sprint Review_ e _Sprint Retrospective_
 
