@@ -17,8 +17,8 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_issues/tags_question.png)
 
-* <p align = "justify">As <i>issues</i> de dúvida deve ter a <i>tag</i> <i>Question</i> e a adição da <i>tag</i> <i>FrontEnd</i> ou <i>BackEnd</i> conforme o contexto da dúvida. Caso seja alguma dúvida acerca de configuração de ambiente não é necessário as <i>tags</i> de <i>FrontEnd</i> ou <i>BackEnd</i></p>.
+* <p align = "justify">As <i>issues</i> de dúvida deve ter a <i>tag</i> <i>Question</i> e a adição da <i>tag</i> <i>FrontEnd</i> ou <i>BackEnd</i> conforme o contexto da dúvida. Caso seja alguma dúvida acerca de configuração de ambiente não é necessário as <i>tags</i> de <i>FrontEnd</i> ou <i>BackEnd</i>.</p>
 
 ### Respostas às dúvidas
 
-<p align = "justify">Qualquer pessoa que utiliza o <i>github</i> pode responder uma <i>issue</i> de dúvida. Caso o membro que teve a dúvida tenha achado alguma solução para a mesma, ele deve colocar a resolução para o problema e fechar a <i>issue</i></p>.
+<p align = "justify">Qualquer pessoa que utiliza o <i>github</i> pode responder uma <i>issue</i> de dúvida. Caso o membro que teve a dúvida tenha achado alguma solução para a mesma, ele deve colocar a resolução para o problema e fechar a <i>issue</i>.</p>
