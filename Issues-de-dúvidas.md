@@ -17,7 +17,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_issues/tags_question.png)
 
-* As _issues_ de dúvida deve ter a _tag_ _Question_ e a adição da _tag_ _FrontEnd_ ou _BackEnd_ conforme o contexto da dúvida. Caso seja alguma dúvida acerca de configuração de ambiente não é necessário as _tags_ de _FrontEnd_ ou _BackEnd_.
+* <p align = "justify">As <i>issues</i> de dúvida deve ter a <i>tag</i> <i>Question</i> e a adição da <i>tag</i> <i>FrontEnd</i> ou <i>BackEnd</i> conforme o contexto da dúvida. Caso seja alguma dúvida acerca de configuração de ambiente não é necessário as <i>tags</i> de <i>FrontEnd</i> ou <i>BackEnd</i></p>.
 
 ### Respostas às dúvidas
 
