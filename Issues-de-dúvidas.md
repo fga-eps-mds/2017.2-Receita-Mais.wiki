@@ -3,7 +3,7 @@
 <p align = "justify">A equipe de desenvolvimento estava utilizando a ferramenta de comunicação <i>telegram</i>
  para resolução de dúvidas e questões, entretanto a cada vez que essa dúvida surgia novamente é muito difícil recuperar as respostas à mesma. Através da necessidade de se ter um melhor rastreamento das respostas às questões e dúvidas surgidas durante o desenvolvimento será utilizada as <i>issues</i> do <i>github</i>.</p>
 
-<p align = "justify">Para facilitar a troca de informações e melhor armazenar as respostas às dúvidas dos integrantes dos times de GPP/MDS durante o desenvolvimento do sistema será utilizado <i>issues<i> de dúvidas/questões.</p>
+<p align = "justify">Para facilitar a troca de informações e melhor armazenar as respostas às dúvidas dos integrantes dos times de GPP/MDS durante o desenvolvimento do sistema será utilizado <i>issues</i> de dúvidas/questões.</p>
 
 <p align = "justify">Essas <i>issues</i> serão utilizadas através do sistema de <i>issues</i> do <i>github</i>. E devem seguir o padrão descrito abaixo: </p>
 
