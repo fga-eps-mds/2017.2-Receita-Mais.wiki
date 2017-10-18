@@ -7,12 +7,16 @@
 
 <p align = "justify">Essas <i>issues<i> serão utilizadas através do sistema de <i>issues<i> do <i>github<i>. E devem seguir o padrão descrito abaixo: </p>
 
-[Imagem issue]()
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_00/papeis.png)
+
+[Imagem issue](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_issues/exemploduvida.png)
+
+[Imagem issue](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_issues/exemploduvida2.png)
 
 * Como visto acima o título da _issue_ deve seguir o padrão: "Dúvida - Escopo da dúvida" e a dúvida será detalhada no comentário da _issue_.
 
 <p align = "justify">Foram adicionadas ao repositório as seguintes <i>tags</i>:</p>
 
-[Imagem tag]()
+[Imagem tag](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_issues/tags_question.png)
 
 * TODA _issue_ de dúvida deve ter a _tag_ _Question_ e a adição da _tag_ _FrontEnd_ ou _BackEnd_ conforme o contexto da dúvida.
