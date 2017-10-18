@@ -1,1 +1,18 @@
-.
+### _Issues_ de dúvidas
+
+<p align = "justify">A equipe de desenvolvimento estava utilizando a ferramente de comunicação <i>telegram</i>
+ para resolução de dúvidas e questões, entretanto a cada vez que essa dúvida surgia novamente é muito difícil recuperar as respostas à mesma. Através da necessidade de se ter um melhor rastreamento das respostas às questões e dúvidas surgidas durante o desenvolvimento será utilizada as <i>issues</i> do <i>github</i>.</p>
+
+<p align = "justify">Para facilitar a troca de informações e melhor armazenar as respostas às dúvidas dos integrantes dos times de GPP/MDS durante o desenvolvimento do sistema será utilizado <i>issues<i> de dúvidas/questões.</p>
+
+<p align = "justify">Essas <i>issues<i> serão utilizadas através do sistema de <i>issues<i> do <i>github<i>. E devem seguir o padrão descrito abaixo: </p>
+
+[Imagem issue]()
+
+* Como visto acima o título da _issue_ deve seguir o padrão: "Dúvida - Escopo da dúvida" e a dúvida será detalhada no comentário da _issue_.
+
+<p align = "justify">Foram adicionadas ao repositório as seguintes <i>tags</i>:</p>
+
+[Imagem tag]()
+
+* TODA _issue_ de dúvida deve ter a _tag_ _Question_ e a adição da _tag_ _FrontEnd_ ou _BackEnd_ conforme o contexto da dúvida.
