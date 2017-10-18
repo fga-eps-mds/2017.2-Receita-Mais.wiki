@@ -21,4 +21,4 @@
 
 ### Respostas às dúvidas
 
-<p align = "justify">Qualquer pessoa que utiliza o <i>github</i> pode responder uma <i>issue</i> de dúvida. Caso o membro que teve a dúvida tenha achado alguma solução para a mesma, ele deve colocar a resolução para o problema e fechar a <i>issue</i>.</p>
+<p align = "justify">Qualquer pessoa que utiliza o <i>github</i> pode responder uma <i>issue</i> de dúvida. Caso o membro que teve a dúvida tenha achado alguma solução para a mesma, ele deve colocar a resolução para o problema e fechar a <i>issue</i></p>.
