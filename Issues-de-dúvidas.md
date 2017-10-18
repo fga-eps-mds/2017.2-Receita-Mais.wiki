@@ -19,3 +19,6 @@
 
 * As _issues_ de dúvida deve ter a _tag_ _Question_ e a adição da _tag_ _FrontEnd_ ou _BackEnd_ conforme o contexto da dúvida. Caso seja alguma dúvida acerca de configuração de ambiente não é necessário as _tags_ de _FrontEnd_ ou _BackEnd_.
 
+### Respostas às dúvidas
+
+<p align = "justify">Qualquer pessoa que utiliza o <i>github</i> pode responder uma <i>issue</i> de dúvida. Caso o membro que teve a dúvida tenha achado alguma solução para a mesma, ele deve colocar a resolução para o problema e fechar a <i>issue</i>.</p>
