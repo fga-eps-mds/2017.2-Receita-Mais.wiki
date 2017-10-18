@@ -9,7 +9,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_issues/exemploduvidan.png)
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_issues/exemploduvida)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_issues/exemploduvida2.png)
 
 * Como visto acima o título da _issue_ deve seguir o padrão: "Dúvida - Escopo da dúvida" e a dúvida será detalhada no comentário da _issue_.
 
