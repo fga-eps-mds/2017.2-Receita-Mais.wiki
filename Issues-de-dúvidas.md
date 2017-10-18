@@ -7,7 +7,7 @@
 
 <p align = "justify">Essas <i>issues<i> serão utilizadas através do sistema de <i>issues<i> do <i>github<i>. E devem seguir o padrão descrito abaixo: </p>
 
-[Imagem issue](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_issues/exemploduvida.png)
+[Imagem issue](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_issues/exemploduvidan.png)
 
 [Imagem issue](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/images_issues/exemploduvida)
 
