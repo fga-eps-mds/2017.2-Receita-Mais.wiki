@@ -5,6 +5,7 @@
 
  * [Planejamento da _Release_](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Planejamento-da-Release-II)
 
+ * [_Issues_ de dúvidas](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Issues_de_duvidas)
 ## _Sprints_
 ### **_Sprint 0_**
  * [Planejamento][Sprint Planning 0]
