@@ -89,5 +89,8 @@ Uma história de usuário está pronta quando as seguintes atividades forem fina
 ## 9. Quadros de conhecimento
 
 ### 9.1 Inicial
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/planejamento/quadro_conhecimento_inicial.png)
+
 ### 9.2 Final
 
