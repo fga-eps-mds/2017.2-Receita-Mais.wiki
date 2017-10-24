@@ -39,7 +39,7 @@
 
 ## 2. Indicadores de Qualidade do Código
 
-<p align="justify">As métricas de qualidade de código da <i>sprint</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-1">Métricas da <i>sprint</i></a></p>
+<p align="justify">As métricas de qualidade de código da <i>sprint</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-1">Métricas da <i>sprint</i> 1</a>.</p>
 
 ## 3. EVM
 
