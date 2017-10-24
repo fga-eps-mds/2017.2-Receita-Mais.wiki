@@ -41,10 +41,14 @@
 
 <p align="justify">As métricas de qualidade de código da <i>sprint</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-1">Métricas da <i>sprint</i> 1</a>.</p>
 
-## 3. EVM
+## 3. Relatório de Gamificação
 
-#### 3.1 Gráficos
+<p align="justify"> O relatório de gamificação se encontra na seguinte página <a href="#">Relatório de Gamificação da <i>sprint</i> 1</a>.</p>
 
-### 4. Análise do _Scrum Master_
+## 4. EVM
 
-### 5. Análise do _Product Owner_
+#### 4.1 Gráficos
+
+### 5. Análise do _Scrum Master_
+
+### 6. Análise do _Product Owner_
