@@ -9,7 +9,7 @@ Quantidade de <i>Sprints</i>: 10 <i>sprints</i>
 | 0 | 30/09 | 06/10 | Planejamento da equipe de GPP e Desenvolvimento de dívidas técnicas |
 | 1 | 07/10 | 13/10 | Criação e listagem da base de dados (Medicamentos, Doenças, Princípios ativos) |
 | 2 | 14/10 | 20/10 | Criação do receituário |
-| 3 | 21/10 | 27/10 | |
+| 3 | 21/10 | 27/10 | Criação do receituário |
 | 4 | 28/10 | 03/11 | |
 | 5 | 04/11 | 10/11 | |
 | 6 | 11/11 | 17/11 | |
