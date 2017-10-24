@@ -7,7 +7,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/pointscompleted.png)
 
-**Pontos Concluídos: 60** 
+<p align="justify"> Todas as histórias planejadas para a <i>sprint</i> foram concluídas. As histórias planejadas para a <i>sprint</i> foram feitas principalmente pela dependência das outras histórias levantadas, como consequência houve a consolidação do conhecimento da equipe em relação ao desenvolvimento de CRUD's (<i>Create, Read, Update e Delete</i>) na tecnologia utilizada.</p>
 
 ### 1.2 Agenda de Pareamento
 
@@ -25,17 +25,17 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/velocity.png)
 
-<p align="justify">Como todas as histórias foram entregues e o grupo de Gerência de Projeto começou a participar ativamente do desenvolvimento do projeto o <i>velocity</i> aumento em relação ao anterior.</p>
+<p align="justify">Como todas as histórias foram entregues e o grupo de Gerência de Projeto começou a participar ativamente do desenvolvimento do projeto o <i>velocity</i> aumento em relação ao anterior. Mesmo com o aumento do <i>velocity</i> não é possível afirmar que este indicador está em um estado bom ou ruim, visto que o é buscado  que o <i>velocity</i> fique em um estado de entropia, ou seja, busca-se uma constância do <i>velocity</i> em relação a todas as <i>sprints</i>.</p>
 
-### 1.5 Retrospectiva
-
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/retrospective.png)
-
-### 1.6 Quadro de Conhecimento
+### 1.5 Quadro de Conhecimento
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/knowledge.png)
 
 <p align="justify">O nível de conhecimento dos membros melhorou, principalmente em relação aos testes que era uma das maiores dificuldades do time. Outro bom resultado da <i>sprint</i> foi a maior confiança em relação ao git por parte dos integrantes.</p>
+
+### 1.6 Retrospectiva
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/retrospective.png)
 
 ## 2. Indicadores de Qualidade do Código
 
