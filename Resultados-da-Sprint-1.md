@@ -13,13 +13,19 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/agendaresultante.png)
 
+<p align="justify">Percebe-se que a agenda de pareamento surtiu um efeito positivo para a conclusão das histórias. Mesmo que alguns pareamentos planejados não tenham sido feitos, a agenda, de forma geral, foi cumprida durante a <i>sprint</i>. Esses horários não cumpridos foram replanejados durante a <i>sprint</i> e executados em outros horários.</p>
+
 ### 1.3 _Burndown_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/burndown.png)
 
+<p align="justify">Observa-se, pelo gráfico, um gráfico mais coeso em relação ao anterior. Mesmo com o gráfico mais condizente com o trabalho realizado, o progresso do desenvolvimento das funcionalidades não está representado por este gráfico. O gráfico <i>burndown</i> só tem progresso quando uma história é entregue por completo, ou seja testada, além disso e necessário a aprovação da história, tal aprovação não é instantânea e exige um tempo relevante para análise da funcionalidade. No contexto em que o grupo se encontra não é possível que essa análise seja instantânea e nem mesmo que uma história seja entregue nos dias iniciais da <i>sprint</i>.</p>
+
 ### 1.4 _Velocity_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/velocity.png)
+
+<p align="justify">Como todas as histórias foram entregues e o grupo de Gerência de Projeto começou a participar ativamente do desenvolvimento do projeto o <i>velocity</i> aumento em relação ao anterior.</p>
 
 ### 1.5 Retrospectiva
 
@@ -28,6 +34,8 @@
 ### 1.6 Quadro de Conhecimento
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/knowledge.png)
+
+<p align="justify">O nível de conhecimento dos membros melhorou, principalmente em relação aos testes que era uma das maiores dificuldades do time. Outro bom resultado da <i>sprint</i> foi a maior confiança em relação ao git por parte dos integrantes.</p>
 
 ## 2. Indicadores de Qualidade do Código
 
