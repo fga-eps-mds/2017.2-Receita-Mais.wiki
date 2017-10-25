@@ -51,8 +51,13 @@
 
 ### 5. Análise do _Scrum Master_
 
-<p align="justify">Na tentativa de melhorar e mitigar os pontos negativos levantados na <i>sprint</i> anterior,
- foram feitas algumas intervenções.</p>
+<p align="justify">Durante a <i>sprint 1</i> o time se mostrou capaz de realizar grande parte das atividades atribuidas. Todas as histórias foram feitas e, ao contrário da iteração anterior, novas funcionalidades foram integradas ao sistema.</p>
+
+<p align="justify">Dos pontos positivos da <i>sprint</i> vale destacar algumas como o planejamento conjunto da <i>sprint</i>, segmentação do trabalho durante a <i>sprint</i>, o funcionamento parcial da agenda de pareamento, o amadurecimento da equipe e o aprendizado das tecnologias e das metodologias utilizadas.</p>
+
+<p align="justify">Mesmo que todas as histórias tenham sido entregues, algumas atividades características do <i>Scrum</i>, como o <i>daily meeting</i>, deixaram a desejar, muito pelo fato da dificuldade do encontro presencial e este ser feito via <i>Telegram</i>. Outros pontos negativos foram a dependência de alguns membros em relação ao par no pareamento, dificuldade de seguir política de <i>branches</i> e principalmente a dificuldade de comunicação entre os membros da equipe e com o cliente. Estes dois ultimos são os mais prioritários.</p>
+
+<p align="justify">Na tentativa de melhorar e mitigar os pontos negativos levantados na <i>sprint</i> anterior, foram feitas algumas intervenções:</p>
 
 <p align="justify"><b>Membros de Gerência ausentes</b>: Os membros da equipe de Gerência de Projeto se mantiveram ausentes na <i>sprint</i> passada, por conta do foco em outra matéria. Durante a fase final da <i>Release I</i> a equipe quase que focou exclusivamente no projeto, deixando acumular conteúdo de outras disciplinas, principalmente Desenho de Software. Por este motivo, os membros de GPP ficaram com sobrecarregados com as demais disciplinas. Após uma iteração tanto quanto conturbada, a equipe de Gerência de Projeto voltou o foco, novamente, para a projeto.</p>
 
