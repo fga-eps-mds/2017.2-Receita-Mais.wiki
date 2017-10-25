@@ -1,6 +1,6 @@
 ---
 
-<p allign="justify">Ao contrário da <i>sprint</i> passada, na <i>sprint</i> 1 houve o acréscimo de novas funcionalidades. Portanto, o acréscimo de novas classes  proporcionando um aumento relativamente grande em relação a iteração anterior. Além disso foram observadas algumas pendência técnicas muito relacionadas ao entendimento e complexidade do código fonte. No geral, as métricas ao final dessa <i>sprint</i> se mostraram de forma mais coesa em comparação com as iterações anteriores. Em contrapartida com essa afirmação algumas outras se mostraram com uma leve queda, como a cobertura de código.</p>
+<p align="justify">Ao contrário da <i>sprint</i> passada, na <i>sprint</i> 1 houve o acréscimo de novas funcionalidades. Portanto, o acréscimo de novas classes  proporcionando um aumento relativamente grande em relação a iteração anterior. Além disso foram observadas algumas pendência técnicas muito relacionadas ao entendimento e complexidade do código fonte. No geral, as métricas ao final dessa <i>sprint</i> se mostraram de forma mais coesa em comparação com as iterações anteriores. Em contrapartida com essa afirmação algumas outras se mostraram com uma leve queda, como a cobertura de código.</p>
 
 ---
 
