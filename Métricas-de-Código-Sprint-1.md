@@ -25,7 +25,7 @@
 
 <p align="justify">A métrica AMCC, assim como a métrica AMLOC, se mostrou mais aceitável. As classes críticas da <i>sprint</i> anterior foram refatoradas, como citado acima, as validações foram transferidas das classes de formulários para classes de validação.</p>
 <p align="justify">A classe <i>HealthProfessionalForm</i> caiu de TRINTA para UM de AMLOC, representando maior manutenibilidade em relação a iteração passada, de forma semelhante as duas outras classes cŕiticas <i>PatientForm</i> e <i>UpdateUserForm</i> se mostraram também mais manuteníveis nesse quesito. Como foi transferido a responsabilidade de validação para classes de validação,estas se encontram com valores mais altos de Complexidade ciclomática, no entanto bem mais aceitáveis que as classes vistas na <i>sprint</i> precedente.
- Não necessitando de intervenções, apenas um acompanhamento.</p>
+ Não necessitando de intervenções, apenas um acompanhamento mais atencioso.</p>
 
 * **CD**
 
@@ -52,3 +52,5 @@
 ![CR1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/coverage.png)
 
 ![CR3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/coveragecritic.png)
+
+<p align="justify"> Com a adição de novas funcionalidades relacionadas a autenticação dos usuários que englobam requisições de e-mail a cobertura do código decresceu em torno de 1% em relação a iteração anterior, muito pelo fato da falta de conhecimento da equipe em "mockar" tal requisição. Dessa forma alguns arquivos arquivos,como confirmpasswordview.py, resetpasswordview e loginview , relacionados a essa funcionalidade não conseguiram atingir o valor esperado.</p>
