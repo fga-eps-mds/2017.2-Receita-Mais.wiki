@@ -42,7 +42,7 @@
 
 ## 2. Indicadores de Qualidade do Código
 
-<p align="justify">As métricas de qualidade de código da <i>sprint</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-1">Métricas da <i>sprint</i> 1</a>.</p>
+<p align="justify">As métricas de qualidade de código da <i>sprint</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-2">Métricas da <i>sprint</i> 2</a>.</p>
 
 ## 3. Relatório de Gamificação
 
@@ -53,6 +53,14 @@
 #### 4.1 Gráficos
 
 ### 5. Análise do _Scrum Master_
+
+<p align="justify">Durante a <i>sprint 2</i> o time mostrou uma evolução, principalmente técnica, em relação a <i>sprint 1</i>.Isso fez com que ajustes necessárias para a continuação do projeto fossem realizados e novas funcionalidades integradas ao produto. </p>
+
+<p align="justify"></p>
+
+<p align="justify"></p>
+
+<p align="justify"></p>
 
 <p align="justify"></p>
 
