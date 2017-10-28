@@ -36,7 +36,7 @@
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_03/pareamento.png)
 
 ## 3. Agenda de Pareamento
-
+<p align="justify"> A agenda de pareamento não foi possível de ser utilizada nessa <i>sprint</i> devido ao membros do time de desenvolvimento estarem em semana universitária o que dificultou o planejamento prévio de quando iriam trabalhar. Os membros decidiram entre si qual seria o melhor horário.</p>
 
 ## 4. Priorização
 
