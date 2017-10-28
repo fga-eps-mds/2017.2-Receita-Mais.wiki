@@ -21,8 +21,8 @@
  * [Resultados][Sprint Results 2]
 
  ### **_Sprint 3_**
- * [Planejamento][Sprint Planning 2]
- * [Resultados][Sprint Results 2]
+ * [Planejamento][Sprint Planning 3]
+ * [Resultados][Sprint Results 3]
 
 <h1>Release I</h1>
 
