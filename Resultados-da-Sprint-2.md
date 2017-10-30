@@ -7,19 +7,19 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/pointscompleted.png)
 
-<p align="justify"> Nesta sprint não foram concluídas todas as histórias planejadas.Nesta sprint foram planejadas histórias para ajuste de funcionalidades existentes e o início da implementação de uma funcionalidade considerada fundamental para o andamento do projeto, a prescrição de um receituário.Houveram muitas dificuldades principalmente em relação as tecnologias necessárias para a realização do mesmo. </p>
+<p align="justify"> Nesta sprint não foram concluídas todas as histórias planejadas. Nesta sprint foram planejadas histórias para ajuste de funcionalidades existentes e o início da implementação de uma funcionalidade considerada fundamental para o andamento do projeto, a prescrição de um receituário. Houveram muitas dificuldades principalmente em relação as tecnologias necessárias para a realização do mesmo. </p>
 
 ### 1.2 Agenda de Pareamento
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/agendaresultante.png)
 
-<p align="justify">Nesta <i>sprint</i> a agenda de pareamento foi realizada novamente.Apesar da não conclusão de todas as histórias ela se mostrou útil novamente, pois auxiliou as duplas na organização de seu horários e assim auxiliando na realização do trabalho.Vale ressaltar que todos os horários não foram cumpridos de forma rigorosa, porém caso não fosse possível realizar o pareamento no horário inicialmente planejado, um novo horário era marcado e a equipe informada a cerca da mudança. </p>
+<p align="justify">Nesta <i>sprint</i> a agenda de pareamento foi realizada novamente. Apesar da não conclusão de todas as histórias ela se mostrou útil novamente, pois auxiliou as duplas na organização de seu horários e assim auxiliando na realização do trabalho. Vale ressaltar que todos os horários não foram cumpridos de forma rigorosa, porém caso não fosse possível realizar o pareamento no horário inicialmente planejado, um novo horário era marcado e a equipe informada a cerca da mudança. </p>
 
 ### 1.3 _Burndown_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/burndown.png)
 
-<p align="justify">Como nesta <i>sprint</i> duas histórias planejadas não foram entregues, o burndown foi completamente comprometido.Porém, como ocorreu na <i>sprint</i> anterior, o burndown não representa o real desenvolvimento das funcionalidades durante a sprint pois o burndown só possui um progresso quando a história de usuário é entregue por completo.O burndown também não leva em consideração o tempo necessário para a análise do código antes da entrega da funcionalidade.</p>
+<p align="justify">Como nesta <i>sprint</i> duas histórias planejadas não foram entregues, o burndown foi completamente comprometido. Porém, como ocorreu na <i>sprint</i> anterior, o burndown não representa o real desenvolvimento das funcionalidades durante a sprint pois o burndown só possui um progresso quando a história de usuário é entregue por completo. O burndown também não leva em consideração o tempo necessário para a análise do código antes da entrega da funcionalidade.</p>
 
 <p align="justify">Porém como se pode notar no burndown acima, ao fim da sprint não foram completados todos os pontos planejados, ficando um débito de 18 pontos.</p>
 
@@ -34,7 +34,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/knowledge.png)
 
-<p align="justify">O nível de conhecimento dos membros melhorou, principalmente em relação a parte do <i>front-end</i> do projeto.Isso é importante para a continuação do projeto, pois mostra que os membros estão se tornando mais confiantes em relação ao projeto como todo.
+<p align="justify">O nível de conhecimento dos membros melhorou, principalmente em relação a parte do <i>front-end</i> do projeto. Isso é importante para a continuação do projeto, pois mostra que os membros estão se tornando mais confiantes em relação ao projeto como todo.
 
 ### 1.6 Retrospectiva
 
@@ -54,7 +54,7 @@
 
 ### 5. Análise do _Scrum Master_
 
-<p align="justify">Durante a <i>sprint 2</i> o time mostrou uma evolução, principalmente técnica, em relação a <i>sprint 1</i>.Isso fez com que ajustes necessárias para a continuação do projeto fossem realizados e novas funcionalidades integradas ao produto. </p>
+<p align="justify">Durante a <i>sprint 2</i> o time mostrou uma evolução, principalmente técnica, em relação a <i>sprint 1</i>. Isso fez com que ajustes necessárias para a continuação do projeto fossem realizados e novas funcionalidades integradas ao produto. </p>
 
 <p align="justify">Entre os principais pontos positivos dessa sprint temos uma certa independência adquirida por alguns membros de MDS, conseguindo ter mais confiança em suas ações e precisando menos do apoio dos membros de GPP.Porém entre os pontos negativos principais do projeto esta o conflito de horário, o que impossibilita que algumas atividades do SCRUM sejam realizadas de forma correta, como a atividade do daily.</p>
 
@@ -62,9 +62,9 @@
 
 <p align="justify">Seguir a agenda de pareamento: Nessa sprint a agenda de pareamento foi seguida de forma mais assídua pelos membros, possibilitando que os pareamentos ocorressem.</p>
 
-<p align="justify">Mais confiança nas decisões: Como citado anteriormente, alguns membros de MDS conseguiram alcançar uma maior independência, tomando assim suas próprias decisões para a realização da implementação do projeto.Essa confiança nas decisões também trouxeram aos membros uma responsabilidade, aceitando mais os erros que cometeram.</p>
+<p align="justify">Mais confiança nas decisões: Como citado anteriormente, alguns membros de MDS conseguiram alcançar uma maior independência, tomando assim suas próprias decisões para a realização da implementação do projeto. Essa confiança nas decisões também trouxeram aos membros uma responsabilidade, aceitando mais os erros que cometeram.</p>
 
-<p align="justify">Melhorar comunicação entre os membros com o cliente: Passaram a ser realizadas reuniões semanais com o cliente.Esta reunião sempre esta acontecendo no período noturno a cada terça feira.Nessa reunião estão presentes os membros de GPP e alguns membros de MDS que se tornam representantes de MDS.</p>
+<p align="justify">Melhorar comunicação entre os membros com o cliente: Passaram a ser realizadas reuniões semanais com o cliente. Esta reunião sempre esta acontecendo no período noturno a cada terça feira. Nessa reunião estão presentes os membros de GPP e alguns membros de MDS que se tornam representantes de MDS.</p>
 
 <p align="justify">Seguir as políticas do repositório: Nesta sprint tivemos menos problemas com o desrespeito as políticas previamente definidas, pois os membros agora as seguem respeitando os padrões definidos.</p>
 
