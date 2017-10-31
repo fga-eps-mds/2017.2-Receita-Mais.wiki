@@ -50,5 +50,5 @@ também foi levado em conta a indisponibilidade de tempo de grande parte do time
 
 ## 6. Histórias da _Sprint_
 
-<p align="justify">As histórias da <i>sprint</i> 4 podem ser vistas </p>
+<p align="justify">As histórias da <i>sprint</i> 4 podem ser vistas <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/milestone/5">AQUI.</a></p>
 <br><br><br>
