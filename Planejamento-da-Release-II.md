@@ -10,7 +10,7 @@ Quantidade de <i>Sprints</i>: 10 <i>sprints</i>
 | 1 | 07/10 | 13/10 | Criação e listagem da base de dados (Medicamentos, Doenças, Princípios ativos) |
 | 2 | 14/10 | 20/10 | Criação do receituário |
 | 3 | 21/10 | 27/10 | Criação do receituário |
-| 4 | 28/10 | 03/11 | Aprimoramento do chat |
+| 4 | 29/10 | 03/11 | Aprimoramento do chat |
 | 5 | 04/11 | 10/11 | |
 | 6 | 11/11 | 17/11 | |
 | 7 | 18/11 | 24/11 | |
