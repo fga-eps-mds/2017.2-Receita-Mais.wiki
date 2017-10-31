@@ -44,7 +44,7 @@
 
 ## 5. Mudanças
 
-<p align="justify"> Como relatado na <i>sprint 2</i>, uma das maiores dificuldades foi a comunicação e como está semana é a semana universitária os membros da equipe não terão aula por isso ficará inviável <i>daily meeting</i>, dessa forma, foi adotado o que essas reuniões ocorrerão pelo <i>hangout</i>. As reuniões visão que mesmo sem estarem indo pra faculdade que os membros do time de desenvolvimento saibam o que está sendo desenvolvido, aumentando assim a disseminação do conhecimento do projeto como um todo.</p>
+<p align="justify"> Como relatado na <i>sprint 2</i>, uma das maiores dificuldades foi a comunicação e como está semana é a semana universitária os membros da equipe não terão aula por isso ficará inviável <i>daily meeting</i>, dessa forma, foi adotado o que essas reuniões ocorrerão pelo <i>hangout</i>. As reuniões visam que mesmo sem estarem indo pra faculdade que os membros do time de desenvolvimento saibam o que está sendo desenvolvido, aumentando assim a disseminação do conhecimento do projeto como um todo.</p>
 
 ## 6. Histórias da _Sprint_
 
