@@ -1,8 +1,8 @@
-**Número da _Sprint_**: 3
+**Número da _Sprint_**: 4
 
-**Data de Início**: 22/10/2017
+**Data de Início**: 28/10/2017
 
-**Data de Término**: 29/10/2017
+**Data de Término**: 03/11/2017
 
 **Duração**: Uma Semana
 
@@ -50,6 +50,5 @@ também foi levado em conta a indisponibilidade de tempo de grande parte do time
 
 ## 6. Histórias da _Sprint_
 
-<p align="justify">As histórias da <i>sprint</i> 4 podem ser vistas </p>[aqui.](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/milestone/5)
-
+<p align="justify">As histórias da <i>sprint</i> 4 podem ser vistas </p>
 <br><br><br>
