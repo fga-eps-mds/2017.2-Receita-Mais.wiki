@@ -24,6 +24,10 @@
  * [Planejamento][Sprint Planning 3]
  * [Resultados][Sprint Results 3]
 
+ ### **_Sprint 4_**
+ * [Planejamento][Sprint Planning 4]
+ * [Resultados][Sprint Results 4]
+
 <h1>Release I</h1>
 
 <ul>
