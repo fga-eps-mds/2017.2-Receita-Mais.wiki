@@ -3,6 +3,7 @@
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 07/09/2017 |   1.0    | Inserção da Folha de estilo |  João Paulo   |
+|29/10/2017|1.1|Adição da folha de estilo dos testes| Felipe Borges
 
 -----   
 [1. Nomeação](#1-nomeação)   
@@ -37,7 +38,7 @@
 * #### 3.2. Os comentários devem estar no mesmo idioma que está sendo utilizada como padrão de desenvolvimento.
 * #### 3.3. O início do comentário deve ser feito com uma letra Maiúscula.
 * #### 3.4. Deve ser usado # para comentários de uma linha e  para comentários com mais de uma linha o comentário deve estar entre as aspas que indicam o início e o fim do comentário.
-* ##### 3.4.1 Exemplo 1 : 
+* ##### 3.4.1 Exemplo 1 :
 
 ```py
 def function():
@@ -46,7 +47,7 @@ def function():
     """                  
  ```
 
-* ##### 3.4.2 Exemplo 2 : 
+* ##### 3.4.2 Exemplo 2 :
 
 ```py
 def function():
@@ -54,6 +55,7 @@ def function():
 ```
 
 * #### 3.5. Nos testes, o comentário deve indicar o comportamento esperado do teste de forma concisa.
+
 * #### 3.6. Use TODO comentários para código que é temporário, uma solução de curto prazo ou bom o suficiente, mas não perfeito.
 * #### 3.7. TODO's deve incluir a sequência TODO em caixa alta, seguido pelo nome da pessoa que melhor pode fornecer contexto sobre o problema referenciado pelo TODO, entre parênteses.Exemplo:
 
@@ -63,6 +65,19 @@ def function():
 
 ### 4. Testes
 * #### 4.1. Nos testes deve se usar _assertRaisesMessage()_ em vez de  _assertRaises()_ para que a mensagem de exceção possa ser checada.
+
+* #### 4.2. O nome dos arquivos de teste deve seguir o padrão test_<módulo do MTV>_<nome do arquivo testado>.py
+
+```
+  view_autocomplete.py
+```
+
+ou
+
+```
+  model_patient.py
+```
+
 
 ### 5. Imports
 * #### 5.1. Os _imports_ devem estar separados nos seguintes grupos:
@@ -77,7 +92,7 @@ def function():
 * #### 5.4. Utilize importações absolutas para outros componentes do Django e importações relativas para componentes locais.
 * #### 5.5. Em cada linha, elenque os itens agrupados com letras maiúsculas  antes dos itens em letras minúsculas.
 * #### 5.6. Linhas longas devem ser quebradas usando parênteses e linhas de continuação separadas por 4 espaços. Inclua uma vírgula à direita após a última importação e coloque o parêntese de fechamento em sua própria linha.
-* #### 5.7. Use uma única linha em branco entre a última importação e qualquer código de nível de módulo e use duas linhas em branco acima da primeira função ou classe.Exemplo: 
+* #### 5.7. Use uma única linha em branco entre a última importação e qualquer código de nível de módulo e use duas linhas em branco acima da primeira função ou classe.Exemplo:
 ```python
 # future
 from __future__ import unicode_literals
@@ -137,7 +152,7 @@ Em vez de :
 def my_view(request, foo):
     # ...
 ```
-Em vez de : 
+Em vez de :
 ```python
 def my_view(req, foo):
     # ...
@@ -151,7 +166,7 @@ class Person(models.Model):
     first_name = models.CharField(max_length=20)
     last_name = models.CharField(max_length=40)
 ```
-Em vez de: 
+Em vez de:
 ```python
 class Person(models.Model):
     First_name = models.CharField(max_length=20)
@@ -159,7 +174,7 @@ class Person(models.Model):
 ```
 
 * #### 8.2. A classe Meta deve aparecer após a definição dos campos, com uma única linha em branco separando os campos e a definição de classe.Exemplo:
-Faça isso: 
+Faça isso:
 ```python
 class Person(models.Model):
     first_name = models.CharField(max_length=20)
@@ -228,7 +243,7 @@ class MyModel(models.Model):
      if i % 10 == 0:
          self.handle_multiple_of_ten()
 ```
-  * Incorreto: 
+  * Incorreto:
 ```python
      if len(users) == 0:
          print 'no users'
@@ -244,11 +259,11 @@ class MyModel(models.Model):
 * #### 11.1. Todas strings devem ser marcadas para poderem ser traduzidas.
 * #### 11.2. Instruções de importação que não são mais usadas devem ser removidas quando o código for alterado.
 * #### 11.3 Se uma importação não utilizada precisa permanecer para compatibilidade com versões anteriores, marque o final dela com `# NOQA`.
-* #### 11.4. Todos os espaços em branco à direita do código devem ser removidos. 
+* #### 11.4. Todos os espaços em branco à direita do código devem ser removidos.
 * #### 11.5. O comprimento máximo da linha é de 120 caracteres.As exceções são:
   * Declarações de importação longas.
   * URL's nos comentários.
-  
+
 ### 11. REFERÊNCIAS
   * [1]: [Django Project Style Guide](https://docs.djangoproject.com/en/1.10/internals/contributing/writing-code/coding-style/)
   * [2]: [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
