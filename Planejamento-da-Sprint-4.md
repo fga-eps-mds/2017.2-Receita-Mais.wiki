@@ -48,7 +48,7 @@ também foi levado em conta a indisponibilidade de tempo de grande parte do time
 
 ## 5. Mudanças
 
-<p align="justify"> Conforme levantado durante a retrospectiva da <i>sprint</i> 3, será feito a mudança no dia da reunião com o cliente. Membros da matéria de MDS participarão da reunião com o cliente, para poder dar a eles essa experiência.</p>
+<p align="justify"> Conforme levantado durante a retrospectiva da <i>sprint</i> 3, será feito a mudança no dia da reunião com o cliente. Membros da matéria de MDS participarão da reunião com o cliente, para poder dar a eles essa experiência. Também será começado a se anotar as presenças nos <i>dailys</i>, pois vem tendo uma reclamação recorrente em relação ao alinhamento das duplas em relação ao trabalho das outras, com esse quadro de presença poderá ser feito um rastreamento melhor em relação a causa dessa falta de alinhamento.</p>
 
 ## 6. Histórias da _Sprint_
 
