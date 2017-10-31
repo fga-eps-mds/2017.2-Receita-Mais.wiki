@@ -6,7 +6,9 @@
 
 **Duração**: Uma Semana
 
-**Pontos Planejados**: 65
+**Dívidas**: 22
+
+**Pontos Planejados**: 43
 
 **Pontos Adicionados**: 0
 
