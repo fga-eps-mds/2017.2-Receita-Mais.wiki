@@ -30,6 +30,10 @@ Quantidade de <i>Sprints</i>: 10 <i>sprints</i>
 | 02/09 | 14:00  | Presencial | Planejamento da sprint 0 |
 | 06/10 | 14:00  | Presencial | Revisão e retrospectiva da sprint 0 e Planejamento da sprint 1 |
 | 13/10 | 09:00 | Não presencial - Hangout | Revisão e retrospectiva da sprint 1 e Planejamento da sprint 2 |
+| 20/10 | 14:00 | Presencial | Revisão e retrospectiva da sprint 2 e Planejamento da sprint 3 |
+| 27/10 | 09:00 | Presencial | Revisão e retrospectiva da sprint 3 |
+| 29/10 | 19:00 | Não presencial - Hangout | Planejamento da Sprint 4 |
+
 
 ## 3. _Daily Meeting_
 
