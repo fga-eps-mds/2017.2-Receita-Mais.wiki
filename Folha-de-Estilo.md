@@ -69,13 +69,13 @@ def function():
 * #### 4.2. O nome dos arquivos de teste deve seguir o padrão test_<módulo do MTV>_<nome do arquivo testado>.py
 
 ```
-  view_autocomplete.py
+  test_view_autocomplete.py
 ```
 
 ou
 
 ```
-  model_patient.py
+  test_model_patient.py
 ```
 
 
