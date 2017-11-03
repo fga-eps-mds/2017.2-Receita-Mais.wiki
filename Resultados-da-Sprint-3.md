@@ -1,5 +1,4 @@
-------
-------
+
 
 ## 1. Indicadores de Qualidade do Processo
 
