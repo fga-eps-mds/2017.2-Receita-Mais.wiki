@@ -58,3 +58,11 @@
 |[TS05](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/13)|desenvolvedor|desejo aplicar as técnicas de programação|garantir uma melhor manutenabilidade do código.|3|
 |[TS06](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/24)|usuário|trocar a minha senha|ter mais segurança.|3|
 |[TS07](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/15)|desenvolvedor|desejo realizar feedbacks|que o usuário tenha ciência dos erros cometidos na utilização do sistema.|3|
+
+### Pontos da _Release_
+
+|Tipo de história|Pontuação total|
+|--|--|
+| _User Stories_ |  |
+| _Technical stories_ | 21 |
+| Total | |
