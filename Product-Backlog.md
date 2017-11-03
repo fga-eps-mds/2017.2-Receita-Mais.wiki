@@ -63,6 +63,6 @@
 
 |Tipo de história|Pontuação total|
 |--|--|
-| _User Stories_ |  |
+| _User Stories_ | 181 |
 | _Technical stories_ | 21 |
-| Total | |
+| Total | 202 |
