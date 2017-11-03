@@ -36,3 +36,5 @@
 ### 5. Análise do _Scrum Master_
 
 ### 6. Análise do _Product Owner_
+
+### 7. Análise do cliente em relação ao projeto
