@@ -7,6 +7,8 @@
 
  * [_Issues_ de dúvidas](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Issues-de-d%C3%BAvidas)
 
+ * [_Product Backlog](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Product-Backlog)
+
 ## _Sprints_
 ### **_Sprint 0_**
  * [Planejamento][Sprint Planning 0]
