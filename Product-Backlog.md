@@ -16,3 +16,5 @@
 |[US09](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/32)|profissional de saúde|registrar um medicamentos personalizado|ter o medicamentos disponível em meus medicamentos .|5|
 |[US10](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/33)|profissional de saúde|editar um medicamentos personalizado|atualizar as informações de um medicamentos personalizado|3|
 |[US11](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/34)|profissional de saúde|visualizar meus medicamentos personalizados|poder visualizar os medicamentos personalizados cadastrados no sistema.|3|
+|[US12](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/35)|administrador|popular a tabela de doenças (CID)|ter as doenças disponíveis no banco.|1|
+|[US13](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/36)|profissional de saúde|visualizar a tabela de  doenças (CID)|ter conhecimento das doenças cadastradas no sistema.|3|
