@@ -35,3 +35,5 @@
 |US|profissional de saúde|remover um receituário personalizado| poder remover uma prescrição  personalizada do meu histórico|3|
 |US|profissional de saúde|editar um receituário personalizado|atualizar as informações de um receituário personalizado|8|
 |US|profissional de saúde|visualizar os receituários  personalizados|poder visualizar os receituários personalizados feitos|5|
+|[US23](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/80)|profissional de saúde|enviar mensagens para o paciente|acompanhar o quadro clínico do usuário|5|
+|[US24](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/81)|profissional de saúde|receber mensagens do paciente|acompanhar o quadro clínico do usuário|5|
