@@ -22,4 +22,4 @@
 |[US15](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/39)|profissional de saúde|visualizar a tabela de princípios ativos |ter conhecimento dos princípios ativos cadastrados no sistema.|3|
 |[US16](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/40)|profissional de saúde|registrar um princípio ativo|ter o princípios ativos disponível em meus exames.|5|
 |[US17](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/43)|profissional de saúde|editar um medicamento personalizado|atualizar as informações de um medicamento personalizado|3|
-|[US18](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/42)|visualizar meus princípios ativos personalizados|poder visualizar os princípios ativos personalizados cadastrados no sistema.|3|
+|[US18](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/42)|profissional de saúde|visualizar meus princípios ativos personalizados|poder visualizar os princípios ativos personalizados cadastrados no sistema.|3|
