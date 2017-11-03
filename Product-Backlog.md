@@ -1,4 +1,6 @@
-## _Backlog Inicial_
+## _Backlog_ Inicial
+
+### _User Stories_
 
 |Id| Eu, como | desejo | para | Pontuação Inicial |
 |--|----------|--------|------|--------|
@@ -44,3 +46,15 @@
 |US|profissional de saúde|favoritar receituário|agrupar os receituários mais importantes os acessando mais facilmente.|3|
 |US|profissional de saúde|visualizar receituários favoritos|poder consulta-los.|3|
 |US|profissional de saúde|desfavoritar receituário|desagrupa-lo dos receituários mais importantes.|2|
+
+### _Technical stories_
+
+|Id| Eu, como | desejo | para | Pontuação Inicial |
+|--|----------|--------|------|--------|
+|[TS01](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/09)|desenvolvedor|que o usuário insira sua senha ao editar suas informações|garantir a autencididade dos dados informados.|3|
+|[TS02](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/10)|desenvolvedor|inserir um sistema de logging|conseguir monitorar o funcionamento do sistema.|2|
+|[TS03](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/11)|desenvolvedor|desejo garantir que todas as validações estão sendo realizadas de acordo com as regras de negócio|garantir a integridade dos dados no sistema.|2|
+|[TS04](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/12)|desenvolvedor|criar outro fluxo de páginas para o paciente|garantir a diferenciação entre os usuários.|5|
+|[TS05](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/13)|desenvolvedor|desejo aplicar as técnicas de programação|garantir uma melhor manutenabilidade do código.|3|
+|[TS06](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/24)|usuário|trocar a minha senha|ter mais segurança.|3|
+|[TS07](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/15)|desenvolvedor|desejo realizar feedbacks|que o usuário tenha ciência dos erros cometidos na utilização do sistema.|3|
