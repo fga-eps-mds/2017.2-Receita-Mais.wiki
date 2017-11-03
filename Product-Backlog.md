@@ -1,6 +1,6 @@
 ## _Backlog Inicial_
 
-|Id| Eu, como | desejo | para | Pontos |
+|Id| Eu, como | desejo | para | Pontuação Inicial |
 |--|----------|--------|------|--------|
 |[US01](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/23)|usuário|desejo ativar minha conta|ter acesso as funcionalidades disponíveis no sistema|3|
 |US|usuário|desejo registrar conta pelo facebook|ter alternativa ao registro padrão|5|
@@ -23,3 +23,7 @@
 |[US16](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/40)|profissional de saúde|registrar um princípio ativo|ter o princípios ativos disponível em meus exames.|5|
 |[US17](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/43)|profissional de saúde|editar um medicamento personalizado|atualizar as informações de um medicamento personalizado|3|
 |[US18](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/42)|profissional de saúde|visualizar meus princípios ativos personalizados|poder visualizar os princípios ativos personalizados cadastrados no sistema.|3|
+|[US34](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/109)|profissional de saúde|visualizar a tabela de recomendações|poder visualizar as recomendações cadastrados no sistema.|5|
+|[US35](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/110)|registrar uma recomendação|ter a minha recomendação disponível|5|
+|[US36](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/111)|profissional de saúde|editar uma recomendação|atualizar as informações de uma recomendação|5|
+|[US37](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/112)|profissional de saúde|excluir uma recomendação|não ter mais esta recomendação disponível em meu histórico|3|
