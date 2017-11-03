@@ -27,3 +27,11 @@
 |[US35](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/110)|profissional de saúde|registrar uma recomendação|ter a minha recomendação disponível|5|
 |[US36](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/111)|profissional de saúde|editar uma recomendação|atualizar as informações de uma recomendação|5|
 |[US37](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/112)|profissional de saúde|excluir uma recomendação|não ter mais esta recomendação disponível em meu histórico|3|
+|[US19](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/66)|profissional de saúde|criar um receituário|poder realizar as minhas prescrições a um paciente|13|
+|US|profissional de saúde|remover um receituário| poder remover uma prescrição do meu histórico|5|
+|US|profissional de saúde|editar um receituário|atualizar as informações de um receituário|8|
+|[US39](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/130)|profissional de saúde|visualizar os receituários prescritos|poder visualizar os receituários já prescritos|5|
+|US|profissional de saúde|criar um receituário personalizado|poder salvar algumas prescrições previamente|5|
+|US|profissional de saúde|remover um receituário personalizado| poder remover uma prescrição  personalizada do meu histórico|3|
+|US|profissional de saúde|editar um receituário personalizado|atualizar as informações de um receituário personalizado|8|
+|US|profissional de saúde|visualizar os receituários  personalizados|poder visualizar os receituários personalizados feitos|5|
