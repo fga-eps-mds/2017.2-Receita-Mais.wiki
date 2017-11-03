@@ -8,7 +8,7 @@
 
 ### 1.2 Agenda de Pareamento
 
-<p align="justify">Nesta <i>sprint</i> a agenda de pareamento foi realizada novamente. Apesar da não conclusão de todas as histórias ela se mostrou útil novamente, pois auxiliou as duplas na organização de seu horários e assim auxiliando na realização do trabalho. Vale ressaltar que todos os horários não foram cumpridos de forma rigorosa, porém caso não fosse possível realizar o pareamento no horário inicialmente planejado, um novo horário era marcado e a equipe informada a cerca da mudança. </p>
+<p align="justify">Nesta <i>sprint</i> a agenda de pareamento não foi realizada devido a dificuldade de encontrar horários, pois como era semana universitária e não houve aula os membros organizaram seus horários de acordo com o que tinha planejado anteriormente tornando um pouco mais difícil exigir horários em comum. Apesar da não conclusão de todas as histórias o Scrum Master ficou em contato constante com as duplas para saber se estavam fazendo e como estavam realizando as histórias. As duplas mostram-se mais maduras pois conseguiram paralelizar bastante o trabalho por não estarem presente no mesmo local tiveram que trabalhar com tarefas em paralelo.</p>
 
 ### 1.3 _Burndown_
 
