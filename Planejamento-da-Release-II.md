@@ -11,7 +11,7 @@ Quantidade de <i>Sprints</i>: 10 <i>sprints</i>
 | 2 | 14/10 | 20/10 | Criação do receituário |
 | 3 | 21/10 | 27/10 | Criação do receituário |
 | 4 | 29/10 | 03/11 | Aprimoramento do chat |
-| 5 | 04/11 | 10/11 | |
+| 5 | 04/11 | 10/11 | Aprimoramento do receituário |
 | 6 | 11/11 | 17/11 | |
 | 7 | 18/11 | 24/11 | |
 | 8 | 25/11 | 01/12 | |
@@ -33,7 +33,7 @@ Quantidade de <i>Sprints</i>: 10 <i>sprints</i>
 | 20/10 | 14:00 | Presencial | Revisão e retrospectiva da sprint 2 e Planejamento da sprint 3 |
 | 27/10 | 09:00 | Presencial | Revisão e retrospectiva da sprint 3 |
 | 29/10 | 19:00 | Não presencial - Hangout | Planejamento da Sprint 4 |
-
+| 03/11 | 08:30 | Não presencial - Hangout | Revisão e retrospectiva da sprint 4 e Planejamento da Sprint 5 |
 
 ## 3. _Daily Meeting_
 
