@@ -88,6 +88,8 @@ Uma história de usuário está pronta quando as seguintes atividades forem fina
 
 ## 7. _Product Backlog_
 
+[_Product backlog_](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Product-Backlog)
+
 ## 8. _Roadmap_
 
 ## 9. Quadros de conhecimento
