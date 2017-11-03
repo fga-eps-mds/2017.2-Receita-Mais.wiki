@@ -18,3 +18,8 @@
 |[US11](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/34)|profissional de saúde|visualizar meus medicamentos personalizados|poder visualizar os medicamentos personalizados cadastrados no sistema.|3|
 |[US12](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/35)|administrador|popular a tabela de doenças (CID)|ter as doenças disponíveis no banco.|1|
 |[US13](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/36)|profissional de saúde|visualizar a tabela de  doenças (CID)|ter conhecimento das doenças cadastradas no sistema.|3|
+|[US14](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/38)|administrador|popular a tabela de princípios ativos|ter os princípios ativos disponíveis no banco.|1|
+|[US15](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/39)|profissional de saúde|visualizar a tabela de princípios ativos |ter conhecimento dos princípios ativos cadastrados no sistema.|3|
+|[US16](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/40)|profissional de saúde|registrar um princípio ativo|ter o princípios ativos disponível em meus exames.|5|
+|[US17](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/43)|profissional de saúde|editar um medicamento personalizado|atualizar as informações de um medicamento personalizado|3|
+|[US18](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/42)|visualizar meus princípios ativos personalizados|poder visualizar os princípios ativos personalizados cadastrados no sistema.|3|
