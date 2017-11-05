@@ -4,6 +4,7 @@
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 07/09/2017 |   1.0    | Inserção da Folha de estilo |  João Paulo   |
 |29/10/2017|1.1|Adição da folha de estilo dos testes| Felipe Borges
+|04/11/2017|1.2|Adição do estilo de nomeação dos testes e class de testes.|Felipe Borges
 
 -----   
 [1. Nomeação](#1-nomeação)   
@@ -77,7 +78,37 @@ ou
 ```
   test_model_patient.py
 ```
+* #### 4.3. A nomeação da classe de teste deve seguir o padrão:
 
+```
+  Test<Nome da classe a ser testada>
+```
+
+Exemplo:
+
+```python
+  class TestAutocomplete:
+```
+
+
+```python
+  class TestUser:
+```
+
+* #### 4.4. Nomeação do Teste
+
+A nomeação do teste deve seguir o padrão:
+
+```python
+  def test_<nome da classe>_<motivo da realização do teste>:
+```
+
+Exemplo :
+
+
+```python
+  def test_autocomplete_search_messages:
+```
 
 ### 5. Imports
 * #### 5.1. Os _imports_ devem estar separados nos seguintes grupos:
