@@ -19,19 +19,25 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/pareamento_sprint4.png)
 
-<p align="justify"></p>
+<p align="justify">Como já foi citado no item anterior, a maior parte dos membros do time não tinham tempo para se dedicar a matéria no começo da semana. Isso pode ser visto melhor na agenda de pareamento, onde a equipe só começou trabalhar a partir de quarta-feira.</p>
 
 ### 1.3 _Burndown_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/burndown_sprint4.png)
 
+<p align="justify">O <i>burndown</i> dessa <i>sprint</i> foi bastante comprometido, novamente pelo fator de a equipe não poder se dedicar à matéria no início da semana. Fazendo então a queima de pontos só começar a ocorrer à partir do final da <i>sprint</i>.</p>
+
 ### 1.4 Gráfico de _commits_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/commits_sprint4.png)
 
+<p align="justify"></p>
+
 ### 1.5 _Velocity_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/velocity_sprint4.png)
+
+<p align="justify"></p>
 
 ### 1.6 Quadro de Conhecimento
 
