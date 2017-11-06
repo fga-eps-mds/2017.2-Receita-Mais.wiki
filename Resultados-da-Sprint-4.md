@@ -47,7 +47,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/velocity_sprint4.png)
 
-<p align="justify"></p>
+<p align="justify">O <i>velocity</i> da equipe se manteve estável em relação às ultimas <i>sprints<i>. Entretanto, possívelmente ele irá aumentar um pouco na próxima <i>sprint</i> por conta das histórias que estão relativamente prontas, e só não foram entregues por conta de não terem sido feito os <i>pull requests</i> dentro do tempo.</p>
 
 ### 1.6 Quadro de Conhecimento
 
