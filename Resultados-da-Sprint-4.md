@@ -121,3 +121,17 @@
 
 <p align="justify">Como chegamos na metade da <i>Release</i> II, a equipe de GPP resolveu passar um questionário ao cliente, para o mesmo fazer uma análise em relação ao projeto até então. Pode-se ver abaixo as perguntas e respostas do mesmo:</p>
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/levantamento1.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/levantamento2.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/levantamento3.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/levantamento4.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/levantamento5.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/levantamento6.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/levantamento7.png)
+
