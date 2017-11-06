@@ -23,6 +23,8 @@
 
 <p align="justify">Pode-se ver que duas das duplas não marcaram horários para pareamento durante a semana. Entretanto uma delas entregou todas as histórias designadas, o que pode-se dizer que ambos trabalharam bem durante a semana. A outra dupla viajou para o TECO(Torneio de engenharias do Centro-Oeste) e deixou a equipe durante uma semana.</p>
 
+<p align="justify">Agora em relação às duplas que marcaram horários para parear, elas cumpriram conforme o necessário os seus horários.</p>
+
 ### 1.3 _Burndown_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/burndown_sprint4.png)
