@@ -70,6 +70,10 @@
 
 * **Equipe não está madura ainda:** GPP explicou para MDS durante a reunião sobre a maturidade dos mesmos. Para que eles entendam o que esperamos deles. E que os mesmos possam crescer mais e mais com a matéria.
 
+* **Algumas melhorias propostas não estão sendo feitas**: Foram feitas ações em relação à todas as melhorias propostas.
+
+* **Mudanças no critério de aceitação no decorrer da Sprint**: Foi marcado uma reunião extra com o cliente, conforme dito nas melhorias.
+
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/melhorias_sprint3.png)
 
 * **Dojô de javascript:** A equipe de GPP foi atrás de uma pessoa capacitada em JavaScript, primeiramente conseguimos um aluno que se dispôs a ajudar-nos, mas o mesmo não deixou de ter disponibilidade para o dia ao qual estava marcado, por fim não conseguimos arranjar alguém devido ao fim do semestre.
