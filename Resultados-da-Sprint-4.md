@@ -78,7 +78,7 @@
 
 * **Alterar dia da reunião com o cliente**: A equipe marcou uma reunião adicional a cada quinze dias com o cliente. Para sanar os problemas decorrentes à reunião ser feita no meio da sprint. Nessa nova reunião serão feitas toda a priorização de funcionalidades.
 
-* **Atualizar quadro físico e wiki**: Existe um membro de MDS que cobra constatemente de seu grupo este fato, conseguindo que o quadro seja atualizado mais assiduamente. Entretanto o quadro não está sendo totalmente atualizado por conta de dois membros viajarem.
+* **Atualizar quadro físico e wiki**: Existe um membro de MDS que cobra constantemente de seu grupo este fato, conseguindo que o quadro seja atualizado mais assiduamente. Entretanto o quadro não está sendo totalmente atualizado por conta de dois membros viajarem.
 
 * **MDS participar da reunião com o cliente**: Essa melhoria foi feita, nas duas últimas reuniões com o cliente trouxemos membros de MDS para conhecer o mesmo, e terem uma visão melhor de como é o relacionamento com o cliente.
 
