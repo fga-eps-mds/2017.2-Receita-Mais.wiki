@@ -35,9 +35,14 @@
 
 ### 1.4 Gráfico de _commits_
 
+<p align="justify">Primeiramente, é importante dizer o motivo de se adotar um quadro de gráfico de <i>commits</i>. O principal motivo para se começar a mostrar esse gráfico é que no escopo da matéria onde temos <i>sprints</i> de uma semana, onde muito raramente os alunos tem uma dedicação total para a disciplina em decorrência de outras matérias fica muito difícil se ter um <i>burndown</i> como a professora Carla requer. Pois muita das vezes temos histórias não tão simples, que possivelmente só serão completas no final da <i>sprint</i>.
+.</p>
+
+<p align="justify">Observando esses fatores, o grupo de GPP resolveu adotar o gráfico de <i>commits</i> para conseguir mostrar melhor para os avaliadores da disciplina que o trabalho vem sendo desenvolvido durante toda a <i>sprint</i> e não só no final da mesma.</p>
+
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/commits_sprint4.png)
 
-<p align="justify"></p>
+<p align="justify">Assim como dito nos itens anteriores, pode-se ver novamente aqui um relato de que o trabalho da equipe começou a ficar mais denso apenas após a quarta-feira.</p>
 
 ### 1.5 _Velocity_
 
