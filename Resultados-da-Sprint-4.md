@@ -4,13 +4,19 @@
 
 ### 1.1 Fechamento da _Sprint_
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/resultado_sprint4.png)
+
 ### 1.2 Agenda de Pareamento
 
 <p align="justify"></p>
 
 ### 1.3 _Burndown_
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/burndown_sprint4.png)
+
 ### 1.4 _Velocity_
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/velocity_sprint4.png)
 
 ### 1.5 Quadro de Conhecimento
 
@@ -20,7 +26,13 @@
 
 ### 1.6 Melhorias em relação à sprint 3
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/melhorias_sprint3.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/pontosnegativos_sprint3.png)
+
 ### 1.7 Retrospectiva da sprint 4
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/retrospectiva_sprint4.png)
 
 ## 2. Indicadores de Qualidade do Código
 
