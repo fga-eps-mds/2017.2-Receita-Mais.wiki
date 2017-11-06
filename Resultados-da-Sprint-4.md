@@ -57,13 +57,30 @@
 
 ### 1.7 Melhorias em relação à sprint 3
 
-<p align="justify">Um fator muito importante de se visualizar tanto ao final como no decorrer da <i>sprint</i> é o que deu errado na <i>sprint</i> anterior, assim como suas melhorias propostas. Essas informações faz com que o <i>Scrum Master</i> tenha locais específicos para agir e garantir uma melhora. Logo serão elencados abaixo os pontos negativos e melhorias propostas da <i>sprint</i> 3, assim como as ações tomadas.</p>
-
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/melhorias_sprint3.png)
-
+<p align="justify">Um fator muito importante de se visualizar tanto ao final como no decorrer da <i>sprint</i> é o que deu errado na <i>sprint</i> anterior, assim como suas melhorias propostas. Essas informações faz com que o <i>Scrum Master</i> tenha locais específicos para agir e garantir uma melhora. Logo serão elencados abaixo os principais pontos negativos e melhorias propostas da <i>sprint</i> 3, assim como as ações tomadas.</p>
 
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/pontosnegativos_sprint3.png)
+
+* **Javascript:** No planejamento da sprint foi designado que uma dupla trabalhasse especificamente em uma história para testar js. Para que esse conhecimento possa ser trazido para a equipe e depois disseminado. Além disso, para a sprint 4 foram planejadas poucas histórias que envolviam algo mais complexo se tratando de JS.
+
+* **Mudança de requisitos constante por parte do cliente:** Foi explicado para o time de MDS a importância de se adaptar e responder às mudanças no projeto. E que o ágil preza por isso. Logo mudanças nos requisitos se tratando de um escopo ágil é algo normal.
+
+* **Reclamações constantes:** Foi feito um momento de "lava roupa" durante a reunião de planejamento onde os membros disseram quais os pontos que mais influenciavam em seu ânimo. Como um dos pontos citados foi este, espera-se que os membros que estavam presentes e participaram desse momento se portem melhor em relação ao grupo nos quesitos apontados.
+
+* **Equipe não está madura ainda:** GPP explicou para MDS durante a reunião sobre a maturidade dos mesmos. Para que eles entendam o que esperamos deles. E que os mesmos possam crescer mais e mais com a matéria.
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/melhorias_sprint3.png)
+
+* **Dojô de javascript:** A equipe de GPP foi atrás de uma pessoa capacitada em JavaScript, primeiramente conseguimos um aluno que se dispôs a ajudar-nos, mas o mesmo não deixou de ter disponibilidade para o dia ao qual estava marcado, por fim não conseguimos arranjar alguém devido ao fim do semestre.
+
+* **Realizar o planejamento e critérios de aceitação com mais calma:** Melhoria foi feita, durante a reunião de planejamento da sprint 4.
+
+* **Colocar história solitária para alguns membros:** Não foi feito, entretanto foi pensado em um pareamento justamente por conta de dois membros irem viajar para o mesmo lugar no meio dessa sprint.
+
+* **Escrever critério de aceitação durante a reunião:** Melhoria foi feita, durante a reunião de planejamento da sprint 4.
+
+
 
 ### 1.8 Retrospectiva da sprint 4
 
