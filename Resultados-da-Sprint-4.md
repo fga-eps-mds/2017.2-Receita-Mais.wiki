@@ -135,3 +135,5 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/levantamento7.png)
 
+
+<p align="justify">Com base nos resultados levantados, pode-se perceber que a equipe de desenvolvimento está cumprindo as expectativas do cliente.</p>
