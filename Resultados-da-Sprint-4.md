@@ -43,7 +43,7 @@
 
 ## 3. Relatório de Gamificação
 
-<p align="justify"> O relatório de gamificação se encontra na seguinte página <a href="#">Relatório de Gamificação da <i>sprint</i> 2</a>.</p>
+<p align="justify"> O relatório de gamificação se encontra na seguinte página <a href="#">Relatório de Gamificação da <i>sprint</i> 4</a>.</p>
 
 ## 4. EVM
 
