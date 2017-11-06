@@ -57,7 +57,11 @@
 
 ### 1.7 Melhorias em relação à sprint 3
 
+<p align="justify">Um fator muito importante de se visualizar tanto ao final como no decorrer da <i>sprint</i> é o que deu errado na <i>sprint</i> anterior, assim como suas melhorias propostas. Essas informações faz com que o <i>Scrum Master</i> tenha locais específicos para agir e garantir uma melhora. Logo serão elencados abaixo os pontos negativos e melhorias propostas da <i>sprint</i> 3, assim como as ações tomadas.</p>
+
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/melhorias_sprint3.png)
+
+
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/pontosnegativos_sprint3.png)
 
