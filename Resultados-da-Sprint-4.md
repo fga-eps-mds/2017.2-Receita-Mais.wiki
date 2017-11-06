@@ -118,3 +118,6 @@
 ### 6. Análise do _Product Owner_
 
 ### 7. Análise do cliente em relação ao projeto
+
+<p align="justify">Como chegamos na metade da <i>Release</i> II, a equipe de GPP resolveu passar um questionário ao cliente, para o mesmo fazer uma análise em relação ao projeto até então. Pode-se ver abaixo as perguntas e respostas do mesmo:</p>
+
