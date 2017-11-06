@@ -6,6 +6,15 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/resultado_sprint4.png)
 
+<p align="justify">Nesta <i>sprint</i> mais uma vez não foram cumpridas todas as histórias planejadas. Isso impacta diretamente no planejamento da <i>sprint</i> posterior. Entretanto nessa <i>sprint</i> o time conseguiu fragmentar mais as histórias.</p>
+
+<p align="justify">Durante essa semana de trabalho foi feito um acordo de que durante essa <i>sprint</i> seriam realizadas histórias menos complexas em relação às duas <i>sprints</i> passadas, em decorrência de boa parte do time de desenvolvimento não poder focar na matéria no começo da <i>sprint</i>. Fato esse que pode ser verificado na agenda de pareamento, onde boa parte dos times marcaram horários só a partir de quarta-feira.</p>
+
+<p align="justify">Entretanto, ainda que fossem botadas histórias mais simples, um membro de uma das duplas pediu para ficar com mais pontos que o resto do time pois teria tempo livre para investir na matéria durante a semana. Mas esse membro juntamente com a sua dupla de pareamento não conseguiram entregar nenhuma de suas histórias.</p>
+
+<p align="justify">Por fim, temos outra história que não foi entregue pois dois dos membros do grupo que foram colocados juntos em um pareamento viajaram para o TECO(Torneio de engenharias do Centro Oeste). E deixaram a matéria totalmente de lado ocasionando mais um atraso para o grupo.</p>
+
+
 ### 1.2 Agenda de Pareamento
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/pareamento_sprint4.png)
