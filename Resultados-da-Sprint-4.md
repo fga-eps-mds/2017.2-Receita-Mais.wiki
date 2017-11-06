@@ -21,6 +21,8 @@
 
 <p align="justify">Como já foi citado no item anterior, a maior parte dos membros do time não tinham tempo para se dedicar a matéria no começo da semana. Isso pode ser visto melhor na agenda de pareamento, onde a equipe só começou trabalhar a partir de quarta-feira.</p>
 
+<p align="justify">Pode-se ver que duas das duplas não marcaram horários para pareamento durante a semana. Entretanto uma delas entregou todas as histórias designadas, o que pode-se dizer que ambos trabalharam bem durante a semana. A outra dupla viajou para o TECO(Torneio de engenharias do Centro-Oeste) e deixou a equipe durante uma semana.</p>
+
 ### 1.3 _Burndown_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/burndown_sprint4.png)
