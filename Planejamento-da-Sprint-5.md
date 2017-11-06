@@ -49,7 +49,7 @@
 
 ## 5. Mudanças
 
-<p align="justify"> Um dos grandes problemas é a recorrência da criação de histórias técnicas para sanar dívidas de iterações anteriores. Dessa forma, a equipe debateu e chegou a conclusão de que na <i>sprint</i> atual não serão aceitas histórias com "detalhes" a serem corrigidos posteriormente, bem como não serão aceitos _pull request_ sem os testes necessários.</p>
+<p align="justify"> Um dos grandes problemas é a recorrência da criação de histórias técnicas para sanar dívidas de iterações anteriores. Dessa forma, a equipe debateu e chegou a conclusão de que na <i>sprint</i> atual não serão aceitas histórias com "detalhes" a serem corrigidos posteriormente, bem como não serão aceitos <i>pull request</i> sem os testes necessários.</p>
 
 <p align="justify"> Outro problema encontrado nas <i>sprints</i> anteriores era a mudança de requisitos no meio da <i>sprint</i>. Isso ocorreu pelo fato da reunião com o cliente ser sempre as terças-feiras, dado esse problema a equipe modificou algumas das reuniões com o cliente para os sábados, na tentativa de mitigar esse risco. As reuniões ocorrerão em espaços de duas semanas até o fim do projeto, sendo que algumas reuniões permanecerão sendo as terças-feiras. Esse risco é um dos princípais responsáveis pelo problema relatado no item anterior (recorrência na criação de histórias técnicas).</p>
 
