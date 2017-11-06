@@ -29,6 +29,8 @@
 
 <p align="justify">O <i>burndown</i> dessa <i>sprint</i> foi bastante comprometido, novamente pelo fator de a equipe não poder se dedicar à matéria no início da semana. Fazendo então a queima de pontos só começar a ocorrer à partir do final da <i>sprint</i>.</p>
 
+<p align="justify">Por fim, pode-se ver que restaram 25 pontos não queimados na <i>sprint</i>, entretanto desses 25 pontos, 17 já estão muito bem encaminhados e só não foram contabilizados pois passou-se o tempo para se fazer o <i>Pull Request</i> para a <i>sprint</i>. Por fim, temos 8 pontos que nem foram iniciados, novamente em decorrência à dupla que viajou para o TECO.</p>
+
 ### 1.4 Gráfico de _commits_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/commits_sprint4.png)
