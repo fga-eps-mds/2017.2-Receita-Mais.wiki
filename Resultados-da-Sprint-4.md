@@ -74,6 +74,18 @@
 
 * **Dojô de javascript:** A equipe de GPP foi atrás de uma pessoa capacitada em JavaScript, primeiramente conseguimos um aluno que se dispôs a ajudar-nos, mas o mesmo não deixou de ter disponibilidade para o dia ao qual estava marcado, por fim não conseguimos arranjar alguém devido ao fim do semestre.
 
+* **Começar a reunião de retrospectiva e priorização de backlog mais cedo**: As reuniões foram feitas em dias diferentes.
+
+* **Alterar dia da reunião com o cliente**: A equipe marcou uma reunião adicional a cada quinze dias com o cliente. Para sanar os problemas decorrentes à reunião ser feita no meio da sprint. Nessa nova reunião serão feitas toda a priorização de funcionalidades.
+
+* **Atualizar quadro físico e wiki**: Existe um membro de MDS que cobra constatemente de seu grupo este fato, conseguindo que o quadro seja atualizado mais assiduamente. Entretanto o quadro não está sendo totalmente atualizado por conta de dois membros viajarem.
+
+* **MDS participar da reunião com o cliente**: Essa melhoria foi feita, nas duas últimas reuniões com o cliente trouxemos membros de MDS para conhecer o mesmo, e terem uma visão melhor de como é o relacionamento com o cliente.
+
+* **Pontuar todo o backlog**: Feito.
+
+* **Atualizar a folha de estilo**: Melhoria está sendo feita constantemente.
+
 * **Realizar o planejamento e critérios de aceitação com mais calma:** Melhoria foi feita, durante a reunião de planejamento da sprint 4.
 
 * **Colocar história solitária para alguns membros:** Não foi feito, entretanto foi pensado em um pareamento justamente por conta de dois membros irem viajar para o mesmo lugar no meio dessa sprint.
