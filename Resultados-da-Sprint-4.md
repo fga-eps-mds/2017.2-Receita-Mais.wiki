@@ -4,6 +4,8 @@
 
 ### 1.1 Fechamento da _Sprint_
 
+A versão da release pode ser vista em: https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/tree/receita_v0.6
+
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/resultado_sprint4.png)
 
 <p align="justify">Nesta <i>sprint</i> mais uma vez não foram cumpridas todas as histórias planejadas. Isso impacta diretamente no planejamento da <i>sprint</i> posterior. Entretanto nessa <i>sprint</i> o time conseguiu fragmentar mais as histórias.</p>
