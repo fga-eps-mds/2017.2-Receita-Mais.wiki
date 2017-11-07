@@ -90,7 +90,7 @@
 |[US32](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/104)|usuário|arquivar uma conversa|organizar a minha caixa de mensagem.|3|
 |[US33](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/106)|profissional de saúde|adicionar vias dinamicamente|poder facilitar a prescrição dos medicamentos.|13|
 |[US38](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/129)|profissional de saúde|prescrever uma receita com um paciente já cadastrado|agilizar o processo de prescrição.|8|
-|[US40](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/131)|profissional de saúde|aprimorar o layout da aplicação|melhorar a experiência de usuário.||
+|[US40](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/131)|profissional de saúde|aprimorar o layout da aplicação|melhorar a experiência de usuário.|5|
 
 #### _Technical stories_
 
@@ -122,6 +122,6 @@
 
 |Tipo de história|Pontuação adicionada|Pontuação excluída|Variação|
 |--|--|--|--|
-| _User Stories_ |97|13|+84|
+| _User Stories_ |102|13|+89|
 | _Technical stories_ |47|3|+44|
-| Total |144|16|+128|
+| Total |149|16|+132|
