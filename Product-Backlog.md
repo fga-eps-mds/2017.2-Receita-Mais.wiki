@@ -103,6 +103,11 @@
 |[TS15](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/105)|desenvolvedor|corrigir layout do campo de email de paciente|padronizar o layout do email em relação aos outros campos.||
 |[TS16](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/107)|profissional de saúde|salvar automaticamente todos os campos da prescrição|poder recuperar uma precrição que estivesse sendo feita anteriormente.||
 |[TS17](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/108)|profissional de saúde|remover campos de prescrição|poder retirar campos que não serão utilizados.||
+|[TS18](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/103)|usuário| ter uma paginação da conversa|poder deixar mais prático a visualização das mensagens.||
+|[TS19](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/113)|profissional de saúde|arrumar a ordem da barra de navegação|dispor as opções mais importantes primeiro.||
+|[TS20](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/115)|desenvolvedor|fazer testes nos arquivos javascrip|melhorar a qualidade do código.||
+|[TS21](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/126)|desenvolvedor|modularizar o app de prescrição|padronizar o código fonte.||
+|[TS22](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/127)|desenvolvedor|criar testes no app de prescrição| encontrar possíveis defeitos.||
 
 ### Histórias Excluídas
 
