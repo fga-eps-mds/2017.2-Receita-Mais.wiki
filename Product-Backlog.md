@@ -66,3 +66,23 @@
 | _User Stories_ | 181 |
 | _Technical stories_ | 21 |
 | Total | 202 |
+
+## Alterações
+
+> Durante o decorrer da <i>Release</i> no escopo de um desenvolvimento em uma metodologia ágil é normal haver alterações no <i>backlog</i>, e cabe à equipe de desenvolvimento juntamente com o <i>Product Owner</i> e o Cliente se adaptarem a essas mudanças.
+
+### Histórias adicionadas
+
+#### _User Stories_
+
+|Id| Eu, como | desejo | para | Pontuação Inicial |
+|--|----------|--------|------|--------|
+|[US01](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/23)|usuário|desejo ativar minha conta|ter acesso as funcionalidades disponíveis no sistema|3|
+
+#### _Technical stories_
+
+### Histórias Excluídas
+
+|Id| Eu, como | desejo | para | Pontuação Inicial |
+|--|----------|--------|------|--------|
+|[US01](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/23)|usuário|desejo ativar minha conta|ter acesso as funcionalidades disponíveis no sistema|3|
