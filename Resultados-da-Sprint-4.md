@@ -41,7 +41,7 @@ A versão da release da sprint pode ser vista em: versão [v0.6.0](https://githu
 
 <p align="justify">Observando esses fatores, o grupo de GPP resolveu adotar o gráfico de <i>commits</i> para conseguir mostrar melhor para os avaliadores da disciplina que o trabalho vem sendo desenvolvido durante toda a <i>sprint</i> e não só no final da mesma.</p>
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/commits_sprint4.png)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/commits.png)
 
 <p align="justify">Assim como dito nos itens anteriores, pode-se ver novamente aqui um relato de que o trabalho da equipe começou a ficar mais denso apenas após a quarta-feira.</p>
 
