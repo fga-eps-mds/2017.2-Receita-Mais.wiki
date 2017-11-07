@@ -117,3 +117,11 @@
 |--|----------|--------|------|--------|--|
 |[US19](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/66)|profissional de saúde|criar um receituário|poder realizar as minhas prescrições a um paciente|13|Essa história foi derivada em outras 3 histórias|
 |[TS05](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/13)|desenvolvedor|desejo aplicar as técnicas de programação|garantir uma melhor manutenabilidade do código.|3|O membro responsável demorou demais para entregá-la, tornando-a obsoleta|
+
+### Variação de pontuação
+
+|Tipo de história|Pontuação adicionada|Pontuação excluída|Variação|
+|--|--|--|--|
+| _User Stories_ |97|13|+84|
+| _Technical stories_ | |3||
+| Total ||16||
