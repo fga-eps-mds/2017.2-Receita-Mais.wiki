@@ -1,5 +1,7 @@
 ## _Backlog_ Inicial
 
+> Pode-se ver que todas as histórias que já foram feitas, ou puxadas para a <i>sprint</i> atual estão linkadas pelo ID com a <i>Issue.</i>
+
 ### _User Stories_
 
 |Id| Eu, como | desejo | para | Pontuação Inicial |
