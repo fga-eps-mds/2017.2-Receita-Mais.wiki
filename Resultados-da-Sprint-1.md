@@ -104,5 +104,3 @@
 <p align="justify">Dos pontos positivos da <i>sprint</i> vale destacar algumas como o planejamento conjunto da <i>sprint</i>, segmentação do trabalho durante a <i>sprint</i>, o funcionamento parcial da agenda de pareamento, o amadurecimento da equipe e o aprendizado das tecnologias e das metodologias utilizadas.</p>
 
 <p align="justify">Mesmo que todas as histórias tenham sido entregues, algumas atividades características do <i>Scrum</i>, como o <i>daily meeting</i>, deixaram a desejar, muito pelo fato da dificuldade do encontro presencial e este ser feito via <i>Telegram</i>. Outros pontos negativos foram a dependência de alguns membros em relação ao par no pareamento, dificuldade de seguir política de <i>branches</i> e principalmente a dificuldade de comunicação entre os membros da equipe e com o cliente. Estes dois ultimos são os mais prioritários.</p>
-
-### 6. Análise do _Product Owner_
