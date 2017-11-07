@@ -123,5 +123,5 @@
 |Tipo de história|Pontuação adicionada|Pontuação excluída|Variação|
 |--|--|--|--|
 | _User Stories_ |97|13|+84|
-| _Technical stories_ | |3||
-| Total ||16||
+| _Technical stories_ |47|3|+44|
+| Total |144|16|+128|
