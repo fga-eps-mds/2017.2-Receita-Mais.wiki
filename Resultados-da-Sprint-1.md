@@ -42,19 +42,24 @@
 
 <p align="justify">Observa-se um gráfico mais coeso em relação ao anterior. Mesmo com o gráfico mais condizente com o trabalho realizado, o progresso do desenvolvimento das funcionalidades não está representado por este gráfico. O gráfico <i>burndown</i> só tem progresso quando uma história é entregue por completo, ou seja testada, além disso e necessário a aprovação da história, tal aprovação não é instantânea e exige um tempo relevante para análise da funcionalidade. No contexto em que o grupo se encontra não é possível que essa análise seja instantânea e nem mesmo que uma história seja entregue nos dias iniciais da <i>sprint</i>.</p>
 
-### 1.4 _Velocity_
+### 1.4 Gráfico de _commits_
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/commits.png)
+
+
+### 1.5 _Velocity_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/velocity.png)
 
 <p align="justify">Como todas as histórias foram entregues e o grupo de Gerência de Projeto começou a participar ativamente do desenvolvimento do projeto o <i>velocity</i> aumento em relação ao anterior. Mesmo com o aumento do <i>velocity</i> não é possível afirmar que este indicador está em um estado bom ou ruim, visto que o é buscado  que o <i>velocity</i> fique em um estado de entropia, ou seja, busca-se uma constância do <i>velocity</i> em relação a todas as <i>sprints</i>.</p>
 
-### 1.5 Quadro de Conhecimento
+### 1.6 Quadro de Conhecimento
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/knowledge.png)
 
 <p align="justify">O nível de conhecimento dos membros melhorou, principalmente em relação aos testes que era uma das maiores dificuldades do time. Outro bom resultado da <i>sprint</i> foi a maior confiança em relação ao git por parte dos integrantes.</p>
 
-### 1.6 Retrospectiva
+### 1.7 Retrospectiva
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/retrospective.png)
 
