@@ -92,8 +92,21 @@
 
 #### _Technical stories_
 
+|Id| Eu, como | desejo | para | Pontuação Inicial |
+|--|----------|--------|------|--------|
+|[TS08](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/44)|desenvolvedor|efatorar a validação dos dados|que o sistema fique menos complexo.||
+|[TS09](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/37)|desenvolvedor| aplicar template nas páginas que ainda não estão com o padrão|padronizar a visualização do sistema.||
+|[TS10](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/69)|desenvolvedor|ajustar a dashboard de paciente|garantir o funcionamento das funcionalidades nestas páginas.||
+|[TS12](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/83)|desenvolvedor|atualizar dados cadastrais do paciente|obter informações mais relevantes.||
+|[TS13](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/84)|desenvolvedor|padronizar os arquivos de teste do código|manter uma boa qualidade do código.||
+|[TS14](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/102)|usuário|ter uma paginação da caixa de entrada | poder deixar mais prático a visualização das mensagens da minha caixa de entrada.||
+|[TS15](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/105)|desenvolvedor|corrigir layout do campo de email de paciente|padronizar o layout do email em relação aos outros campos.||
+|[TS16](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/107)|profissional de saúde|salvar automaticamente todos os campos da prescrição|poder recuperar uma precrição que estivesse sendo feita anteriormente.||
+|[TS17](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/108)|profissional de saúde|remover campos de prescrição|poder retirar campos que não serão utilizados.||
+
 ### Histórias Excluídas
 
 |Id| Eu, como | desejo | para | Pontuação Inicial | Motivo |
 |--|----------|--------|------|--------|--|
 |[US19](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/66)|profissional de saúde|criar um receituário|poder realizar as minhas prescrições a um paciente|13|Essa história foi derivada em outras 3 histórias|
+|[TS05](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/13)|desenvolvedor|desejo aplicar as técnicas de programação|garantir uma melhor manutenabilidade do código.|3|O membro responsável demorou demais para entregá-la, tornando-a obsoleta|
