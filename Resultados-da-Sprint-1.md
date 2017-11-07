@@ -59,7 +59,29 @@
 
 <p align="justify">O nível de conhecimento dos membros melhorou, principalmente em relação aos testes que era uma das maiores dificuldades do time. Outro bom resultado da <i>sprint</i> foi a maior confiança em relação ao git por parte dos integrantes.</p>
 
-### 1.7 Retrospectiva
+### 1.7 Melhorias em relação a _Sprint_ 0
+
+<p align="justify">Na tentativa de melhorar e mitigar os pontos negativos levantados na <i>sprint</i> anterior, foram feitas algumas intervenções sobre os pontos negativos e melhorias levantadas na retrospectiva.</p>
+
+#### Pontos negativos
+
+* <p align="justify"><b>Membros de Gerência ausentes</b>: Os membros da equipe de Gerência de Projeto se mantiveram ausentes na <i>sprint</i> passada, por conta do foco em outra matéria. Durante a fase final da <i>Release I</i> a equipe quase que focou exclusivamente no projeto, deixando acumular conteúdo de outras disciplinas, principalmente Desenho de Software. Por este motivo, os membros de GPP ficaram com sobrecarregados com as demais disciplinas. Após uma iteração tanto quanto conturbada, a equipe de Gerência de Projeto voltou o foco, novamente, para a projeto.</p>
+
+* <p align="justify"><b><i>Sprint</i> atrasada</b>: A <i>sprint</i> 0 foi iniciada tardiamente, pelo fato do fim da <i>Release I</i> e o foco dos integrantes de GPP estarem voltados a outra disciplina. Com a volta das atenções do grupo de GPP para o projeto a iteração começou na data programada.</p>
+
+* <p align="justify"><b>Desorganização da <i>Sprint</i></b>: Como citado no tópico acima, a equipe de GPP estava com foco em outra matéria causando uma desorganização da iteração, visto que o grupo de MDS não tem experiência com a metodologia. Com a volta da concentração de GPP para o projeto esse problema foi controlado.</p> 
+
+* <p align="justify"> <b> Dificuldade de parear por incompatibilidade de horários</b>: Uma das maiores dificuldades encontradas na <i>sprint</i> passada foi a dificuldade de parear por conta da incompatibilidade de horários, por esse motivo foi criado a agenda de pareamentos, onde os integrantes do time indicam o horário livre para que se possa parear, ou seja, é assumido um compromisso entre a dupla que será cobrado pelo <i>Scrum Master</i>. Essa intervenção surtiu um efeito positivo com um cumprimento maior do pareamento.</p>
+
+* <p align="justify"><b>Entrega das histórias no fim <i>Sprint</i></b>: Esse ponto negativo esta estritamente relacionado com o ponto acima, dessa forma a agenda de pareamento foi criada para mitigar essas falhas. O efeito foi positivo, já que a entrega das funcionalidades foi feita de forma gradativa se comparada com a iteração anterior, isso é evidenciado no <i>burndown</i>.</p>
+
+* <p align="justify"><b>Membro de MDS ausente</b>: Observou-se que um membro de MDS voltou a ficar ausente na iteração passada, não entregando uma história delegada a ele e nem mesmo participou da reunião de revisão/retrospectiva da <i>sprint</i>. Com o objetivo de contornar esse ponto falho, a equipe de Gerência de Projeto delegou a esse indivíduo o pareamento com um dos membros da equipe de GPP, que ficou responsável por cobrar e observar o comportamento do integrante em questão. Essa medida foi bem sucedida, o membro participou de todos os pareamentos marcados cumprindo o que foi planejado.</p>
+
+#### Melhorias
+
+* <p align="justify"></p>
+
+### 1.8 Retrospectiva
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/retrospective.png)
 
@@ -82,19 +104,5 @@
 <p align="justify">Dos pontos positivos da <i>sprint</i> vale destacar algumas como o planejamento conjunto da <i>sprint</i>, segmentação do trabalho durante a <i>sprint</i>, o funcionamento parcial da agenda de pareamento, o amadurecimento da equipe e o aprendizado das tecnologias e das metodologias utilizadas.</p>
 
 <p align="justify">Mesmo que todas as histórias tenham sido entregues, algumas atividades características do <i>Scrum</i>, como o <i>daily meeting</i>, deixaram a desejar, muito pelo fato da dificuldade do encontro presencial e este ser feito via <i>Telegram</i>. Outros pontos negativos foram a dependência de alguns membros em relação ao par no pareamento, dificuldade de seguir política de <i>branches</i> e principalmente a dificuldade de comunicação entre os membros da equipe e com o cliente. Estes dois ultimos são os mais prioritários.</p>
-
-<p align="justify">Na tentativa de melhorar e mitigar os pontos negativos levantados na <i>sprint</i> anterior, foram feitas algumas intervenções:</p>
-
-<p align="justify"><b>Membros de Gerência ausentes</b>: Os membros da equipe de Gerência de Projeto se mantiveram ausentes na <i>sprint</i> passada, por conta do foco em outra matéria. Durante a fase final da <i>Release I</i> a equipe quase que focou exclusivamente no projeto, deixando acumular conteúdo de outras disciplinas, principalmente Desenho de Software. Por este motivo, os membros de GPP ficaram com sobrecarregados com as demais disciplinas. Após uma iteração tanto quanto conturbada, a equipe de Gerência de Projeto voltou o foco, novamente, para a projeto.</p>
-
-<p align="justify"><b><i>Sprint</i> atrasada</b>: A <i>sprint</i> 0 foi iniciada tardiamente, pelo fato do fim da <i>Release I</i> e o foco dos integrantes de GPP estarem voltados a outra disciplina. Com a volta das atenções do grupo de GPP para o projeto a iteração começou na data programada.</p>
-
-<p align="justify"><b>Desorganização da <i>Sprint</i></b>: Como citado no tópico acima, a equipe de GPP estava com foco em outra matéria causando uma desorganização da iteração, visto que o grupo de MDS não tem experiência com a metodologia. Com a volta da concentração de GPP para o projeto esse problema foi controlado.</p> 
-
-<p align="justify"> <b> Dificuldade de parear por incompatibilidade de horários</b>: Uma das maiores dificuldades encontradas na <i>sprint</i> passada foi a dificuldade de parear por conta da incompatibilidade de horários, por esse motivo foi criado a agenda de pareamentos, onde os integrantes do time indicam o horário livre para que se possa parear, ou seja, é assumido um compromisso entre a dupla que será cobrado pelo <i>Scrum Master</i>. Essa intervenção surtiu um efeito positivo com um cumprimento maior do pareamento.</p>
-
-<p align="justify"><b>Entrega das histórias no fim <i>Sprint</i></b>: Esse ponto negativo esta estritamente relacionado com o ponto acima, dessa forma a agenda de pareamento foi criada para mitigar essas falhas. O efeito foi positivo, já que a entrega das funcionalidades foi feita de forma gradativa se comparada com a iteração anterior, isso é evidenciado no <i>burndown</i>.</p>
-
-<p align="justify"><b>Membro de MDS ausente</b>: Observou-se que um membro de MDS voltou a ficar ausente na iteração passada, não entregando uma história delegada a ele e nem mesmo participou da reunião de revisão/retrospectiva da <i>sprint</i>. Com o objetivo de contornar esse ponto falho, a equipe de Gerência de Projeto delegou a esse indivíduo o pareamento com um dos membros da equipe de GPP, que ficou responsável por cobrar e observar o comportamento do integrante em questão. Essa medida foi bem sucedida, o membro participou de todos os pareamentos marcados cumprindo o que foi planejado.</p>
 
 ### 6. Análise do _Product Owner_
