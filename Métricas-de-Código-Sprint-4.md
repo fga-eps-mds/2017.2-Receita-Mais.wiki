@@ -24,15 +24,13 @@
 
 ![AMCC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/amcc_sprint4.png)
 
-<p align="justify">A métrica AMCC, assim como a métrica AMLOC, se mostrou mais aceitável. As classes críticas da <i>sprint</i> anterior foram refatoradas, como citado acima, as validações foram transferidas das classes de formulários para classes de validação.</p>
-<p align="justify">A classe <i>HealthProfessionalForm</i> caiu de TRINTA para UM de AMLOC, representando maior manutenibilidade em relação a iteração passada, de forma semelhante as duas outras classes cŕiticas <i>PatientForm</i> e <i>UpdateUserForm</i> se mostraram também mais manuteníveis nesse quesito. Como foi transferido a responsabilidade de validação para classes de validação,estas se encontram com valores mais altos de Complexidade ciclomática, no entanto bem mais aceitáveis que as classes vistas na <i>sprint</i> precedente.
- Não necessitando de intervenções, apenas um acompanhamento mais atencioso.</p>
+<p align="justify">O time vem mantendo um nível BOM ou ÓTIMO nesta métrico na maior parte das classes. Temos duas classes com o nível REGULAR, entretanto esse nível é obtido pela natureza dos métodos de validação, que tem um nível de complexidade ciclomática maior.</p>
 
 * **CD**
 
 ![CD](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/cd_sprint4.png)
 
-<p align="justify">Essa métrica se mostrou mais aceitável em relação as <i>sprints</i> passadas. Foi inserido em algumas das classes do tipo <i>docstring</i> que documentam melhor o código fonte. Tal como a iteração passada vale ressaltar a que algumas dessas classes são muito pequenas e os integrantes do grupo julgaram não necessitar de comentários.<p>
+<p align="justify"><p>
 
 * **NLM**
 
@@ -47,4 +45,4 @@
 
 ![CR1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/coverage_sprint4.png)
 
-<p align="justify"> Com a adição de novas funcionalidades relacionadas a autenticação dos usuários que englobam requisições de e-mail a cobertura do código decresceu em torno de 1% em relação a iteração anterior, muito pelo fato da falta de conhecimento da equipe em "mockar" tal requisição. Dessa forma alguns arquivos arquivos,como confirmpasswordview.py, resetpasswordview e loginview , relacionados a essa funcionalidade não conseguiram atingir o valor esperado.</p>
+<p align="justify"> O time de desenvolvimento vem mantendo um ótimo nível de cobertura de teste durante toda a <i>Release</i> II, isso se dá por conta do critério de pronto adotado nas histórias onde uma história só pode ser aceita se mantiver a cobertura de código anterior. Entretanto podemos ver ainda algumas classes com o nível de cobertura bem pequeno <i>ConfirmPasswordView</i> e <i>UpdatePasswordView</i>, isso se dá por conta da dificuldade que a equipe vem tendo em testar a requisição de <i>email</i>.</p>
