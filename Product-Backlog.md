@@ -77,12 +77,19 @@
 
 |Id| Eu, como | desejo | para | Pontuação Inicial |
 |--|----------|--------|------|--------|
-|[US01](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/23)|usuário|desejo ativar minha conta|ter acesso as funcionalidades disponíveis no sistema|3|
+|[US26](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/77)|profissional de saúde|criar um receituário| poder realizar minhas prescrições de medicamentos.|13|
+|[US27](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/78)|profissional de saúde|criar um receituário|poder realizar as minhas prescrições de exames.|13|
+|[US28](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/79)|profissional de saúde|criar um receituário|poder realizar as minhas prescrições de recomendações.|13|
+|[US31](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/101)|usuário|poder ter feedback sobre as mensagens|ter mais controle acerca das mesmas.||
+|[US32](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/104)|usuário|arquivar uma conversa|organizar a minha caixa de mensagem.||
+|[US33](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/106)|profissional de saúde|adicionar vias dinamicamente|poder facilitar a prescrição dos medicamentos.|13|
+|[US38](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/129)|profissional de saúde|prescrever uma receita com um paciente já cadastrado|agilizar o processo de prescrição.||
+|[US40](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/131)|profissional de saúde|aprimorar o layout da aplicação|melhorar a experiência de usuário.||
 
 #### _Technical stories_
 
 ### Histórias Excluídas
 
-|Id| Eu, como | desejo | para | Pontuação Inicial |
-|--|----------|--------|------|--------|
-|[US01](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/23)|usuário|desejo ativar minha conta|ter acesso as funcionalidades disponíveis no sistema|3|
+|Id| Eu, como | desejo | para | Pontuação Inicial | Motivo |
+|--|----------|--------|------|--------|--|
+|[US19](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/66)|profissional de saúde|criar um receituário|poder realizar as minhas prescrições a um paciente|13|Essa história foi derivada em outras 3 histórias|
