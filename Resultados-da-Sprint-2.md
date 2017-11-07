@@ -23,14 +23,19 @@
 
 <p align="justify">Porém como se pode notar no burndown acima, ao fim da sprint não foram completados todos os pontos planejados, ficando um débito de 18 pontos.</p>
 
+### 1.4 Gráfico de _commits_
 
-### 1.4 _Velocity_
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/commits.png)
+
+
+### 1.5 _Velocity_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/velocity.png)
 
 <p align="justify">Como todas as histórias foram entregues e o grupo de Gerência de Projeto começou a participar ativamente do desenvolvimento do projeto o <i>velocity</i> aumento em relação ao anterior. Mesmo com o aumento do <i>velocity</i> não é possível afirmar que este indicador está em um estado bom ou ruim, visto que o é buscado  que o <i>velocity</i> fique em um estado de entropia, ou seja, busca-se uma constância do <i>velocity</i> em relação a todas as <i>sprints</i>.</p>
 
-### 1.5 Quadro de Conhecimento
+
+### 1.6 Quadro de Conhecimento
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/knowledge.png)
 
