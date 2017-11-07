@@ -1,6 +1,6 @@
 ---
 
-<p align="justify"></p>
+<p align="justify">O time de desenvolvimento vem mantendo um bom nível de manutenibilidade do código olhando as métricas no geral. Essas métricas servem para que o time mantenha um nível mínimo de qualidade no código, pois sabe-se que esse projeto será evoluído no fúturo.</p>
 
 ---
 
