@@ -18,14 +18,18 @@
 
 <p align="justify">Há de fato um equívoco no planejamento pois algumas histórias foram subestimadas quanto a sua dificuldade e por isso ficaram de dívida técnicas.</p>
 
+### 1.4 Gráfico de _commits_
 
-### 1.4 _Velocity_
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_03/commits.png)
+
+
+### 1.5 _Velocity_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_03/velocity.png)
 
 <p align="justify">A maioria das histórias foram entregues, algumas não foram entregues devido a não atenderem os critérios de aceitação, ou o <i>pull request</i> ter sido realizado após o fim da <i>sprint</i>. Essa <i>sprint</i> foi um risco que a equipe assumiu em pegar a maior quantidade de ponto possível para tentar mitigar a parte que era considerada a mais crítica do projeto, que se trata da prescrição. Essa parte é onde todos os pontos do projeto se encaixam e precisa de uma maior atenção da equipe, pois o próprio cliente falou que o mais importante no sistema é conseguir realizar uma prescrição médica. As histórias que não foram entregues ficaram de dívida técnica para a próxima <i>sprint</i>.</p>
 
-### 1.5 Quadro de Conhecimento
+### 1.6 Quadro de Conhecimento
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_03/knowledge.png)
 
