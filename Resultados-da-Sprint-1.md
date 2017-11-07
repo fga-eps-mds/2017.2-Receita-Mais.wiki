@@ -83,11 +83,12 @@
 
 * <p align="justify"> <b>Separar os pareamentos por horários disponíveis dos membros</b>: Não é possível priorizar que as duplas sejam formadas por um pareamento por horário livre devido a nossa política de pareamentos para disseminar o conhecimento entre os membros do grupo, porém não é necessário que o desenvolvimento seja sempre feito durante os pareamentos.</p>
 
-* <p align="justify"> <b>Ter um maior controle dos horários em que os pareamentos serão realizados</b>: Assim como no item anteirior a agenda de pareamentos foi adotada para .</p>
-* <p align="justify"> <b>Seguir mais a metodologia ágil</b>:.</p>
-* <p align="justify"> <b>Sprint ser mais organizada</b>:</p>
-* <p align="justify"> <b>Gerir melhor no ágil</b>:</p>
+* <p align="justify"> <b>Ter um maior controle dos horários em que os pareamentos serão realizados</b>: Assim como no item anterior a agenda de pareamentos foi adotada para mitigar o problema de horários da equipe.</p>
 
+* <p align="justify"> <b>Seguir mais a metodologia ágil</b>: Alguns rituais do ágil não foram do ágil não foram seguidos ou ignorados durante a primeira <i>sprint</i> como as reuniões diárias e planejamento da <i>sprint</i>.
+  O planejamento da <i>sprint</i> foi feito com todo o time, incluindo a derivação de algumas histórias e atribuição de pontuação à elas. O <i>daily meeting</i> foi feito diariamente pelo <i>Telegram</i>, esse foi um problema apontado durante a <i>sprint</i>, que não foi muito esclarecedor do que as duplas estavam fazendo, bem como suas dificuldades.</p>
+
+* <p align="justify"> <b>Sprint ser mais organizada</b>: Como a equipe de GPP não estava presente e nenhum dos membros de MDS tinham experiência com a metodologia ágil a equipe de MDS relatou desorganização da <i>sprint</i>. Com a volta dos membros de GPP para o projeto, observou-se que a <i>sprint 1</i>, em comparação com a anterior, foi mais organizada tanto em termos de planejamento quanto de execução.</p>
 
 ### 1.8 Retrospectiva
 
