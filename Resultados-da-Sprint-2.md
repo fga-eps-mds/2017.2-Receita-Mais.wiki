@@ -59,9 +59,9 @@
 
 ### 5. Análise do _Scrum Master_
 
-<p align="justify">Durante a <i>sprint 2</i> o time mostrou uma evolução, principalmente técnica, em relação a <i>sprint 1</i>. Isso fez com que ajustes necessárias para a continuação do projeto fossem realizados e novas funcionalidades integradas ao produto. </p>
+<p align="justify">Durante a <i>sprint 2</i> o time mostrou uma evolução, principalmente técnica, em relação a <i>sprint 1</i>. Isso fez com que ajustes necessários para a continuação do projeto fossem realizados e novas funcionalidades integradas ao produto. </p>
 
-<p align="justify">Entre os principais pontos positivos dessa sprint temos uma certa independência adquirida por alguns membros de MDS, conseguindo ter mais confiança em suas ações e precisando menos do apoio dos membros de GPP.Porém entre os pontos negativos principais do projeto esta o conflito de horário, o que impossibilita que algumas atividades do SCRUM sejam realizadas de forma correta, como a atividade do daily.</p>
+<p align="justify">Entre os principais pontos positivos dessa sprint temos uma certa independência adquirida por alguns membros de MDS, conseguindo ter mais confiança em suas ações e precisando menos do apoio dos membros de GPP. Porém entre os pontos negativos principais do projeto está o conflito de horário, o que impossibilita que algumas atividades do SCRUM sejam realizadas de forma correta, como a atividade do daily.</p>
 
 <p align="justify">Porém durante a sprint foram tomadas medidas que auxiliaram na resolução de problemas da sprint passada, entre elas temos: </p>
 
