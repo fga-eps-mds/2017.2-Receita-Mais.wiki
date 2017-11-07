@@ -123,6 +123,8 @@ A versão da release da sprint pode ser vista em: versão [v0.6.0](https://githu
 
 <p align="justify">Como chegamos na metade da <i>Release</i> II, a equipe de GPP resolveu passar um questionário ao cliente, para o mesmo fazer uma análise em relação ao projeto até então. Pode-se ver abaixo as perguntas e respostas do mesmo:</p>
 
+<p align="justify">Vale-se ressaltar que utilizamos uma escala de 0 à 5 em algumas perguntas, onde 0 é inexistente e 5 é excelente.</p>
+
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/levantamento1.png)
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/levantamento2.png)
