@@ -77,7 +77,9 @@
 
 |Id| Eu, como | desejo | para | Pontuação Inicial |
 |--|----------|--------|------|--------|
-|[US01](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/23)|usuário|desejo ativar minha conta|ter acesso as funcionalidades disponíveis no sistema|3|
+|[US26](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/77)|profissional de saúde|criar um receituário| poder realizar minhas prescrições de medicamentos.|13|
+|[US27](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/78)|profissional de saúde|criar um receituário|poder realizar as minhas prescrições de exames.|13|
+|[US28](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/79)|profissional de saúde|criar um receituário|poder realizar as minhas prescrições de recomendações.|13|
 
 #### _Technical stories_
 
