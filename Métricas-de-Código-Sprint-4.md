@@ -1,6 +1,6 @@
 ---
 
-<p align="justify">Ao contrário da <i>sprint</i> passada, na <i>sprint</i> 1 houve o acréscimo de novas funcionalidades. Portanto, o acréscimo de novas classes  proporcionando um aumento relativamente grande em relação a iteração anterior. Além disso foram observadas algumas pendência técnicas muito relacionadas ao entendimento e complexidade do código fonte. No geral, as métricas ao final dessa <i>sprint</i> se mostraram de forma mais coesa em comparação com as iterações anteriores. Em contrapartida com essa afirmação algumas outras se mostraram com uma leve queda, como a cobertura de código.</p>
+<p align="justify"></p>
 
 ---
 
@@ -10,14 +10,15 @@
 
 ![LOC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/loc_sprint4.png)
 
-<p align="justify">O LOC da grande maioria das classes permanece Ótimo, seguindo os parâmetros utilizados. Excetua-se a classe de validação dos campos referentes ao usuário <i>UserValidator</i> que apresenta um LOC considerado BOM, não é necessário nenhum tipo de intervenção pois a métrica indica uma provável facilidade de manutenibilidade do código fonte, mesmo piorando um pouco.</p>
+<p align="justify">O LOC da grande maioria das classes permanece Ótimo, seguindo os parâmetros utilizados. Excetua-se a classe de criação da prescrição na <i>view</i> <i>CreatePrescriptionView</i> que apresenta um LOC considerado REGULAR, sendo necessário ter uma atenção maior à mesma. É aconselhado que o time dê uma revisada na mesma, para caso enxergue alguma funcionalidade que não deva pertencer a classe. </p>
 
 * **AMLOC**
 
 ![AMLOC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/amloc_sprint4.png)
 
-<p align="justify">A métrica de AMLOC mostrou-se mais coerente ao final dessa <i>sprint</i>. Observa-se, pela tabela acima que classes que estavam sobrecarregadas, com média de muitas linhas por método, foram refatoradas como as classes <i>HealthProfessionalForm</i> e <i>PatientForm</i>, as validações foram transferidas para outras classes.</p>
-<p align="justify">Assim como as classes <i>HealthProfessionalForm</i> e <i>PatientForm</i> outras classes se encontram em nível REGULAR, não é necessário ações de controle sobre essas classes, todavia é necessário uma atenção para que estas não se tornem muito complexas nas próximas iterações.</p>
+<p align="justify">A métrica de AMLOC mostrou-se coerente ao final dessa <i>sprint</i>. Pode ser observado algumas classes com um nível REGULAR, ou seja, que precisa de uma atenção maior conforme o decorrer das próximas <i>sprints</i>. Dessas classes julgadas como REGULAR, temos a <i>ComposeView</i> que por conta de se ter muitos atributos para serem inicializados ao se criar uma mensagem, teve um acréscimo na métrica, e a <i>ConfirmPasswordForm</i> que por mais que a métrica aponte o resultado 24 para a mesma, esse número é acrescido por conta de algumas variáveis da classe que não são colocadas em métodos, se formos contar as linhas da classe realmente, teriamos um AMLOC de 9.</p>
+
+<p align="justify">Por fim, vale ressaltar que o time vem mantendo um nível BOM ou ÓTIMO no restante das classes.</p>
 
 * **AMCC**
 
