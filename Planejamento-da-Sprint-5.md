@@ -39,7 +39,7 @@
 
 ## 3. Agenda de Pareamento
 
-
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/agenda.png)
 
 ## 4. Priorização
 
