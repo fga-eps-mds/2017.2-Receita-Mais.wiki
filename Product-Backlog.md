@@ -77,9 +77,13 @@
 
 |Id| Eu, como | desejo | para | Pontuação Inicial |
 |--|----------|--------|------|--------|
+|[US21](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/67)|usuário|ter a opção de recuperar minha senha| ter acesso ao sistema caso a esqueça.||
+|[US22](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/68)|usuário |visualizar o sistema em dois idiomas diferentes|poder compreender mais facilmente o sistema de acordo com meu idioma ||
+|[US25](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/82)|profissional de saúde|vincular paciente|estabelecer relação com o paciente.||
 |[US26](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/77)|profissional de saúde|criar um receituário| poder realizar minhas prescrições de medicamentos.|13|
 |[US27](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/78)|profissional de saúde|criar um receituário|poder realizar as minhas prescrições de exames.|13|
 |[US28](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/79)|profissional de saúde|criar um receituário|poder realizar as minhas prescrições de recomendações.|13|
+|[US29](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/114)|usuário| adicionar uma imagem ao meu perfil|poder me identificar.||
 |[US31](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/101)|usuário|poder ter feedback sobre as mensagens|ter mais controle acerca das mesmas.||
 |[US32](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/104)|usuário|arquivar uma conversa|organizar a minha caixa de mensagem.||
 |[US33](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/106)|profissional de saúde|adicionar vias dinamicamente|poder facilitar a prescrição dos medicamentos.|13|
