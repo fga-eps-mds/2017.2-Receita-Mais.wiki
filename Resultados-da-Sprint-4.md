@@ -117,6 +117,13 @@ A versão da release da sprint pode ser vista em: versão [v0.6.0](https://githu
 
 ### 5. Análise do _Scrum Master_
 
+
+<p align="justify"> Essa <i>sprint</i> tinha um intuito além do de apenas produzir, ela também foi uma <i>sprint</i> para a equipe desestressar e recuperar o ânimo, que vinham sendo grandes riscos para o andamento do projeto. Ao se trazer uma <i>sprint</i> um pouco mais calma para o time, depois de quatro <i>sprints</i> intensas, o time tende a se recuperar do <i>stress</i> causado pela faculdade de uma maneira melhor, e então conseguirá chegar até o final do projeto com ânimo.</p>
+
+<p align="justify"> Entretanto, essa <i>sprint</i> de certa forma mais leve foi apenas em decorrência de não termos pegados histórias mais complexas. Mas tentamo compensar um pouco trazendo alguns déficits que já tinham sido enxergados anteriormente no projeto.</p>
+
+<p align="justify"> Por fim, vale a pena dizer que ainda que não tenham sido pegos histórias tão complexas como nas <i>sprints</i> passadas, a <i>sprint</i> foi muito focada em conseguir matar os déficits de melhorias e pontos negativos que vinham sendo enxergados. Pode-se dizer que o desempenho da equipe foi muito bom enxergando o cenário como um todo, onde boa parte da equipe não pôde dar foco no projeto durante boa parte da <i>sprint</i> em decorrência dos pontos já citados no relatório.</p>
+
 ### 6. Análise do _Product Owner_
 
 ### 7. Análise do cliente em relação ao projeto
