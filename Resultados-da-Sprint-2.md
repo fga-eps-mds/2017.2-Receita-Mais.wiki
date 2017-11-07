@@ -37,7 +37,7 @@
 
 ### 1.6 Quadro de Conhecimento
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/knowledge.png)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/quadroconhecimento.png)
 
 <p align="justify">O nível de conhecimento dos membros melhorou, principalmente em relação a parte do <i>front-end</i> do projeto. Isso é importante para a continuação do projeto, pois mostra que os membros estão se tornando mais confiantes em relação ao projeto como todo.
 
