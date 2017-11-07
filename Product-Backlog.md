@@ -83,6 +83,6 @@
 
 ### Histórias Excluídas
 
-|Id| Eu, como | desejo | para | Pontuação Inicial |
-|--|----------|--------|------|--------|
-|[US01](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/23)|usuário|desejo ativar minha conta|ter acesso as funcionalidades disponíveis no sistema|3|
+|Id| Eu, como | desejo | para | Pontuação Inicial | Motivo |
+|--|----------|--------|------|--------|--|
+|[US19](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/66)|profissional de saúde|criar um receituário|poder realizar as minhas prescrições a um paciente|13|Essa história foi derivada em outras 3 histórias|
