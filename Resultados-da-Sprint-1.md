@@ -26,6 +26,8 @@
 
 ### 1.1 Fechamento da _Sprint_
 
+A versão da release da sprint pode ser vista em: versão [v0.3.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v0.3)
+
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/pointscompleted.png)
 
 <p align="justify"> Todas as histórias planejadas para a <i>sprint</i> foram concluídas. As histórias planejadas para a <i>sprint</i> foram feitas principalmente pela dependência das outras histórias levantadas, como consequência houve a consolidação do conhecimento da equipe em relação ao desenvolvimento de CRUD's (<i>Create, Read, Update e Delete</i>) na tecnologia utilizada.</p>
