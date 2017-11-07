@@ -1,4 +1,25 @@
 ------
+
+[1. Indicadores de Qualidade do Processo](#1-indicadores-de-qualidade-do-processo)
+
+* [1.1 Fechamento da _Sprint_](#11-fechamento-da-sprint)
+* [1.2 Agenda de Pareamento](#12-agenda-de-pareamento)
+* [1.3 _Burndown_](#13-burndown)
+* [1.4 _Velocity_](#14-velocity)
+* [1.5 Quadro de Conhecimento](#15-quadro-de-conhecimento)
+* [1.6 Retrospectiva](#16-retrospectiva)
+
+[2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
+
+[3. Relatório de Gamificação](#3-relatório-de-gamificação)
+
+[4. EVM](#4-evm) 
+* [4.1 Gráficos](#41-gráficos) 
+
+[5. Análise do _Scrum Master_](#5-análise-do-scrum-master)  
+
+[6. Análise do _Product Owner_](#6-análise-do-product-owner)  
+
 ------
 
 ## 1. Indicadores de Qualidade do Processo
@@ -41,7 +62,17 @@
 
 <p align="justify">O nível de conhecimento dos membros melhorou, principalmente em relação a parte do <i>front-end</i> do projeto. Isso é importante para a continuação do projeto, pois mostra que os membros estão se tornando mais confiantes em relação ao projeto como todo.
 
-### 1.6 Retrospectiva
+### 1.7 Melhorias em relação a Sprint 1
+
+<p align="justify">Seguir a agenda de pareamento: Nessa sprint a agenda de pareamento foi seguida de forma mais assídua pelos membros, possibilitando que os pareamentos ocorressem.</p>
+
+<p align="justify">Mais confiança nas decisões: Como citado anteriormente, alguns membros de MDS conseguiram alcançar uma maior independência, tomando assim suas próprias decisões para a realização da implementação do projeto. Essa confiança nas decisões também trouxeram aos membros uma responsabilidade, aceitando mais os erros que cometeram.</p>
+
+<p align="justify">Melhorar comunicação entre os membros com o cliente: Passaram a ser realizadas reuniões semanais com o cliente. Esta reunião sempre esta acontecendo no período noturno a cada terça feira. Nessa reunião estão presentes os membros de GPP e alguns membros de MDS que se tornam representantes de MDS.</p>
+
+<p align="justify">Seguir as políticas do repositório: Nesta sprint tivemos menos problemas com o desrespeito as políticas previamente definidas, pois os membros agora as seguem respeitando os padrões definidos.</p>
+
+### 1.8 Retrospectiva
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/retrospective.png)
 
@@ -63,14 +94,3 @@
 
 <p align="justify">Entre os principais pontos positivos dessa sprint temos uma certa independência adquirida por alguns membros de MDS, conseguindo ter mais confiança em suas ações e precisando menos do apoio dos membros de GPP. Porém entre os pontos negativos principais do projeto está o conflito de horário, o que impossibilita que algumas atividades do SCRUM sejam realizadas de forma correta, como a atividade do daily.</p>
 
-<p align="justify">Porém durante a sprint foram tomadas medidas que auxiliaram na resolução de problemas da sprint passada, entre elas temos: </p>
-
-<p align="justify">Seguir a agenda de pareamento: Nessa sprint a agenda de pareamento foi seguida de forma mais assídua pelos membros, possibilitando que os pareamentos ocorressem.</p>
-
-<p align="justify">Mais confiança nas decisões: Como citado anteriormente, alguns membros de MDS conseguiram alcançar uma maior independência, tomando assim suas próprias decisões para a realização da implementação do projeto. Essa confiança nas decisões também trouxeram aos membros uma responsabilidade, aceitando mais os erros que cometeram.</p>
-
-<p align="justify">Melhorar comunicação entre os membros com o cliente: Passaram a ser realizadas reuniões semanais com o cliente. Esta reunião sempre esta acontecendo no período noturno a cada terça feira. Nessa reunião estão presentes os membros de GPP e alguns membros de MDS que se tornam representantes de MDS.</p>
-
-<p align="justify">Seguir as políticas do repositório: Nesta sprint tivemos menos problemas com o desrespeito as políticas previamente definidas, pois os membros agora as seguem respeitando os padrões definidos.</p>
-
-### 6. Análise do _Product Owner_
