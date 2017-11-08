@@ -92,6 +92,8 @@ Uma história de usuário está pronta quando as seguintes atividades forem fina
 
 ## 8. _Roadmap_
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/planejamento/roadmap.png)
+
 ## 9. Quadros de conhecimento
 
 ### 9.1 Inicial
