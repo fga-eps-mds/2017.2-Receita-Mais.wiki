@@ -125,9 +125,7 @@ A versão da release da sprint pode ser vista em: versão [v0.6.0](https://githu
 
 <p align="justify"> Por fim, vale a pena dizer que ainda que não tenham sido pegos histórias tão complexas como nas <i>sprints</i> passadas, a <i>sprint</i> foi muito focada em conseguir matar os déficits de melhorias e pontos negativos que vinham sendo enxergados. Pode-se dizer que o desempenho da equipe foi muito bom enxergando o cenário como um todo, onde boa parte da equipe não pôde dar foco no projeto durante boa parte da <i>sprint</i> em decorrência dos pontos já citados no relatório.</p>
 
-### 6. Análise do _Product Owner_
-
-### 7. Análise do cliente em relação ao projeto
+### 6. Análise do cliente em relação ao projeto
 
 <p align="justify">Como chegamos na metade da <i>Release</i> II, a equipe de GPP resolveu passar um questionário ao cliente, para o mesmo fazer uma análise em relação ao projeto até então. Pode-se ver abaixo as perguntas e respostas do mesmo:</p>
 
