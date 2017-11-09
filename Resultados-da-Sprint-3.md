@@ -63,10 +63,11 @@
 
 ## 2. Indicadores de Qualidade do Código
 
+<p align="justify">As métricas de qualidade de código da <i>sprint</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-3">Métricas da <i>sprint</i> 3</a>.</p>
 
 ## 3. Relatório de Gamificação
 
-<p align="justify"> O relatório de gamificação se encontra na seguinte página <a href="#">Relatório de Gamificação da <i>sprint</i> 2</a>.</p>
+<p align="justify"> O relatório de gamificação se encontra na seguinte página <a href="#">Relatório de Gamificação da <i>sprint</i> 3</a>.</p>
 
 ## 4. EVM
 
