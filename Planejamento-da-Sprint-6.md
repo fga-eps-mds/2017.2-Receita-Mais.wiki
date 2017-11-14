@@ -6,13 +6,13 @@
 
 **Duração**: Uma Semana
 
-**Dívidas Passadas**:  pontos
+**Dívidas Passadas**: 21 pontos
 
-**Pontos Planejados**: pontos
+**Pontos Planejados**: 47 pontos
 
 **Pontos Adicionados**: 0 pontos
 
-**Pontos Totais**: pontos
+**Pontos Totais**: 68 pontos
 
 -------
 [1. Papéis](#1-papéis)
