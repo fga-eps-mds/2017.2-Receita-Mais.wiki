@@ -1,4 +1,4 @@
-**Número da _Sprint_**: 6
+**Número da _Sprint_**: 7
 
 **Data de Início**: 19/11/2017
 
