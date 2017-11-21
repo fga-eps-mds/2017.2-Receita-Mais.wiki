@@ -34,6 +34,7 @@ Quantidade de <i>Sprints</i>: 10 <i>sprints</i>
 | 29/10 | 19:00 | Não presencial - Hangout | Planejamento da Sprint 4 |
 | 03/11 | 08:30 | Não presencial - Hangout | Revisão e retrospectiva da sprint 4 e Planejamento da Sprint 5 |
 | 10/11 | 14:00 | Presencial  | Revisão e retrospectiva da sprint 5 e Planejamento da Sprint 6 |
+| 18/11 | 13:00 | Presencial  | Revisão e retrospectiva da sprint 6 e Planejamento da Sprint 7 |
 
 ## 3. _Daily Meeting_
 
