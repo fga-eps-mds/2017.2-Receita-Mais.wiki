@@ -180,5 +180,5 @@
 [Sprint Planning 6]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Planejamento-da-Sprint-6
 [Sprint Results 6]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Resultados-da-Sprint-6
 
-[Sprint Planning 7]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Planejamento-da-Sprint-6
-[Sprint Results 7]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Resultados-da-Sprint-6
+[Sprint Planning 7]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Planejamento-da-Sprint-7
+[Sprint Results 7]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Resultados-da-Sprint-7
