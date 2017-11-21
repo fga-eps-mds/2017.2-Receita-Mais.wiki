@@ -31,6 +31,8 @@
 
 ## 1. Papéis
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_07/papeis.png)
+
 ## 2. Pareamento
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_07/pareamento.png)
