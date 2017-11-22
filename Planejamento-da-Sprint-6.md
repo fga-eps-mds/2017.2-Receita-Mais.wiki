@@ -6,7 +6,7 @@
 
 **Duração**: Uma Semana
 
-**Dívidas Passadas**: 16 pontos
+**Dívidas Passadas**: 21 pontos
 
 **Pontos Planejados**: 47 pontos
 
