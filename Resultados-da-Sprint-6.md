@@ -1,0 +1,98 @@
+
+------
+
+[1. Indicadores de Qualidade do Processo](#1-indicadores-de-qualidade-do-processo)
+
+* [1.1 Fechamento da _Sprint_](#11-fechamento-da-sprint)
+* [1.2 Agenda de Pareamento](#12-agenda-de-pareamento)
+* [1.3 _Burndown_](#13-burndown)
+* [1.4 Gráfico de _commits_](#14-grafico-de-commits)
+* [1.5 _Velocity_](#15-velocity)
+* [1.6 Quadro de Conhecimento](#16-quadro-de-conhecimento)
+* [1.7 Melhorias em relação a _Sprint_ 0](#17-melhorias-em-relação-a-sprint-0)
+* [1.8 Retrospectiva](#16-retrospectiva)
+
+[2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
+
+[3. Relatório de Gamificação](#3-relatório-de-gamificação)
+
+[4. EVM](#4-evm) 
+* [4.1 Gráficos](#41-gráficos) 
+
+[5. Análise do _Scrum Master_](#5-análise-do-scrum-master)  
+
+------
+
+## 1. Indicadores de Qualidade do Processo
+
+### 1.1 Fechamento da _Sprint_
+
+A versão da release da sprint pode ser vista em: versão [v0.8.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v0.8)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/resultado_sprint6.png)
+
+<p align="justify">Nesta <i>sprint</i> o time conseguiu ter um bom andamento em relação as histórias devidas da <i>sprint</i> passada, além de ter conseguido terminar quase todas as histórias da <i>sprint</i>. Duas histórias não foram completadas, a <i>US45-PrescripeCopy</i> e a <i>TS20-TestJavascript</i>, entretanto a <b>TS20</b> é uma história que vem sendo arrastada há 3 <i>sprints</i> por conta de um membro do grupo que não faz nada (Michel), membro esse que deixou o grupo nessa <i>sprint</i>.</p>
+
+<p align="justify">Durante toda a semana a equipe conseguiu manter um bom ritmo de trabalho, fato esse que pode ser evidenciado tanto no quadro de <i>commits</i>, assim como no <i>burndown</i>.</p>
+
+<p align="justify">A <i>sprint</i> pode ter sido considerado um sucesso, pois as principais funcionalidades da mesma foram feitas.</p>
+
+### 1.2 Agenda de Pareamento
+
+<p align="justify">A agenda de pareamento deixou de ser cobrada.</p>
+
+### 1.3 _Burndown_
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/burndown_sprint6.png)
+
+<p align="justify">O <i>burndown</i> dessa <i>sprint</i> consegue demonstrar juntamente com o quadro de <i>commits</i> a intensidade de trabalho da equipe, com a mesma conseguindo matar as dívidas da <i>sprint</i> passada logo no começo da <i>sprint</i>, e conseguindo manter um bom ritmo de trabalho durante a semana.</p>
+
+<p align="justify">Um fator que vinha atrapalhando o time durante o desenvolvimento das <i>sprints</i> seguintes em algumas <i>sprints</i> era o fato de as dívidas estarem consumindo um tempo um pouco grande. O que não aconteceu nesta <i>sprint</i>.</p>
+
+<p align="justify">Por fim, pode-se ver que tivemos ainda duas histórias como dívida, entretanto como já falado anteriormente uma delas é em detrimento de um membro ter abandonado o grupo, e a outra foi pela dificuldade de implementação da mesma, mas esta está bem encaminhada.</p>
+
+### 1.4 Gráfico de _commits_
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/commits.png)
+
+<p align="justify">Com o nosso gráfico de <i>commits</i> pode-se ter uma idéia melhor de como se distribuiu o trabalho durante toda a <i>sprint</i>. Como esperado, tem-se um volume maior de trabalho no final da semana, entretanto pode-se ver ainda que a equipe conseguiu manter um ritmo de trabalho durante toda a <i>sprint</i> não ficando parada sequer um dia.</p>
+
+### 1.5 _Velocity_
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/velocity_sprint4.png)
+
+<p align="justify">O <i>velocity</i> da equipe aumentou mais um pouco em relação a <i>sprint</i> passada, tendo como principal motivo as dívidas que foram satisfeitas durante a <i>sprint</i>.</p>
+
+### 1.6 Quadro de Conhecimento
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/knowledge.png)
+
+<p align="justify">Pode-se ver uma melhora no conhecimento de parte dos membros do grupo, principalmente em relação a linguagem de desenvolvimento do sistema <i>(Python)</i> e ao <i>framework</i> utilizado <i>(Django)</i>. Isso evidência que a equipe tem uma maturidade melhor em relação ao desenvolvimento do sistema, e é mais um fator que auxilia no crescimento do <i>burndown</i>, aumentando a produtividade da equipe.</p>
+
+### 1.7 Melhorias em relação à sprint 5
+
+<p align="justify">Um fator muito importante de se visualizar tanto ao final como no decorrer da <i>sprint</i> é o que deu errado na <i>sprint</i> anterior, assim como suas melhorias propostas. Essas informações faz com que o <i>Scrum Master</i> tenha locais específicos para agir e garantir uma melhora. Logo serão elencados abaixo os principais pontos negativos e melhorias propostas da <i>sprint</i> 5, assim como as ações tomadas.</p>
+
+### 1.8 Retrospectiva da sprint 6
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/retrospectiva_sprint6.png)
+
+## 2. Indicadores de Qualidade do Código
+
+<p align="justify">As métricas de qualidade de código da <i>sprint</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-6">Métricas da <i>sprint</i> 6</a>.</p>
+
+## 3. Relatório de Gamificação
+
+<p align="justify"> O relatório de gamificação se encontra na seguinte página <a href="#">Relatório de Gamificação da <i>sprint</i> 6</a>.</p>
+
+## 4. EVM
+
+#### 4.1 Gráficos
+
+### 5. Análise do _Scrum Master_
+
+<p align="justify"> Essa <i>sprint</i> teve um peso maior para os membros de MDS, pois foi acordado entre a equipe que a equipe de GPP não focaria muito na matéria durante essa <i>sprint</i> por conta de outras matérias da faculdade. Logo a <i>sprint</i> acabou sendo um teste para verificar se a equipe de MDS conseguia dar andamento no trabalho sem necessitar de interferência da equipe de GPP.</p>
+
+<p align="justify"> Conforme os resultados apresentados e visualização do trabalho feito durante a semana, pode-se perceber que a equipe de MDS conseguiu dar um andamento no trabalho, assim como manter um ritmo de trabalho bom aumentando a quantidade de pontos feitos, ainda que estivesse com alguns membros a menos (Alunos de GPP). Vale ressaltar uma das pessoas chaves para esse crescimento durante essa <i>sprint</i> que foi a Natália, que demonstrou um amadurecimento em relação a linguagem muito grande.</p>
+
+<p align="justify"> Por fim, podemos verificar tanto com os dados relatados assim como na visão do <i>Scrum Master</i> que a equipe conseguiu ter um bom ritmo de trabalho, e a mesma está qualificada para terminar o projeto com sucesso.</p>
