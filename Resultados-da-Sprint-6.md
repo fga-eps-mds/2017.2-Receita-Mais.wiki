@@ -59,7 +59,7 @@ A versão da release da sprint pode ser vista em: versão [v0.8.0](https://githu
 
 ### 1.5 _Velocity_
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/velocity_sprint4.png)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/velocity_sprint6.png)
 
 <p align="justify">O <i>velocity</i> da equipe aumentou mais um pouco em relação a <i>sprint</i> passada, tendo como principal motivo as dívidas que foram satisfeitas durante a <i>sprint</i>.</p>
 
