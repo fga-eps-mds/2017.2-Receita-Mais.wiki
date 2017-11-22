@@ -45,7 +45,7 @@
 
 <p align="justify"> A priorização das histórias da <i>sprint</i> foi feita ainda com base no <i>core</i> da aplicação, o receituário. As principais  funcionalidades priorizadas para essa  iteração foram:  o <i>autosave</i>, a divisão da prescrição dos medicamentos em vias de ingestão/aplicação (oral, nasal, intravenosa, etc.) além de algumas funcionalidades mais pontuais como listagem das prescrições feitas e vinculação dos usuários às prescrições .</p>
 
-<p align="justify">Agumas dívidas da <i>sprint</i> passada serão concluidas durante a iteração atual. Essas histórias não foram terminadas ou não puderam ser integradas ao término da <i>sprint</i> anterior.</p>
+<p align="justify">Algumas dívidas da <i>sprint</i> passada serão concluidas durante a iteração atual. Essas histórias não foram terminadas ou não puderam ser integradas ao término da <i>sprint</i> anterior.</p>
 
 ## 5. Mudanças
 
