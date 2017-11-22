@@ -31,6 +31,8 @@ A versão da release da sprint pode ser vista em: versão [v0.8.0](https://githu
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/resultado_sprint6.png)
 
+> Ignore as palavras dentro da coluna estado, e considere apenas a cor: Verde = Concluida, Vermelho = Pendente
+
 <p align="justify">Nesta <i>sprint</i> o time conseguiu ter um bom andamento em relação as histórias devidas da <i>sprint</i> passada, além de ter conseguido terminar quase todas as histórias da <i>sprint</i>. Duas histórias não foram completadas, a <i>US45-PrescripeCopy</i> e a <i>TS20-TestJavascript</i>, entretanto a <b>TS20</b> é uma história que vem sendo arrastada há 3 <i>sprints</i> por conta de um membro do grupo que não faz nada (Michel), membro esse que deixou o grupo nessa <i>sprint</i>.</p>
 
 <p align="justify">Durante toda a semana a equipe conseguiu manter um bom ritmo de trabalho, fato esse que pode ser evidenciado tanto no quadro de <i>commits</i>, assim como no <i>burndown</i>.</p>
