@@ -9,7 +9,7 @@
 * [1.4 Gráfico de _commits_](#14-grafico-de-commits)
 * [1.5 _Velocity_](#15-velocity)
 * [1.6 Quadro de Conhecimento](#16-quadro-de-conhecimento)
-* [1.7 Melhorias em relação a _Sprint_ 0](#17-melhorias-em-relação-a-sprint-0)
+* [1.7 Melhorias em relação a _Sprint_ 5](#17-melhorias-em-relação-a-sprint-5)
 * [1.8 Retrospectiva](#16-retrospectiva)
 
 [2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
