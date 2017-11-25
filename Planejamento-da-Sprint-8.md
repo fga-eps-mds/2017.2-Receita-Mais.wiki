@@ -19,13 +19,11 @@
 
 [2. Pareamento](#2-pareamento)
 
-[3. Agenda de pareamento](#3-agenda-de-pareamento)
+[3. Priorização](#3-priorização)
 
-[4. Priorização](#4-priorização)
+[4. Mudanças](#4-mudanças)
 
-[5. Mudanças](#4-mudanças)
-
-[6. Histórias da _Sprint_](#5-histórias-da-sprint)
+[5. Histórias da _Sprint_](#5-histórias-da-sprint)
 
 -------
 
