@@ -42,6 +42,10 @@
  * [Planejamento][Sprint Planning 7]
  * [Resultados][Sprint Results 7]
 
+ ### **_Sprint 8_**
+ * [Planejamento][Sprint Planning 8]
+ * [Resultados][Sprint Results 8]
+
 <h1>Release I</h1>
 
 <ul>
@@ -182,3 +186,6 @@
 
 [Sprint Planning 7]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Planejamento-da-Sprint-7
 [Sprint Results 7]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Resultados-da-Sprint-7
+
+[Sprint Planning 8]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Planejamento-da-Sprint-8
+[Sprint Results 8]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Resultados-da-Sprint-8
