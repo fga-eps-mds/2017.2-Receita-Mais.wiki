@@ -53,30 +53,30 @@ O cliente considerou a sugestão como um ponto crítico do sistema, com base nis
 
 ## 5. Histórias da _Sprint_
 
-**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/175">US50</a>** Eu, como profissional de saúde, desejo visualizar os modelos de prescrições para poder consulta-los.
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/179">US50</a>** Eu, como profissional de saúde, desejo visualizar os modelos de prescrições para poder consulta-los.
 
-**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/175">US51</a>** Eu, como profissional de saúde, desejo editar um modelo para, atualizar as informações de um modelo.
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/190">US51</a>** Eu, como profissional de saúde, desejo editar um modelo para, atualizar as informações de um modelo.
 
-**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/175">US52</a>** Eu, como profissional de saúde, desejo visualizar as prescrições relacionadas pelo CID para ter conhecimento delas.
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/191">US52</a>** Eu, como profissional de saúde, desejo visualizar as prescrições relacionadas pelo CID para ter conhecimento delas.
 
-**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/175">US53</a>** Eu, como profissional de saúde, desejo utilizar a prescrição feita para ganhar tempo durante a prescrição.
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/192">US53</a>** Eu, como profissional de saúde, desejo utilizar a prescrição feita para ganhar tempo durante a prescrição.
 
 **<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/175">TS25</a>** Eu, como profissionais de saúde, desejo escolher entre continuar uma prescrição ou criar uma nova para poder deixar mais prático a criação de prescrições.
 
 **<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/193">TS28</a>** Eu, como profissional de saúde, desejo cadastrar minha especialidade para disponibilizá-las ao sistema.
 
-**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/175">TS29</a>** Eu, como desenvolvedor, desejo colocar mascaras nos campos para melhorar a aparência.
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/194">TS29</a>** Eu, como desenvolvedor, desejo colocar mascaras nos campos para melhorar a aparência.
 
 **<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/195">TS30</a>** Eu, como administrador, desejo popular a tabela de prescrições para ter as prescrições disponíveis no banco.
 
-**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/175">TS31</a>** Eu, como profissional de saúde, desejo usar recomendações feitas em uma prescrição para ganhar tempo durante a prescrição.
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/196">TS31</a>** Eu, como profissional de saúde, desejo usar recomendações feitas em uma prescrição para ganhar tempo durante a prescrição.
 
-**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/175">TS32</a>** Eu, como profissional de saúde, desejo criar recomendações e exames enquanto crio uma prescrição para poder utilizá-las.
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/197">TS32</a>** Eu, como profissional de saúde, desejo criar recomendações e exames enquanto crio uma prescrição para poder utilizá-las.
 
-**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/175">TS33</a>** Eu, como usuário, desejo ver as imagens de perfil durante as mensagens para facilitar o reconhecimento dos usuários.
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/198">TS33</a>** Eu, como usuário, desejo ver as imagens de perfil durante as mensagens para facilitar o reconhecimento dos usuários.
 
-**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/175">TS34</a>** Eu, como usuário, desejo ver as mensagens de acordo com a sua ordem para deixar mais prático a visualização das mensagens.
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/199">TS34</a>** Eu, como usuário, desejo ver as mensagens de acordo com a sua ordem para deixar mais prático a visualização das mensagens.
 
-**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/175">TS35</a>** Eu, como desenvolvedor, desejo limitar a quem o usuário pode enviar mensagens para garantir que somente usuários relacionados possam se comunicar.
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/200">TS35</a>** Eu, como desenvolvedor, desejo limitar a quem o usuário pode enviar mensagens para garantir que somente usuários relacionados possam se comunicar.
 
 <br><br><br>
