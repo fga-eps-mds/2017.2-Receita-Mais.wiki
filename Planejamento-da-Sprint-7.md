@@ -19,13 +19,11 @@
 
 [2. Pareamento](#2-pareamento)
 
-[3. Agenda de pareamento](#3-agenda-de-pareamento)
+[3. Priorização](#3-priorização)
 
-[4. Priorização](#4-priorização)
+[4. Mudanças](#4-mudanças)
 
-[5. Mudanças](#4-mudanças)
-
-[6. Histórias da _Sprint_](#5-histórias-da-sprint)
+[5. Histórias da _Sprint_](#5-histórias-da-sprint)
 
 -------
 
@@ -47,88 +45,18 @@
 
 ## 5. Histórias da _Sprint_
 
-**TS27** Eu, como desenvolvedor, desejo que as funções de Ajax do template sejam passadas para o arquivo estático para seguir as praticas apontadas pela _framework_ django.
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/180">TS27</a>** Eu, como desenvolvedor, desejo que as funções de Ajax do template sejam passadas para o arquivo estático para seguir as praticas apontadas pela _framework_ django.
 
-**Critérios de aceitação:**
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/176">US49</a>** Eu, como profissional de saúde, desejo criar um layout do pdf para que eu possa personalizar a minha prescrição da maneira mais apropriada.
 
-- [ ] Passar funções JavaScript para o arquivo estatico
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/174">TS26</a>** Eu, como usuário, desejo ter uma paginação dos medicamentos para poder deixar mais prático e agradável a visualização das mensagens.
 
-**Responsáveis:** Mateus e Lucas Kishima.
-<br><br><br>
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/173">TS24</a>** Eu, como desenvolvedor, desejo que os profissionais de saúde e pacientes não enviem mensagens em _chats_ arquivados para que se mantenha a lógica do sistema.
 
-**US49** Eu, como profissional de saúde, desejo criar um layout do pdf para que eu possa personalizar a minha prescrição da maneira mais apropriada.
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/172">US48</a>** Eu, como paciente, desejo visualizar meu histórico de arquivos enviados para acompanhar os meus arquivos.
 
-**Critério de Aceitação:**
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/171">US47</a>**  Eu, como paciente, desejo visualizar meu histstórico de  receituário para acompanhar minhas prescrições.
 
-- [ ] Permitir que o tamanho da letra seja editave.
-- [ ] Permitir que a fonte da letra seja editave.
-- [ ] Permitir que eu possa escolher as dimensões da página.
-- [ ] Permitir escolha do tamanho do papel.
-- [ ] Escolher mostrar ou não nome do paciente.
-- [ ] Adicionar campo na barra lateral para criar layout.
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/101">US31</a>**  Eu, como usuário,  desejo poder ter feedback sobre as mensagens para ter mais controle acerca das mesmas.
 
-**Responsáveis:** João e Lucas Hiroshi.
-<br><br><br>
-
-**TS26** Eu, como usuário, desejo ter uma paginação dos medicamentos para poder deixar mais prático e agradável a visualização das mensagens.
-
-**Critérios de aceitação:**
-
-- [ ] A paginação do principio ativo geral e manipulado deve acontecer de maneira separada.
-- [ ] A aba de visualizar medicamentos não deve recarregar a pagina quando mudar de gerais e manipulados.
-
-**Responsáveis:** Felipe e Thiago.
-<br><br><br>
-
-**TS24** Eu, como desenvolvedor, desejo que os profissionais de saúde e pacientes não enviem mensagens em _chats_ arquivados para que se mantenha a lógica do sistema.
-
-**Critérios de aceitação**
-
-- [ ] Pacientes não poderem enviar mensagens em _chats_ arquivados.
-
-- [ ] Profissionais de saúde não poderem enviar mensagens em _chats_ arquivados.
-
-**Responsáveis:** Natália e Marcelo.
-<br><br><br>
-
-**US48** Eu, como paciente, desejo visualizar meu histórico de arquivos enviados para acompanhar os meus arquivos.
-
-**Critérios de aceitação:**
-
-- [ ] Deve haver uma paginação na listagem.
-- [ ] Todas os arquivos do paciente devem ser mostradas.
-
-**Responsáveis:** Natália e Marcelo.
-<br><br><br>
-
-**US47** Eu, como paciente, desejo visualizar meu histstórico de  receituário para acompanhar minhas prescrições.
-
-**Critérios de aceitação:**
-
-- [ ] Deve haver uma paginação na listagem.
-- [ ] Todas as prescrições do paciente devem ser mostradas.
-
-**Responsáveis:** Meteus e Lucas Kishima.
-<br><br><br>
-
-**US31** Eu, como usuário,  desejo poder ter feedback sobre as mensagens para ter mais controle acerca das mesmas.
-
-**Critérios de aceitação:**
-
-- [ ] Deve ser exibido um alerta ao usuário das mensagens não lidas (Com a quantidade de mensagens não lidas).
-- [ ] As mensagens lidas e não lidas devem ser diferenciadas de acordo com a cor.
-
-**Responsáveis:** Felipe e Thiago.
-<br><br><br>
-
-**TS25** Eu, como profissionais de saúde, desejo ter a oportunidade de escolher entre continuar uma prescrição ou criar uma nova para poder deixar mais prático a criação de prescrições.
-
-**Critério de Aceitação:**
-
-- [ ] Escolher entre continuar uma prescrição ou criar uma nova.
-
-**Responsáveis:** Ronyell.
-<br><br><br>
-
-<p align="justify">As histórias da <i>sprint</i> 7 podem ser vistas <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/milestone/8">AQUI.</a></p>
-<br><br><br>
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/175">TS25</a>**  Eu, como profissionais de saúde, desejo ter a oportunidade de escolher entre continuar uma prescrição ou criar uma nova para poder deixar mais prático a criação de prescrições.

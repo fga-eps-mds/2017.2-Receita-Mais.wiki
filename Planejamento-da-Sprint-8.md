@@ -49,6 +49,8 @@ O cliente considerou a sugestão como um ponto crítico do sistema, com base nis
 
 <p align="justify"> Na <i>sprint 7</i> tivemos dificuldades com as histórias propostas e nossa capacidade de entrega assim como o comprometimento de alguns membros da equipe para isso propomos além de realizar <i>daily meeting</i> um ponto de controle no meio da <i>sprint</i> para sanar esta dificuldade.</p>
 
+<p align="justify"> Durante a <i>sprint</i> passada não começamos algumas histórias por conta de pendências de outras histórias então nessa sprint selecionamos histórias com menos dependências e caso houvesse as historias ficariam para a mesma dupla.</p>
+
 ## 5. Histórias da _Sprint_
 
 **<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/179">US50</a>** Eu, como profissional de saúde, desejo visualizar os modelos de prescrições para poder consulta-los.
