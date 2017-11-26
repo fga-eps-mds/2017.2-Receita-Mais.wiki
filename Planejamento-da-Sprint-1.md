@@ -53,245 +53,46 @@
 
 ## 6. Histórias da _Sprint_
 
-**US01** - Eu, como usuário, desejo ativar minha conta para ter acesso as funcionalidades disponíveis no sistema.
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/23">US01</a>** - Eu, como usuário, desejo ativar minha conta para ter acesso as funcionalidades disponíveis no sistema.
 
-**Critérios de aceitação:**
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/25">US02</a>** - Eu, como administrador, desejo popular a tabela de exames para ter os exames disponíveis no banco.
 
-- [ ] Ao se cadastrar o usuário deve receber um email de confirmação.
-- [ ] O usuário deve clicar no _link_ para ativar a conta.
-- [ ] O usuário só pode acessar a conta caso tenha sido ativada.
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/26">US03</a>** - Eu, como profissional de saúde, desejo visualizar a tabela de exames para ter conhecimento dos exames cadastrados no sistema.
 
-**Responsáveis:** João Paulo e Natália.
-<br><br><br>
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/27">US04</a>** - Eu, como profissional de saúde, desejo registrar um exame personalizado para ter o exame disponível em meus exames.
 
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/30">US05</a>** - Eu, como profissional de saúde, desejo editar um exame personalizado para atualizar as informações de um exame personalizado.
 
-**US02** - Eu, como administrador, desejo popular a tabela de exames para ter os exames disponíveis no banco.
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/28">US06</a>** - Eu, como profissional de saúde, desejo visualizar meus exames personalizados para poder visualizar os exames personalizados cadastrados no sistema.
 
-**Critérios de Aceitação:**
-- [ ] Criar _parser_ para cadastro de exames.
-- [ ] Cadastrar principais exames.
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/29">US07</a>** - Eu, como administrador, desejo popular a tabela de medicamentos para ter os medicamentos disponíveis no banco.
 
-_**Tasks:**_
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/31">US08</a>** - Eu, como profissional de saúde, desejo visualizar a tabela de medicamentos para ter conhecimento dos medicamentos cadastrados no sistema.
 
-- [ ] Verificar a existência de alguma base de dados com os principais exames disponíveis (ANS/OMS).
-- [ ] Caso não exista verificar dados referente aos planos de saúde ou clínicas.
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/32">US09</a>** - Eu, como profissional de saúde, desejo registrar um medicamento personalizado para ter o medicamento disponível em meus exames.
 
-**Responsáveis:** Guilherme e Lucas Hiroshi.
-<br><br><br>
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/33">US10</a>** - Eu, como profissional de saúde, desejo editar um medicamento manipulado para atualizar as informações de um exame manipulado.
 
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/34">US11</a>** - Eu, como profissional de saúde, desejo visualizar meus medicamentos manipulados para poder visualizar os medicamentos  manipulados cadastrados no sistema.
 
-**US03** - Eu, como profissional de saúde, desejo visualizar a tabela de exames para ter conhecimento dos exames cadastrados no sistema.
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/35">US12</a>**- Eu, como administrador, desejo popular a tabela de doenças (CID) para ter as doenças disponíveis no banco.
 
-**Critérios de Aceitação:**
-- [ ] Criar página de visualização dos exames gerais.
-- [ ] Aplicar _template_ para listagem dos exames.
-- [ ] Paginar listagem a partir de 20 itens.
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/36">US13</a>**- Eu, como profissional de saúde, desejo visualizar a tabela de medicamentos para ter conhecimento das doenças cadastradas no sistema.
 
-**Responsáveis:** Guilherme e Lucas Hiroshi.
-<br><br><br>
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/38">US14</a>** - Eu, como administrador, desejo popular a tabela de princípios ativos para ter os princípios ativos disponíveis no banco.
 
-**US04** - Eu, como profissional de saúde, desejo registrar um exame personalizado para ter o exame disponível em meus exames.
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/39">US15</a>** - Eu, como profissional de saúde, desejo visualizar a tabela de princípios ativos para ter conhecimento dos princípios ativos cadastrados no sistema.
 
-**Critérios de Aceitação:**
-- [ ] Criar exame personalizado (herança).
-- [ ] Permitir que apenas profissionais de saúde cadastrem exames personalizados.
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/40">US16</a>**- Eu, como profissional de saúde, desejo registrar um princípio ativo personalizado para ter o princípio ativo disponível em meus exames.
 
-**Responsáveis:** Guilherme e Lucas Hiroshi.
-<br><br><br>
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/43">US17</a>** - Eu, como profissional de saúde, desejo editar um princípio ativo personalizado para atualizar as informações de um princípio ativo personalizado.
 
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/42">US18</a>** - Eu, como profissional de saúde, desejo visualizar meus princípios ativos personalizados para poder visualizar os princípios ativos personalizados cadastrados no sistema.
 
-**US05** - Eu, como profissional de saúde, desejo editar um exame personalizado para atualizar as informações de um exame personalizado.
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/10">TS02</a>** - Eu, como desenvolvedor, desejo inserir um sistema de _logging_ para conseguir monitorar o funcionamento do sistema.
 
-**Critérios de Aceitação:**
-- [ ] Criar botão ou _link_  para editar exame específico .
-- [ ] Permitir que o exame seja editável apenas para o profissional de saúde que o registrou.
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/15">TS07</a>**- Eu, como usuário desejo trocar a minha senha para ter mais segurança.
 
-**Responsáveis:** Guilherme e Lucas Hiroshi.
-<br><br><br>
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/44">TS08</a>** - Eu, como desenvolvedor, desejo refatorar a validação dos dados para que o sistema fique menos complexo.
 
-**US06** - Eu, como profissional de saúde, desejo visualizar meus exames personalizados para poder visualizar os exames personalizados cadastrados no sistema.
-
-**Critérios de Aceitação:**
-- [ ] Listar todos os exames personalizados cadastrados pelo profissional de saúde.
-- [ ] Paginar listagem a partir de 20 itens.
-
-**Responsáveis:** Guilherme e Lucas Hiroshi.
-<br><br><br>
-
-
-**US07** - Eu, como administrador, desejo popular a tabela de medicamentos para ter os medicamentos disponíveis no banco.
-
-**Critérios de Aceitação:**
-- [ ] Criar _parser_ para cadastro de medicamentos.
-- [ ] Cadastrar principais medicamentos.
-- [ ] Utilizar material disponibilizado pelo cliente.
-
-**Responsáveis:** Felipe e Mateus.
-<br><br><br>
-
-
-**US08** - Eu, como profissional de saúde, desejo visualizar a tabela de medicamentos para ter conhecimento dos medicamentos cadastrados no sistema.
-
-**Critérios de Aceitação:**
-- [ ] Criar página de visualização dos medicamentos gerais.
-- [ ] Aplicar _template_ para listagem dos medicamentos.
-- [ ] Paginar listagem a partir de 20 itens.
-
-**Responsáveis:** Felipe e Mateus.
-<br><br><br>
-
-
-**US09** - Eu, como profissional de saúde, desejo registrar um medicamento personalizado para ter o medicamento disponível em meus exames.
-
-**Critérios de Aceitação:**
-- [ ] Criar medicamento personalizado.
-- [ ] Permitir que apenas profissionais de saúde cadastrem medicamentos personalizados.
-
-**Responsáveis:** Felipe e Mateus.
-<br><br><br>
-
-
-**US10** - Eu, como profissional de saúde, desejo editar um medicamento manipulado para atualizar as informações de um exame manipulado.
-
-**Critérios de Aceitação:**
-- [ ] Criar botão ou _link_  para editar medicamento específico .
-- [ ] Permitir que o medicamento seja editável apenas para o profissional de saúde que o registrou.
-
-**Responsáveis:** Felipe e Mateus.
-<br><br><br>
-
-
-**US11** - Eu, como profissional de saúde, desejo visualizar meus medicamentos manipulados para poder visualizar os medicamentos  manipulados cadastrados no sistema.
-
-**Critérios de Aceitação:**
-- [ ] Listar todos os medicamentos  manipulados cadastrados pelo profissional de saúde.
-- [ ] Paginar listagem a partir de 20 itens.
-
-**Responsáveis:** Felipe e Mateus.
-<br><br><br>
-
-**US12** - Eu, como administrador, desejo popular a tabela de doenças (CID) para ter as doenças disponíveis no banco.
-
-**Critérios de Aceitação:**
-- [ ] Criar _parser_ para cadastro de doenças.
-- [ ] Cadastrar principais doenças.
-
-_**Tasks:**_
-
-- [ ] Verificar a existência de alguma base de dados com as doenças disponíveis (ANS/OMS).
-
-**Responsáveis:** Marcelo e Michel.
-<br><br><br>
-
-
-**US13** - Eu, como profissional de saúde, desejo visualizar a tabela de medicamentos para ter conhecimento das doenças cadastradas no sistema.
-
-**Critérios de Aceitação:**
-- [ ] Criar página de visualização das doenças.
-- [ ] Aplicar _template_ para listagem de doenças.
-- [ ] Paginar listagem a partir de 20 itens.
-
-**Responsáveis:** Marcelo e Michel.
-<br><br><br>
-
-
-
-**US14** - Eu, como administrador, desejo popular a tabela de princípios ativos para ter os princípios ativos disponíveis no banco.
-
-**Critérios de Aceitação:**
-- [ ] Criar _parser_ para cadastro de princípios ativos.
-- [ ] Cadastrar principais princípios ativos.
-
-_**Tasks:**_
-
-- [ ] Verificar a existência de alguma base de dados com os principais princípios ativos disponíveis (ANS/OMS).
-- [ ] Caso não exista verificar dados referente aos planos de saúde ou clínicas.
-
-**Responsáveis:** Thiago e Lucas Kishima.
-<br><br><br>
-
-
-
-**US15** - Eu, como profissional de saúde, desejo visualizar a tabela de princípios ativos para ter conhecimento dos princípios ativos cadastrados no sistema.
-
-**Critérios de Aceitação:**
-- [ ] Criar página de visualização dos princípios ativos gerais.
-- [ ] Aplicar _template_ para listagem dos princípios ativos.
-- [ ] Paginar listagem a partir de 20 itens.
-
-**Responsáveis:** Thiago e Lucas Kishima.
-<br><br><br>
-
-
-
-**US16** - Eu, como profissional de saúde, desejo registrar um princípio ativo personalizado para ter o princípio ativo disponível em meus exames.
-
-**Critérios de Aceitação:**
-- [ ] Criar princípio ativo personalizado.
-- [ ] Permitir que apenas profissionais de saúde cadastrem princípios ativos personalizados.
-
-**Responsáveis:** Thiago e Lucas Kishima.
-<br><br><br>
-
-
-
-**US17** - Eu, como profissional de saúde, desejo editar um princípio ativo personalizado para atualizar as informações de um princípio ativo personalizado.
-
-**Critérios de Aceitação:**
-- [ ] Criar botão ou _link_  para editar princípio ativo específico .
-- [ ] Permitir que o princípio ativo seja editável apenas para o profissional de saúde que o registrou.
-
-**Responsáveis:** Thiago e Lucas Kishima.
-<br><br><br>
-
-
-
-**US18** - Eu, como profissional de saúde, desejo visualizar meus princípios ativos personalizados para poder visualizar os princípios ativos personalizados cadastrados no sistema.
-
-**Critérios de Aceitação:**
-- [ ] Listar todos os princípios ativos personalizados cadastrados pelo profissional de saúde.
-- [ ] Paginar listagem a partir de 20 itens.
-
-**Responsáveis:** Thiago e Lucas Kishima.
-<br><br><br>
-
-**TS02** - Eu, como desenvolvedor, desejo inserir um sistema de _logging_ para conseguir monitorar o funcionamento do sistema.
-
-**Critérios de aceitação:**
-
-- [ ] Criar sistema de _logging_.
-- [ ] Utilizar sistema de _logging_ em todas as classes criadas até então.
-
-**Responsáveis:** Ronyell.
-<br><br><br>
-
-**TS07** - Eu, como usuário desejo trocar a minha senha para ter mais segurança.
-
-**Critérios de aceitação:**
-
-- [ ] Permitir que somente o usuário modifique sua senha.
-- [ ] Utilizar dois campos para mudança de senha (nova senha e confirmação da nova senha).
-- [ ] Solicitar ao usuário a senha atual para a confirmação da mudança de senha.
-
-**Responsáveis:** João Paulo e Natália.
-<br><br><br>
-
-
-**TS08** - Eu, como desenvolvedor, desejo refatorar a validação dos dados para que o sistema fique menos complexo.
-
-**Critérios de Aceitação:**
-- [ ] Criar classes para validação.
-- [ ] Padronizar dados validados de forma semelhante.
-
-**Responsáveis:** Ronyell.
-<br><br><br>
-
-
-
-**TS09** - Eu, como desenvolvedor, desejo aplicar _template_ nas páginas que ainda não estão com o padrão para padronizar a visualização do sistema.
-
-**Critérios de aceitação:**
-
-- [ ] Aplicar _template_ nas páginas que não estão padronizadas.
-
-**Responsáveis:** Marcelo e Michel.
+**<a href="https://github.com/fga-gpp-mds/2017.2-receituario-medico/issues/37">TS09</a>** - Eu, como desenvolvedor, desejo aplicar _template_ nas páginas que ainda não estão com o padrão para padronizar a visualização do sistema.
