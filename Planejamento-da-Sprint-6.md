@@ -47,5 +47,22 @@
 
 ## 5. Histórias da _Sprint_
 
-<p align="justify">As histórias da <i>sprint</i> 6 podem ser vistas <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/milestone/7">AQUI.</a></p>
-<br><br><br>
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/159">US39</a>** - Eu, como profissional de saúde, desejo imprimir prescrição para fornecer ao paciente um registro físico da prescrição.
+
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/160">US42</a>** - Eu, como profissional de saúde, desejo visualizar receituários favoritos para poder consulta-los.
+
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/165">US43</a>** - Eu, como profissional de saúde, desejo selecionar prescrições favoritas para agrupar os receituários mais importantes os acessando mais facilmente.
+
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/166">US44</a>** - Eu, como profissional de saúde, desejo remover prescrição favorita para desagrupa-lo dos receituários mais importantes.
+
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/161">US45</a>** - Eu, como profissional de saúde, desejo editar uma cópia de uma prescrição para facilitar a criação de prescrições similares.
+
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/162">US42</a>** - Eu, como profissional de saúde, desejo carregar uma prescrição feita anteriormente para deixar mais eficiente a criação de prescrições similares.
+
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/113">TS19</a>** - Eu, como profissional de saúde, desejo arrumar a ordem da barra de navegação para dispor as opções mais importantes primeiro.
+
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/115">TS20</a>** - Eu, como desenvolvedor, desejo fazer testes nos arquivos javascript para melhorar a qualidade do código.
+
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/163">TS23</a>** - Eu, como desenvolvedor, desejo criar testes de aceitação de forma automatizadas para facilitar a validação da funcionalidade.
+
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/164">TS24</a>** - Eu, como desenvolvedor, desejo corrigir erros no deploy da aplicação para permitir o acesso remoto à aplicação sem a necessidade do ambiente de desenvolvimento.
