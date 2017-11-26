@@ -48,96 +48,20 @@
 
 ## 6. Histórias da _Sprint_
 
-**US18** - Eu, como desenvolvedor, desejo restringir o acesso dos usuários as páginas para melhorar a segurança da aplicação.
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/64">US18</a>** - Eu, como desenvolvedor, desejo restringir o acesso dos usuários as páginas para melhorar a segurança da aplicação.
 
-**Critérios de aceitação:**
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/64">US23</a>** - Eu, profissional de saúde, desejo enviar mensagens para o paciente para acompanhar o quadro clínico do usuário.
 
-- [ ] Aplicar padrão de projeto decorator nas classes onde é necessário. (Exemplo: @LoginRequired)
-- [ ] Restringir acesso de usuários não autorizados as páginas.
-- [ ] Restringir que o paciente tenha acesso apenas a páginas de pacientes.
-- [ ] Restringir que o profissional de saúde tenha acesso apenas as páginas de profissionais de saúde.
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/64">US24</a>** - Eu, profissional de saúde, desejo receber mensagens do paciente para acompanhar o quadro clínico do usuário.
 
-**Responsáveis:** Marcelo e Lucas Kishima.
-<br><br><br>
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/64">US25</a>** - Eu, profissional de saúde, desejo vincular paciente para estabelecer relação com o paciente.
 
-**US23** - Eu, profissional de saúde, desejo enviar mensagens para o paciente para acompanhar o quadro clínico do usuário.
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/64">US26</a>** - Eu, como profissional de saúde, desejo criar um receituário para poder realizar minhas prescrições de medicamentos.
 
-**Critérios de aceitação:**
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/64">US27</a>** - Eu, como profissional de saúde, desejo criar um receituário para poder realizar minhas prescrições de exames.
 
-- [ ] As mensagens só poderão ser enviadas a pacientes que possuam a conta ativada.
-- [ ] O layout da página de mensagens deve seguir o disponível no drive.
-- [ ] O profissional de saúde deverá poder visualizar foto e nome do paciente em que deseja se comunicar.
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/64">US28</a>** - Eu, como profissional de saúde, desejo criar um receituário para poder realizar minhas prescrições de recomendações.
 
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/64">TS12</a>** - Eu, como desenvolvedor, desejo atualizar dados cadastrais do paciente para obter informações mais relevantes.
 
-**Responsáveis:** Felipe e Lucas Hiroshi.
-<br><br><br>
-
-**US24** - Eu, profissional de saúde, desejo receber mensagens do paciente para acompanhar o quadro clínico do usuário.
-
-**Critérios de aceitação:**
-
-- [ ] O profissional de saúde poderá ver as mensagens enviadas a ele.
-- [ ] O profissional de saúde deve poder observar claramente quem enviou a mensagem.Podendo ver o nome e foto do paciente.
-- [ ] O profissional de saúde deverá ser informado, no campo destinado a isso, que possui uma nova mensagem de um paciente.
-- [ ] O layout destinado a mensagem deve seguir o disponível no drive.
-
-**Responsáveis:** Felipe e Lucas Hiroshi.
-<br><br><br>
-
-**US25** - Eu, profissional de saúde, desejo vincular paciente para estabelecer relação com o paciente.
-
-**Critérios de aceitação:**
-
-- [ ] O profissional de saúde deve poder vincular o paciente ao seus contatos.
-- [ ] O convite deve ser feito utilizando o email do paciente.
-- [ ] Caso o usuário já tenha sua conta ativada, a vinculação deve acontecer automaticamente.
-- [ ] Caso o usuário não possua uma conta no sistema, um email deverá ser enviado com um convite para o registro do mesmo, e quando o paciente realizar o registro este é vinculado com o médico.
-
-
-**Responsáveis:** Natália e Lucas Kishima.
-<br><br><br>
-
-**US26** - Eu, como profissional de saúde, desejo criar um receituário para poder realizar minhas prescrições de medicamentos.
-
-**Critérios de aceitação:**
-
-**Responsáveis:** Matheus e Ronyell.
-<br><br><br>
-
-**US27** - Eu, como profissional de saúde, desejo criar um receituário para poder realizar minhas prescrições de exames.
-
-**Critérios de aceitação:**
-
-**Responsáveis:** Guilherme e Marcelo.
-<br><br><br>
-
-
-**US28** - Eu, como profissional de saúde, desejo criar um receituário para poder realizar minhas prescrições de recomendações.
-
-**Critérios de aceitação:**
-
-**Responsáveis:** João Paulo e Michel.
-<br><br><br>
-
-
-
-**TS12** - Eu, como desenvolvedor, desejo atualizar dados cadastrais do paciente para obter informações mais relevantes.
-
-**Critérios de aceitação:**
-
-- [ ] O campo RG deve ser trocado pelo campo CPF.
-- [ ] As validações do formato CPF devem ser feitas.
-- [ ] Devem ser adicionados campos referentes a localização do paciente. Sendo estes: Endereço, Complemento e CEP.
-
-**Responsável:** Thiago.
-<br><br><br>
-
-**TS13** - Eu, como desenvolvedor, desejo padronizar os arquivos de teste do código para manter uma boa qualidade do código.
-
-**Critérios de aceitação:**
-
-- [ ] Todos os arquivos de teste devem ser padronizados.
-- [ ] Todos os testes devem ter o nome iniciado com teste.
-
-**Responsável:** Thiago.
-<br><br><br>
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/64">TS13</a>** - Eu, como desenvolvedor, desejo padronizar os arquivos de teste do código para manter uma boa qualidade do código.
