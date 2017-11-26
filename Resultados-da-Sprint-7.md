@@ -34,10 +34,9 @@ A versão da release da sprint pode ser vista em: versão [v0.8.0](https://githu
 <p align="justify"></p>
 
 
-
 ### 1.2 _Daily Meeting_
 
-<p align="justify"></p>
+<p align="justify">Os <i>daily meetings</i> não foram efetivos durante a <i>sprint</i>, isso ocorreu porque os membros tinham trabalhos para entregar durante os horarios do <i>daily</i> tornando-os menos produtivos.</p>
 
 ### 1.3 _Burndown_
 
@@ -61,7 +60,7 @@ A versão da release da sprint pode ser vista em: versão [v0.8.0](https://githu
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_07/knowledge.png)
 
-<p align="justify"></p>
+<p align="justify">Nota-se um melhoria no conhecimento de quase todos os membros, essa melhora se concentram mais no <i>framework</i> utilizado <i>(Django)</i>, na linguagem python e nos testes; Também há melhorias nos membros de MDS em relação ao <i>front-end</i> como no JavaScript, no HTML/CSS e no <i>Bootstrap</i>. Essas melhorias evidenciam um crescimento de maturidade da equipe no desenvolvimento do projeto.</p>
 
 ### 1.7 Melhorias em relação à sprint 6
 
