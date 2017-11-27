@@ -67,6 +67,8 @@ A versão da release da sprint pode ser vista em: versão [v0.7.0](https://githu
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/knowledge.png)
 
+<p align="justify">O nível de conhecimento da equipe se manteve estagnado em relação a iteração anterior, exceto por um membro que teve melhora e uma das tecnologias. No entanto, a equipe se mostra com conhecimento razoável em relação às tecnologias utilizadas e por isso não é necessário uma intervenção para que a situação melhore, apenas conseguir difundir o conhecimento entre o time pelo pareamento.</p>
+
 ### 1.7 Melhorias em relação a _Sprint_ 4
 
 <p align="justify">Na tentativa de melhorar e mitigar os pontos negativos levantados na <i>sprint</i> anterior, foram feitas algumas intervenções sobre os pontos negativos e melhorias levantadas na retrospectiva.</p>
