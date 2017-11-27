@@ -47,7 +47,7 @@
 
 * **Conclusões**
 
-<p align="justify">No geral não foi possível retirar conclusões muito detalhadas, portanto.</p>
+<p align="justify">No geral não foi possível retirar conclusões muito detalhadas, mas foi possível mapear algumas coisas com análise do django, por exemplo um código auto explicativo é melhor que um código amplamente poluído com comentários. No flask os comentários são mais densos mas é relevante ressaltar que pouco é codificado em classes nele e por isso não é possível realizar uma análise completa da ferramenta em relação a  característica de densidade de comentários por classe. Logo, é possível afirmar poucas coisas como Docstring é algo amplamente utilizado tanto no django quanto no flask assim essa é uma indicação que este é uma boa prática.</p>
 
 * **NLM**
 
