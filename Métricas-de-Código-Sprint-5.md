@@ -33,9 +33,21 @@
 
 ![django](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/django-cd.png)
 
+<p align="justify">No django o máximo de densidade de comentário encontrado foi de 85.71%, muito além dos 20% que era recomendado. A média é de 16.05% o que não oferece dados muito exatos pelo fato de o desvio padrão estar em torno de 18%, também foi encontrado o ponto central dessa medida em 10.6%, isso não significa que as classes que estejam nos 50% inferior a estejam com densidade de comentários baixa.</p>
+
+<p align="justify">Por fim, utilizando a escala definida anteriormente temos os seguintes dados: 48.92% das classes analisadas estão abaixo do nível de 10%, portanto se encontram em nível crítico, 12.38% se encontram entre 10% e 20% e 36.25% possuem densidade maior ou igual a 20%. Uma observação relevante é que 40% das classes analisadas estão com 0% de comentários. Dessa forma, a partir dos dados coletados sobre código, este estaria comprometido.</p>
+
 ![flask](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/flask-cd.png)
 
-<p>Os resultados da submissão tanto do django quanto do flask se encontram no seguinte link: <a href=""https://drive.google.com/open?id=1blnjj15NzaQG77yA0UJsL7blWUp9MEDbd17LTsSaiAY>https://drive.google.com/open?id=1blnjj15NzaQG77yA0UJsL7blWUp9MEDbd17LTsSaiAY</a>.</p>
+<p align="justify">No flask o máximo de densidade de comentário encontrado foi de 75.00%, bem mais que os 20% que era recomendado. A média é de 30.10% o que não oferece dados muito exatos pelo fato de o desvio padrão estar em torno de 21%, também foi encontrada uma mediana de 30.23%, isso não significa que as classes que estejam nos 50% inferior a estejam com densidade de comentários baixa.</p>
+
+<p align="justify">Assim como no django no flask utilizaremos a escala definida anteriormente. Temos os seguintes dados: 23.40% das classes analisadas estão abaixo do nível de 10%, portanto se encontram em nível crítico, 8.51% se encontram entre 10% e 20% e 68.09% possuem densidade maior ou igual a 20%. Uma observação relevante é que 14.89% das classes analisadas estão com 0% de comentários. Outra observação é que, como a ferramenta apenas traz dados de densidade relacionada a classes tanto o flask como o django não são analisados como um todo, muito pelo fato desses frameworks manterem funções ao invés de classes. Ao contrário do django o flask atende, em sua maioria, os dados são positivos.</p>
+
+<p>Os resultados da submissão tanto do django quanto do flask na ferramenta se encontram no seguinte link: <a href=""https://drive.google.com/open?id=1blnjj15NzaQG77yA0UJsL7blWUp9MEDbd17LTsSaiAY>https://drive.google.com/open?id=1blnjj15NzaQG77yA0UJsL7blWUp9MEDbd17LTsSaiAY</a>.</p>
+
+* **Conclusões**
+
+<p align="justify">No geral não foi possível retirar conclusões muito detalhadas, portanto.</p>
 
 * **NLM**
 
