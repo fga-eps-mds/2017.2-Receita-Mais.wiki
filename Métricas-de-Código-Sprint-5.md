@@ -1,5 +1,7 @@
 ---
 
+<p align="justify"> As métricas de código em sua maioria se mantiveram de forma aceitável durante essa <i>sprint</i>. No entanto, algumas das métricas em classes específicas foram de BOM para PÉSSIMO, muito por conta dos módulos serem muito importantes e agirem como uma fachada reunindo muitas responsabilidades. A densidade de código continua sendo o maior gargalo das métricas listadas.</p>
+
 ---
 
 ## Resultados
