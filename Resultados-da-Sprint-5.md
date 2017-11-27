@@ -47,17 +47,21 @@ A versão da release da sprint pode ser vista em: versão [v0.7.0](https://githu
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/burndown.png)
 
-<p align="justify">Como as histórias não foram entregues pro completo o <i>burndown</i> reflete essa realidade,
- </p>
+<p align="justify">Como as histórias não foram entregues pro completo o <i>burndown</i> reflete essa realidade. Nem mesmo as dividas da <i>sprint</i> anterior conseguiram ser entregues no início da iteração, sendo entregue apenas do meio pro fim da <i>sprint</i>.</p>
 
 ### 1.4 Gráfico de _commits_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/commits.png)
 
+<p align="justify">Os <i>commits</i> no dia inicial da <i>sprint</i> representam o desenvolvimento de dividas da iteração anterior, mas mesmo assim, o <i>burndown</i> não representa o que foi feito, muito pelo fato de não se adequar ao contexto em que o time se encontra, com disciplinas paralelas, dificuldades de iteração presencial, tempo não condizente com o trabalho, etc.</p>
+
+<p align="justify">Mesmo com os pontos observados acima é inegável uma baixa de produtividade da equipe em relação a <i>sprints</i> passadas. Enquanto nas duas iterações anteriores a média de <i>commits</i> variava em torno de 90 <i>commits</i>, nessa houve um decréscimo para 52.</p>
 
 ### 1.5 _Velocity_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/velocity.png)
+
+<p align="justify">O <i>velocity</i> se mantém estabilizado em torno de 35 pontos, mas existe um problema que se estende desde a <i>sprint</i> 2: a dificuldade de planejamento. Onde o se planeja muito e se entrega pouco, é claro a derivação de uma história em varias outras e a quantidade de dividas técnicas, mas é um erro o time não conseguir entregar o que se propõe a fazer, visto que o planejamento é feito com todos os membros e todos são ouvidos. Algumas das explicações mais condizentes é a dificuldade técnica e a demanda de outras matérias ao final do semestre.</p>
 
 ### 1.6 Quadro de Conhecimento
 
