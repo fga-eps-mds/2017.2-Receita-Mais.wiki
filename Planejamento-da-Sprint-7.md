@@ -12,7 +12,7 @@
 
 **Pontos Adicionados**: 0 pontos
 
-**Pontos Totais**: 47 pontos
+**Pontos Totais**: 42 pontos
 
 -------
 [1. Papéis](#1-papéis)
