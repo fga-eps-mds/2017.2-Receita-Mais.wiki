@@ -16,30 +16,39 @@
 
 ![AMLOC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/amloc.png)
 
-<p align="justify"></p>
+<p align="justify">A métrica de AMLOC se manteve da mesma forma da <i>sprint</i> anterior. Sendo que grande parte das classes que estão em nível REGULAR são responsáveis por validação de campos de formulários. Recomeda-se, que as demais classes, como as <i>views</i> relacionadas ao chat sejam revistas para que não se tornem um gargalo para a aplicação.</p>
 
 * **AMCC**
 
 ![AMCC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/amcc.png)
 
+<p align="justify">A métrica AMCC permanece em nível BOM sendo que as classes que apresentam um nível REGULAR são aquelas, que assim como na métrica anterior, responsáveis pela validação dos campos de formulários, utilizando vários caminhos para que se possa verifica os campos.</p>
+
 * **CD**
 
 ![CD](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/cd.png)
+
+<p align="justify">Após uma análise de aplicações relacionadas a tecnologia utilizada temos uma conclusão simples: Não existe uma quantidade ideal de comentários por classe. Analisando duas aplicações, apenas as classes, django e flask não é possível concluir qual o nível de comentários recomendados.</p>
+
+IMAGEM
+
+IMAGEM
+
+<p align="justify">
+</p>
 
 * **NLM**
 
 ![NLM](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/nlm.png)
 
-* **Duplicação de código**
+<p align="justify">As classes continuam com um número ótimo de métodos. Verifica-se uma alta coesão e provavelmente uma alta granularidade das classes e, provavelmente, um relevante índice de manutenibilidade do código fonte.
 
-![CR2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/duplication01.png)
-
-![CR2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/duplication02.png)
-
-![CR2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/duplication03.png)
+</p>
 
 * **Cobertura**
 
 ![CR1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/coverage.png)
 
 ![CR3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/coveragecritic.png)
+
+<p align="justify">O projeto continua com um nível de cobertura de código aceitável para a entrega. Logo, o time continua mantendo o nível de cobertura de testes ótimo. Porém existem alguns arquivos continuam com nível crítico de cobertura como confirmpasswordview.py e resetpasswordview.py , relacionados ao uso de e-mail essa funcionalidade não conseguiram atingir o valor esperado.</p>
