@@ -31,13 +31,24 @@ A versão da release da sprint pode ser vista em: versão [v0.7.0](https://githu
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/pointscompleted.png)
 
+<p align="justify"> Novamente, nessa <i>sprint</i> não foi possível a entrega de todas as histórias pestanejadas e dívidas técnicas geradas em iterações anteriores. Algumas histórias não foram possíveis de se entregar dado a dificuldade de integração com o ramo principal a tempo do termino da <i>sprint</i>, no entanto, as histórias já estavam bem encaminhadas.</p>
+
+<p align="justify">Uma das histórias planejadas não foi entregue pelo fato de um membro específico ter viajado, tal viagem foi informada porém a viagem ocorreu antes do previsto. Portanto, como o membro não tinha acesso a internet na localidade em que estava, essa não pode ser entregue.</p>
+
+<p align="justify">Observa-se que as principais histórias relacionadas ao <i>chat</i> foram entregues, muito pelo fato de serem mais simples em relação as funcionalidades vinculadas a prescrição. Outro fato a se ressaltar é que a principal funcionalidade, de adição de via dinâmicamente, foi replanejada durante a <i>sprint</i> durante a iteração por conta de sua complexidade.</p>
+
 ### 1.2 Agenda de Pareamento
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/agendaresultante.png)
 
+<p align="justify">A equipe observou que a agenda de pareamento não estava sendo seguida pelos integrantes, e por isso, se mostrou ineficaz em nosso contexto. Algumas das principais reclamações estão relacionadas a dificuldade de encontrar tempo no final de semestre onde existe uma desgaste  muito grande com outras disciplinas, por conta de provas, trabalhos e afins.</p>
+
 ### 1.3 _Burndown_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/burndown.png)
+
+<p align="justify">Como as histórias não foram entregues pro completo o <i>burndown</i> reflete essa realidade,
+ </p>
 
 ### 1.4 Gráfico de _commits_
 
