@@ -30,12 +30,12 @@
 
 <p align="justify">Após uma análise de aplicações relacionadas a tecnologia utilizada temos uma conclusão simples: Não existe uma quantidade ideal de comentários por classe. Analisando duas aplicações, apenas as classes, django e flask não é possível concluir qual o nível de comentários recomendados.</p>
 
-IMAGEM
 
-IMAGEM
+![django](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/django-cd.png)
 
-<p align="justify">
-</p>
+![flask](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/flask-cd.png)
+
+<p>Os resultados da submissão tanto do django quanto do flask se encontram no seguinte link: <a href=""https://drive.google.com/open?id=1blnjj15NzaQG77yA0UJsL7blWUp9MEDbd17LTsSaiAY>https://drive.google.com/open?id=1blnjj15NzaQG77yA0UJsL7blWUp9MEDbd17LTsSaiAY</a>.</p>
 
 * **NLM**
 
