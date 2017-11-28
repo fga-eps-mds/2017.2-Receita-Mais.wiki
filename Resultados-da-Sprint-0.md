@@ -44,7 +44,7 @@ A versão da release da sprint pode ser vista em: versão [v0.2.0](https://githu
 
 ## 2. Indicadores de Qualidade do Código
 
-<p align="justify">As métricas de qualidade de código da <i>sprint</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-1">Métricas da <i>sprint</i> 0</a>.</p>
+<p align="justify">As métricas de qualidade de código da <i>sprint</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-0">Métricas da <i>sprint</i> 0</a>.</p>
 
 ## 3. Relatório de Gamificação
 
