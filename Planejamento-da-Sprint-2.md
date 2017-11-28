@@ -6,9 +6,13 @@
 
 **Duração**: Uma Semana
 
+**Pontos do Backlog**: 31
+
+**Pontos Adicionados**: 5
+
 **Pontos Planejados**: 36
 
-**Pontos Adicionados**: 0
+**Dívidas**: 0
 
 **Pontos Totais**: 36
 
