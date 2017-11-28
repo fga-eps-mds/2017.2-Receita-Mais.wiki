@@ -6,11 +6,11 @@
 
 **Duração**: Uma Semana
 
-**Pontos Planejados**: 41
+**Pontos Planejados**: 36
 
 **Pontos Adicionados**: 0
 
-**Pontos Totais**: 41
+**Pontos Totais**: 36
 
 -------
 [1. Papéis](#1-papéis)
