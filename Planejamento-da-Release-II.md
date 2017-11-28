@@ -50,6 +50,8 @@ Quantidade de <i>Sprints</i>: 10 <i>sprints</i>
 | Quinta | 16:05 | Presencial - Fga |
 | Sexta | 20:00 | Não presencial - Hangout |
 
+> Conforme o semestre foi passando, o time começou a adotar puramente os dailys por hangouts, pois os horários durante o dia na faculdade não batiam.
+
 ## 4. Papéis
 
 ### 4.1 _Scrum Master_
