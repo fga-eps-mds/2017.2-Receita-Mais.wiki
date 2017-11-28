@@ -107,7 +107,17 @@ A versão da release da sprint pode ser vista em: versão [v0.8.0](https://githu
 
 ## 4. EVM
 
-#### 4.1 Gráficos
+#### 4.1 Dados
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/evm1_sprint5.png)
+
+#### 4.2 Gráficos
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/pvacev_sprint5.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/cvsv_sprint5.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/cpispi_sprint5.png)
 
 ### 5. Análise do _Scrum Master_
 
