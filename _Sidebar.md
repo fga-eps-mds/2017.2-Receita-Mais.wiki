@@ -164,7 +164,7 @@
     </ul>
 
 [Sprint Planning 0]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Planejamento-da-Sprint-0
-[Sprint Results 0]:https://
+[Sprint Results 0]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Resultados-da-Sprint-0
 
 [Sprint Planning 1]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Planejamento-da-Sprint-1
 [Sprint Results 1]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Resultados-da-Sprint-1
