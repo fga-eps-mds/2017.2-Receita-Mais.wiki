@@ -71,7 +71,17 @@
 
 ## 4. EVM
 
-#### 4.1 Gráficos
+#### 4.1 Dados
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_03/evm1_sprint3.png)
+
+#### 4.2 Gráficos
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_03/pvacev_sprint3.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_03/cvsv_sprint3.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_03/cpispi_sprint3.png)
 
 ### 5. Análise do _Scrum Master_
 <p align="justify">Durante a <i>sprint 3</i> o ocorreu a semana universitária, foi uma semana que o time não teria aulas logo poderia desenvolver mais funcionalidades. Na reunião de retrospectiva e planejamento da <i>sprint</i>que ocorreu na sexta-feira(20/10/)time discutiu e entrou em um acordo que usaríamos o tempo extra de semana universitária para desenvolver as principais funcionalidades. Mesmo com as histórias sendo entregues com algumas dívidas técnicas, a decisão tomada por realizar uma <i>sprint</i> com uma maior quantidade de pontos mostrou bons resultados, pois a equipe deu enfoque muito grande para o core da aplicação que era a prescrição médica. O motivo de focar nesta parte core da aplicação foi uma sugestão da professora Carla que o grupo mitigasse os maiores riscos do projeto.</p>
