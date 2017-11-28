@@ -12,7 +12,9 @@
 
 [Ampliar imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/LOC.jpg)
 
-<p align="justify">O LOC da grande maioria das classes permanece Ótimo, seguindo os parâmetros utilizados. Excetua-se a classe de criação da prescrição na <i>view</i> <i>CreatePrescriptionView</i> que apresenta um LOC considerado REGULAR, sendo necessário ter uma atenção maior à mesma. É aconselhado que o time dê uma revisada na mesma, para caso enxergue alguma funcionalidade que não deva pertencer a classe. </p>
+<p align="justify">O LOC da grande maioria das classes permanece Ótimo, seguindo os parâmetros utilizados. Excetua-se a classe de validação dos campos referentes ao usuário <i>UserValidator</i> que permanece com um LOC considerado BOM, não é necessário nenhum tipo de intervenção pois a métrica indica uma provável facilidade de manutenibilidade do código fonte, mesmo piorando um pouco.</p>
+
+<p align="justify">A única classe que podemos ver um problema ainda é a <i>CreatePrescriptionView</i>, ela apresenta um nível preocupante, mas como já dito em análises passada é observado que ela é o <i>core</i> da aplicação e por isso é uma classe que tende a ser, relativamente, maior que as demais.</p>
 
 * **AMLOC**
 
@@ -20,7 +22,7 @@
 
 [Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/AMLOC.jpg)
 
-<p align="justify">A métrica de AMLOC mostrou-se coerente ao final dessa <i>sprint</i>. Pode ser observado algumas classes com um nível REGULAR, ou seja, que precisa de uma atenção maior conforme o decorrer das próximas <i>sprints</i>. Dessas classes julgadas como REGULAR, temos a <i>ComposeView</i> que por conta de se ter muitos atributos para serem inicializados ao se criar uma mensagem, teve um acréscimo na métrica, e a <i>ConfirmPasswordForm</i> que por mais que a métrica aponte o resultado 24 para a mesma, esse número é acrescido por conta de algumas variáveis da classe que não são colocadas em métodos, se formos contar as linhas da classe realmente, teriamos um AMLOC de 9.</p>
+<p align="justify">A métrica de AMLOC mostrou-se coerente ao final dessa <i>sprint</i>. A métrica de AMLOC se manteve da mesma forma da <i>sprint</i> anterior em grande parte das classes. Pode-se ver que grande parte das classes que estão em nível REGULAR são responsáveis por validação de campos de formulários. Além disso, pode-se avaliar que ainda que as classes que tenham o maior índice, ainda estão longe de se tornar preocupantes.</p>
 
 <p align="justify">Por fim, vale ressaltar que o time vem mantendo um nível BOM ou ÓTIMO no restante das classes.</p>
 
