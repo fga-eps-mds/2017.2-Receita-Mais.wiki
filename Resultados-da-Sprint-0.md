@@ -22,7 +22,7 @@
 
 A versão da release da sprint pode ser vista em: versão [v0.2.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v0.2)
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_00/pointscompleted.png)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_00/historias.png)
 
 <p align="justify"> Todas as histórias planejadas para a <i>sprint</i> foram concluídas. As histórias planejadas para essa <i>sprint</i> foram feitas para acabar com dívidas que restaram ao fim da <i>Release</i> I.</p>
 
@@ -40,7 +40,7 @@ A versão da release da sprint pode ser vista em: versão [v0.2.0](https://githu
 
 ### 1.4 Retrospectiva
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_00/retrospective.png)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_00/retrospectiva.png)
 
 ## 2. Indicadores de Qualidade do Código
 
