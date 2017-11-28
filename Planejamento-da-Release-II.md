@@ -81,13 +81,13 @@ Uma história de usuário está pronta quando as seguintes atividades forem fina
 
 ## 6. Pontuação das histórias
 
-<p align = "justify">A pontuação de uma história para a nossa equipe é a quantidade de esforço em horas estimado para se concluir a atividade, de acordo com a definição de pronto, no qual o trabalho que fosse realizado de forma exclusiva, sem interrupções e tudo que você precisasse estivesse disponível.</p>
+<p align = "justify">A pontuação de uma história para a nossa equipe é a quantidade de esforço estimado para se concluir a atividade, de acordo com a definição de pronto, no qual o trabalho que fosse realizado de forma exclusiva, sem interrupções e tudo que você precisasse estivesse disponível.</p>
 
->  Ou seja, 1 ponto = 1 hora de trabalho
+>  Para se ter uma base para a pontuação das histórias, elas são pontuadas em relação a outras histórias. Como por exemplo, uma listagem que é avaliada em 2 pontos.
 
 <p align = "justify">Os pontos que utilizamos, são baseados principalmente na regra de Fibonacci. Sendo: 0, 1, 2, 3, 5, 8, 13 e 21. A carta com valor ‘0’ (zero) indica que uma estória está finalizada ou é tão pequena que pode ser resolvida em questão de minutos. A carta com ‘?’ (interrogação) indica que o participante não tem o conhecimento apropriado para estimar o esforço necessário para a estória. Não é frequentemente utilizada, mas se for, a equipe precisa trabalhar a respeito da estória para tentar chegar a um melhor consenso entre os membros da equipe.</p>
 
-<p align = "justify">Como é inviável cobrar 21 horas de trabalho em uma semana para uma dupla de pareamento o máximo de ponto possíveis para uma história em uma <i>sprint</i> de uma semana será 13 pontos. Caso uma história seja pontuada com 21 pontos ou mais, será feito uma <i>sprint</i> de duas semanas para conclusão das histórias ou a história em questão sofrerá um <i>rework</i>.</p>
+<p align = "justify">Como é inviável uma dupla de pareamento conseguir realizar uma história de 21 pontos em uma semana o máximo de ponto possíveis para uma história em uma <i>sprint</i> de uma semana será 13 pontos. Caso uma história seja pontuada com 21 pontos ou mais, será feito uma <i>sprint</i> de duas semanas para conclusão das histórias ou a história em questão sofrerá um <i>rework</i>.</p>
 
 ## 7. _Product Backlog_
 
