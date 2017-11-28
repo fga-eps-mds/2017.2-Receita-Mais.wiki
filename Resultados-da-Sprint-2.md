@@ -86,7 +86,17 @@
 
 ## 4. EVM
 
-#### 4.1 Gráficos
+#### 4.1 Dados
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/evm1_sprint2.png)
+
+#### 4.2 Gráficos
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/pvacev_sprint2.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/cvsv_sprint2.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/cpispi_sprint2.png)
 
 ### 5. Análise do _Scrum Master_
 
