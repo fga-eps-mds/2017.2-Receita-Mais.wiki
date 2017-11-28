@@ -6,13 +6,15 @@
 
 **Duração**: Uma Semana
 
-**Dívidas Passadas**: 13 pontos
+**Pontos do Backlog**: 34
 
-**Pontos Planejados**: 34 pontos
+**Pontos Adicionados**: 11
 
-**Pontos Adicionados**: 0 pontos
+**Pontos Planejados**: 23
 
-**Pontos Totais**: 42 pontos
+**Dívidas**: 13
+
+**Pontos Totais**: 42
 
 -------
 [1. Papéis](#1-papéis)
