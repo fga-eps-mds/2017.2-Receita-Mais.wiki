@@ -41,9 +41,6 @@
 
 <p align="justify">As classes continuam com um número ótimo de métodos. Verifica-se uma alta coesão e provavelmente uma alta granularidade das classes e, provavelmente, um relevante índice de manutenibilidade do código fonte.<p>
 
-* **Duplicação de código**
-
-
 * **Cobertura**
 
 ![CR1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/coverage_sprint4.png)
