@@ -9,13 +9,13 @@ Quantidade de <i>Sprints</i>: 10 <i>sprints</i>
 | 0 | 30/09 | 06/10 | Planejamento da equipe de GPP e Desenvolvimento de dívidas técnicas |
 | 1 | 07/10 | 13/10 | Criação e listagem da base de dados (Medicamentos, Doenças, Princípios ativos) |
 | 2 | 14/10 | 20/10 | Criação do receituário |
-| 3 | 21/10 | 27/10 | Criação do receituário |
-| 4 | 29/10 | 03/11 | Aprimoramento do chat |
-| 5 | 04/11 | 10/11 | Aprimoramento do receituário |
-| 6 | 11/11 | 17/11 | Aprimoramento do receituário e impressão do mesmo |
-| 7 | 18/11 | 24/11 | |
-| 8 | 25/11 | 01/12 | |
-| 9 | 02/12 | 08/12 | |
+| 3 | 22/10 | 28/10 | Criação do receituário |
+| 4 | 29/10 | 04/11 | Aprimoramento do chat |
+| 5 | 05/11 | 11/11 | Aprimoramento do receituário |
+| 6 | 12/11 | 18/11 | Aprimoramento do receituário e impressão do mesmo |
+| 7 | 19/11 | 25/11 | Personalização do receituário e interação com o paciente |
+| 8 | 26/11 | 02/12 | Sugestão de prescrição e finalização do PDF|
+| 9 | 03/12 | Infinito | |
 
 
 ## 2. _Sprint Planning_, _Sprint Review_ e _Sprint Retrospective_
