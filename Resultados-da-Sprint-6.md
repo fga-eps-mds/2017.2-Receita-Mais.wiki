@@ -73,6 +73,26 @@ A versão da release da sprint pode ser vista em: versão [v0.8.0](https://githu
 
 <p align="justify">Um fator muito importante de se visualizar tanto ao final como no decorrer da <i>sprint</i> é o que deu errado na <i>sprint</i> anterior, assim como suas melhorias propostas. Essas informações faz com que o <i>Scrum Master</i> tenha locais específicos para agir e garantir uma melhora. Logo serão elencados abaixo os principais pontos negativos e melhorias propostas da <i>sprint</i> 5, assim como as ações tomadas.</p>
 
+<p align="justify">Dito isso, podemos ver abaixo a retrospectiva da <i>sprint</i> 5: </p>
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/retrospective.png)
+
+<p align="justify">Com base nos pontos negativos e a melhorar, foram feitas ações, que serão ditas abaixo: </p>
+
+#### Melhorias:
+
+* **Melhorar planejamento**: Um dos pontos negativos é que o planejamento foi feito por Hangouts, o que pode ter acarretado em um pior planejamento por conta da incapacidade de uma ferramenta online ser tão eficaz quanto uma reunião cara a cara, com isso todas as próximas reuniões serão feitas presencialmente. O motivo de se fazer uma reunião pelo Hangouts, era para ser um teste piloto para ver se daria certo ou não. 
+* **Buscar formas de motivar a equipe**: Esse ponto não foi muito focado, por mais que seja uma coisa recorrente não acarreta não está influenciando a produtividade da equipe, logo pode-se ver que a desmotivação não é algo com a matéria e sim com a faculdade no geral.
+* **Redefinir escopo junto ao cliente**: O escopo foi fechado com o cliente de uma maneira bem clara, entrando em um acordo do que será feito ou até o fim do projeto.
+
+#### Pontos negativos:
+
+* **Reclamações excessivas dificultam a conclusão das tarefas**: Mais uma vez a equipe de GPP tem tentado explicar para os membros de MDS acerca das decisões, entretanto tem alguns membros que levam para o lado pessoal algumas decisões.
+* **Desmotivação:** Assim como dito no item de **Buscar formas de motivar a equipe** vê-se que essa desmotivação é algo além do que a equipe de gerência possa fazer, e pode-se ver ainda que por mais que alguns membros estejam um pouco desmotivados o seus desempenhos continuam o mesmo.
+* **Cansaço:** Conforme vai chegando o final do semestre esse sentimento de cansaço atinge a maior parte dos integrantes, o que estamos tentando deixar bem claro é o crescimento dentro do curso que os integrantes terão após a matéria, além de que é bom falar que logo logo irá acabar, pois já estamos chegando na reta final.
+* **Sobrecarga da equipe**: Melhorar o planejamento serviu para atacar esse ponto negativo, pois distribuindo melhor os trabalhos não haverá esse sentimento de sobrecarga.
+* **Michel faltou a reunião sem justificativa**: O membro abandonou a matéria, logo não há medidas para esse caso.
+
 ### 1.8 Retrospectiva da sprint 6
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/retrospectiva_sprint6.png)
