@@ -45,7 +45,7 @@
 
 <p align="justify">Assim como no django no flask utilizaremos a escala definida anteriormente. Temos os seguintes dados: 23.40% das classes analisadas estão abaixo do nível de 10%, portanto se encontram em nível crítico, 8.51% se encontram entre 10% e 20% e 68.09% possuem densidade maior ou igual a 20%. Uma observação relevante é que 14.89% das classes analisadas estão com 0% de comentários. Outra observação é que, como a ferramenta apenas traz dados de densidade relacionada a classes tanto o flask como o django não são analisados como um todo, muito pelo fato desses frameworks manterem funções ao invés de classes. Ao contrário do django o flask atende, em sua maioria, os dados são positivos.</p>
 
-<p>Os resultados da submissão tanto do django quanto do flask na ferramenta se encontram no seguinte link: <a href=""https://drive.google.com/open?id=1blnjj15NzaQG77yA0UJsL7blWUp9MEDbd17LTsSaiAY>https://drive.google.com/open?id=1blnjj15NzaQG77yA0UJsL7blWUp9MEDbd17LTsSaiAY</a>.</p>
+<p>Os resultados da submissão tanto do django quanto do flask na ferramenta se encontram no seguinte link: <a href="https://drive.google.com/open?id=1blnjj15NzaQG77yA0UJsL7blWUp9MEDbd17LTsSaiAY">https://drive.google.com/open?id=1blnjj15NzaQG77yA0UJsL7blWUp9MEDbd17LTsSaiAY</a>.</p>
 
 * **Conclusões**
 
