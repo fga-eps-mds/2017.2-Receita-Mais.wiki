@@ -8,9 +8,9 @@
 
 **Pontos do Backlog**: 34
 
-**Pontos Adicionados**: 11
+**Pontos Adicionados**: 0
 
-**Pontos Planejados**: 23
+**Pontos Planejados**: 34
 
 **Dívidas**: 13
 
