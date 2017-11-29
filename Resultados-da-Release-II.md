@@ -4,7 +4,7 @@
 
 * [1.1 Fechamento da _Release_](#11-fechamento-da-release)
 * [1.2 _Burndown final_](#12-burndown-final)
-* [1.3 Gráfico de _commits_ da _Release_](#13-grafico-de-commits-da-release)
+* [1.3 Gráfico de _commits_ da _Release_](#13-gr%C3%A1fico-de-commits-da-release)
 * [1.4 _Velocity_ final](#14-velocity-final)
 * [1.5 Quadros de Conhecimento](#15-quadros-de-conhecimento)
   * [1.5.1 Inicial](#15-quadros-de-conhecimento)
