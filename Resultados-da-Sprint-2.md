@@ -25,6 +25,8 @@
 
 ### 1.1 Fechamento da _Sprint_
 
+A versão da release da sprint pode ser vista em: versão [v0.4.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v0.4)
+
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/pointscompleted.png)
 
 <p align="justify"> Nesta sprint não foram concluídas todas as histórias planejadas. Nesta sprint foram planejadas histórias para ajuste de funcionalidades existentes e o início da implementação de uma funcionalidade considerada fundamental para o andamento do projeto, a prescrição de um receituário. Houveram muitas dificuldades principalmente em relação as tecnologias necessárias para a realização do mesmo. </p>
