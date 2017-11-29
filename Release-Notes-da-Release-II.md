@@ -43,7 +43,11 @@
 
 ## Release 01 
 
-As Issues concluídas na Release 01, versão [v0.1.0]() foram:
+As Issues concluídas na Release 01, versão [v0.1.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v0.1) foram:
+
+- [x] UC01 - Manter Profissional de Saúde
+- [x] UC02 - Manter Paciente
+- [x] UC03 - Realizar Login
 
 ## Release 02
 
