@@ -37,6 +37,8 @@
 
 ### 1.4 _Velocity_ final
 
+> Referenciar à do final da sprint 9
+
 ![]()
 
 <p align="justify"></p>
@@ -48,15 +50,21 @@
 
 #### 1.5.1 Final
 
+> Referenciar à do final da sprint 9
+
 ### 1.6 Retrospectiva da release
 
 <p align="justify">A opiniões, experiências e aprendizados da release pode ser melhor vista no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Postmortem-Release-II"><i>Postmortem</i>.</p>
 
 ## 2. Indicadores de Qualidade do Código
 
+> Referenciar à do final da sprint 9
+
 <p align="justify"></p>
 
 ## 3. EVM
+
+> Referenciar à do final da sprint 9
 
 #### 3.1 Dados
 
