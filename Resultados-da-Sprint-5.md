@@ -82,10 +82,15 @@ A versão da release da sprint pode ser vista em: versão [v0.7.0](https://githu
 
 * <p align="justify"><b>Resultados de <i>sprints</i> passadas incompletos:</b> Os resultados das <i>sprints</i> foram atualizados para melhorar as decisões e dar uma visão geral do projeto.</p>
 
-* <p align="justify"><b>Criação excessiva de histórias técnicas:</b> Mesmo tentando não criar histórias técnicas foi tentado minimizar tais histórias, no entanto, surgiram alguns requisitos novos ou bugs eram achados, e por isso não foi completamente efetiva essa tentativa de minimizar histórias técnicas, mesmo que apenas uma tenha sido criada, visto que as outras são de iterações passadas.</p>
+* <p align="justify"><b>Criação excessiva de histórias técnicas:</b> Mesmo tentando não criar histórias técnicas isso não foi possível pelo fato de que surgiram alguns requisitos ou bugs, e por isso não foi completamente efetiva essa tentativa de minimizar histórias técnicas, mesmo que apenas uma tenha sido criada, visto que as outras são de iterações passadas.</p>
 
 #### Melhorias
 
+* <p align="justify"><b>Diminuir a criação de histórias técnicas:</b>Na tentativa de diminuir a criação de TS's foi proposto uma divisão mais atômica das histórias, transformando funções simples em histórias separadas para que os <i>bugs</i> não passem despercebidos e virem TS's no decorrer do projeto. Com a adição de novos requisitos ou descoberta de novos <i>bugs</i> isso não será efetivo.</p>
+
+* <p align="justify"><b>Mais rapidez na entrega dos resultados da <i>sprint</i>:</b> em relação a essa melhoria foi possível a entrega das métricas de código e de processo ao fim da <i>sprint</i>, mas sem a análise, visto que o <i>Scrum Master</i> responsável pela <i>sprint</i>, assim como todos os outros integrantes de GPP estavam sobrecarregados com outras matérias.</p>
+
+* <p align="justify"><b>Realizar <i>checkup</i> no projeto e verificar o que falta:</b> Quanto a implementação foi feito uma listagem das funcionalidades mais importantes que faltavam e que posteriormente seria apresentada ao cliente, com o intuito de definir o escopo até o final do projeto. No entanto, quanto a documentação isso não foi feito.</p>
 
 ### 1.8 Retrospectiva
 
