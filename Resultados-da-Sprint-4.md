@@ -16,10 +16,13 @@
 
 [3. Relatório de Gamificação](#3-relatório-de-gamificação)
 
-[4. EVM](#4-evm) 
-* [4.1 Gráficos](#41-gráficos) 
+[3. EVM](#3-evm)
+* [3.1 Dados](#31-dados) 
+* [3.2 Gráficos](#32-gr%C3%A1ficos) 
 
-[5. Análise do _Scrum Master_](#5-análise-do-scrum-master)  
+[4. Análise do _Scrum Master_](#4-análise-do-scrum-master)
+
+[5. Análise do cliente]()
 
 ------
 
@@ -131,17 +134,13 @@ A versão da release da sprint pode ser vista em: versão [v0.6.0](https://githu
 
 <p align="justify">As métricas de qualidade de código da <i>sprint</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-4">Métricas da <i>sprint</i> 4</a>.</p>
 
-## 3. Relatório de Gamificação
+## 3. EVM
 
-<p align="justify"> O relatório de gamificação se encontra na seguinte página <a href="#">Relatório de Gamificação da <i>sprint</i> 4</a>.</p>
-
-## 4. EVM
-
-#### 4.1 Dados
+#### 3.1 Dados
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/evm1_sprint4.png)
 
-#### 4.2 Gráficos
+#### 3.2 Gráficos
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/pvacev_sprint4.png)
 
@@ -149,8 +148,7 @@ A versão da release da sprint pode ser vista em: versão [v0.6.0](https://githu
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/cpispi_sprint4.png)
 
-### 5. Análise do _Scrum Master_
-
+### 4. Análise do _Scrum Master_
 
 <p align="justify"> Essa <i>sprint</i> tinha um intuito além do de apenas produzir, ela também foi uma <i>sprint</i> para a equipe desestressar e recuperar o ânimo, que vinham sendo grandes riscos para o andamento do projeto. Ao se trazer uma <i>sprint</i> um pouco mais calma para o time, depois de quatro <i>sprints</i> intensas, o time tende a se recuperar do <i>stress</i> causado pela faculdade de uma maneira melhor, e então conseguirá chegar até o final do projeto com ânimo.</p>
 
@@ -158,7 +156,7 @@ A versão da release da sprint pode ser vista em: versão [v0.6.0](https://githu
 
 <p align="justify"> Por fim, vale a pena dizer que ainda que não tenham sido pegos histórias tão complexas como nas <i>sprints</i> passadas, a <i>sprint</i> foi muito focada em conseguir matar os déficits de melhorias e pontos negativos que vinham sendo enxergados. Pode-se dizer que o desempenho da equipe foi muito bom enxergando o cenário como um todo, onde boa parte da equipe não pôde dar foco no projeto durante boa parte da <i>sprint</i> em decorrência dos pontos já citados no relatório.</p>
 
-### 6. Análise do cliente em relação ao projeto
+### 5. Análise do cliente em relação ao projeto
 
 <p align="justify">Como chegamos na metade da <i>Release</i> II, a equipe de GPP resolveu passar um questionário ao cliente, para o mesmo fazer uma análise em relação ao projeto até então. Pode-se ver abaixo as perguntas e respostas do mesmo:</p>
 
