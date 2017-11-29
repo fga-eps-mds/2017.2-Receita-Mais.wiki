@@ -16,25 +16,23 @@
      * [Sprint 08](#sprint-08)
      * [Sprint 09](#sprint-09)
 
-# Introdução
-
-## Funcionalidades Entregues
+# Funcionalidades Entregues
 
 - [x] Funcionalidade 01
 
-## Funcionalidades Alteradas 
-
-- [x] Funcionalidade 01
-
-<p align="justify">Justificativa 01</p>
-
-## Funcionalidades Excluídas
+# Funcionalidades Alteradas 
 
 - [x] Funcionalidade 01
 
 <p align="justify">Justificativa 01</p>
 
-## Funcionalidades Pendentes
+# Funcionalidades Excluídas
+
+- [x] Funcionalidade 01
+
+<p align="justify">Justificativa 01</p>
+
+# Funcionalidades Pendentes
 
 - [x] Funcionalidade 01
 
