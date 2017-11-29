@@ -29,7 +29,7 @@
 
 <p align="justify">Justificativa 01</p>
 
-## Funcionalidades Excluidas
+## Funcionalidades Excluídas
 
 - [x] Funcionalidade 01
 
