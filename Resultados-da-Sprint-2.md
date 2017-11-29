@@ -13,12 +13,11 @@
 
 [2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
 
-[3. Relatório de Gamificação](#3-relatório-de-gamificação)
+[3. EVM](#3-evm)
+* [3.1 Dados](#31-dados) 
+* [3.2 Gráficos](#32-gr%C3%A1ficos) 
 
-[4. EVM](#4-evm) 
-* [4.1 Gráficos](#41-gráficos) 
-
-[5. Análise do _Scrum Master_](#5-análise-do-scrum-master)  
+[4. Análise do _Scrum Master_](#4-análise-do-scrum-master)  
 
 ------
 
@@ -80,17 +79,13 @@
 
 <p align="justify">As métricas de qualidade de código da <i>sprint</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-2">Métricas da <i>sprint</i> 2</a>.</p>
 
-## 3. Relatório de Gamificação
+## 3. EVM
 
-<p align="justify"> O relatório de gamificação se encontra na seguinte página <a href="#">Relatório de Gamificação da <i>sprint</i> 2</a>.</p>
-
-## 4. EVM
-
-#### 4.1 Dados
+#### 3.1 Dados
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/evm1_sprint2.png)
 
-#### 4.2 Gráficos
+#### 3.2 Gráficos
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/pvacev_sprint2.png)
 
@@ -98,7 +93,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/cpispi_sprint2.png)
 
-### 5. Análise do _Scrum Master_
+### 4. Análise do _Scrum Master_
 
 <p align="justify">Durante a <i>sprint 2</i> o time mostrou uma evolução, principalmente técnica, em relação a <i>sprint 1</i>. Isso fez com que ajustes necessários para a continuação do projeto fossem realizados e novas funcionalidades integradas ao produto. </p>
 
