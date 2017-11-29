@@ -7,11 +7,14 @@
 
  * [Resultados da _Release_](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Resultados-da-Release-II)
 
- * [_Issues_ de dúvidas](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Issues-de-d%C3%BAvidas)
-
  * [_Product Backlog_](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Product-Backlog)
 
-* [Postmortem][Postmortem]
+ * [Postmortem][Postmortem]
+
+
+## Equipe
+
+* [_Issues_ de dúvidas](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Issues-de-d%C3%BAvidas)
 
 ## _Sprints_
 ### **_Sprint 0_**
