@@ -53,19 +53,52 @@ As Issues concluídas na Release 01, versão [v0.1.0](https://github.com/fga-gpp
 
 ### Sprint 00
 
+A versão da release da sprint pode ser vista em: versão [v0.2.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v0.2)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_00/historias.png)
+
 ### Sprint 01
+
+A versão da release da sprint pode ser vista em: versão [v0.3.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v0.3)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/pointscompleted.png)
 
 ### Sprint 02
 
+A versão da release da sprint pode ser vista em: versão [v0.4.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v0.4)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/pointscompleted.png)
+
+
 ### Sprint 03 
+
+A versão da release da sprint pode ser vista em: versão [v0.5.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v0.5)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_03/pointscompleted.png)
 
 ### Sprint 04 
 
+A versão da release da sprint pode ser vista em: versão [v0.6.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v0.6)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/resultado_sprint4.png)
+
 ### Sprint 05 
+
+A versão da release da sprint pode ser vista em: versão [v0.7.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v0.7)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/pointscompleted.png)
 
 ### Sprint 06 
 
+A versão da release da sprint pode ser vista em: versão [v0.8.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v0.8)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/resultado_sprint6.png)
+
 ### Sprint 07 
+
+A versão da release da sprint pode ser vista em: versão [v0.9.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v0.9)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_07/resultado_sprint7.png)
 
 ### Sprint 08 
 
