@@ -14,7 +14,8 @@
 [2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
 
 [3. EVM](#3-evm) 
-* [3.1 Gráficos](#31-gráficos) 
+* [3.1 Dados](#31-dados)
+* [3.2 Gráficos](#32-gr%C3%A1ficos) 
 
 [4. Análise do _Scrum Master_](#4-análise-do-scrum-master)  
 
