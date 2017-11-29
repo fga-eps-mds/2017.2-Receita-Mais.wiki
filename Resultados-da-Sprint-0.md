@@ -9,9 +9,7 @@
 
 [2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
 
-[3. Relatório de Gamificação](#3-relatório-de-gamificação)
-
-[4. Análise do _Scrum Master_](#4-análise-do-scrum-master)  
+[3. Análise do _Scrum Master_](#3-análise-do-scrum-master)  
 
 
 ------
@@ -46,10 +44,6 @@ A versão da release da sprint pode ser vista em: versão [v0.2.0](https://githu
 
 <p align="justify">As métricas de qualidade de código da <i>sprint</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-0">Métricas da <i>sprint</i> 0</a>.</p>
 
-## 3. Relatório de Gamificação
-
-<p align="justify"> O relatório de gamificação se encontra na seguinte página <a href="#">Relatório de Gamificação da <i>sprint</i> 1</a>.</p>
-
-### 4. Análise do _Scrum Master_
+### 3. Análise do _Scrum Master_
 
 <p align="justify">A <i>sprint 0</i> geralmente é uma <i>sprint</i> para se botar ordem na casa, onde o time de GPP tende a focar mais no planejamento da <i>Release</i> e afins. Em decorrência disso, geralmente são colocadas mais histórias técnicas que servem para matar dívidas que restaram da <i>Release</i> I. Com base nisso foi feito o planejamento, onde tivemos várias dívidas que embora tenham sido concluídas apenas ao final da <i>sprint</i>, elas foram todas concluídas. Logo temos esse grande fator positivo, que é a conclusão de todas as histórias designadas.</p>
