@@ -72,11 +72,20 @@ A versão da release da sprint pode ser vista em: versão [v0.7.0](https://githu
 
 ### 1.7 Melhorias em relação a _Sprint_ 4
 
-<p align="justify">Na tentativa de melhorar e mitigar os pontos negativos levantados na <i>sprint</i> anterior, foram feitas algumas intervenções sobre os pontos negativos e melhorias levantadas na retrospectiva.</p>
+<p align="justify">Na tentativa de melhorar e mitigar os pontos negativos levantados na <i>sprint</i> anterior, foram feitas algumas intervenções sobre os pontos negativos e melhorias levantadas na retrospectiva. A imagem da retrosprectiva passada se encontra logo abaixo</p>
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/retrospectiva_sprint4.png)
 
 #### Pontos negativos
 
+* <p align="justify"><b>EVM:</b> A EVM foi um dos focos do <i>Scrum Master</i>, e foi concluída até a <i>sprint</i> em questão. Ressaltando algumas dúvidas a serem sanadas pelos <i>coachs</i>.</p>
+
+* <p align="justify"><b>Resultados de <i>sprints</i> passadas incompletos:</b> Os resultados das <i>sprints</i> foram atualizados para melhorar as decisões e dar uma visão geral do projeto.</p>
+
+* <p align="justify"><b>Criação excessiva de histórias técnicas:</b> Mesmo tentando não criar histórias técnicas foi tentado minimizar tais histórias, no entanto, surgiram alguns requisitos novos ou bugs eram achados, e por isso não foi completamente efetiva essa tentativa de minimizar histórias técnicas, mesmo que apenas uma tenha sido criada, visto que as outras são de iterações passadas.</p>
+
 #### Melhorias
+
 
 ### 1.8 Retrospectiva
 
