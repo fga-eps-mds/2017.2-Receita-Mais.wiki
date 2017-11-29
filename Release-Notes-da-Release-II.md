@@ -33,6 +33,8 @@
 
 - [x] Funcionalidade 01
 
+<p align="justify">Justificativa 01</p>
+
 ## Funcionalidades Pendentes
 
 - [x] Funcionalidade 01
