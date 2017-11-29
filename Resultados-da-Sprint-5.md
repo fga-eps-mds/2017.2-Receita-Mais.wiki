@@ -102,3 +102,10 @@ A versão da release da sprint pode ser vista em: versão [v0.7.0](https://githu
 
 ### 4. Análise do _Scrum Master_
 
+<p align="justify">A equipe se mostrou mais confiante na iteração em questão e com isso grande parte das histórias foram entregues. Algumas histórias não foram entregues mas estavam bem encaminhadas como a <i>US33-AddViaDynamically</i> e a <i>US39-ListPrescription</i>, tendendo a ser entregue na primeira parte da <i>sprint</i> seguinte.</p>
+
+<p align="justify">Nessa <i>sprint</i> notou-se um desânimo geral com o projeto causada pela desmotivação com o projeto, disciplina e faculdade além do cansaço do fim do semestre e sobrecarga da equipe. Além disso algumas histórias não foram entregues por conta de um dos integrantes ter viajado, tal viagem foi informada, porém, esta ocorreu antes do previsto.</p>
+
+<p align="justify">No geral, não foi uma <i>sprint</i> tranquila mas a maioria dos integrantes se comprometeram com o projeto e conseguiram executar suas tarefas. Houve também, o abandono da gamificação no projeto, visto que ela não estava mais sendo efetiva e demanda muito esforço para que conseguíssemos executá-la.</p>
+
+<p align="justify">Sob o ponto de vista do <i>Scrum Master</i>, é necessário que toda a equipe se comprometa para consigamos terminar o projeto de forma saudável sem que membros específicos se sintam sobrecarregados com as tarefas, portanto, é indispensável a transparência entre o time para que o planejamento reflita o que poderá ser feito nas iterações sem atrasos e esforço desproporcional ao tempo.</p>
