@@ -25,6 +25,8 @@
 
 ### 1.1 Fechamento da _Sprint_
 
+A versão da release da sprint pode ser vista em: versão [v0.5.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v0.5)
+
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_03/pointscompleted.png)
 
 ### 1.2 Agenda de Pareamento
