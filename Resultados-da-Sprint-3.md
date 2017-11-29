@@ -13,12 +13,11 @@
 
 [2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
 
-[3. Relatório de Gamificação](#3-relatório-de-gamificação)
+[3. EVM](#3-evm)
+* [3.1 Dados](#31-dados) 
+* [3.2 Gráficos](#32-gr%C3%A1ficos) 
 
-[4. EVM](#4-evm) 
-* [4.1 Gráficos](#41-gráficos) 
-
-[5. Análise do _Scrum Master_](#5-análise-do-scrum-master)  
+[4. Análise do _Scrum Master_](#4-análise-do-scrum-master)  
 
 ------
 
@@ -65,17 +64,13 @@
 
 <p align="justify">As métricas de qualidade de código da <i>sprint</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-3">Métricas da <i>sprint</i> 3</a>.</p>
 
-## 3. Relatório de Gamificação
+## 3. EVM
 
-<p align="justify"> O relatório de gamificação se encontra na seguinte página <a href="#">Relatório de Gamificação da <i>sprint</i> 3</a>.</p>
-
-## 4. EVM
-
-#### 4.1 Dados
+#### 3.1 Dados
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_03/evm1_sprint3.png)
 
-#### 4.2 Gráficos
+#### 3.2 Gráficos
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_03/pvacev_sprint3.png)
 
@@ -83,7 +78,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_03/cpispi_sprint3.png)
 
-### 5. Análise do _Scrum Master_
+### 4. Análise do _Scrum Master_
 <p align="justify">Durante a <i>sprint 3</i> o ocorreu a semana universitária, foi uma semana que o time não teria aulas logo poderia desenvolver mais funcionalidades. Na reunião de retrospectiva e planejamento da <i>sprint</i>que ocorreu na sexta-feira(20/10/)time discutiu e entrou em um acordo que usaríamos o tempo extra de semana universitária para desenvolver as principais funcionalidades. Mesmo com as histórias sendo entregues com algumas dívidas técnicas, a decisão tomada por realizar uma <i>sprint</i> com uma maior quantidade de pontos mostrou bons resultados, pois a equipe deu enfoque muito grande para o core da aplicação que era a prescrição médica. O motivo de focar nesta parte core da aplicação foi uma sugestão da professora Carla que o grupo mitigasse os maiores riscos do projeto.</p>
 
 <p align="justify">Uma melhora nesta <i>sprint</i> foi a capacidade de realizar trabalhos remotamente o que foi um ponto muito importante e isso se deve ao tempo de trabalho entre os membros, o que mostra que a maioria do time é um time coeso, realizando grande parte das atividades atribuídas. Algumas histórias não foram entregues, uma delas se deu ao fato de uma pessoa da dupla ter viajado e o membro que ficou sozinho não conseguiu realizar os testes da história a tempo de entregar na <i>sprint</i>. </p>
