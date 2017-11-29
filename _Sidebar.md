@@ -7,6 +7,8 @@
 
  * [Resultados da _Release_](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Resultados-da-Release-II)
 
+ * [_Release notes_](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Release-Notes)
+
  * [_Product Backlog_](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Product-Backlog)
 
  * [Postmortem][Postmortem]
