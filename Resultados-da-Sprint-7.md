@@ -16,10 +16,11 @@
 
 [3. Relatório de Gamificação](#3-relatório-de-gamificação)
 
-[4. EVM](#4-evm)
-* [4.1 Gráficos](#41-gráficos)
+[3. EVM](#3-evm)
+* [3.1 Dados](#31-dados) 
+* [3.2 Gráficos](#32-gr%C3%A1ficos) 
 
-[5. Análise do _Scrum Master_](#5-análise-do-scrum-master)  
+[4. Análise do _Scrum Master_](#4-análise-do-scrum-master)   
 
 ------
 
@@ -84,13 +85,13 @@ A versão da release da sprint pode ser vista em: versão [v0.9.0](https://githu
 
 <p align="justify"> O relatório de gamificação se encontra na seguinte página <a href="#">Relatório de Gamificação da <i>sprint</i> 7</a>.</p>
 
-## 4. EVM
+## 3. EVM
 
-#### 4.1 Dados
+#### 3.1 Dados
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_07/evm1_sprint7.png)
 
-#### 4.2 Gráficos
+#### 3.2 Gráficos
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_07/pvacev_sprint7.png)
 
@@ -98,7 +99,7 @@ A versão da release da sprint pode ser vista em: versão [v0.9.0](https://githu
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_07/cpispi_sprint7.png)
 
-### 5. Análise do _Scrum Master_
+### 4. Análise do _Scrum Master_
 
 <p align="justify">Essa <i>sprint</i> o <i>Scrum Master</i> foi um membro de MDS, por não ter experiencia o acompanhamento da equipe foi um pouco mais lenta e menos próximo. O integrante percebeu as dificuldades como <i>Scrum Master</i> e o quão importante é o acompanhamento e a comunicação constante com os integrantes para a evolução de todos como equipe.</p>
 
