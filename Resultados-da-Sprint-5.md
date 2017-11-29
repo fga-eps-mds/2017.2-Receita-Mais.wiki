@@ -72,7 +72,7 @@ A versão da release da sprint pode ser vista em: versão [v0.7.0](https://githu
 
 ### 1.7 Melhorias em relação a _Sprint_ 4
 
-<p align="justify">Na tentativa de melhorar e mitigar os pontos negativos levantados na <i>sprint</i> anterior, foram feitas algumas intervenções sobre os pontos negativos e melhorias levantadas na retrospectiva. A imagem da retrosprectiva passada se encontra logo abaixo</p>
+<p align="justify">Na tentativa de melhorar e mitigar os pontos negativos levantados na <i>sprint</i> anterior, foram feitas algumas intervenções sobre os pontos negativos e melhorias levantadas na retrospectiva. A imagem da retrospectiva passada se encontra logo abaixo:</p>
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/retrospectiva_sprint4.png)
 
