@@ -9,6 +9,8 @@
 
  * [_Product Backlog_](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Product-Backlog)
 
+* [Postmortem][Postmortem]
+
 ## _Sprints_
 ### **_Sprint 0_**
  * [Planejamento][Sprint Planning 0]
@@ -189,3 +191,5 @@
 
 [Sprint Planning 8]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Planejamento-da-Sprint-8
 [Sprint Results 8]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Resultados-da-Sprint-8
+
+[Postmortem]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Postmortem-Release-II
