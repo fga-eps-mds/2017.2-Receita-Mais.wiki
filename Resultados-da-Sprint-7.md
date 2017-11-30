@@ -17,8 +17,8 @@
 [3. Relatório de Gamificação](#3-relatório-de-gamificação)
 
 [3. EVM](#3-evm)
-* [3.1 Dados](#31-dados) 
-* [3.2 Gráficos](#32-gr%C3%A1ficos) 
+* [3.1 Dados](#31-dados)
+* [3.2 Gráficos](#32-gr%C3%A1ficos)
 
 [4. Análise do _Scrum Master_](#4-análise-do-scrum-master)   
 
@@ -61,7 +61,7 @@ A versão da release da sprint pode ser vista em: versão [v0.9.0](https://githu
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_07/velocity_sprint7.png)
 
-<p align="justify">O velocity da equipe aumentou um pouco porque a maioria das histórias foram entregues.</p>
+<p align="justify">O velocity da equipe diminuiu um pouco porque foi-se pego menos histórias para esta sprint.</p>
 
 ### 1.6 Quadro de Conhecimento
 
