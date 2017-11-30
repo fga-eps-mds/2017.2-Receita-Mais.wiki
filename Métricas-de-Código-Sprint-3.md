@@ -44,5 +44,6 @@
 
 * **Cobertura**
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_03/cobertura.png)
 
 <p align="justify"> A dificuldade em testar requisição de email nas classes que utilizam como a <i>ConfirmPasswordView</i> continua, a equipe está tentando testar essa funcionalidade. Essa sprint a cobertura se manteve alta, e a equipe de desenvolvimento merece ser reconhecida nesse ponto, eles entenderam de fato um dos principais pilares da metodologia ágil que é história pronta é história testada. A cobertura se subiu 2% em relação a <i>sprint</i> passada, isso evidencia que o time vem mantendo um ótimo nível de cobertura de teste durante toda a <i>Release</i> II.</p>
