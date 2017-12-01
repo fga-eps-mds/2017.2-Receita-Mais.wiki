@@ -76,7 +76,7 @@ A versão da release da sprint pode ser vista em: versão [v0.8.0](https://githu
 
 <p align="justify">Dito isso, podemos ver abaixo a retrospectiva da <i>sprint</i> 5: </p>
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/retrospective.png)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/retrospective.png)
 
 <p align="justify">Com base nos pontos negativos e a melhorar, foram feitas ações, que serão ditas abaixo: </p>
 
@@ -110,15 +110,15 @@ A versão da release da sprint pode ser vista em: versão [v0.8.0](https://githu
 
 #### 3.1 Dados
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/evm1_sprint5.png)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/evm1_sprint6.png)
 
 #### 3.2 Gráficos
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/pvacev_sprint5.png)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/pvacev_sprint6.png)
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/cvsv_sprint5.png)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/cvsv_sprint6.png)
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/cpispi_sprint5.png)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/cpispi_sprint6.png)
 
 ### 4. Análise do _Scrum Master_
 
