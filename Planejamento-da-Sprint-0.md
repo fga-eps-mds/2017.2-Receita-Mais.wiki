@@ -31,7 +31,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_00/pareamento.png)
 
-<p align="justify">O S no quadro de conhecimento, define que é o <i>Scrum Master</i> da <i>sprint</i>.</p>
+<p align="justify">O <b>S</b> no quadro de conhecimento, define que é o <i>Scrum Master</i> da <i>sprint</i>.</p>
 
 ## 3. Priorização
 
