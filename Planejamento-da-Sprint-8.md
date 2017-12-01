@@ -2,7 +2,7 @@
 
 **Data de Início**: 26/11/2017
 
-**Data de Término**: 02/12/2017
+**Data de Término**: 06/12/2017
 
 **Duração**: Uma Semana
 
@@ -12,9 +12,9 @@
 
 **Pontos Planejados**: 53
 
-**Dívidas**: 5
+**Dívidas**: 10
 
-**Pontos Totais**: 58
+**Pontos Totais**: 63
 
 -------
 [1. Papéis](#1-papéis)
@@ -54,6 +54,8 @@ O cliente considerou a sugestão como um ponto crítico do sistema, com base nis
 <p align="justify"> Durante a <i>sprint</i> passada não começamos algumas histórias por conta de pendências de outras histórias então nessa sprint selecionamos histórias com menos dependências e caso houvesse as historias ficariam para a mesma dupla.</p>
 
 ## 5. Histórias da _Sprint_
+
+**<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/101">US31</a>** - Eu, como usuário, desejo poder ter feedback sobre as mensagens para ter mais controle acerca das mesmas.
 
 **<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/179">US50</a>** - Eu, como profissional de saúde, desejo visualizar os modelos de prescrições para poder consulta-los.
 
