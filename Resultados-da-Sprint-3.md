@@ -8,7 +8,7 @@
 * [1.4 Gráfico de _commits_](#14-grafico-de-commits)
 * [1.5 _Velocity_](#15-velocity)
 * [1.6 Quadro de Conhecimento](#16-quadro-de-conhecimento)
-* [1.7 Melhorias em relação a _Sprint_ 0](#17-melhorias-em-relação-a-sprint-0)
+* [1.7 Melhorias em relação a _Sprint_ 2](#17-melhorias-em-relação-a-sprint-2)
 * [1.8 Retrospectiva](#16-retrospectiva)
 
 [2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
@@ -58,7 +58,36 @@ A versão da release da sprint pode ser vista em: versão [v0.5.0](https://githu
 
 <p align="justify">O nível de conhecimento dos membros melhorou, principalmente em relação a parte do <i>front-end</i> do projeto, tanto HTML/CSS e JavaScript. Ainda é necessário a equipe adquirir muita maturidade quanto a JavaScript, mas aumentar um pouco o conhecimento mostra que a equipe está estudando e indo atrás de algo que será fundamental para o projeto.</p>
 
-### 1.6 Retrospectiva
+### 1.7 Melhorias em relação a Sprint 2
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/retrospective.png)
+
+**Desânimo da equipe:** 
+<p align="justify">Foi realizado um questionário e designado uma parte da reunião para os membros exporem os seus sentimentos em relação à matéria, ao projeto e aos fatores que podem influenciar em seu ânimo. Segue abaixo o link para visualizar o questionário.</p>
+
+[Questionário](https://goo.gl/forms/uJ1eAMnG0FpMmcv82)
+
+**Algumas atividades básicas do SCRUM não estão completas:** 
+<p align="justify">Hangout pelo Scrum Master mesmo na semana universitária, foi feito uma retrospectiva, review e planejamento mais detalhado. Por fim, foi feito um avanço em relação as atividades como fechar a pontuação do backlog geral.</p>
+
+**Dificuldade de realizar o login nos testes**: 
+<p align="justify">Dúvida sanada através da gestão de conhecimento dentro da equipe.
+JavaScript</p>
+
+**Necessidade de realizar retrabalho no projeto:**
+<p align="justify">Foi explicado para o grupo que no ágil é normal refatorar, logo essa parte de retrabalho não é tão impactante, embora frustrante as vezes.</p>
+
+
+**Mudança de requisitos por parte do cliente:**
+<p align="justify">As reuniões com o cliente ocorriam sempre as terças-feiras, por esse fato era mostrado para ele o que havia sido feito na <i>sprint</i> anterior e já era priorizado o que seria feito na próxima <i>sprint</i>. O que estava acontecendo é que a equipe estava tentando aplicar as alterações solicitadas pelo cliente durante a <i>sprint</i>. Foi explicado ao cliente que as alterações não ocorreriam no decorrer da <i>sprint</i> e sim na próxima <i>sprint</i> que fosse planejada.</p>
+
+**Comunicação entre as equipes de GPP e MDS:**
+<p align="justify">A equipe de GPP vem buscando tentar trazer mais o sentimento de TIME e não apenas um grupo de trabalho. Embora os perfis dos alunos em geral não ajudem nessa busca.</p>
+
+**Histórias muito complexas:**
+<p align="justify">Fragmentação das histórias complexas em histórias menores e mais simples de serem alcançadas.</p>
+
+
+### 1.8 Retrospectiva
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_03/retrospective.png)
 
