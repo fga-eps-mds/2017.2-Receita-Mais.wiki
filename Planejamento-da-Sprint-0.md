@@ -31,6 +31,8 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_00/pareamento.png)
 
+<p align="justify">O S no quadro de conhecimento, define que é o <i>Scrum Master</i> da <i>sprint</i>.</p>
+
 ## 3. Priorização
 
 <p align="justify"> A priorização das histórias da <i>sprint</i> foi baseada nas dividas técnicas provenientes da release 1. Assim, foram priorizadas as histórias técnicas consideradas fundamentais para o andamento do projeto.</p>
