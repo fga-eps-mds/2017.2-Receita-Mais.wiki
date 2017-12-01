@@ -6,9 +6,9 @@
 
 **Duração**: Uma Semana
 
-**Pontos Planejados**: 45
+**Pontos Planejados**: 42
 
-**Pontos Adicionados**: 17
+**Pontos Adicionados**: 26
 
 **Pontos Totais**: 62
 
