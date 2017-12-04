@@ -37,7 +37,7 @@
 
 ### 1.4 _Velocity_ final
 
-> Referenciar à do final da sprint 9
+> Referenciar à do final da sprint 8
 
 ![]()
 
@@ -50,7 +50,7 @@
 
 #### 1.5.1 Final
 
-> Referenciar à do final da sprint 9
+> Referenciar à do final da sprint 8
 
 ### 1.6 Retrospectiva da release
 
@@ -58,13 +58,13 @@
 
 ## 2. Indicadores de Qualidade do Código
 
-> Referenciar à do final da sprint 9
+> Referenciar à do final da sprint 8
 
 <p align="justify"></p>
 
 ## 3. EVM
 
-> Referenciar à do final da sprint 9
+> Referenciar à do final da sprint 8
 
 #### 3.1 Dados
 
