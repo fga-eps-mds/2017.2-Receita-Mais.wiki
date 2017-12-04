@@ -33,7 +33,7 @@
 |[US37](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/112)|profissional de saúde|excluir uma recomendação|não ter mais esta recomendação disponível em meu histórico|3|
 |[US19](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/66)|profissional de saúde|criar um receituário|poder realizar as minhas prescrições a um paciente|13|
 |US|profissional de saúde|remover um receituário| poder remover uma prescrição do meu histórico|5|
-|US|profissional de saúde|editar um receituário|atualizar as informações de um receituário|8|
+|[US45](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/161)|profissional de saúde|editar um receituário|atualizar as informações de um receituário|8|
 |[US39](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/130)|profissional de saúde|visualizar os receituários prescritos|poder visualizar os receituários já prescritos|5|
 |US|profissional de saúde|criar um receituário personalizado|poder salvar algumas prescrições previamente|5|
 |US|profissional de saúde|remover um receituário personalizado| poder remover uma prescrição  personalizada do meu histórico|3|
@@ -41,13 +41,13 @@
 |US|profissional de saúde|visualizar os receituários  personalizados|poder visualizar os receituários personalizados feitos|5|
 |[US23](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/80)|profissional de saúde|enviar mensagens para o paciente|acompanhar o quadro clínico do usuário|5|
 |[US24](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/81)|profissional de saúde|receber mensagens do paciente|acompanhar o quadro clínico do usuário|5|
-|US|paciente|visualizar meu histórico de receituários|acompanhar as minhas prescrições|5|
+|[US39](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/130)|paciente|visualizar meu histórico de receituários|acompanhar as minhas prescrições|5|
 |US|paciente|visualizar meu histórico de exames enviados|acompanhar os resultados dos meus exames|5|
 |[US30](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/100)|paciente|enviar arquivos a um profissional de saúde|que o profissional de saúde avalie esses exames.|8|
-|US|profissional de saúde|fazer download do exame|poder visualizar o exame do paciente.|8|
-|US|profissional de saúde|favoritar receituário|agrupar os receituários mais importantes os acessando mais facilmente.|3|
-|US|profissional de saúde|visualizar receituários favoritos|poder consulta-los.|3|
-|US|profissional de saúde|desfavoritar receituário|desagrupa-lo dos receituários mais importantes.|2|
+|[US41](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/159)|profissional de saúde|fazer download do exame|poder visualizar o exame do paciente.|8|
+|[US43](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/165)|profissional de saúde|favoritar receituário|agrupar os receituários mais importantes os acessando mais facilmente.|3|
+|[US42](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/160)|profissional de saúde|visualizar receituários favoritos|poder consulta-los.|3|
+|[US44](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/166)|profissional de saúde|desfavoritar receituário|desagrupa-lo dos receituários mais importantes.|2|
 
 ### _Technical stories_
 
