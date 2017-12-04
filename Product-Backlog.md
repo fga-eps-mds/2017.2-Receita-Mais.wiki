@@ -35,10 +35,10 @@
 |Excluída|profissional de saúde|remover um receituário| poder remover uma prescrição do meu histórico|5|
 |[US45](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/161)|profissional de saúde|editar um receituário|atualizar as informações de um receituário|8|
 |[US39](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/130)|profissional de saúde|visualizar os receituários prescritos|poder visualizar os receituários já prescritos|5|
-|US|profissional de saúde|criar um receituário personalizado|poder salvar algumas prescrições previamente|5|
-|US|profissional de saúde|remover um receituário personalizado| poder remover uma prescrição  personalizada do meu histórico|3|
-|US|profissional de saúde|editar um receituário personalizado|atualizar as informações de um receituário personalizado|8|
-|US|profissional de saúde|visualizar os receituários  personalizados|poder visualizar os receituários personalizados feitos|5|
+|Excluída|profissional de saúde|criar um receituário personalizado|poder salvar algumas prescrições previamente|5|
+|Excluída|profissional de saúde|remover um receituário personalizado| poder remover uma prescrição  personalizada do meu histórico|3|
+|Excluída|profissional de saúde|editar um receituário personalizado|atualizar as informações de um receituário personalizado|8|
+|Excluída|profissional de saúde|visualizar os receituários  personalizados|poder visualizar os receituários personalizados feitos|5|
 |[US23](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/80)|profissional de saúde|enviar mensagens para o paciente|acompanhar o quadro clínico do usuário|5|
 |[US24](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/81)|profissional de saúde|receber mensagens do paciente|acompanhar o quadro clínico do usuário|5|
 |[US47](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/171)|paciente|visualizar meu histórico de receituários|acompanhar as minhas prescrições|5|
@@ -121,6 +121,10 @@
 |US|usuário|desejo registrar conta pelo gmail|ter alternativa ao registro padrão|5|Houve uma redefinição de escopo, onde a equipe juntamente com o cliente priorizaram outras funcionalidades ao invés dessa.|
 |US|usuário|desejo registrar conta pelo linkedin|ter alternativa ao registro padrão|5|Houve uma redefinição de escopo, onde a equipe juntamente com o cliente priorizaram outras funcionalidades ao invés dessa.|
 |US|profissional de saúde|remover um receituário| poder remover uma prescrição do meu histórico|5| Por questões de segurança do paciente, o nosso sistema adota uma política de que o médico não poderá excluir um receituário feito a um paciente. |
+|US|profissional de saúde|criar um receituário personalizado|poder salvar algumas prescrições previamente|5| Não há a necessidade de se fazer um receituário personalizado, quando o próprio receituário já consegue cumprir essa função. |
+|US|profissional de saúde|remover um receituário personalizado| poder remover uma prescrição  personalizada do meu histórico|3| Não há a necessidade de se fazer um receituário personalizado, quando o próprio receituário já consegue cumprir essa função. |
+|US|profissional de saúde|editar um receituário personalizado|atualizar as informações de um receituário personalizado|8| Não há a necessidade de se fazer um receituário personalizado, quando o próprio receituário já consegue cumprir essa função. |
+|US|profissional de saúde|visualizar os receituários  personalizados|poder visualizar os receituários personalizados feitos|5| Não há a necessidade de se fazer um receituário personalizado, quando o próprio receituário já consegue cumprir essa função. |
 
 ### Variação de pontuação
 
