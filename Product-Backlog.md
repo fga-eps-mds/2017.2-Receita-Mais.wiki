@@ -117,7 +117,13 @@
 |[TS27](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/180)|desenvolvedor|que as funções de Ajax do template sejam passadas para o arquivo estático | seguir as praticas apontadas pela framework django.|x|
 |[TS28](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/193)| profissional de saúde| cadastrar minhas especialidades | disponibilizá-las ao sistema.|x|
 |[TS29](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/194)|desenvolvedor|colocar mascaras nos campos| melhorar a aparência.|x|
-|[TS30](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/195)|administrador|popular a tabela de prescrições|ter as prescrições disponíveis no banco.|1|
+|[TS30](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/195)|administrador|popular a tabela de prescrições|ter as prescrições disponíveis no banco.|x|
+|[TS31](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/196)|profissional de saúde|usar recomendações feitas em uma prescrição|ganhar tempo durante a prescrição.|x|
+|[TS32](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/197)|profissional de saúde|criar recomendações e exames enquanto crio uma prescrição|poder utilizá-las.|x|
+|[TS33](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/198)|usuário|ver as imagens de perfil durante as mensagens| facilitar o reconhecimento dos usuários.|x|
+|[TS34](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/199)|usuário|ver as mensagens de acordo com a sua ordem|deixar mais prático a visualização das mensagens.|x|
+|[TS35](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/200)|administrador|limitar a quem o usuário pode enviar mensagens|garantir que somente usuários relacionados possam se comunicar.|x|
+|[TS35](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/245)|profissional de saúde|mudar o fluxo da criação de prescrições|poder adicionar um paciente em minha lista já na criação de uma nova prescrição.|x|
 
 ### Histórias Excluídas
 
