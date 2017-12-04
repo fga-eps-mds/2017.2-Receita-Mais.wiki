@@ -110,6 +110,14 @@
 |[TS20](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/115)|desenvolvedor|fazer testes nos arquivos javascrip|melhorar a qualidade do código.|8|
 |[TS21](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/126)|desenvolvedor|modularizar o app de prescrição|padronizar o código fonte.|1|
 |[TS22](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/127)|desenvolvedor|criar testes no app de prescrição| encontrar possíveis defeitos.|1|
+|[TS23](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/163)|desenvolvedor|criar testes de aceitação de forma automatizadas|facilitar a validação da funcionalidade.|x|
+|[TS24](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/164)|desenvolvedor|corrigir erros no deploy da aplicação| permitir o acesso remoto à aplicação sem a necessidade do ambiente de desenvolvimento.|x|
+|[TS25](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/173)|desenvolvedor|que os profissionais de saúde e pacientes não enviem mensagens em chats arquivados|  que se mantenha a lógica do sistema.|x|
+|[TS26](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/174)|usuário| ter uma paginação dos medicamentos| poder deixar mais prático e agradável a visualização das mensagens.|x|
+|[TS27](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/180)|desenvolvedor|que as funções de Ajax do template sejam passadas para o arquivo estático | seguir as praticas apontadas pela framework django.|x|
+|[TS28](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/193)| profissional de saúde| cadastrar minhas especialidades | disponibilizá-las ao sistema.|x|
+|[TS29](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/194)|desenvolvedor|colocar mascaras nos campos| melhorar a aparência.|x|
+|[TS30](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/195)|administrador|popular a tabela de prescrições|ter as prescrições disponíveis no banco.|1|
 
 ### Histórias Excluídas
 
