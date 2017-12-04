@@ -7,9 +7,9 @@
 |Id| Eu, como | desejo | para | Pontuação Inicial |
 |--|----------|--------|------|--------|
 |[US01](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/23)|usuário|desejo ativar minha conta|ter acesso as funcionalidades disponíveis no sistema|3|
-|US|usuário|desejo registrar conta pelo facebook|ter alternativa ao registro padrão|5|
-|US|usuário|desejo registrar conta pelo gmail|ter alternativa ao registro padrão|5|
-|US|usuário|desejo registrar conta pelo linkedin|ter alternativa ao registro padrão|5|
+|Excluída|usuário|desejo registrar conta pelo facebook|ter alternativa ao registro padrão|5|
+|Excluída|usuário|desejo registrar conta pelo gmail|ter alternativa ao registro padrão|5|
+|Excluída|usuário|desejo registrar conta pelo linkedin|ter alternativa ao registro padrão|5|
 |[US02](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/25)|administrador|popular a tabela de exames|ter os exames disponíveis no banco.|1|
 |[US03](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/26)|profissional de saúde|visualizar a tabela de exames|ter conhecimento dos exames cadastrados no sistema.|3|
 |[US04](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/27)|profissional de saúde|registrar um exame personalizado|ter o exame disponível em meus exames.|5|
@@ -117,6 +117,9 @@
 |--|----------|--------|------|--------|--|
 |[US19](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/66)|profissional de saúde|criar um receituário|poder realizar as minhas prescrições a um paciente|13|Essa história foi derivada em outras 3 histórias|
 |[TS05](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/13)|desenvolvedor|desejo aplicar as técnicas de programação|garantir uma melhor manutenabilidade do código.|3|O membro responsável demorou demais para entregá-la, tornando-a obsoleta|
+|US|usuário|desejo registrar conta pelo facebook|ter alternativa ao registro padrão|5| Houve uma redefinição de escopo, onde a equipe juntamente com o cliente priorizaram outras funcionalidades ao invés dessa. |
+|US|usuário|desejo registrar conta pelo gmail|ter alternativa ao registro padrão|5|Houve uma redefinição de escopo, onde a equipe juntamente com o cliente priorizaram outras funcionalidades ao invés dessa.|
+|US|usuário|desejo registrar conta pelo linkedin|ter alternativa ao registro padrão|5|Houve uma redefinição de escopo, onde a equipe juntamente com o cliente priorizaram outras funcionalidades ao invés dessa.|
 
 ### Variação de pontuação
 
