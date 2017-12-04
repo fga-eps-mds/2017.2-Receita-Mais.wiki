@@ -139,11 +139,3 @@
 |US|profissional de saúde|remover um receituário personalizado| poder remover uma prescrição  personalizada do meu histórico|3| Não há a necessidade de se fazer um receituário personalizado, quando o próprio receituário já consegue cumprir essa função. |
 |US|profissional de saúde|editar um receituário personalizado|atualizar as informações de um receituário personalizado|8| Não há a necessidade de se fazer um receituário personalizado, quando o próprio receituário já consegue cumprir essa função. |
 |US|profissional de saúde|visualizar os receituários  personalizados|poder visualizar os receituários personalizados feitos|5| Não há a necessidade de se fazer um receituário personalizado, quando o próprio receituário já consegue cumprir essa função. |
-
-### Variação de pontuação
-
-|Tipo de história|Pontuação adicionada|Pontuação excluída|Variação|
-|--|--|--|--|
-| _User Stories_ |102|13|+89|
-| _Technical stories_ |47|3|+44|
-| Total |149|16|+132|
