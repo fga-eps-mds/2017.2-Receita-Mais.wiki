@@ -91,6 +91,12 @@
 |[US33](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/106)|profissional de saúde|adicionar vias dinamicamente|poder facilitar a prescrição dos medicamentos.|13|
 |[US38](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/129)|profissional de saúde|prescrever uma receita com um paciente já cadastrado|agilizar o processo de prescrição.|8|
 |[US40](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/131)|profissional de saúde|aprimorar o layout da aplicação|melhorar a experiência de usuário.|5|
+|[US46](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/162)|profissional de saúde| carregar uma prescrição feita anteriormente|deixar mais eficiente a criação de prescrições similares.|x|
+|[US49](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/176)|profissional de saúde|criar um layout do pdf | que eu possa personalizar a minha prescrição da maneira mais apropriada.|x|
+|[US50](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/179)|profissional de saúde|visualizar os modelos de prescrições | poder consulta-los. |x|
+|[US51](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/190)|profissional de saúde|  editar um modelo para|atualizar as informações de um modelo.|x|
+|[US52](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/191)|profissional de saúde| visualizar as prescrições relacionadas pelo CID  | ter conhecimento delas.|x|
+|[US53](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/192)|profissional de saúde|utilizar a prescrição feita | ganhar tempo durante a prescrição. |x|
 
 #### _Technical stories_
 
