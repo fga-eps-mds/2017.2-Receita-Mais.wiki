@@ -32,7 +32,7 @@
 |[US36](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/111)|profissional de saúde|editar uma recomendação|atualizar as informações de uma recomendação|5|
 |[US37](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/112)|profissional de saúde|excluir uma recomendação|não ter mais esta recomendação disponível em meu histórico|3|
 |[US19](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/66)|profissional de saúde|criar um receituário|poder realizar as minhas prescrições a um paciente|13|
-|US|profissional de saúde|remover um receituário| poder remover uma prescrição do meu histórico|5|
+|Excluída|profissional de saúde|remover um receituário| poder remover uma prescrição do meu histórico|5|
 |[US45](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/161)|profissional de saúde|editar um receituário|atualizar as informações de um receituário|8|
 |[US39](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/130)|profissional de saúde|visualizar os receituários prescritos|poder visualizar os receituários já prescritos|5|
 |US|profissional de saúde|criar um receituário personalizado|poder salvar algumas prescrições previamente|5|
@@ -120,6 +120,7 @@
 |US|usuário|desejo registrar conta pelo facebook|ter alternativa ao registro padrão|5| Houve uma redefinição de escopo, onde a equipe juntamente com o cliente priorizaram outras funcionalidades ao invés dessa. |
 |US|usuário|desejo registrar conta pelo gmail|ter alternativa ao registro padrão|5|Houve uma redefinição de escopo, onde a equipe juntamente com o cliente priorizaram outras funcionalidades ao invés dessa.|
 |US|usuário|desejo registrar conta pelo linkedin|ter alternativa ao registro padrão|5|Houve uma redefinição de escopo, onde a equipe juntamente com o cliente priorizaram outras funcionalidades ao invés dessa.|
+|US|profissional de saúde|remover um receituário| poder remover uma prescrição do meu histórico|5| Por questões de segurança do paciente, o nosso sistema adota uma política de que o médico não poderá excluir um receituário feito a um paciente. |
 
 ### Variação de pontuação
 
