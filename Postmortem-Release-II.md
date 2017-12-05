@@ -21,3 +21,5 @@
 * Um roadmap não é usual no planejamento ágil quando se planeja sprint a sprint. Pois no ágil existe uma grande adaptabilidade, onde sempre surgem novas histórias e outras são excluidas, e com isso o roadmap fica inútil.
 
 * É legal tentar ao máximo centralizar as informações (tanto de resultados quanto planejamento das sprints), pois colocá-las em muitos lugares pode gerar um overhead na hora de atualizar as informações.
+
+* Ao final do semestre, quando se olha para trás em todos os dados coletados durante as sprints dá para se ter uma ideia muito fácil do que aconteceu no decorrer do semestre, assim como visualizar as decisões erradas tomadas e suas influências. Isso possivelmente gerará um bom backlog para gestão de projetos futuros.
