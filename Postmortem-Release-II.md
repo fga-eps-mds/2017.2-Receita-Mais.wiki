@@ -19,3 +19,5 @@
 * Tirar um tempo para pontuar todo o backlog inicialmente, utilizando algumas técnicas como pontuar todas as histórias com base na história "menos complexa" do backlog é um passo muito importante para que a equipe consiga repontuar as histórias sprint a sprint de uma maneira mais eficaz.
 
 * Um roadmap não é usual no planejamento ágil quando se planeja sprint a sprint. Pois no ágil existe uma grande adaptabilidade, onde sempre surgem novas histórias e outras são excluidas, e com isso o roadmap fica inútil.
+
+* É legal tentar ao máximo centralizar as informações (tanto de resultados quanto planejamento das sprints), pois colocá-las em muitos lugares pode gerar um overhead na hora de atualizar as informações.
