@@ -59,3 +59,5 @@
 * Durante a segunda release do projeto a equipe de GPP além de fazer o "gerenciamento", monitoramento e controle do projeto ganhou uma outra função, que foi a de desenvolvedor que consome bastante tempo, logo o principal motivo para se abandonar a gamificação foi a alta necessidade de tempo para se manter a mesma.
 
 * Durante as primeiras sprints tentou-se manter a gamificação, entretanto além de consumir bastante tempo os resultados obtidos em detrimento dela não estavam sendo mais eficazes. Pois havia uma grande manifestação entre a equipe de MDS de insatisfação a responder questionários constantemente, além de que também havia uma reclamação da dificuldade de se dar notas aos membros aos quais eles não estavam pareando, onde com isso eles sempre estavam atribuindo uma nota default.
+
+<p align="justify">Com base na observação dos fatores citados acima a equipe resolveu deixar de adotar a gamificação, um dos fatores que ajudavam a equipe a motivar os membros de MDS.</p>
