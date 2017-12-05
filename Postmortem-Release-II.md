@@ -9,3 +9,5 @@
 ## Pontos Fracos 
 
 ## Lições aprendidas  
+
+* Tratar o ânimo da equipe, buscar ter uma boa relação entre a equipe e promover ações de conciliação e troca de informações são as tarefa mais essenciais para o sucesso de um projeto no contexto da universidade.
