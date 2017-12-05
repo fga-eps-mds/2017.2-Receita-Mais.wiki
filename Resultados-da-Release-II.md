@@ -64,6 +64,14 @@
 
 ## 3. EVM
 
+<p align="justify">Para a aplicação da EVM no contexto ágil foram feitas adaptações para encaixar nesse contexto. A primeira adaptação é a utilização de pontos de história para o calculo de esforço, diferente de horas trabalhadas que são utilizadas no contexto tradicional.</p>
+
+<p align="justify">Decidimos utilizar o planejamento <i>just-in-time</i>, onde as histórias são planejadas e priorizadas a cada <i>sprint</i>. No entanto, foi feito um <i>road-map</i> inicial onde mostrava uma visão geral do produto mas este não foi, de fato, seguido.</p>
+
+<p align="justify"><b>Pontos planejados:</b> São pontos das histórias que são planejadas de <i>sprint</i> a <i>sprint</i> durante o planejamento da <i>sprint</i>.</p>
+
+<p align="justify"><b>Pontos adicionados:</b> São pontos das histórias que ficam de dívida das <i>sprints</i> anteriores ou histórias que derivam de outras histórias pelo planejamento equivocado.</p>
+
 > Referenciar à do final da sprint 8
 
 #### 3.1 Dados
