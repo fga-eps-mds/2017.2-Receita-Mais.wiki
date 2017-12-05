@@ -21,7 +21,7 @@
 
 [4. Histórias da _Sprint_](#4-histórias-da-sprint)
 
-[5. Gamificação](#5-gamifica%C3%A7%C3%A3o-durante-a-release-ii)
+[5. Gamificação durante a Release II](#5-gamifica%C3%A7%C3%A3o-durante-a-release-ii)
 
 -------
 
