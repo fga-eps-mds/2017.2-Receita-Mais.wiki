@@ -6,7 +6,13 @@
 
 ## Pontos fortes 
 
-## Pontos Fracos 
+
+
+## Pontos Fracos
+
+* Comunicação entre os membros
+
+* Carga horária dos membros em relação as disciplinas cursadas ao decorrer do semestre.
 
 ## Lições aprendidas  
 
@@ -23,3 +29,24 @@
 * É legal tentar ao máximo centralizar as informações (tanto de resultados quanto planejamento das sprints), pois colocá-las em muitos lugares pode gerar um overhead na hora de atualizar as informações.
 
 * Ao final do semestre, quando se olha para trás em todos os dados coletados durante as sprints dá para se ter uma ideia muito fácil do que aconteceu no decorrer do semestre, assim como visualizar as decisões erradas tomadas e suas influências. Isso possivelmente gerará um bom backlog para gestão de projetos futuros.
+
+
+## Opinião dos Membros
+
+### Felipe Borges
+
+### Mateus Nóbrega
+
+### Lucas Hiroshi
+
+### Guilherme Marques
+
+### João Paulo
+
+### Marcelo Augusto
+
+### Thiago Nogueira
+
+### Ronyell Henrique
+
+  
