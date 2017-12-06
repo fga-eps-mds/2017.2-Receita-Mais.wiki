@@ -46,5 +46,3 @@
 **<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/12">TS04</a>** - Eu, como desenvolvedor, desejo criar outro fluxo de páginas para o paciente para garantir a diferenciação entre os usuários.
 
 **<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/13">TS05</a>** - Eu, como desenvolvedor, desejo aplicar as técnicas de programação para garantir uma melhor manutenabilidade do código.
-
-<br><br><br>

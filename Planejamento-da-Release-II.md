@@ -14,9 +14,7 @@ Quantidade de <i>Sprints</i>: 10 <i>sprints</i>
 | 5 | 05/11 | 11/11 | Aprimoramento do receituário |
 | 6 | 12/11 | 18/11 | Aprimoramento do receituário e impressão do mesmo |
 | 7 | 19/11 | 25/11 | Personalização do receituário e interação com o paciente |
-| 8 | 26/11 | 02/12 | Sugestão de prescrição e finalização do PDF|
-| 9 | 03/12 | Infinito | Finalizar tudo!! |
-
+| 8 | 26/11 | 07/12 | Sugestão de prescrição e finalização do PDF|
 
 ## 2. _Sprint Planning_, _Sprint Review_ e _Sprint Retrospective_
 
@@ -99,6 +97,8 @@ Uma história de usuário está pronta quando as seguintes atividades forem fina
 ## 8. _Roadmap_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/planejamento/roadmap.png)
+
+> No inicio do projeto foram planejadas 10 sprints (0 à 9), entretanto o dia da nossa apresentação foi adiantado em uma semana e então foi acordado entre o time que a sprint 8 teria uma duração maior, logo não teremos um sprint 9.
 
 ## 9. Quadro de conhecimento Inicial
 

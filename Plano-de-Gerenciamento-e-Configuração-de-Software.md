@@ -12,7 +12,7 @@
 | 27/08 | 0.4 | Ferramentas  | João Paulo |
 | 27/08 | 1.0 | Versão 1 do Documento  | João Paulo |
 | 11/09 | 1.0 | Adicionando imagem da política de branchs  | Thiago Nogueira |
-
+| 01/12 | 1.1 | Atualizando política de branchs  | Lucas Hiroshi |
 
 ---
 
@@ -130,6 +130,10 @@ Ferramenta utilizada para realizar a integração contínua, é através desta f
 <p align = "justify">Na metodologia ágil, o nome das branches auxiliares seguirão o padrão de histórias de usuário.O formato será: US< número da história>-< Nome definido para a história pela equipe >.</p>
 
 * Exemplo : "US01-UserStories".
+
+<p align = "justify">Os bugs seguirão o formato padrão no projeto: Bug-< Nome do bug> e dentro dele uma descrição do problema e se necessário o fluxo que levou até o bug.</p>
+
+* Exemplo : "Bug-LoginName".
 
 ### 4.3 Política de Aprovação do Código
 

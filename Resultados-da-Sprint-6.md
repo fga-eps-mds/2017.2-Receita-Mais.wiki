@@ -76,7 +76,7 @@ A versão da release da sprint pode ser vista em: versão [v0.8.0](https://githu
 
 <p align="justify">Dito isso, podemos ver abaixo a retrospectiva da <i>sprint</i> 5: </p>
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/retrospective.png)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/retrospective.png)
 
 <p align="justify">Com base nos pontos negativos e a melhorar, foram feitas ações, que serão ditas abaixo: </p>
 

@@ -30,33 +30,24 @@
 
 <p align = "justify">Como um dos maiores riscos no decorrer dos projetos feitos na Universidade é a desistência por parte dos alunos e/ou desestímulo, o time de GPP quis buscar alguma opção que vise mitigar esses riscos, e então surgiu o tema da Gamificação que vem sendo estudado por alguns dos integrantes do time de GPP há algum tempo. </p>
 
-## 3. Como será feita a gamificação dentro do ambiente GPP-MDS
+## 3. Como pode ser feita a gamificação dentro do ambiente GPP-MDS
 
-<p align = "justify">A gamificação no ambiente GPP-MDS será feito com base em um sistema de recompensas dadas ao time de MDS de acordo com o esforço/agregação de valor empregados pelos membros do time na matéria. </p>
+<p align = "justify">A gamificação no ambiente GPP-MDS pode ser feita com base em um sistema de recompensas dadas ao time de MDS de acordo com o esforço/agregação de valor empregados pelos membros do time na matéria. </p>
 
 <p align = "justify">Cada atividade entrega no prazo, hora trabalhada, assiduidade nas reuniões, votação da equipe acerca do esforço/agregação de valor e outros parâmetros valerão <i>carlacoins</i> e esses <i>carlacoins</i> devem ser trocados ao final de cada semana por uma insígnia. </p>
 
 <p align = "justify">No final de cada release será apresentado as insígnias conquistadas por cada integrante do time de MDS e poderão ser trocadas por recompensas.</p>
 
 ## 4. Divisão do esquema de insígnias:
-
-### 4.1. Com pontuação:
-
- * **Ronyell - Mito sagrado(Além das expectativas):** Quando o jogador consegue 30 ou mais <i>carlacoins</i> durante uma semana, considera-se que o mesmo teve um grande esforço e agregou um grande valor ao trabalho, ou seja, o jogador que foi além das expectativas esperadas~estipuladas pelo grupo de GPP, e por isso ele é considerado o mito sagrado.
-* **Jovem Padawan(Cumpriu as expectativas):** Quando o jogador entre 25 e 29 <i>carlacoins</i> durante uma semana, considera-se que o mesmo agregou valor de trabalho, ou seja, o jogador que  cumpriu com todas as expectativas dentro do prazo esperados pelo grupo de GPP, por isso é considerado Jovem Padawan.
-* **O prata 2(Abaixo das expectativas):** Quando o jogador consegue entre 20 e 24 <i>carlacoins</i> durante uma semana, considera-se que o mesmo teve um esforço baixo e agregou menos do que se era esperado ao trabalho e por isso ele é considerado o prata 2.
-
-### 4.2. Sem pontuação:
-
-* **O paladino:** Insígnia dada ao jogador que mais ajudou os outros durante a semana, onde esta insígnia será definida apenas por votação.
-* **Descobridor dos paranauês:** Insígnia dada ao jogador que mais descobriu coisas novas e trouxe para o grupo durante a semana, onde esta insígnia será definida apenas por votação.
-* **Commitador de bugs:** Insígnia definida à partir das semanas que tivermos atividades de programação, onde esta insígnia será definida apenas por votação.
+<p align = "justify"> A divisão do esquema de insígnias pode se dar de duas maneiras: 
+* Com pontuação
+* Sem pontuação
 
 ## 5. Como coletar os <i>carlacoins</i> durante o RUP?
 
 <p align = "justify">A pontuação que definirá qual tipo de insígnia o aluno irá ganhar irá depender das suas atividades que foram passadas e foram concluídas, tendo essas atividades um peso na pontuação final.</p>
 
-<p align = "justify">A coleta de <i>carlacoins</i> durante o RUP será feita através de: </p>
+<p align = "justify">A coleta de <i>carlacoins</i> durante o RUP pode ser feita através de: </p>
 
 * Horas trabalhadas
   * O jogador ganha 1 <i>carlacoins</i> para cada hora trabalhada na semana, podendo acumular um total de 14 <i>carlacoins</i> por semana.
@@ -96,56 +87,8 @@
 
 ## 7. Premiações
 
-<p align = "justify">Valores das insígnias para resgate de prêmios.</p>
+<p align = "justify">Valores das insígnias para resgate de prêmios deve ser determinada pela equipe, considerando as pontuações que considera mais se adequar ao seu projeto.</p>
 
-* <b>1 Ronyell - Mito sagrado = 2 Jovem Padawan</b>
-* <b>1 Ronyell - Mito sagrado = 4 O prata 2</b>
-* <b>1 Jovem Padawan = 2 O prata 2</b>
-* <b>1 Ronyell - Mito sagrado = 1 O paladino = 1 Descobridor dos paranauês</b>
-
-<b>TODAS AS INSÍGNIAS DOS TIPO: Ronyell - Mito sagrado, O Paladino e Descobridor dos paranauês</b> expiram ao final de cada premiação, assim como todas as insígnias gastas para recuperação de prêmios.
-
-### 7.1. <i>Stickers</i>
-
-> 3 Insígnias Ronyell - Mito sagrado
-
-Exemplos de combinações para resgate do prêmio:
-
-* 1 Ronyell - Mito sagrado + 4 Jovem Padawan
-
-* 2 Ronyell - Mito sagrado + 4 O prata 2
-
-* 1 Ronyell - Mito sagrado + 2 Jovem Padawan + 4 O Prata 2
-
-### 7.2. Combo <i>BigMac McDonald's</i>
-
-> Primeiro colocado no <i>ranking</i> geral.
-
-* Caso o primeiro colocado tenha obtido <b>NO MÍNIMO</b> 4 insígnias dos tipos: <b>Ronyell - Mito Sagrado</b>, <b>O Paladino</b> ou <b>O Descobridor dos paranauês</b> no mês.
-
-> Caso o jogador não tenha conseguido o número mínimo de insígnias necessários para a coleta do prêmio, a equipe de GPP julgará se o mesmo ganhará a premiação.
-
-### 7.3. Barra de chocolate
-
-> Segundo colocado no <i>ranking</i> geral.
-**2 Barras**
-
-* Caso o segundo colocado tenha obtido <b>NO MÍNIMO</b> 3 insígnias dos tipos: <b>Ronyell - Mito Sagrado</b>, <b>O Paladino</b> ou <b>O Descobridor dos paranauês</b> no mês.
-
-> Terceiro colocado no <i>ranking</i> geral.
-**1 Barras**
-
-* Caso o terceiro colocado tenha obtido <b>NO MÍNIMO</b> 2 insígnias dos tipos: <b>Ronyell - Mito Sagrado</b>, <b>O Paladino</b> ou <b>O Descobridor dos paranauês</b> no mês.
-
-> Caso o jogador não tenha conseguido o número mínimo de insígnias necessários para a coleta do prêmio, a equipe de GPP julgará se o mesmo ganhará a premiação.
-
-### 7.5. Critérios de desempate
-
-1. O jogador que tiver mais insígnias <b>Ronyell - Mito Sagrado</b>.
-2. O jogador que tiver mais insígnias <b>O Paladino</b>.
-3. O Jogador que tiver mais insígnias <b>O Descobridor dos paranauês</b>.
-4. O Jogador que tiver mais insígnias <b>Jovem Padawan</b>.
-5. Média de horas trabalhadas (No RUP) ou quantidade de pontos entregues (No ágil).
 
 # 8 Referências
 https://monografias.ufrn.br/jspui/bitstream/123456789/4184/1/tcc_gamificacao.pdf

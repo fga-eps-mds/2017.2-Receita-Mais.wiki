@@ -37,7 +37,7 @@
 
 ### 1.4 _Velocity_ final
 
-> Referenciar à do final da sprint 9
+> Referenciar à do final da sprint 8
 
 ![]()
 
@@ -48,9 +48,9 @@
 #### 1.5.1 Inicial
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/planejamento/quadro_conhecimento_inicial.png)
 
-#### 1.5.1 Final
+#### 1.5.2 Final
 
-> Referenciar à do final da sprint 9
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/quadro-conhecimento.png)
 
 ### 1.6 Retrospectiva da release
 
@@ -58,13 +58,23 @@
 
 ## 2. Indicadores de Qualidade do Código
 
-> Referenciar à do final da sprint 9
+> Referenciar à do final da sprint 8
 
 <p align="justify"></p>
 
 ## 3. EVM
 
-> Referenciar à do final da sprint 9
+<p align="justify">Para a aplicação da EVM no contexto ágil foram feitas adaptações para encaixar nesse contexto. A primeira adaptação é a utilização de pontos de história para o calculo de esforço, diferente de horas trabalhadas que são utilizadas no contexto tradicional.</p>
+
+<p align="justify">Decidimos utilizar o planejamento <i>just-in-time</i>, onde as histórias são planejadas e priorizadas a cada <i>sprint</i>. No entanto, foi feito um <i>road-map</i> inicial onde mostrava uma visão geral do produto mas este não foi, de fato, seguido.</p>
+
+<p align="justify">O custo estava baseado em pontos planejados e pontos adicionados a <i>sprint</i> e pelo motivo de ser <i>just-in-time</i> os pontos planejados da <i>Release</i> e a porcentagem concluída por <i>sprint</i> só será conhecida ao final da <i>Release</i>.</p>
+
+##### Pontos Planejados x Pontos Adicionados
+
+<p align="justify"><b>Pontos planejados:</b> São pontos das histórias que são planejadas de <i>sprint</i> a <i>sprint</i> durante o planejamento da <i>sprint</i>.</p>
+
+<p align="justify"><b>Pontos adicionados:</b> São pontos das histórias que ficam de dívida das <i>sprints</i> anteriores ou histórias que derivam de outras histórias pelo planejamento equivocado.</p>
 
 #### 3.1 Dados
 

@@ -22,7 +22,10 @@
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Folha-de-Estilo">Folha de Estilo</a></li>
 </ul>
 
-* [Apresentação R2]()
+* [Gamificação R2](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Gamifica%C3%A7%C3%A3o-Release-2)
+
+* [Apresentação R2](https://docs.google.com/presentation/d/1mzrCSSLEAzGVA-VUmNu1sGeJ6bZYQJguVQtcn-ITK1M/edit?usp=sharing)
+
 
 ## _Sprints_
 ### **_Sprint 0_**

@@ -99,4 +99,3 @@ A versão da release da sprint pode ser vista em: versão [v0.9.0](https://githu
 
 ### Sprint 08 
 
-### Sprint 09 

@@ -7,9 +7,9 @@
 |Id| Eu, como | desejo | para | Pontuação Inicial |
 |--|----------|--------|------|--------|
 |[US01](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/23)|usuário|desejo ativar minha conta|ter acesso as funcionalidades disponíveis no sistema|3|
-|US|usuário|desejo registrar conta pelo facebook|ter alternativa ao registro padrão|5|
-|US|usuário|desejo registrar conta pelo gmail|ter alternativa ao registro padrão|5|
-|US|usuário|desejo registrar conta pelo linkedin|ter alternativa ao registro padrão|5|
+|Excluída|usuário|desejo registrar conta pelo facebook|ter alternativa ao registro padrão|5|
+|Excluída|usuário|desejo registrar conta pelo gmail|ter alternativa ao registro padrão|5|
+|Excluída|usuário|desejo registrar conta pelo linkedin|ter alternativa ao registro padrão|5|
 |[US02](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/25)|administrador|popular a tabela de exames|ter os exames disponíveis no banco.|1|
 |[US03](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/26)|profissional de saúde|visualizar a tabela de exames|ter conhecimento dos exames cadastrados no sistema.|3|
 |[US04](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/27)|profissional de saúde|registrar um exame personalizado|ter o exame disponível em meus exames.|5|
@@ -32,22 +32,22 @@
 |[US36](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/111)|profissional de saúde|editar uma recomendação|atualizar as informações de uma recomendação|5|
 |[US37](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/112)|profissional de saúde|excluir uma recomendação|não ter mais esta recomendação disponível em meu histórico|3|
 |[US19](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/66)|profissional de saúde|criar um receituário|poder realizar as minhas prescrições a um paciente|13|
-|US|profissional de saúde|remover um receituário| poder remover uma prescrição do meu histórico|5|
-|US|profissional de saúde|editar um receituário|atualizar as informações de um receituário|8|
+|Excluída|profissional de saúde|remover um receituário| poder remover uma prescrição do meu histórico|5|
+|[US45](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/161)|profissional de saúde|editar um receituário|atualizar as informações de um receituário|8|
 |[US39](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/130)|profissional de saúde|visualizar os receituários prescritos|poder visualizar os receituários já prescritos|5|
-|US|profissional de saúde|criar um receituário personalizado|poder salvar algumas prescrições previamente|5|
-|US|profissional de saúde|remover um receituário personalizado| poder remover uma prescrição  personalizada do meu histórico|3|
-|US|profissional de saúde|editar um receituário personalizado|atualizar as informações de um receituário personalizado|8|
-|US|profissional de saúde|visualizar os receituários  personalizados|poder visualizar os receituários personalizados feitos|5|
+|Excluída|profissional de saúde|criar um receituário personalizado|poder salvar algumas prescrições previamente|5|
+|Excluída|profissional de saúde|remover um receituário personalizado| poder remover uma prescrição  personalizada do meu histórico|3|
+|Excluída|profissional de saúde|editar um receituário personalizado|atualizar as informações de um receituário personalizado|8|
+|Excluída|profissional de saúde|visualizar os receituários  personalizados|poder visualizar os receituários personalizados feitos|5|
 |[US23](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/80)|profissional de saúde|enviar mensagens para o paciente|acompanhar o quadro clínico do usuário|5|
 |[US24](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/81)|profissional de saúde|receber mensagens do paciente|acompanhar o quadro clínico do usuário|5|
-|US|paciente|visualizar meu histórico de receituários|acompanhar as minhas prescrições|5|
-|US|paciente|visualizar meu histórico de exames enviados|acompanhar os resultados dos meus exames|5|
+|[US47](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/171)|paciente|visualizar meu histórico de receituários|acompanhar as minhas prescrições|5|
+|[US48](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/172)|paciente|visualizar meu histórico de exames enviados|acompanhar os resultados dos meus exames|5|
 |[US30](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/100)|paciente|enviar arquivos a um profissional de saúde|que o profissional de saúde avalie esses exames.|8|
-|US|profissional de saúde|fazer download do exame|poder visualizar o exame do paciente.|8|
-|US|profissional de saúde|favoritar receituário|agrupar os receituários mais importantes os acessando mais facilmente.|3|
-|US|profissional de saúde|visualizar receituários favoritos|poder consulta-los.|3|
-|US|profissional de saúde|desfavoritar receituário|desagrupa-lo dos receituários mais importantes.|2|
+|[US41](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/159)|profissional de saúde|fazer download do exame|poder visualizar o exame do paciente.|8|
+|[US43](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/165)|profissional de saúde|favoritar receituário|agrupar os receituários mais importantes os acessando mais facilmente.|3|
+|[US42](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/160)|profissional de saúde|visualizar receituários favoritos|poder consulta-los.|3|
+|[US44](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/166)|profissional de saúde|desfavoritar receituário|desagrupa-lo dos receituários mais importantes.|2|
 
 ### _Technical stories_
 
@@ -91,6 +91,12 @@
 |[US33](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/106)|profissional de saúde|adicionar vias dinamicamente|poder facilitar a prescrição dos medicamentos.|13|
 |[US38](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/129)|profissional de saúde|prescrever uma receita com um paciente já cadastrado|agilizar o processo de prescrição.|8|
 |[US40](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/131)|profissional de saúde|aprimorar o layout da aplicação|melhorar a experiência de usuário.|5|
+|[US46](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/162)|profissional de saúde| carregar uma prescrição feita anteriormente|deixar mais eficiente a criação de prescrições similares.|x|
+|[US49](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/176)|profissional de saúde|criar um layout do pdf | que eu possa personalizar a minha prescrição da maneira mais apropriada.|x|
+|[US50](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/179)|profissional de saúde|visualizar os modelos de prescrições | poder consulta-los. |x|
+|[US51](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/190)|profissional de saúde|  editar um modelo para|atualizar as informações de um modelo.|x|
+|[US52](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/191)|profissional de saúde| visualizar as prescrições relacionadas pelo CID  | ter conhecimento delas.|x|
+|[US53](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/192)|profissional de saúde|utilizar a prescrição feita | ganhar tempo durante a prescrição. |x|
 
 #### _Technical stories_
 
@@ -110,6 +116,20 @@
 |[TS20](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/115)|desenvolvedor|fazer testes nos arquivos javascrip|melhorar a qualidade do código.|8|
 |[TS21](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/126)|desenvolvedor|modularizar o app de prescrição|padronizar o código fonte.|1|
 |[TS22](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/127)|desenvolvedor|criar testes no app de prescrição| encontrar possíveis defeitos.|1|
+|[TS23](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/163)|desenvolvedor|criar testes de aceitação de forma automatizadas|facilitar a validação da funcionalidade.|x|
+|[TS24](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/164)|desenvolvedor|corrigir erros no deploy da aplicação| permitir o acesso remoto à aplicação sem a necessidade do ambiente de desenvolvimento.|x|
+|[TS25](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/173)|desenvolvedor|que os profissionais de saúde e pacientes não enviem mensagens em chats arquivados|  que se mantenha a lógica do sistema.|x|
+|[TS26](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/174)|usuário| ter uma paginação dos medicamentos| poder deixar mais prático e agradável a visualização das mensagens.|x|
+|[TS27](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/180)|desenvolvedor|que as funções de Ajax do template sejam passadas para o arquivo estático | seguir as praticas apontadas pela framework django.|x|
+|[TS28](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/193)| profissional de saúde| cadastrar minhas especialidades | disponibilizá-las ao sistema.|x|
+|[TS29](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/194)|desenvolvedor|colocar mascaras nos campos| melhorar a aparência.|x|
+|[TS30](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/195)|administrador|popular a tabela de prescrições|ter as prescrições disponíveis no banco.|x|
+|[TS31](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/196)|profissional de saúde|usar recomendações feitas em uma prescrição|ganhar tempo durante a prescrição.|x|
+|[TS32](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/197)|profissional de saúde|criar recomendações e exames enquanto crio uma prescrição|poder utilizá-las.|x|
+|[TS33](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/198)|usuário|ver as imagens de perfil durante as mensagens| facilitar o reconhecimento dos usuários.|x|
+|[TS34](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/199)|usuário|ver as mensagens de acordo com a sua ordem|deixar mais prático a visualização das mensagens.|x|
+|[TS35](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/200)|administrador|limitar a quem o usuário pode enviar mensagens|garantir que somente usuários relacionados possam se comunicar.|x|
+|[TS35](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/245)|profissional de saúde|mudar o fluxo da criação de prescrições|poder adicionar um paciente em minha lista já na criação de uma nova prescrição.|x|
 
 ### Histórias Excluídas
 
@@ -117,11 +137,11 @@
 |--|----------|--------|------|--------|--|
 |[US19](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/66)|profissional de saúde|criar um receituário|poder realizar as minhas prescrições a um paciente|13|Essa história foi derivada em outras 3 histórias|
 |[TS05](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/13)|desenvolvedor|desejo aplicar as técnicas de programação|garantir uma melhor manutenabilidade do código.|3|O membro responsável demorou demais para entregá-la, tornando-a obsoleta|
-
-### Variação de pontuação
-
-|Tipo de história|Pontuação adicionada|Pontuação excluída|Variação|
-|--|--|--|--|
-| _User Stories_ |102|13|+89|
-| _Technical stories_ |47|3|+44|
-| Total |149|16|+132|
+|US|usuário|desejo registrar conta pelo facebook|ter alternativa ao registro padrão|5| Houve uma redefinição de escopo, onde a equipe juntamente com o cliente priorizaram outras funcionalidades ao invés dessa. |
+|US|usuário|desejo registrar conta pelo gmail|ter alternativa ao registro padrão|5|Houve uma redefinição de escopo, onde a equipe juntamente com o cliente priorizaram outras funcionalidades ao invés dessa.|
+|US|usuário|desejo registrar conta pelo linkedin|ter alternativa ao registro padrão|5|Houve uma redefinição de escopo, onde a equipe juntamente com o cliente priorizaram outras funcionalidades ao invés dessa.|
+|US|profissional de saúde|remover um receituário| poder remover uma prescrição do meu histórico|5| Por questões de segurança do paciente, o nosso sistema adota uma política de que o médico não poderá excluir um receituário feito a um paciente. |
+|US|profissional de saúde|criar um receituário personalizado|poder salvar algumas prescrições previamente|5| Não há a necessidade de se fazer um receituário personalizado, quando o próprio receituário já consegue cumprir essa função. |
+|US|profissional de saúde|remover um receituário personalizado| poder remover uma prescrição  personalizada do meu histórico|3| Não há a necessidade de se fazer um receituário personalizado, quando o próprio receituário já consegue cumprir essa função. |
+|US|profissional de saúde|editar um receituário personalizado|atualizar as informações de um receituário personalizado|8| Não há a necessidade de se fazer um receituário personalizado, quando o próprio receituário já consegue cumprir essa função. |
+|US|profissional de saúde|visualizar os receituários  personalizados|poder visualizar os receituários personalizados feitos|5| Não há a necessidade de se fazer um receituário personalizado, quando o próprio receituário já consegue cumprir essa função. |

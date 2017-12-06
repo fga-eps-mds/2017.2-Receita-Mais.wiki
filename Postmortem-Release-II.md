@@ -9,3 +9,17 @@
 ## Pontos Fracos 
 
 ## Lições aprendidas  
+
+* Tratar o ânimo da equipe, buscar ter uma boa relação entre a equipe e promover ações de conciliação e troca de informações são as tarefa mais essenciais para o sucesso de um projeto no contexto da universidade.
+
+* Não confiar quando a equipe fala que dessa vez vai conseguir entregar X pontos dessa vez, é bem mais confiável olhar os dados passados e se instruir pelos mesmos.
+
+* É muito importante escolher bem os dias de início e fim das sprints, isso influencia muito na entrega das histórias dentro do prazo, e uma má escolha nesses dias poderá fazer com que uma sprint gere dívidas.
+
+* Tirar um tempo para pontuar todo o backlog inicialmente, utilizando algumas técnicas como pontuar todas as histórias com base na história "menos complexa" do backlog é um passo muito importante para que a equipe consiga repontuar as histórias sprint a sprint de uma maneira mais eficaz.
+
+* Um roadmap não é usual no planejamento ágil quando se planeja sprint a sprint. Pois no ágil existe uma grande adaptabilidade, onde sempre surgem novas histórias e outras são excluidas, e com isso o roadmap fica inútil.
+
+* É legal tentar ao máximo centralizar as informações (tanto de resultados quanto planejamento das sprints), pois colocá-las em muitos lugares pode gerar um overhead na hora de atualizar as informações.
+
+* Ao final do semestre, quando se olha para trás em todos os dados coletados durante as sprints dá para se ter uma ideia muito fácil do que aconteceu no decorrer do semestre, assim como visualizar as decisões erradas tomadas e suas influências. Isso possivelmente gerará um bom backlog para gestão de projetos futuros.
