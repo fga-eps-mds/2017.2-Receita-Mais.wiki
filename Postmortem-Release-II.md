@@ -6,11 +6,17 @@
 
 ## Pontos fortes 
 
+* União da equipe ao decorrer do semestre.
 
+* Automatização de grande partes das atividades no ambiente de desenvolvimento.
+
+* A equipe buscou aprender as diferentes tecnologias necessárias, evoluindo no conhecimento em relação ao projeto.
 
 ## Pontos Fracos
 
-* Comunicação entre os membros
+* A equipe "chorou" e reclamou muito durante o projeto.
+
+* Desistência de um membro da equipe de MDS.
 
 * Carga horária dos membros em relação as disciplinas cursadas ao decorrer do semestre.
 
