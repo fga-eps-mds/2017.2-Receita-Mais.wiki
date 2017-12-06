@@ -76,14 +76,16 @@
 
 <p align="justify"><b>Pontos adicionados:</b> São pontos das histórias que ficam de dívida das <i>sprints</i> anteriores ou histórias que derivam de outras histórias pelo planejamento equivocado.</p>
 
+## 3. EVM
+
 #### 3.1 Dados
 
-![]()
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/evm1_sprint8.png)
 
 #### 3.2 Gráficos
 
-![]()
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/pvacev_sprint8.png)
 
-![]()
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/cvsv_sprint8.png)
 
-![]()
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/cpispi_sprint8.png)
