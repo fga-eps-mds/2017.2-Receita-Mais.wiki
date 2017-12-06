@@ -48,9 +48,9 @@
 #### 1.5.1 Inicial
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/planejamento/quadro_conhecimento_inicial.png)
 
-#### 1.5.1 Final
+#### 1.5.2 Final
 
-> Referenciar à do final da sprint 8
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/quadro-conhecimento.png)
 
 ### 1.6 Retrospectiva da release
 
