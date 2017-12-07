@@ -14,8 +14,6 @@
 
 [2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
 
-[3. Relatório de Gamificação](#3-relatório-de-gamificação)
-
 [3. EVM](#3-evm)
 * [3.1 Dados](#31-dados) 
 * [3.2 Gráficos](#32-gr%C3%A1ficos) 
@@ -102,10 +100,6 @@ A versão da release da sprint pode ser vista em: versão [v0.8.0](https://githu
 
 <p align="justify">As métricas de qualidade de código da <i>sprint</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-6">Métricas da <i>sprint</i> 6</a>.</p>
 
-## 3. Relatório de Gamificação
-
-<p align="justify"> O relatório de gamificação se encontra na seguinte página <a href="#">Relatório de Gamificação da <i>sprint</i> 6</a>.</p>
-
 ## 3. EVM
 
 #### 3.1 Dados
@@ -119,6 +113,14 @@ A versão da release da sprint pode ser vista em: versão [v0.8.0](https://githu
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/cvsv_sprint6.png)
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_06/cpispi_sprint6.png)
+
+#### 3.3 Análise da EVM
+
+<p align="justify">Ao final dessa <i>sprint</i> temos novamente uma agregação de valor maior ao cliente do que o planejado inicialmente no projeto. sso ocorre porque ao longo da execução do projeto novos requisitos surgiram e os mesmos foram implementados pela equipe.</p>
+
+<p align="justify">A Variação do Prazo e o Índice de Desempenho de Prazo demonstram que estamos entregando mais histórias do que o planejado para a <i>sprint</i> isso ocorre por conta das dívidas da <i>sprint</i> passada.</p>
+
+<p align="justify">Vale-se ressaltar que o valor agregado continua ultrapassando o valor planejado, ainda que ela tenha tido dívidas. Isso ocorre novamente por conta de se ter feito várias histórias de dívidas passadas.</p>
 
 ### 4. Análise do _Scrum Master_
 

@@ -27,7 +27,8 @@
 
 ### 1.1 Fechamento da _Sprint_
 
-A versão da release da sprint pode ser vista em: versão [v0.9.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v0.9)
+A versão da release da sprint pode ser vista em: versão [v1.0.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v1.0)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/historias.png)
 
 <p align="justify">Está foi a ultima sprint do projeto <i>sprint</i> e a primeira na qual a equipe consegui dedicar tempo quase integral ao projeto e conseguiu manter um bom ritmo de trabalho, fato esse que pode ser evidenciado tanto no quadro de <i>commits</i>, assim como no <i>burndown</i> que se aproximou do ideal.</p>
 
@@ -41,6 +42,7 @@ A versão da release da sprint pode ser vista em: versão [v0.9.0](https://githu
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/burndown.png)
 
 ### 1.4 Gráfico de _commits_
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/commit.png)
 
 ### 1.5 _Velocity_
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/velocity.png)
@@ -79,6 +81,12 @@ A versão da release da sprint pode ser vista em: versão [v0.9.0](https://githu
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/cvsv_sprint8.png)
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/cpispi_sprint8.png)
+
+#### 4.3 Análise da EVM
+
+<p align="justify">Ao final dessa <i>sprint</i> agregamos mais valor ao cliente do que o planejado inicialmente no projeto. Isso ocorre porque ao longo da execução do projeto novos requisitos surgiram e os mesmos foram implementados pela equipe.
+
+<p align="justify">A Variação do Prazo e o Índice de Desempenho de Prazo demonstram que conseguimos adequar os índices do projeto novamente. Entregando as dívidas da <i>sprint</i> passada e implementando as novas funcionalidades planejadas para essa.
 
 ### 5. Análise do _Scrum Master_
 
