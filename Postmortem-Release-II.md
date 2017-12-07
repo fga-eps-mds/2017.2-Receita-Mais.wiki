@@ -93,7 +93,9 @@
 
 ### Thiago Nogueira
 
-<p align="justify"></p>
+<p align="justify">A experiência com GPP foi muito interessante e positiva. Através dela foi possível ter um novo olhar mais crítico em relação ao desenvolvimento de um projeto de software em diversas abordagens. Além de trazer um grande crescimento pessoal, auxiliando no desenvolvimento de habilidades como liderança e comunicação.</p>
+
+<p align="justify">Foi muito bom trabalhar com pessoas de outros semestres, podendo contribuir com o conhecimento deles em relação ao curso e o que é fundamental.</p>
 
 ### Ronyell Henrique
 
