@@ -32,7 +32,7 @@ A versão da release da sprint pode ser vista em: versão [v1.0.0](https://githu
 
 <p align="justify">Está foi a ultima sprint do projeto <i>sprint</i> e a primeira na qual a equipe consegui dedicar tempo quase integral ao projeto e conseguiu manter um bom ritmo de trabalho, fato esse que pode ser evidenciado tanto no quadro de <i>commits</i>, assim como no <i>burndown</i> que se aproximou do ideal.</p>
 
-<p align="justify">A <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/175">TS25</a> que era dívida da sprint passada não foi finalizada, pois a equipe juntamente com o PO decidiu que ela não seria crítica para a <i>sprint</i>.</p>
+<p align="justify">A <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/175">TS25</a> que era dívida da sprint passada não foi finalizada, pois o time juntamente com o PO decidiu que ela não seria crítica para a <i>sprint</i>.</p>
 
 ### 1.2 Agenda de Pareamento
 
@@ -84,14 +84,10 @@ A versão da release da sprint pode ser vista em: versão [v1.0.0](https://githu
 
 #### 4.3 Análise da EVM
 
-<p align="justify">Ao final dessa <i>sprint</i> agregamos mais valor ao cliente do que o planejado inicialmente no projeto. Isso ocorre porque ao longo da execução do projeto novos requisitos surgiram e os mesmos foram implementados pela equipe.
+<p align="justify">O valor agregado ao final da <i>sprint</i> foi maior que o planejado devido as dívidas.
 
-<p align="justify">A Variação do Prazo e o Índice de Desempenho de Prazo demonstram que conseguimos adequar os índices do projeto novamente. Entregando as dívidas da <i>sprint</i> passada e implementando as novas funcionalidades planejadas para essa.
+<p align="justify">A Variação do Prazo e o Índice de Desempenho de Prazo demonstram que conseguimos adequar os índices do projeto novamente.
 
 ### 5. Análise do _Scrum Master_
 
-<p align="justify" <i>sprint</i> o <i>Scrum Master</i> foi um membro de MDS, por não ter experiencia o acompanhamento da equipe foi um pouco mais lenta e menos próximo. O integrante percebeu as dificuldades como <i>Scrum Master</i> e o quão importante é o acompanhamento e a comunicação constante com os integrantes para a evolução de todos como equipe.</p>
-
-<p align="justify">Vale destacar como o amadurecimento de alguns membros da equipe de MDS que demonstraram uma grande maturidade para papéis importantes e para o desenvolvimento do projeto.</p>
-
-<p align="justify">Durante a <i>sprint</i> foi notado o desinteresse de certo membro da equipe, esse foi um dos motivos para uma das histórias não ser entregue. Tanto a dupla quanto o <i>Scrum Master</i> tentaram comunicação com o membro, entretando isso se mostrou ineficaz ja que ao final da <i>sprint</i> o membro continuava desaparecido e incomunicável.</p>
+<p align="justify" <i>sprint</i> Nessa sprint o <i>Scrum Master</i> foi um membro de MDS como somente possuia conhecimento teórico do gerenciamento dentro da metodologia agíl foi uma experiência nova e interessante. Acompanhar o desenvolvimento das US e TS dentro do time e tentar auxiliar no que for possível foi desafiador, pois era necessário manter uma comunicação com todos os integrantes. E manter os documentos e os eventos Scrum em dia necessita uma grande esforço.</p>
