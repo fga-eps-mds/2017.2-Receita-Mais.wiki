@@ -8,7 +8,7 @@
 
 * União da equipe ao decorrer do semestre.
 
-* Automatização de grande parte das atividades no ambiente de desenvolvimento.
+* Automação de grande parte das atividades no ambiente de desenvolvimento.
 
 * A equipe buscou aprender as diferentes tecnologias necessárias, evoluindo no conhecimento em relação ao projeto.
 
@@ -16,15 +16,25 @@
 
 * No final do semestre a equipe se tornou mais madura.
 
+* Grande parte dos membros sempre presentes nas reuniões semanais.
+
+* Membros de MDS desempenharam a função de _Scrum Master_ . Compreendo melhor o funcionamento da metodologia.
+
 ## Pontos Fracos
 
-* A equipe "chorou" e reclamou muito durante o projeto.
+* A equipe **"chorou" e reclamou muito** durante o projeto.
 
 * Desistência de um membro da equipe de MDS.
 
 * Carga horária dos membros em relação as disciplinas cursadas ao decorrer do semestre.
 
+* Membros fazendo estágio.
+
 ## Lições aprendidas  
+
+* Não faça _pull request_ pelo terminal usando a flag -f . ( Felipe )
+
+* Não reclame do seu GPP porque eles podem se vingar. ( Felipe )
 
 * Tratar o ânimo da equipe, buscar ter uma boa relação entre a equipe e promover ações de conciliação e troca de informações são as tarefa mais essenciais para o sucesso de um projeto no contexto da universidade.
 
