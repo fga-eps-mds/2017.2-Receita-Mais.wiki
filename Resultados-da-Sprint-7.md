@@ -14,8 +14,6 @@
 
 [2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
 
-[3. Relatório de Gamificação](#3-relatório-de-gamificação)
-
 [3. EVM](#3-evm)
 * [3.1 Dados](#31-dados)
 * [3.2 Gráficos](#32-gr%C3%A1ficos)
@@ -80,10 +78,6 @@ A versão da release da sprint pode ser vista em: versão [v0.9.0](https://githu
 ## 2. Indicadores de Qualidade do Código
 
 <p align="justify">As métricas de qualidade de código da <i>sprint</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-7">Métricas da <i>sprint</i> 7</a>.</p>
-
-## 3. Relatório de Gamificação
-
-<p align="justify"> O relatório de gamificação se encontra na seguinte página <a href="#">Relatório de Gamificação da <i>sprint</i> 7</a>.</p>
 
 ## 3. EVM
 
