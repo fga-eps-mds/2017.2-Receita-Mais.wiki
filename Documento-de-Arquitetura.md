@@ -20,7 +20,7 @@ Data|Versão|Descrição|Autor
 31/08|2.2|Revisão do Tópico Visão Lógica |Michel Camargo
 02/09|**2.3** |Revisão do Diagrama de pacotes e do Diagrama de classes|Felipe e Mateus
 27/09|2.4|Formatação do Documento|Felipe, Guilherme e Mateus
-
+07/12|**3.5** | Atualização dos diagramas de pacotes e diagrama de classes | Felipe Borges
 ___
 ## Sumário
 1. [Introdução](#1)
@@ -162,8 +162,14 @@ ___
 
 Visão geral da aplicação do ponto de vista de pacotes e aplicativos dentro da arquitetura do sistema.
 
-![Pacotes](imagens/images_doc_arq/DiagramaPacotesv2.png)
-
+![Pacotes](imagens/r2_diagramas/chat.png)
+![Pacote](imagens/r2_diagramas/dashboardHealthProfessional.png)
+![Pacote](imagens/r2_diagramas/disease.png)
+![Pacote](imagens/r2_diagramas/exam.png)
+![Pacote](imagens/r2_diagramas/medicine.png)
+![Pacote](imagens/r2_diagramas/prescription.png)
+![Pacote](imagens/r2_diagramas/recommendation.png)
+![Pacote](imagens/r2_diagramas/user.png)
 **Figura 3** - Diagrama de pacotes do sistema Receituário Médico
 
 ##### Model
@@ -239,7 +245,7 @@ Visão geral da aplicação do ponto de vista de pacotes e aplicativos dentro da
 #### 5.3 <a name="5_3">Design Significativo do Ponto de Vista da Arquitetura</a>
 Descrição das principais camadas do sistema e suas classes:
 
-![Diagrama de Classes](imagens/images_doc_arq/MTVv2.png)
+![Diagrama de Classes](imagens/r2_diagramas/diagrama_de_classes.png)
 
 **Figura 4** - Diagrama de classes do sistema Receituário médico
 
@@ -252,6 +258,6 @@ Descrição das principais camadas do sistema e suas classes:
 ___
 ### 7. <a name="7">Qualidade</a>
 
-<p align="justify">O padrão de arquitetura <i>MTV</i> organiza as camadas da aplicação de forma que elas se tornem mais independentes, ou seja, cada camada possui sua responsabilidade. A estruturação do código e implementação deverá ser compreensível e organizada de modo a possibilitar uma melhor visualização de onde se encontra cada aspecto do produto e a implementação de cada caso de uso.</p> 
+<p align="justify">O padrão de arquitetura <i>MTV</i> organiza as camadas da aplicação de forma que elas se tornem mais independentes, ou seja, cada camada possui sua responsabilidade. A estruturação do código e implementação deverá ser compreensível e organizada de modo a possibilitar uma melhor visualização de onde se encontra cada aspecto do produto e a implementação de cada caso de uso.</p>
 
 ___
