@@ -4,7 +4,7 @@
 
 **Data de Término**: 06/12/2017
 
-**Duração**: Uma Semana
+**Duração**: 11 dias
 
 **Pontos Planejados**: 53
 
