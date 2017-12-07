@@ -114,6 +114,12 @@ A versão da release da sprint pode ser vista em: versão [v0.3.0](https://githu
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_01/cpispi_sprint1.png)
 
+#### 3.3 Análise da EVM
+
+<p align="justify">Ao final dessa <i>sprint</i> estamos com o projeto tranquilo em relação aos indicadores da EVM. Neles podemos observar que ao término dessa <i>sprint</i> agregamos valor ao cliente igual ao planejado inicialmente.
+
+<p align="justify">A Variação do Prazo e o Índice de Desempenho de Prazo demonstram que estamos com no prazo em relação ao prazo planejado do projeto,ou seja, estamos com a execução do projeto ocorrendo de forma tranquila em relação ao que foi planejado para a release.
+
 ### 4. Análise do _Scrum Master_
 
 <p align="justify">Durante a <i>sprint 1</i> o time se mostrou capaz de realizar grande parte das atividades atribuidas. Todas as histórias foram feitas e, ao contrário da iteração anterior, novas funcionalidades foram integradas ao sistema.</p>
