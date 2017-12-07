@@ -82,7 +82,7 @@ A versão da release da sprint pode ser vista em: versão [v0.9.0](https://githu
 
 #### 4.3 Análise da EVM
 
-<p align="justify">Ao final dessa <i>sprint</i> agregamos mais valor ao cliente do que o planejado inicialmente no projeto.Isso ocorre porque ao longo da execução do projeto novos requisitos surgiram e os mesmos foram implementados pela equipe.
+<p align="justify">Ao final dessa <i>sprint</i> agregamos mais valor ao cliente do que o planejado inicialmente no projeto. Isso ocorre porque ao longo da execução do projeto novos requisitos surgiram e os mesmos foram implementados pela equipe.
 
 <p align="justify">A Variação do Prazo e o Índice de Desempenho de Prazo demonstram que conseguimos adequar os índices do projeto novamente. Entregando as dívidas da <i>sprint</i> passada e implementando as novas funcionalidades planejadas para essa.
 
