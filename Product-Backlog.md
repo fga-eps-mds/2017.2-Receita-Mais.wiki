@@ -91,12 +91,12 @@
 |[US33](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/106)|profissional de saúde|adicionar vias dinamicamente|poder facilitar a prescrição dos medicamentos.|13|
 |[US38](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/129)|profissional de saúde|prescrever uma receita com um paciente já cadastrado|agilizar o processo de prescrição.|8|
 |[US40](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/131)|profissional de saúde|aprimorar o layout da aplicação|melhorar a experiência de usuário.|5|
-|[US46](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/162)|profissional de saúde| carregar uma prescrição feita anteriormente|deixar mais eficiente a criação de prescrições similares.|x|
-|[US49](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/176)|profissional de saúde|criar um layout do pdf | que eu possa personalizar a minha prescrição da maneira mais apropriada.|x|
-|[US50](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/179)|profissional de saúde|visualizar os modelos de prescrições | poder consulta-los. |x|
-|[US51](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/190)|profissional de saúde|  editar um modelo para|atualizar as informações de um modelo.|x|
-|[US52](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/191)|profissional de saúde| visualizar as prescrições relacionadas pelo CID  | ter conhecimento delas.|x|
-|[US53](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/192)|profissional de saúde|utilizar a prescrição feita | ganhar tempo durante a prescrição. |x|
+|[US46](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/162)|profissional de saúde| carregar uma prescrição feita anteriormente|deixar mais eficiente a criação de prescrições similares.|5|
+|[US49](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/176)|profissional de saúde|criar um layout do pdf | que eu possa personalizar a minha prescrição da maneira mais apropriada.|8|
+|[US50](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/179)|profissional de saúde|visualizar os modelos de prescrições | poder consulta-los. |2|
+|[US51](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/190)|profissional de saúde|  editar um modelo para|atualizar as informações de um modelo.|3|
+|[US52](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/191)|profissional de saúde| visualizar as prescrições relacionadas pelo CID  | ter conhecimento delas.|8|
+|[US53](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/192)|profissional de saúde|utilizar a prescrição feita | ganhar tempo durante a prescrição. |13|
 
 #### _Technical stories_
 
@@ -116,20 +116,20 @@
 |[TS20](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/115)|desenvolvedor|fazer testes nos arquivos javascrip|melhorar a qualidade do código.|8|
 |[TS21](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/126)|desenvolvedor|modularizar o app de prescrição|padronizar o código fonte.|1|
 |[TS22](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/127)|desenvolvedor|criar testes no app de prescrição| encontrar possíveis defeitos.|1|
-|[TS23](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/163)|desenvolvedor|criar testes de aceitação de forma automatizadas|facilitar a validação da funcionalidade.|x|
-|[TS24](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/164)|desenvolvedor|corrigir erros no deploy da aplicação| permitir o acesso remoto à aplicação sem a necessidade do ambiente de desenvolvimento.|x|
-|[TS25](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/173)|desenvolvedor|que os profissionais de saúde e pacientes não enviem mensagens em chats arquivados|  que se mantenha a lógica do sistema.|x|
-|[TS26](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/174)|usuário| ter uma paginação dos medicamentos| poder deixar mais prático e agradável a visualização das mensagens.|x|
-|[TS27](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/180)|desenvolvedor|que as funções de Ajax do template sejam passadas para o arquivo estático | seguir as praticas apontadas pela framework django.|x|
-|[TS28](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/193)| profissional de saúde| cadastrar minhas especialidades | disponibilizá-las ao sistema.|x|
-|[TS29](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/194)|desenvolvedor|colocar mascaras nos campos| melhorar a aparência.|x|
-|[TS30](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/195)|administrador|popular a tabela de prescrições|ter as prescrições disponíveis no banco.|x|
-|[TS31](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/196)|profissional de saúde|usar recomendações feitas em uma prescrição|ganhar tempo durante a prescrição.|x|
-|[TS32](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/197)|profissional de saúde|criar recomendações e exames enquanto crio uma prescrição|poder utilizá-las.|x|
-|[TS33](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/198)|usuário|ver as imagens de perfil durante as mensagens| facilitar o reconhecimento dos usuários.|x|
-|[TS34](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/199)|usuário|ver as mensagens de acordo com a sua ordem|deixar mais prático a visualização das mensagens.|x|
-|[TS35](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/200)|administrador|limitar a quem o usuário pode enviar mensagens|garantir que somente usuários relacionados possam se comunicar.|x|
-|[TS35](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/245)|profissional de saúde|mudar o fluxo da criação de prescrições|poder adicionar um paciente em minha lista já na criação de uma nova prescrição.|x|
+|[TS23](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/163)|desenvolvedor|criar testes de aceitação de forma automatizadas|facilitar a validação da funcionalidade.|5|
+|[TS24](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/164)|desenvolvedor|corrigir erros no deploy da aplicação| permitir o acesso remoto à aplicação sem a necessidade do ambiente de desenvolvimento.|3|
+|[TS25](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/173)|desenvolvedor|que os profissionais de saúde e pacientes não enviem mensagens em chats arquivados|  que se mantenha a lógica do sistema.|5|
+|[TS26](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/174)|usuário| ter uma paginação dos medicamentos| poder deixar mais prático e agradável a visualização das mensagens.|2|
+|[TS27](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/180)|desenvolvedor|que as funções de Ajax do template sejam passadas para o arquivo estático | seguir as praticas apontadas pela framework django.|1|
+|[TS28](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/193)| profissional de saúde| cadastrar minhas especialidades | disponibilizá-las ao sistema.|3|
+|[TS29](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/194)|desenvolvedor|colocar mascaras nos campos| melhorar a aparência.|2|
+|[TS30](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/195)|administrador|popular a tabela de prescrições|ter as prescrições disponíveis no banco.|3|
+|[TS31](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/196)|profissional de saúde|usar recomendações feitas em uma prescrição|ganhar tempo durante a prescrição.|3|
+|[TS32](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/197)|profissional de saúde|criar recomendações e exames enquanto crio uma prescrição|poder utilizá-las.|5|
+|[TS33](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/198)|usuário|ver as imagens de perfil durante as mensagens| facilitar o reconhecimento dos usuários.|3|
+|[TS34](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/199)|usuário|ver as mensagens de acordo com a sua ordem|deixar mais prático a visualização das mensagens.|3|
+|[TS35](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/200)|administrador|limitar a quem o usuário pode enviar mensagens|garantir que somente usuários relacionados possam se comunicar.|5|
+|[TS36](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/245)|profissional de saúde|mudar o fluxo da criação de prescrições|poder adicionar um paciente em minha lista já na criação de uma nova prescrição.|5|
 
 ### Histórias Excluídas
 
