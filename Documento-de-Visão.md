@@ -26,6 +26,7 @@ Data|Versão|Descrição|Autor
 28/08|2.0.5|Ajuste do Tópico 1, Tópico 3.2|Guilherme, Felipe Borges, Mateus
 28/08|2.0.6|Ajustes no Tópico 6 e adição do tópico 6.4|Lucas Kishima
 31/08|2.0.7|Ajuste no Tópico 1.2, 1.3, 3, 3.3.1, 3.3.2|Guilherme
+07/12|2.0.8|Adicionando vantagem do médico na utilização do sistema 
 
 # Sumário
 
@@ -106,6 +107,8 @@ ___
 <p align = "justify">Atualmente, um profissional de saúde usa uma quantia considerável de tempo em uma consulta escrevendo uma prescrição. O paciente também pode acumular muitas receitas e gerenciá-las pode se tornar trabalhoso.</p>
 
 <p align = "justify">Nosso projeto oferecerá uma automatização da geração de prescrições e possibilitará que o paciente entre em contato com o profissional de saúde numa eventual necessidade de acompanhamento ou esclarecimento de dúvidas.</p>
+
+<p align = "justify"> Para o profissional de saúde a aplicação oferecerá uma gama de ferramentas para criar, organizar e gerir prescrições, pacientes e medicações utilizadas.</p>
 
 ##### 2.2 <a name="2_2">Descrição do problema</a>
 
