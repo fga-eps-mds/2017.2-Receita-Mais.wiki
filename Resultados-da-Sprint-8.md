@@ -17,7 +17,11 @@
 
 [4. EVM](#4-evm)
 * [4.1 Gráficos](#41-gráficos)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/pvacev_sprint8.png)
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/cvsv_sprint8.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/cpispi_sprint8.png)
 [5. Análise do _Scrum Master_](#5-análise-do-scrum-master)  
 
 
@@ -64,12 +68,26 @@ A versão da release da sprint pode ser vista em: versão [v0.9.0](https://githu
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/retrospectiva.png)
 
 ## 2. Indicadores de Qualidade do Código
+<p align="justify">As métricas de qualidade de código da <i>sprint</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-8">Métricas da <i>sprint</i> 8</a>.</p>
 
 ## 3. Relatório de Gamificação
 <p align="justify"> A gamificação não foi aplicada durante essa sprint.</p>
 
 ## 4. EVM
+#### 4.1 Dados
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/dados_evm.png)
 
-#### 4.1 Gráficos
+#### 4.2 Gráficos
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/pvacev_sprint8.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/cvsv_sprint8.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/cpispi_sprint8.png)
 
 ### 5. Análise do _Scrum Master_
+
+<p align="justify" <i>sprint</i> o <i>Scrum Master</i> foi um membro de MDS, por não ter experiencia o acompanhamento da equipe foi um pouco mais lenta e menos próximo. O integrante percebeu as dificuldades como <i>Scrum Master</i> e o quão importante é o acompanhamento e a comunicação constante com os integrantes para a evolução de todos como equipe.</p>
+
+<p align="justify">Vale destacar como o amadurecimento de alguns membros da equipe de MDS que demonstraram uma grande maturidade para papéis importantes e para o desenvolvimento do projeto.</p>
+
+<p align="justify">Durante a <i>sprint</i> foi notado o desinteresse de certo membro da equipe, esse foi um dos motivos para uma das histórias não ser entregue. Tanto a dupla quanto o <i>Scrum Master</i> tentaram comunicação com o membro, entretando isso se mostrou ineficaz ja que ao final da <i>sprint</i> o membro continuava desaparecido e incomunicável.</p>
