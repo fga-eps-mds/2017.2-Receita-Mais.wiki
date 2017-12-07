@@ -16,6 +16,7 @@
 [3. EVM](#3-evm)
 * [3.1 Dados](#31-dados) 
 * [3.2 Gráficos](#32-gr%C3%A1ficos) 
+* [3.3 Análise da EVM](#33-análise-da-evm) 
 
 [4. Análise do _Scrum Master_](#4-análise-do-scrum-master)  
 
@@ -94,6 +95,12 @@ A versão da release da sprint pode ser vista em: versão [v0.4.0](https://githu
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/cvsv_sprint2.png)
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_02/cpispi_sprint2.png)
+
+#### 3.3 Análise da EVM
+
+<p align="justify">Ao final dessa <i>sprint</i> não estamos com o projeto tranquilo em relação aos indicadores da EVM. Neles podemos observar que ao término dessa <i>sprint</i> agregamos menos valor ao cliente do que o planejado inicialmente.
+
+<p align="justify">A Variação do Prazo e o Índice de Desempenho de Prazo demonstram que estamos com um déficit em relação ao prazo do projeto,ou seja, estamos com a execução do projeto atrasada em relação ao que foi planejado para a release.
 
 ### 4. Análise do _Scrum Master_
 
