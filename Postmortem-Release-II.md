@@ -12,6 +12,10 @@
 
 * A equipe buscou aprender as diferentes tecnologias necessárias, evoluindo no conhecimento em relação ao projeto.
 
+* A equipe não se matou.
+
+* No final do semestre a equipe se tornou mais madura.
+
 ## Pontos Fracos
 
 * A equipe "chorou" e reclamou muito durante o projeto.
