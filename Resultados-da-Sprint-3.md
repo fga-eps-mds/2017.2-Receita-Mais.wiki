@@ -109,6 +109,14 @@ JavaScript</p>
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_03/cpispi_sprint3.png)
 
+#### 3.3 Análise da EVM
+
+<p align="justify">Ao final dessa <i>sprint</i> estamos com o projeto sendo ajustado em relação aos indicadores da EVM. Neles podemos observar que ao término dessa <i>sprint</i> temos que o valor agregado do projeto ainda está abaixo do planejado inicialmente, porém está mais próximo ao esperado.
+
+<p align="justify">A Variação do Prazo e o Índice de Desempenho de Prazo demonstram que conseguimos recuperar o atraso existente no projeto. Onde as dívidas decorrentes da <i>sprint</i> passada foram concluídas e assim fazendo com que esses índices tenham seu valor próximo ao planejado novamente.
+
+<p align="justify">Vale-se ressaltar que o valor agregado não se igualou ao valor planejado porque algumas histórias planejadas para esta <i>sprint</i> não foram concluídas no prazo.
+
 ### 4. Análise do _Scrum Master_
 <p align="justify">Durante a <i>sprint 3</i> o ocorreu a semana universitária, foi uma semana que o time não teria aulas logo poderia desenvolver mais funcionalidades. Na reunião de retrospectiva e planejamento da <i>sprint</i>que ocorreu na sexta-feira(20/10/)time discutiu e entrou em um acordo que usaríamos o tempo extra de semana universitária para desenvolver as principais funcionalidades. Mesmo com as histórias sendo entregues com algumas dívidas técnicas, a decisão tomada por realizar uma <i>sprint</i> com uma maior quantidade de pontos mostrou bons resultados, pois a equipe deu enfoque muito grande para o core da aplicação que era a prescrição médica. O motivo de focar nesta parte core da aplicação foi uma sugestão da professora Carla que o grupo mitigasse os maiores riscos do projeto.</p>
 

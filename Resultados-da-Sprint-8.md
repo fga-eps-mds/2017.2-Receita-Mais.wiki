@@ -80,6 +80,12 @@ A versão da release da sprint pode ser vista em: versão [v0.9.0](https://githu
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/cpispi_sprint8.png)
 
+#### 4.3 Análise da EVM
+
+<p align="justify">Ao final dessa <i>sprint</i> agregamos mais valor ao cliente do que o planejado inicialmente no projeto. Isso ocorre porque ao longo da execução do projeto novos requisitos surgiram e os mesmos foram implementados pela equipe.
+
+<p align="justify">A Variação do Prazo e o Índice de Desempenho de Prazo demonstram que conseguimos adequar os índices do projeto novamente. Entregando as dívidas da <i>sprint</i> passada e implementando as novas funcionalidades planejadas para essa.
+
 ### 5. Análise do _Scrum Master_
 
 <p align="justify" <i>sprint</i> o <i>Scrum Master</i> foi um membro de MDS, por não ter experiencia o acompanhamento da equipe foi um pouco mais lenta e menos próximo. O integrante percebeu as dificuldades como <i>Scrum Master</i> e o quão importante é o acompanhamento e a comunicação constante com os integrantes para a evolução de todos como equipe.</p>
