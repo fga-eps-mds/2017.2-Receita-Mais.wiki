@@ -104,5 +104,6 @@ Além disso, foi empolgante e inusitado trabalhar com uma equipe grande, com alu
 
 ### Ronyell Henrique
 
-<p align="justify"></p>
-  
+<p align="justify">Independentemente de todos os contratempos acho que a equipe, de forma geral, se comprometeve com o projeto, com bons resultados e com boas aprendizagens, principalmente em relação às metodologias utilizadas e aquisição de um conhecimento técnico formidável.</p>
+
+<p align="justify">Inicialmente, assim como em MDS, tive uma percepção inicial de estar perdido na disciplina de GPP. O grande aprendizado que levo dessa disciplina é saber que não existe receita para o sucesso de um projeto, mas existem orientações de pessoas que já passaram pelos mesmos problemas. As opiniões devem ser ouvidas e filtradas para determinar a relevância ou não para o projeto em questão. Além disso, a complexidade do relacionamento com as pessoas de um projeto e  a tentativa de gerência-las com tomadas de decisão, no mínimo contraditórias, me fez ser mais crítico em relação ao que é feito, bem como a contestação dos indicadores que são utilizados.</p>
