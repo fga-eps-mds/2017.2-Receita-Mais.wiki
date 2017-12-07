@@ -14,7 +14,6 @@
      * [Sprint 06](#sprint-06)   
      * [Sprint 07](#sprint-07)   
      * [Sprint 08](#sprint-08)
-     * [Sprint 09](#sprint-09)
 
 # Funcionalidades Entregues
 
