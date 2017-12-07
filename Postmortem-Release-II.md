@@ -61,7 +61,7 @@
 
 ### Mateus Nóbrega
 
-<p align="justify"></p>
+<p align="justify">Apesar de todos os problemas que ocorreram ao decorrer do projeto, a disciplina me proporcionou uma experiência muito boa em relação ao desenvolvimento de software, pois ela traz uma grande melhora no conhecimento pessoal e aumenta a sua maturidade.</p>
 
 ### Lucas Hiroshi
 
