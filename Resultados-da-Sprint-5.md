@@ -114,6 +114,15 @@ A versão da release da sprint pode ser vista em: versão [v0.7.0](https://githu
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/cpispi_sprint5.png)
 
+#### 3.3 Análise da EVM
+
+<p align="justify"> Nos gráficos acima é notório que nessa <i>sprint</i> os indicadores da EVM ficaram abaixo do esperado. Neles podemos observar que ao término dessa <i>sprint</i> agregamos menos valor ao cliente do que o planejado inicialmente.</p>
+
+<p align="justify">A Variação do Prazo e o Índice de Desempenho de Prazo demonstram que estamos com um déficit em relação ao prazo em relação ao planejado nessa <i>sprint</i>, isso é compensado nas iterações anteriores, por isso o valor agregado se mantêm acima do planejado.</i>
+
+<p align="justify">Assim como as variações acima, os índices de desempenho de custo e de prazo ficaram abaixo de 
+ zero, indicando um custo maior que o planejado e que estamos atrasados, em relação a <i>sprint</i> em questão.</p>
+
 ### 4. Análise do _Scrum Master_
 
 <p align="justify">A equipe se mostrou mais confiante na iteração em questão e com isso grande parte das histórias foram entregues. Algumas histórias não foram entregues mas estavam bem encaminhadas como a <i>US33-AddViaDynamically</i> e a <i>US39-ListPrescription</i>, tendendo a ser entregue na primeira parte da <i>sprint</i> seguinte.</p>
