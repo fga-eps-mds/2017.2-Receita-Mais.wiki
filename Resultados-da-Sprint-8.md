@@ -41,6 +41,7 @@ A versão da release da sprint pode ser vista em: versão [v0.9.0](https://githu
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/burndown.png)
 
 ### 1.4 Gráfico de _commits_
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/commit.png)
 
 ### 1.5 _Velocity_
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/velocity.png)
