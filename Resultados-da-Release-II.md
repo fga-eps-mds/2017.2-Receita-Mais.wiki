@@ -52,7 +52,7 @@
 
 ### 1.6 Retrospectiva da release
 
-<p align="justify">A opiniões, experiências e aprendizados da release pode ser melhor vista no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Postmortem-Release-II"><i>Postmortem</i>.</p>
+<p align="justify">A opiniões, experiências e aprendizados da release podem ser melhor vista no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Postmortem-Release-II"><i>Postmortem</i>.</p>
 
 ## 2. Indicadores de Qualidade do Código
 
