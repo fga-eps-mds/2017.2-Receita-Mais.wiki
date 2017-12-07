@@ -71,6 +71,10 @@
 
 <p align="justify"></p>
 
+### Lucas Kishima
+
+<p align="justify">A disciplina me proporcionou uma visão de todas etapas do processo de desenvolvimento de um software</p>
+
 ### João Paulo
 
 <p align="justify">A experiência com a disciplina de GPP foi positiva. Ela me permitiu ter um novo olhar em relação ao desenvolvimento de um projeto de software em diversas abordagens.</p>
