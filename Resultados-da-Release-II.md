@@ -29,13 +29,13 @@
 
 ### 1.2 _Burndown_ final
 
-![]()
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/resultadoR2/burndownFinal.png)
 
 <p align="justify"></p>
 
 ### 1.3 Gráfico de _commits_ da _Release_
 
-![]()
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/resultadoR2/commitFinal.png)
 
 ### 1.4 _Velocity_ final
 
