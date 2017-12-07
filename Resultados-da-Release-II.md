@@ -13,9 +13,11 @@
 
 [2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
 
-[3. EVM](#3-evm) 
-* [3.1 Dados](#31-dados)
-* [3.2 Gráficos](#32-gr%C3%A1ficos) 
+[3. EVM](#3-evm)
+* [3.1 Pontos Planejados x Pontos Adicionados](#31-pontos_planejados_x_pontos_adicionados)
+* [3.2 Avaliação da EVM](#32-avaliação_da_EVM)  
+* [3.3 Dados](#33-dados)
+* [3.4 Gráficos](#34-gr%C3%A1ficos) 
 
 ------
 
