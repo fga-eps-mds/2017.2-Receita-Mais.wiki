@@ -16,13 +16,9 @@
 [3. Relatório de Gamificação](#3-relatório-de-gamificação)
 
 [4. EVM](#4-evm)
-* [4.1 Gráficos](#41-gráficos)
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/pvacev_sprint8.png)
+* [4.1 Dados](#41-dados)
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/cvsv_sprint8.png)
-
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/cpispi_sprint8.png)
-[5. Análise do _Scrum Master_](#5-análise-do-scrum-master)  
+* [4.2 Gráficos](#42-gráficos)
 
 
 ------
