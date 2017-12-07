@@ -10,7 +10,7 @@
 * [1.5 _Velocity_](#15-velocity)
 * [1.6 Quadro de Conhecimento](#16-quadro-de-conhecimento)
 * [1.7 Melhorias em relação a _Sprint_ 3](#17-melhorias-em-rela%C3%A7%C3%A3o-%C3%A0-sprint-3)
-* [1.8 Retrospectiva](#16-retrospectiva)
+* [1.8 Retrospectiva](#18-retrospectiva-da-sprint-4)
 
 [2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
 
