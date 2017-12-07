@@ -52,11 +52,13 @@
 
 ### 1.6 Retrospectiva da release
 
-<p align="justify">A opiniões, experiências e aprendizados da release podem ser melhor vista no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Postmortem-Release-II"><i>Postmortem</i>.</p>
+<p align="justify">A opiniões, experiências e aprendizados da release pode ser melhor vista no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Postmortem-Release-II"><i>Postmortem</i>.</p>
 
 ## 2. Indicadores de Qualidade do Código
 
-<p align="justify">As métricas de qualidade de código do final da <i>release</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-8">Métricas do final da <i>release</i></a>. Pode-se perceber que é a mesma análise feita para a <i>sprint</i> 8, pois essa foi a última <i>sprint</i>.</p>
+> Referenciar à do final da sprint 8
+
+<p align="justify"></p>
 
 ## 3. EVM
 
@@ -74,7 +76,11 @@
 
 ### 3.2 Avaliação da EVM
 
-<p align="justify">Observa-se que na especificação adotada o valor planejado(VP) e o custo real(AC) são equivalentes sempre, o que varia é o valor agragado(VA). O valor agregado.</p>
+<p align="justify">Observa-se que na especificação adotada o valor planejado(VP) e o custo real(AC) são equivalentes sempre, o que varia é o valor agregado(VA). O valor agregado é variável devido às histórias adicionadas à cada <i>sprint</i>.</p>
+
+<p align="justify">Uma vez que os custos são feitos por <i>sprint</i> e  a variação de prazo é feito com base no período das <i>sprints</i> e estas são <i>time box</i>, a variação de custo(CV) e a variação de prazo(SV) se mantém juntas. Da mesma forma que na <i>Release I</i>, caso a variação de custos(CV) se encontre acima de zero o projeto está com lucro, caso esteja abaixo de zero significa que existe um <i>deficit</i>. No caso da variação de prazo(SV) caso esteja acima de zero significa que o projeto está adiantado, caso esteja abaixo atrasado e caso seja zero o projeto está conforme o planejado.</p>
+
+<p align="justify">O índice de desempenho de custos(IDC) maior que um indica que o custo está mais baixo que o planejado, igual a um indica que está igual ao planejado e caso esteja menor indica que o custo é maior que o planejado. Vale o mesmo para o índice de desempenho de prazo(IDP). Assim como na variação de custo(CV) e variação de prazo(SV), o índice de desempenho de custos(IDC) e o índice de desempenho de prazo(IDP) caminham juntos.</p>
 
 ### 3.3 Dados
 
