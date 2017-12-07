@@ -8,7 +8,7 @@
 
 * União da equipe ao decorrer do semestre.
 
-* Automatização de grande partes das atividades no ambiente de desenvolvimento.
+* Automatização de grande parte das atividades no ambiente de desenvolvimento.
 
 * A equipe buscou aprender as diferentes tecnologias necessárias, evoluindo no conhecimento em relação ao projeto.
 
