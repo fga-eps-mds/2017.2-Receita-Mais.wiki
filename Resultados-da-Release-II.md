@@ -80,7 +80,7 @@
 
 <p align="justify">Uma vez que os custos são feitos por <i>sprint</i> e  a variação de prazo é feito com base no período das <i>sprints</i> e estas são <i>time box</i>, a variação de custo(CV) e a variação de prazo(SV) se mantém juntas. Da mesma forma que na <i>Release I</i>, caso a variação de custos(CV) se encontre acima de zero o projeto está com lucro, caso esteja abaixo de zero significa que existe um <i>deficit</i>. No caso da variação de prazo(SV) caso esteja acima de zero significa que o projeto está adiantado, caso esteja abaixo atrasado e caso seja zero o projeto está conforme o planejado.</p>
 
-<p align="justify">O índice de desempenho de custos(IDC) maior que um indica que o custo está mais baixo que o planejado, igual a um indica que está igual ao planejado e caso esteja menor indica que o custo é maior que o planejado. Vale o mesmo para o índice de desempenho de prazo(IDP). Assim como na variação de custo(CV) e variação de prazo(SV), o índice de desempenho de custos(IDC) e o índice de desempenho de prazo(IDP) caminham juntos.</p>
+<p align="justify">O índice de desempenho de custos(IDC) maior que um indica que o custo está mais baixo que o planejado, igual a um indica que está igual ao planejado e caso esteja menor indica que o custo é maior que o planejado. Vale o mesmo para o índice de desempenho de prazo(IDP) mas em relação ao prazo. Assim como na variação de custo(CV) e variação de prazo(SV), o índice de desempenho de custos(IDC) e o índice de desempenho de prazo(IDP) caminham juntos.</p>
 
 ### 3.3 Dados
 
