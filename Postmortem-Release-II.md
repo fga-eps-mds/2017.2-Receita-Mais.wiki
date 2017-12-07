@@ -53,22 +53,41 @@
 
 ## Opinião dos Membros
 
+<p align="justify"></p>
+
 ### Felipe Borges
+
+<p align="justify"></p>
 
 ### Mateus Nóbrega
 
+<p align="justify"></p>
+
 ### Lucas Hiroshi
+
+<p align="justify"></p>
 
 ### Guilherme Marques
 
+<p align="justify"></p>
+
 ### João Paulo
-A experiência com a disciplina de GPP foi positiva. Ela me permitiu ter um novo olhar em relação ao desenvolvimento de um projeto de software em diversas abordagens.
-Além de trazer um grande crescimento pessoal, auxiliando no desenvolvimento de habilidades como liderança e comunicação.
+
+<p align="justify">A experiência com a disciplina de GPP foi positiva. Ela me permitiu ter um novo olhar em relação ao desenvolvimento de um projeto de software em diversas abordagens.</p>
+
+<p align="justify">Além de trazer um grande crescimento pessoal, auxiliando no desenvolvimento de habilidades como liderança e comunicação.</p>
 
 ### Marcelo Augusto
 
+<p align="justify">Durante o decorrer da disciplina de GPP muitos aprendizados foram adquiridos, obviamente em relação à gestão de projetos. Durante o ágil coisas muito interessantes aconteceram, principalmente em relação a leitura de dados, pois é muito interessante quando você só a partir dos resultados da sprint consegue visualizar o que deu certo ou não na mesma.</p>
+
+<p align="justify">O maior aprendizado que tive em relação ao semestre foi o de gestão de pessoas, pois quem faz o projeto são pessoas e pessoas desmotivadas não produzem. E é papel de um bom líder conseguir fazer o seu time estar apto a produzir, e pra mim a coisa mais importante pra isso é conseguir manter uma boa relação entre a equipe além de prover meios dos membros da equipe fiquem motivados com o projeto.</p>
+
 ### Thiago Nogueira
+
+<p align="justify"></p>
 
 ### Ronyell Henrique
 
+<p align="justify"></p>
   
