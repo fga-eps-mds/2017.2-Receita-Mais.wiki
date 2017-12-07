@@ -148,6 +148,14 @@ A versão da release da sprint pode ser vista em: versão [v0.6.0](https://githu
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_04/cpispi_sprint4.png)
 
+#### 3.3 Análise da EVM
+
+<p align="justify">Ao final dessa <i>sprint</i> temos um novo aumento tanto na variação de prazo e custo, como nos índices de desempenho de prazo e custo.</p>
+
+<p align="justify">A Variação do Prazo e o Índice de Desempenho de Prazo demonstram que estamos entregando mais histórias do que o planejado para a <i>sprint</i> isso ocorre por conta das dívidas da <i>sprint</i> passada.</p>
+
+<p align="justify">Vale-se ressaltar que o valor agregado ultrapassou o valor planejado nessa sprint, ainda que ela tenha tido dívidas. Isso ocorre por conta de se ter feito várias histórias de dívidas passadas.</p>
+
 ### 4. Análise do _Scrum Master_
 
 <p align="justify"> Essa <i>sprint</i> tinha um intuito além do de apenas produzir, ela também foi uma <i>sprint</i> para a equipe desestressar e recuperar o ânimo, que vinham sendo grandes riscos para o andamento do projeto. Ao se trazer uma <i>sprint</i> um pouco mais calma para o time, depois de quatro <i>sprints</i> intensas, o time tende a se recuperar do <i>stress</i> causado pela faculdade de uma maneira melhor, e então conseguirá chegar até o final do projeto com ânimo.</p>
