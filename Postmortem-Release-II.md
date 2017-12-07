@@ -62,6 +62,8 @@
 ### Guilherme Marques
 
 ### João Paulo
+A experiência com a disciplina de GPP foi positiva. Ela me permitiu ter um novo olhar em relação ao desenvolvimento de um projeto de software em diversas abordagens.
+Além de trazer um grande crescimento pessoal, auxiliando no desenvolvimento de habilidades como liderança e comunicação.
 
 ### Marcelo Augusto
 
