@@ -18,13 +18,28 @@
 
 # Funcionalidades Entregues
 
-- [x] 
+- [x] Manter usuário
+- [x] Manter exames
+- [x] Manter exames personalizados
+- [x] Manter medicamentos
+- [x] Manter medicamentos personalizados
+- [x] Manter doenças
+- [x] Manter princípios ativos
+- [x] Manter princípios ativos personalizados
+- [x] Manter recomendação
+- [x] Criar, Editar e visualizar um receituário
+- [x] Chat entre paciente e profissional de saúde
+- [x] Visualizar histórico de receituários
+- [x] Visualizar meu histórico de exames enviados
+- [x] Enviar arquivos a um profissional de saúde
+- [x] Fazer download do exame
+- [x] Favoritar, desfavoritar e visualizar receituários favoritos.
+- [x] Imprimir receita
+- [x] Criar modelo de receita
 
 # Funcionalidades Alteradas 
 
-- [x] 
-
-<p align="justify">Justificativa 01</p>
+- [x] Não houveram funcionalidades alteradas.
 
 # Funcionalidades Excluídas
 
@@ -42,7 +57,7 @@
 
 # Funcionalidades Pendentes
 
-- [x] Funcionalidade 01
+- [x] Escolher entre continuar uma prescrição ou criar uma nova.
 
 # Issues Concluídas
 
