@@ -27,7 +27,7 @@
 
 ### 1.1 Fechamento da _Sprint_
 
-A versão da release da sprint pode ser vista em: versão [v0.9.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v0.9)
+A versão da release da sprint pode ser vista em: versão [v0.9.0](https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/releases/tag/receita_v1.0)
 
 <p align="justify">Está foi a ultima sprint do projeto <i>sprint</i> e a primeira na qual a equipe consegui dedicar tempo quase integral ao projeto e conseguiu manter um bom ritmo de trabalho, fato esse que pode ser evidenciado tanto no quadro de <i>commits</i>, assim como no <i>burndown</i> que se aproximou do ideal.</p>
 
