@@ -18,19 +18,27 @@
 
 # Funcionalidades Entregues
 
-- [x] Funcionalidade 01
+- [x] 
 
 # Funcionalidades Alteradas 
 
-- [x] Funcionalidade 01
+- [x] 
 
 <p align="justify">Justificativa 01</p>
 
 # Funcionalidades Excluídas
 
-- [x] Funcionalidade 01
+- [x] Cadastro por Facebook, Gmail e Linkedin
 
-<p align="justify">Justificativa 01</p>
+<p align="justify">Houve uma redefinição de escopo, onde a equipe juntamente com o cliente priorizaram outras funcionalidades ao invés dessa.</p>
+
+- [x] Remover um receituário
+
+<p align="justify">Por questões de segurança do paciente, o nosso sistema adota uma política de que o médico não poderá excluir um receituário feito a um paciente.</p>
+
+- [x] Manter receituário personalizado
+
+<p align="justify">Não há a necessidade de se fazer um receituário personalizado, quando o próprio receituário já consegue cumprir essa função.</p>
 
 # Funcionalidades Pendentes
 
