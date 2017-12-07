@@ -57,10 +57,7 @@
 <p align="justify">A opiniões, experiências e aprendizados da release pode ser melhor vista no <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Postmortem-Release-II"><i>Postmortem</i>.</p>
 
 ## 2. Indicadores de Qualidade do Código
-
-> Referenciar à do final da sprint 8
-
-<p align="justify"></p>
+<p align="justify">As métricas de qualidade de código do final da release estão especificadas e analisadas na página Métricas do final da release. Pode-se perceber que é a mesma análise feita para a sprint 8, pois essa foi a última sprint.</p>
 
 ## 3. EVM
 
