@@ -55,6 +55,11 @@
 
 <p align="justify"></p>
 
+### Natália Rodrigues
+
+<p align="justify">O projeto e a disciplina de MDS foram para mim fonte de grande aprendizado. Adquiri bastante conhecimento em um tempo relativamente curto e pude ter uma experiência maior do que é realmente o curso de Engenharia de Software. Gostei bastante da forma tomada pela disciplina atualmente. Embora seja exigente, é uma das matérias que mais me agregaram valor no tempo que tenho de curso.
+Além disso, foi empolgante e inusitado trabalhar com uma equipe grande, com alunos de duas matérias difetentes e com papéis distintos na concepção do projeto.</p>
+
 ### Felipe Borges
 
 <p align="justify"></p>
