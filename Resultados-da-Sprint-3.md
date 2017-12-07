@@ -113,7 +113,7 @@ JavaScript</p>
 
 <p align="justify">Ao final dessa <i>sprint</i> estamos com o projeto sendo ajustado em relação aos indicadores da EVM. Neles podemos observar que ao término dessa <i>sprint</i> temos que o valor agregado do projeto ainda está abaixo do planejado inicialmente, porém está mais próximo ao esperado.
 
-<p align="justify">A Variação do Prazo e o Índice de Desempenho de Prazo demonstram que conseguimos recuperar o atraso existente no projeto.Onde as dívidas decorrentes da <i>sprint</i> passada foram concluídas e assim fazendo com que esses índices tenham seu valor próximo ao planejado novamente.
+<p align="justify">A Variação do Prazo e o Índice de Desempenho de Prazo demonstram que conseguimos recuperar o atraso existente no projeto. Onde as dívidas decorrentes da <i>sprint</i> passada foram concluídas e assim fazendo com que esses índices tenham seu valor próximo ao planejado novamente.
 
 <p align="justify">Vale-se ressaltar que o valor agregado não se igualou ao valor planejado porque algumas histórias planejadas para esta <i>sprint</i> não foram concluídas no prazo.
 
