@@ -17,7 +17,7 @@
 [3. EVM](#3-evm)
 * [3.1 Dados](#31-dados)
 * [3.2 Gráficos](#32-gr%C3%A1ficos)
-* [3.3 Análise da EVM]
+* [3.3 Análise da EVM](#33-an%C3%A1lise-da-evm)
 
 [4. Análise do _Scrum Master_](#4-análise-do-scrum-master)   
 
@@ -95,12 +95,11 @@ A versão da release da sprint pode ser vista em: versão [v0.9.0](https://githu
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_07/cpispi_sprint7.png)
 
 #### 3.3 Análise da EVM
-
-### 4. Análise do _Scrum Master_
-
 <p align="justify">Essa <i>sprint</i> como foi demandado muito esforço para corrigir algumas funcionalidades, o valor agregado não foi entregue totalmente, ficando assim um pouco abaixo do custo real. Para melhorar este indicador a equipe se comprometeu em se dedicar mais  nessa parte final do projeto para que todas as históras técnicas e de usuário sejam entregues dentro do prazo previsto.</p>
 
 <p align="justify">Devido a <i>sprint</i> ser finalizada com algumas dívidas o índice de variação e prazo e o índicde de desempenho de prazo tiveram uma queda e ficaram a baixo de 1 o que evidenciou um atrazo no decorrer do projeto, devido a isso a variação de custo e variação de prazo fecharam a sprint com valores negativos de R$ -412,36</p>
+
+### 4. Análise do _Scrum Master_
 
 <p align="justify">Essa <i>sprint</i> o <i>Scrum Master</i> foi um membro de MDS, por não ter experiencia o acompanhamento da equipe foi um pouco mais lenta e menos próximo. O integrante percebeu as dificuldades como <i>Scrum Master</i> e o quão importante é o acompanhamento e a comunicação constante com os integrantes para a evolução de todos como equipe.</p>
 
