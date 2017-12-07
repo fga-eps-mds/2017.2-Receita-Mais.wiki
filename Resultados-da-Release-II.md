@@ -37,9 +37,7 @@
 
 ### 1.4 _Velocity_ final
 
-> Referenciar à do final da sprint 8
-
-![]()
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/velocity.png)
 
 <p align="justify"></p>
 
@@ -70,19 +68,21 @@
 
 <p align="justify">O custo estava baseado em pontos planejados e pontos adicionados a <i>sprint</i> e pelo motivo de ser <i>just-in-time</i> os pontos planejados da <i>Release</i> e a porcentagem concluída por <i>sprint</i> só será conhecida ao final da <i>Release</i>.</p>
 
-##### Pontos Planejados x Pontos Adicionados
+### 3.1 Pontos Planejados x Pontos Adicionados
 
 <p align="justify"><b>Pontos planejados:</b> São pontos das histórias que são planejadas de <i>sprint</i> a <i>sprint</i> durante o planejamento da <i>sprint</i>.</p>
 
 <p align="justify"><b>Pontos adicionados:</b> São pontos das histórias que ficam de dívida das <i>sprints</i> anteriores ou histórias que derivam de outras histórias pelo planejamento equivocado.</p>
 
-## 3. EVM
+### 3.2 Avaliação da EVM
 
-#### 3.1 Dados
+<p align="justify">Observa-se que na especificação adotada o valor planejado(VP) e o custo real(AC) são equivalentes sempre, o que varia é o valor agragado(VA). O valor agregado.</p>
+
+### 3.3 Dados
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/finaltable.png)
 
-#### 3.2 Gráficos
+### 3.4 Gráficos
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/pvacev_sprint8.png)
 
