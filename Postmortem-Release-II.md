@@ -67,7 +67,7 @@
 
 <p align="justify">Foi uma boa oportunidade de trabalhar em equipe e ver como funcionam as etapas de desenvolvimento de um software, além de ter uma visão geral da metodologia agíl e tradicional.</p>
 
-<p align="justify">Eu fui SM por 1 sprint e essa experiência foi diferente, pois era necessário saber o que os outros estavam fazendo e ajudar no que fosse possível e garantir os eventos Scrum.</p>
+<p align="justify">Na sprint 8 fui o SM e essa experiência foi interessante, pois era necessário saber o que os outros estavam fazendo e ajudar no que fosse possível e garantir os eventos Scrum estavam ocorrendo da forma correta, além de cuidar do documentação da sprint.</p>
 
 <p align="justify">Eu codei na faculdade, codei no quarto, codei na cozinha, codei preso no elevador. 10/10 codaria de novo (espero que fora do elevador).</p>
 
