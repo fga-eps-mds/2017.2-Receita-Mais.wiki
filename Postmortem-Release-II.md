@@ -73,7 +73,7 @@
 
 ### Lucas Kishima
 
-<p align="justify">A disciplina me proporcionou uma visão de todas etapas do processo de desenvolvimento de um software</p>
+<p align="justify">A disciplina me proporcionou uma visão de todas etapas do processo de desenvolvimento de um software.</p>
 
 ### João Paulo
 
