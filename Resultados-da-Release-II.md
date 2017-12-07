@@ -56,9 +56,7 @@
 
 ## 2. Indicadores de Qualidade do Código
 
-> Referenciar à do final da sprint 8
-
-<p align="justify"></p>
+<p align="justify">As métricas de qualidade de código do final da <i>release</i> estão especificadas e analisadas na página <a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/M%C3%A9tricas-de-C%C3%B3digo-Sprint-8">Métricas do final da <i>release/i></a>. Pode-se perceber que é a mesma análise feita para a <i>sprint</i> 8, pois essa foi a última <i>sprint</i>.</p>
 
 ## 3. EVM
 
