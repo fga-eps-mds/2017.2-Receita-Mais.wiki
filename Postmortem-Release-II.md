@@ -78,7 +78,9 @@ Além disso, foi empolgante e inusitado trabalhar com uma equipe grande, com alu
 
 ### Guilherme Marques
 
-<p align="justify"></p>
+<p align="justify">Gostei muito da experiência proporcionada pela matéria, e sobre o crescimento pessoal e profissional que tive com ela. Durante a Sprint 7 eu fui o <i>Scrum Master</i> e essa atividade foi muito enriquecedora e aprendi a importância de ser um bom acompanhador da equipe e a necessidade de se retirar os empecilhos para a equipe de desenvolvimento.</p>
+
+<p>A experiência como <i>Scrum Master</i> foi enriquecedora, pois vi como funciona análise de métricas como abstrair um aprendizado da <i>Sprint</i> para que as próximas fossem melhores. Acho que aprendi bastante com a matéria e a maneira como ela foi aplicada.</p>
 
 ### Lucas Kishima
 
