@@ -62,7 +62,7 @@ Além disso, foi empolgante e inusitado trabalhar com uma equipe grande, com alu
 
 ### Felipe Borges
 
-<p align="justify"></p>
+<p align="justify">Foi uma ótima experiência trabalhar nesse projeto na disciplina. A visão que ela proporciona sobre desenvolvimento de software e a vivência do trabalho em equipe fez valer a pena todo o trabalho empregado na disciplina.</p>
 
 ### Mateus Nóbrega
 
