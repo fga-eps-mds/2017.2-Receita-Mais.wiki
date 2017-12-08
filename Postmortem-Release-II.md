@@ -18,7 +18,7 @@
 
 * Grande parte dos membros sempre presentes nas reuniões semanais.
 
-* Membros de MDS desempenharam a função de _Scrum Master_ . Compreendo melhor o funcionamento da metodologia.
+* Membros de MDS desempenharam a função de _Scrum Master_. Compreendendo melhor o funcionamento da metodologia.
 
 ## Pontos Fracos
 
