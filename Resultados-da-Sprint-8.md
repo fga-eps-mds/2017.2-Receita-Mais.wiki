@@ -90,4 +90,4 @@ A versão da release da sprint pode ser vista em: versão [v1.0.0](https://githu
 
 ### 5. Análise do _Scrum Master_
 
-<p align="justify" <i>sprint</i> Nessa sprint o <i>Scrum Master</i> foi um membro de MDS como somente possuia conhecimento teórico do gerenciamento dentro da metodologia agíl foi uma experiência nova e interessante. Acompanhar o desenvolvimento das US e TS dentro do time e tentar auxiliar no que for possível foi desafiador, pois era necessário manter uma comunicação com todos os integrantes. E manter os documentos e os eventos Scrum em dia necessita uma grande esforço.</p>
+<p align="justify">Nessa sprint o <i>Scrum Master</i> foi um membro de MDS e como somente possuia conhecimento teórico do gerenciamento dentro da metodologia agíl foi uma experiência nova e interessante. Acompanhar o desenvolvimento das US e TS dentro do time e tentar auxiliar no que for possível foi desafiador, pois era necessário manter uma comunicação com todos os integrantes. E manter os documentos e os eventos Scrum em dia necessita uma grande esforço.</p>
