@@ -86,6 +86,8 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/finaltable.png)
 
+<p align="justify">A EVM completa pode ser acessada na seguinte <a href="https://drive.google.com/open?id=1SyX1g4rAK9uImA_mzjlLp-hB5XSStznp3VyNDKYFOzc">planilha</a>.</p>
+
 ### 3.4 Gráficos
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_08/pvacev_sprint8.png)
