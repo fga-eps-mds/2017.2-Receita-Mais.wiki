@@ -64,7 +64,7 @@ A versão da release da sprint pode ser vista em: versão [v0.7.0](https://githu
 
 <p align="justify">O <i>velocity</i> se mantém estabilizado em torno de 35 pontos, mas existe um problema que se estende desde a <i>sprint</i> 2: a dificuldade de planejamento. Onde o se planeja muito e se entrega pouco, é claro a derivação de uma história em varias outras e a quantidade de dividas técnicas, mas é um erro o time não conseguir entregar o que se propõe a fazer, visto que o planejamento é feito com todos os membros e todos são ouvidos. Algumas das explicações mais condizentes é a dificuldade técnica e a demanda de outras matérias ao final do semestre.</p>
 
-### 1.6 Quadro de Conhecimento
+### 1.6 knowledge board
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/knowledge.png)
 
