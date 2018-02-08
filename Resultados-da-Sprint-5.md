@@ -50,7 +50,7 @@ A versão da release da sprint pode ser vista em: versão [v0.7.0](https://githu
 
 <p align="justify">Como as histórias não foram entregues pro completo o <i>burndown</i> reflete essa realidade. Nem mesmo as dividas da <i>sprint</i> anterior conseguiram ser entregues no início da iteração, sendo entregue apenas do meio pro fim da <i>sprint</i>.</p>
 
-### 1.4 Graphic daily _commits_
+### 1.4 Sprint daily _commits_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/commits.png)
 
