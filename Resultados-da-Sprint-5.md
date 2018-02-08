@@ -38,7 +38,7 @@ A versão da release da sprint pode ser vista em: versão [v0.7.0](https://githu
 
 <p align="justify">Observa-se que as principais histórias relacionadas ao <i>chat</i> foram entregues, muito pelo fato de serem mais simples em relação as funcionalidades vinculadas a prescrição. Outro fato a se ressaltar é que a principal funcionalidade, de adição de via dinâmicamente, foi replanejada durante a <i>sprint</i> durante a iteração por conta de sua complexidade.</p>
 
-### 1.2 Agenda de Pareamento
+### 1.2 Schedule Pair Programming
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/agendaresultante.png)
 
@@ -50,7 +50,7 @@ A versão da release da sprint pode ser vista em: versão [v0.7.0](https://githu
 
 <p align="justify">Como as histórias não foram entregues pro completo o <i>burndown</i> reflete essa realidade. Nem mesmo as dividas da <i>sprint</i> anterior conseguiram ser entregues no início da iteração, sendo entregue apenas do meio pro fim da <i>sprint</i>.</p>
 
-### 1.4 Gráfico de _commits_
+### 1.4 Graphic daily _commits_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/commits.png)
 
