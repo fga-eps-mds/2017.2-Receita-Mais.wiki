@@ -27,15 +27,15 @@
 
 -------
 
-## 1. Papéis
+## 1. Roles
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/papeis.png)
 
-## 2. Pareamento
+## 2. Pair programming
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/pareamento.png)
 
-## 3. Agenda de Pareamento
+## 3. Schedure pair programming
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Receituario-Medico/imagens/sprint_05/agenda.png)
 
@@ -51,7 +51,7 @@
 
 <p align="justify"> Outro problema encontrado nas <i>sprints</i> anteriores era a mudança de requisitos no meio da <i>sprint</i>. Isso ocorreu pelo fato da reunião com o cliente ser sempre as terças-feiras, dado esse problema a equipe modificou algumas das reuniões com o cliente para os sábados, na tentativa de mitigar esse risco. As reuniões ocorrerão em espaços de duas semanas até o fim do projeto, sendo que algumas reuniões permanecerão sendo as terças-feiras. Esse risco é um dos princípais responsáveis pelo problema relatado no item anterior (recorrência na criação de histórias técnicas).</p>
 
-## 6. Histórias da _Sprint_
+## 6. Sprint Stories
 **<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/106">US33</a>** - Eu, como profissional de saúde, desejo adicionar vias dinamicamente para poder facilitar a prescrição dos medicamentos.
 
 **<a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/issues/129">US38</a>** - Eu, como profissional de saúde, desejo prescrever uma receita com um paciente já cadastrado para agilizar o processo de prescrição.
