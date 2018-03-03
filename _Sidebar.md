@@ -179,6 +179,7 @@
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Protótipo-de-Baixa-Fidelidade">Protótipo de Baixa Fidelidade</a></li>
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Protótipo-de-Alta-Fidelidade-V1">Protótipo de Alta Fidelidade Versão 1</a></li>
         <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Protótipo-de-Alta-Fidelidade-V2">Protótipo de Alta Fidelidade Versão 2</a></li>
+        <li><a href="https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Telas-do-Projeto">Telas do Projeto</a></li>
     </ul>
 
 [Sprint Planning 0]:https://github.com/fga-gpp-mds/2017.2-Receituario-Medico/wiki/Planejamento-da-Sprint-0
